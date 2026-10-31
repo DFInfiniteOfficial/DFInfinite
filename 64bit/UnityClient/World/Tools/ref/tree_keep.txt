@@ -1,0 +1,23 @@
+# Darkfall tree types that keep Darkfall's own model + original collision (no fitting Unity tree / unique look).
+# One name prefix per line; read by DFWorldGen (NaturalTree / KeepDarkfallTree). Every other tree type gets a natural
+# Gaia tree and new collision (64bit\Client\data_trees_v1). The owner 2026-10-28: unique trees stay Darkfall's.
+tree_alfar_large
+tree_tentacle
+tree_watchers_waste
+tree_frozen
+ice_tree_large
+mirdain_
+lantern_tree
+giant_prop_tree_totem
+fearie_tree
+junglehouse_tree
+i18_eryasil_giant_tree
+l13_giant_tree
+tree_on_rock
+tree_stump
+tree_log
+tree_base
+cactus_tree
+tree_palm
+tree_burning
+tree_jungle_hollow

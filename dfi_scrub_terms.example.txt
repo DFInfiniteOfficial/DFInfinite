@@ -1,0 +1,21 @@
+# Scrub terms for dfi_check.py - EXAMPLE. Copy to local/scrub_terms.txt (git-ignored) and put the real values there.
+# Never commit the real file: the point is that no tracked file holds these identifiers.
+#
+# One term per line, matched case-insensitively as plain text (also inside binary files).
+# "re:" prefix = a regular expression instead.  " => text" = what "python dfi_check.py --fix" puts in its place.
+#
+# owner's names, handles, game accounts and characters
+Firstname => owner
+Firstname Lastname => owner
+some_handle => owner
+GameAccountName => owner_account
+re:Character\s*Name => Owner Character
+# e-mail addresses (local parts are enough)
+someone.private => owner
+# PC names, the VPS address and hostname, LAN addresses of your machines, other players' IPs
+DESKTOP-XXXXXXX => OWNER-PC
+198.51.100.200 => 203.0.113.10
+vps-xxxxxxxx => vps-host
+192.168.1.77 => 192.0.2.5
+# account names on other machines (regex to avoid matching ordinary words)
+re:\bSomeUser@ => user@

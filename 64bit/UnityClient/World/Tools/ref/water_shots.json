@@ -1,0 +1,107 @@
+[
+ {
+  "tag": "s18_river",
+  "scene": "Assets/DFWorld/Scenes/S18.unity",
+  "eye": [
+   2531.8,
+   238.5,
+   -1503.9
+  ],
+  "at": [
+   2449.5,
+   228.5,
+   -1551.4
+  ],
+  "water_y": 228.472
+ },
+ {
+  "tag": "coast",
+  "scene": "Assets/DFWorld/Scenes/B29.unity",
+  "eye": [
+   -14970.8,
+   226.8,
+   -12668.3
+  ],
+  "at": [
+   -14875.8,
+   214.8,
+   -12668.3
+  ],
+  "water_y": 214.838
+ },
+ {
+  "tag": "river",
+  "scene": "Assets/DFWorld/Scenes/W19.unity",
+  "eye": [
+   6610.9,
+   259.9,
+   -2891.7
+  ],
+  "at": [
+   6610.9,
+   249.6,
+   -2796.7
+  ],
+  "water_y": 249.612
+ },
+ {
+  "tag": "lake",
+  "scene": "Assets/DFWorld/Scenes/AA06.unity",
+  "eye": [
+   10822.3,
+   261.6,
+   10926.5
+  ],
+  "at": [
+   10869.8,
+   249.6,
+   11008.8
+  ],
+  "water_y": 249.573
+ },
+ {
+  "tag": "lake_down",
+  "scene": "Assets/DFWorld/Scenes/AA06.unity",
+  "eye": [
+   10837.675,
+   263.6,
+   10957.535
+  ],
+  "at": [
+   10847.675,
+   249.6,
+   10967.535
+  ],
+  "water_y": 249.573
+ },
+ {
+  "tag": "shoal",
+  "scene": "Assets/DFWorld/Scenes/N23.unity",
+  "eye": [
+   -2222,
+   156,
+   -6352
+  ],
+  "at": [
+   -2180,
+   158,
+   -6355
+  ],
+  "water_y": 214.838
+ },
+ {
+  "tag": "lake_under",
+  "scene": "Assets/DFWorld/Scenes/AA06.unity",
+  "eye": [
+   10869.8,
+   248.3,
+   11008.8
+  ],
+  "at": [
+   10889.8,
+   248.0,
+   11028.8
+  ],
+  "water_y": 249.573
+ }
+]

@@ -1,0 +1,64 @@
+# Darkfall Infinite Unity client branch (64bitGraphical) - the project's OWN code and settings only.
+# Purchased Asset Store packs are never committed (see README.md "Import from your own Asset Store licence").
+
+# machine settings, secrets
+dfi.local.env
+/local/
+**/secrets/
+**/local_secrets/
+*.pem
+*.p12
+*.jks
+*.pfx
+*.key
+.env
+.claude/
+.vscode/
+.vs/
+
+# Unity caches and outputs
+**/Library/
+**/Temp/
+**/Logs/
+**/obj/
+**/UserSettings/
+/64bit/UnityClient/Builds/
+/64bit/UnityClient/sandbox_export/
+/64bit/UnityClient/Screenshots/
+/64bit/UnityClient/reports/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.unityproj
+
+# purchased packs (import them from your own Asset Store licence)
+/64bit/UnityClient/*/Assets/_World Assets/
+/64bit/UnityClient/*/Assets/_World Assets.meta
+/64bit/UnityClient/*/Assets/Enviro*/
+/64bit/UnityClient/*/Assets/Enviro*.meta
+/64bit/UnityClient/*/Assets/KriptoFX*/
+/64bit/UnityClient/*/Assets/DFMirror/BossFx/KriptoFX/
+/64bit/UnityClient/*/Packages/com.waveharmonic.crest/
+/64bit/UnityClient/*/Assets/Plugins/
+/64bit/UnityClient/*/Assets/HDRPDefaultResources/
+
+# generated content and data (regenerate with the project's tools, or fetch when bundles exist)
+/.assets_cache/
+/.assets_state.json
+/64bit/UnityClient/World/Export/
+/64bit/UnityClient/World/Reference/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.bak
+*.bak_*
+*.7z
+*.zip
+*.tar
+*.tar.gz
+*.unitypackage
+Thumbs.db
+desktop.ini

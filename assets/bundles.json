@@ -1,0 +1,9 @@
+{
+  "_comment": [
+    "Unity client bundles. NONE defined yet on purpose: the generated content in Assets/DFMirror and Assets/DFWorld",
+    "(scenes, prefabs, materials, textures, terrain) must be screened for purchased-pack content before it may be packed.",
+    "Never add a path under Assets/_World Assets, Assets/Enviro*, KriptoFX or Packages/com.waveharmonic.crest."
+  ],
+  "remote_default": "r2:dfi-share/dfi-repo-assets/64bitGraphical/v1",
+  "bundles": []
+}

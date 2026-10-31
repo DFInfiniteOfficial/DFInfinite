@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5e8ce19e8a353e4b81afb3271fd6b2d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objectDatas:
+    _keys:
+    - GlobalObjectId_V1-2-9c77f491c9f2fc64382ab9b557b9befe-1885771635-0
+    - GlobalObjectId_V1-2-9c77f491c9f2fc64382ab9b557b9befe-1936261998-0
+    - GlobalObjectId_V1-2-9c77f491c9f2fc64382ab9b557b9befe-2093084148-0
+    - GlobalObjectId_V1-2-9c77f491c9f2fc64382ab9b557b9befe-2027790828-0
+    - GlobalObjectId_V1-2-9c77f491c9f2fc64382ab9b557b9befe-450226417-0
+    _values:
+    - colorIndex: 4
+      iconNameOrGuid: 
+      iconNames:
+      - console.erroricon.sml
+      textColorIndex: 0
+      fontStyle: 0
+      isColorRecursive: 0
+      isIconRecursive: 0
+    - colorIndex: 0
+      iconNameOrGuid: 
+      iconNames:
+      - d_Rigidbody Icon
+      - d_console.erroricon.sml
+      - console.erroricon.sml
+      - console.warnicon.sml
+      textColorIndex: 0
+      fontStyle: 0
+      isColorRecursive: 0
+      isIconRecursive: 0
+    - colorIndex: 3
+      iconNameOrGuid: 
+      iconNames: []
+      textColorIndex: 0
+      fontStyle: 0
+      isColorRecursive: 0
+      isIconRecursive: 0
+    - colorIndex: 0
+      iconNameOrGuid: 
+      iconNames: []
+      textColorIndex: 4
+      fontStyle: 0
+      isColorRecursive: 0
+      isIconRecursive: 0
+    - colorIndex: 3
+      iconNameOrGuid: 
+      iconNames:
+      - cs Script Icon
+      - TestPassed
+      textColorIndex: 4
+      fontStyle: 0
+      isColorRecursive: 0
+      isIconRecursive: 0
+  folderDatas:
+    _keys:
+    - 53e006a9a881d384aa9466fbfc86639f
+    - 942163c9cb2aba44c85fbaee1d11f853
+    _values:
+    - colorIndex: 2
+      iconNameOrGuid: 
+      iconNames:
+      - d_Rigidbody Icon
+      textColorIndex: 3
+      fontStyle: 0
+      isColorRecursive: 0
+      isIconRecursive: 0
+    - colorIndex: 4
+      iconNameOrGuid: 
+      iconNames: []
+      textColorIndex: 6
+      fontStyle: 0
+      isColorRecursive: 0
+      isIconRecursive: 0
+  rules: []
+  notes:
+    _keys:
+    - GlobalObjectId_V1-2-9c77f491c9f2fc64382ab9b557b9befe-1936261998-0
+    - GlobalObjectId_V1-2-9c77f491c9f2fc64382ab9b557b9befe-2093084148-0
+    _values:
+    - do not alter below
+    - Buttholes
+  bookmarks:
+  - type: 1
+    globalId: 
+    guid: 977de0f3d0e306742a4321e88d663b4a
+    cachedName: Content
+  - type: 1
+    globalId: 
+    guid: 53e006a9a881d384aa9466fbfc86639f
+    cachedName: CREATURES
+  - type: 1
+    globalId: 
+    guid: 06d32eae73ba88b419b3ff26802bf274
+    cachedName: Galley ship
+  - type: 1
+    globalId: 
+    guid: aa85e102c0066da468b9d4e8b2874070
+    cachedName: Magic
