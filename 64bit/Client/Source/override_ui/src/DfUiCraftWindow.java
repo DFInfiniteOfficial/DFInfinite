@@ -380,7 +380,8 @@ final class DfUiCraftWindow {
         text(root, cx[0], sy, 200, 20, sk.label, "Materials (x" + qty + ")");
         text(root, cx[1], sy, 70, 20, sk.label, "Have");
         text(root, cx[2], sy, 80, 20, sk.label, "Need");
-        text(root, cx[3], sy, 110, 20, sk.label, DfUiCraft.bankLoaded ? "Bank" : "Bank ...");
+        dck bh = text(root, cx[3], sy, 110, 20, sk.label, DfUiCraft.bankLoaded ? "In bank" : "In bank ...");
+        hint(bh, new String[]{"In bank", "Lying loose in your bank, all tabs (what is inside bags is not counted).", "Prepare bag packs from these."});
         sy += 22;
         for (int i = 0; i < in.length; i++) {
             if (in[i] == null) continue;
