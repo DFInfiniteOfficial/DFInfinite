@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Order of The Axe</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2229</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2193</int>
+    <int>2194</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2231</ID>
+  <Name>The Lost Scion</Name>
+  <QuestStartText>A band of ogres recently staged a devastatingly successful raid on a nearby village.  In addition to stealing or devouring all valuables and livestock, the ogres took several people with them, including the eldest son of a human merchant called DeQuincey.&#13;
+&#13;
+This merchant has begged the Order of the Axe to search for his son, and he has promised a sizable reward for the youth's recovery. Failing that, he is willing to reward the recovery of a signet ring which was in the missing boy's possession, and which the father will accept as proof of his son's demise. &#13;
+&#13;
+Since ogres have a great fondness for human flesh, I would begin by searching for the ring in the bone piles of the ogre raider camps, which lie  in the Valley of the Stormlords, a short distance to the northwest of here. Whenever you find a promising pile, use the action button to rummage through it. &#13;
+&#13;
+Return with the youth or the DeQuincey family signet ring, and you will be handsomely rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the missing DeQuincey scion.</ShortDescription>
+  <Filename>p11_the_lost_scion.xml</Filename>
+  <TileLocation>p11</TileLocation>
+</SFComplexQuest>

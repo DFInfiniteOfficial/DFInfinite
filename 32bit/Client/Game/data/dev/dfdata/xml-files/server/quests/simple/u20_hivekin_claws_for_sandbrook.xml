@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>03:00:00</TimeLimit>
+  <QuestEndNpcName>William the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You now have five hivekin claws in your possession. Give the grisly collection to William the Councillor to claim a reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Warhammer</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Hivekin Claw</ResourceName>
+      <Amount>5</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have agreed to gather five claws on behalf of William the Councillor of Sandbrook, before three hours have passed.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>William the Councillor</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4789.309</x>
+        <y>221.57645</y>
+        <z>-3701.369</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hivekins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>3978.193</x>
+        <y>240.318</y>
+        <z>-3251.886</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hivekins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>3763.71</x>
+        <y>232.584</y>
+        <z>-3517.089</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hivekins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>3904.0</x>
+        <y>271.799</y>
+        <z>-3888.01</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>2380</ID>
+  <Name>hivekin claws for sandbrook</Name>
+  <QuestStartText>You have agreed to gather five claws on behalf of William the Councillor of Sandbrook, before three hours have passed.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done, indeed. These ingredients will be used in the creation of weapons that are essential to Sandbrook's defense.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have agreed to gather five claws on behalf of William the Councillor of Sandbrook, before three hours have passed.</ShortDescription>
+  <Filename>u20_hivekin_claws_for_sandbrook.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFSimpleQuest>

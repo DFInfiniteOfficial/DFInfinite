@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2453</int>
+    <int>2455</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2456</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2457</ID>
+  <Name>Battle Mages</Name>
+  <QuestStartText>Thanks to your help and that of a few others, we have collected enough ingredients to support the military campaign against the humans with our magic. &#13;
+&#13;
+I want you to deliver this message I have written to Urzok the Councillor, to inform him that Flaming Skull can rely on our spellcasters for support.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Deliver a letter to Urzok the Councillor.</ShortDescription>
+  <Filename>u13_battle_mages.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

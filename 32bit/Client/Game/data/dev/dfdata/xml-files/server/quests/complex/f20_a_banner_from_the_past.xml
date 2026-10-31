@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>796</int>
+    <int>797</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>790</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>798</ID>
+  <Name>A Banner from the Past</Name>
+  <QuestStartText>Hobgoblin culture is extremely militaristic, and they have little love for anything other than the glory of battle. Hobgoblins are renowned as a race of ruthless mercenaries, ready to fighter any war for the highest bidder. And it would seem that the hobgoblins are preparing to fight somebody's war again.&#13;
+&#13;
+Our agents have been spying on a particular hobgoblin war group that have established a camp on one of the islands beyond our shores. From their reports it would seem that the hobgoblins have sent some of their best battle units. But the most interesting in the reports is that this specific war group is fighting under the colors of the Raven Standard.&#13;
+&#13;
+Hundred of years ago, a hobgoblin leader rose in the jungle wilderness of Yssam. United under his Raven Standard, the hobgoblins were able to carve out a sizable kingdom which lasted for several generations before falling apart during a vicious war of succession. Now once again, under the colors of the Raven Standard a new hobgoblin army is assembling.&#13;
+&#13;
+While our agents are gathering intelligence to discover who has hired these hobgoblins, but mostly who has reassembled or trying to reassemble the Raven Standard Army, we need somebody to assess the strength of the hobgoblin presence on the island. This is an extremely dangerous mission. If you accept to take on this mission, I suggest you prepare yourself for a difficult battle. You are to go and assess the strength of the hobgoblins. Go to the island northwest of here and kill two Raven Standard Grunts and one Raven Standard Veterans.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Raven Standard Grunts and one Raven Standard Veteran.</ShortDescription>
+  <Filename>f20_a_banner_from_the_past.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

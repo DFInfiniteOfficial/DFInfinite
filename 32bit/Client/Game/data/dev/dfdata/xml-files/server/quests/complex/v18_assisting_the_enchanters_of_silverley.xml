@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2984</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2985</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2986</ID>
+  <Name>Assisting the enchanters of Silverley</Name>
+  <QuestStartText>Welcome to Silverley traveler. I am Oona Fern, a member of the White Order and of the church of Auros. &#13;
+&#13;
+As Maria Hawksgate might have informed you, it is here in Silverley that many of the enchanted weapons of the Mercian army of crafted. We have people who search the lands for materials that are needed for the crafting of magical weapons.&#13;
+&#13;
+Recently a group of enchanters from Silverley, while out gathering ingredients needed for enchanting, where attacked by a group of gray orks. We sent a small party to find these gray orks, and to eventually drive them away, but the gray orks proved to powerful for our people. The gray orks not only left the region of {$v17}, but have become more aggressive, attacking anybody they see. I admit, we are not warriors, and therefor not in a position to confront them.&#13;
+&#13;
+We urgently need to drive these gray orks away from {$v17}.  I believe that slaying four of these gray orks, should be enough to scare them, and eventually drive them out of mercians lands.&#13;
+&#13;
+Please, if you may, kill four of these gray orks.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Gray Orks.</ShortDescription>
+  <Filename>v18_assisting_the_enchanters_of_silverley.xml</Filename>
+  <TileLocation>v18</TileLocation>
+</SFComplexQuest>

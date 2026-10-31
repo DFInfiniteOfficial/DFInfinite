@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3034</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3035</int>
+    <int>3036</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3037</ID>
+  <Name>Inside the Crystal Green Tower</Name>
+  <QuestStartText>So, the Serene Spire is searching for a powerful rod, hidden somewhere in the crystal green tower. I myself have ventured into the tower once, and do not wish to ever go there again. There is something very unnatural about that place, as if it does not belong there. And inside, many undead haunt it. Too many. &#13;
+&#13;
+Now, you say that you seek a powerful rod, hidden among the tombs of the tower. Yes, the lowest level of the tower is full of tombs, as if a large graveyard. Why would there be a graveyard inside a tower? Very strange indeed. &#13;
+&#13;
+The crystal green tower you seek in located northeast of here in Upper Eredras. I will mark this on your map. If the rod is hidden among the tombs, just head for the lowest level of the tower. There you will find many tombs.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Rod of Bad Magic.</ShortDescription>
+  <Filename>i17_inside_the_crystal_green_tower.xml</Filename>
+  <TileLocation>i17</TileLocation>
+</SFComplexQuest>

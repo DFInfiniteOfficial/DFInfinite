@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Inside the chest you find a large bronze necklace which consists of two entwined dragon-shapes which end in gaping mouths that almost meet at the front. As you pick up the artifact, you hear the same female whisper as you did when you picked up the Diadem of Dawn, but stronger and more insistent this time. Now claim your reward by bringing it to Iain Deepwode in {$u21}.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_T22 Chest</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Iain Deepwode has asked you to seek the Dragontorc.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nithron Ruins</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>3863.7007</x>
+        <y>237.97351</y>
+        <z>-5515.207</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2357</ID>
+  <Name>quest object in {$t22}</Name>
+  <QuestStartText>Iain Deepwode has asked you to seek the Dragontorc. He believes that this Nithron artifact may be found in the ruins of {$t22}.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Iain Deepwode has asked you to seek the Dragontorc.</ShortDescription>
+  <Filename>u21_quest_object_in_t22.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFSimpleQuest>

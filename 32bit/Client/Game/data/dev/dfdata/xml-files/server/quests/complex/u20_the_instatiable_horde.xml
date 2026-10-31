@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2161</int>
+    <int>2162</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2379</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2384</ID>
+  <Name>The Insatiable Horde</Name>
+  <QuestStartText>This region of {$t20} has been overrun by a numberless horde of hivekin, who are busy stripping the land of anything that is considered edible by their standards, which are very low indeed.&#13;
+&#13;
+Given half a chance, a group of hivekin will breed at an almost inconceivable pace, swiftly overrunning any food sources in the vicinity of their hive. They then continue their expansion in ever widening circles, stripping each region they reach of anything which even vaguely resembles edible matter. If we don't turn back the hivekin tide soon, every living thing in {$t20} will either be eaten or driven off. &#13;
+&#13;
+So far the Knights of Malregard have been able to keep the road to Sanguine open, but the waves of Hivekin Foragers keep growing in size and frequency, and if the situation gets much worse, we will have to withdraw our road patrols.  &#13;
+&#13;
+Sir Jeremiah Grace of the Knights of Malregard have asked if we could assist in any way possible. I want you to reduce the threat by killing eight Hivekin Foragers.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill eight Hivekin Foragers.</ShortDescription>
+  <Filename>u20_the_instatiable_horde.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFComplexQuest>

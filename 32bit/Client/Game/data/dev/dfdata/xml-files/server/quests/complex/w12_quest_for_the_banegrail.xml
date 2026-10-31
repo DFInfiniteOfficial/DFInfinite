@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dragonbound</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2307</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2293</int>
+    <int>2294</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2308</ID>
+  <Name>Quest for the Banegrail</Name>
+  <QuestStartText>The Dragonbound's leader is Grand Messenger Arxanthos, a prophet who channels and interprets the dreams of the Fire Dragon. As the goddess finally stirs from her long slumber, Arxanthos calls for steadily larger and more intricate sacrifice rituals, as well as magical or beautiful items which are added to the Fire Dragon's hoard.&#13;
+&#13;
+Last night, I had the honor of being summoned into Arxanthos's lair, which lies inside the Great Stair here in Emberhall. The Grand Messenger informed me that the slumbering goddess craves the Banegrail, a lost artifact of legendary darkness and power.&#13;
+&#13;
+The Banegrail was forged in desperation by the dwarves of Selengard, a small mining community whose wealth and isolation attracted the attention of an orkish pirate fleet. In a last, desperate attempt at saving their city, the local dwarves called upon a malign dwarven god called Sahul, who instructed them to make a grail of selentine which he would then fill with a liquid that he promised would make the defenders invincible.&#13;
+&#13;
+Sahul kept his promise, after a fashion. Drinking the liquid turned the inhabitants of Selengard into Undead Dwarves who rise again and again, doomed to defend their city and the cursed Banegrail forever. &#13;
+&#13;
+The Fire Dragon now craves that dark artifact for her hoard. I want you to steal it from Selengard's undead defenders. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Banegrail.</ShortDescription>
+  <Filename>w12_quest_for_the_banegrail.xml</Filename>
+  <TileLocation>w12</TileLocation>
+</SFComplexQuest>

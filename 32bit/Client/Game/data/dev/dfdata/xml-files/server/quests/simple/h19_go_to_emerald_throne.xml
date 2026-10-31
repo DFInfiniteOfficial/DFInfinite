@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Caradial Elmheart</QuestEndNpcName>
+  <QuestFinishedText>Rotten flesh is all that remains of the once powerful Ghoul Devouer. Report to Caradial Elmheart at the Emerald Throne headquarters</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>60</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Health Minor</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Ghoul Devourer</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Elvallie the councillor. Destoy the Ghoul Devouer and report to Caradial Elmheart at the Emerald Throne.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Caradial Elmheart</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-10553.852</x>
+        <y>237.96587</y>
+        <z>-3675.985</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Ghoul Devouer</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-9308.0</x>
+        <y>0.0</y>
+        <z>-2914.0</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Caradial Elmheart</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-10564.0</x>
+        <y>0.0</y>
+        <z>-3688.0</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2056</ID>
+  <Name>go to emerald throne</Name>
+  <QuestStartText>You have accepted a quest from Elvallie the councillor. Destoy the Ghoul Devouer and report to Caradial Elmheart at the Emerald Throne.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Yes. You have confronted the Ghoul Devour you say. Excellent. We are gathering all the information we can on all undead. Here, accept this reward for your efforts.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Elvallie the councillor. Destoy the Ghoul Devouer and report to Caradial Elmheart at the Emerald Throne.</ShortDescription>
+  <Filename>h19_go_to_emerald_throne.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>683</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>684</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>685</ID>
+  <Name>Hobgoblins Powering Up</Name>
+  <QuestStartText>The Hobgoblins have always known their place when dealing with the Alfar.  They have never  posed a threat to the Alfar, and that is how we would like to keep it.&#13;
+&#13;
+Southeast of here, there is a Hobgoblin village. Reports have arrived of a number of Hobgoblin war parties arriving at the village over the last few days. This can only mean that the Hobgoblins are preparing for battle, and we can only suspect that they are aiming for our headquarters. How pathetic!&#13;
+&#13;
+Just outside the south wall of their village is a guardhouse. Approach the guardhouse but do not enter the village. Take out the guards posted there, so our agents may move in and assess the situation.&#13;
+&#13;
+Kill three Hobgoblin Grunts and one Hobgoblin Veteran at the Hobgoblin guardhouse.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Hobgoblin Grunts and one Hobgoblin Veteran.</ShortDescription>
+  <Filename>p23_hobgoblins_powering_up.xml</Filename>
+  <TileLocation>p23</TileLocation>
+</SFComplexQuest>

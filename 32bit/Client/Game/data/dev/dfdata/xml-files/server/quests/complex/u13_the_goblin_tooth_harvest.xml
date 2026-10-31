@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2457</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>218</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>219</ID>
+  <Name>The Goblin Tooth Harvest</Name>
+  <QuestStartText>Enchantment is the art of putting magic into things like weapons and armor. Dozens of different enchantments exist, each of which requires four different ingredients taken from the corpses of slain monsters. &#13;
+&#13;
+As you know, escaped goblin slaves are hiding out in the swamps near Chopping Necks. If you are engaged in hunting these rascals, it pays to simultaneously collect their teeth, which are used to make puny versions of certain enchantments. &#13;
+&#13;
+To extract the teeth from dead goblins, equip your skinner and use it on their corpses. If don't own a skinner, you can buy one from Grabgold the Merchant. If you are new to skinning, you can expect to get a whole tooth about every other time you try. &#13;
+&#13;
+The nearest goblins are a group of Scouts who are scrounging for food just to the east of town. If you run out of goblins, there are more fugitives to the north.  &#13;
+&#13;
+Please collect four goblin teeth and bring them to me. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin teeth.</ShortDescription>
+  <Filename>u13_the_goblin_tooth_harvest.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

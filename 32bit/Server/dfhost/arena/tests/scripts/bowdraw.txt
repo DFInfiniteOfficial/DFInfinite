@@ -1,0 +1,52 @@
+# [bow draw 2026-10-24, combat_fluidity.md 10] A (Red, a GM account for /equip) shoots C (Blue) with a Shortbow. "shoot <ms> s_Archery C" = start the
+# draw, send the release (es hR 4) <ms> later, then perform (es hR 5) 150 ms after it. GL log "[bowdraw] ...":
+#   legit (release well after full draw): never held; early (200 ms): held until the server's draw is done, then delivered.
+login A arenatest1 last
+login B arenatest2 last
+login C arenatest3 last
+wait 10
+A equip r_Shortbow
+A wield r_Shortbow
+A say !arena reset
+wait 4
+A say !mode hello 1
+B say !mode hello 1
+C say !mode hello 1
+A say !mode join red
+B say !mode join red
+C say !mode join blue
+wait 3
+A say !mode vote tvt
+B say !mode vote tvt
+A say !mode ready on
+B say !mode ready on
+C say !mode ready on
+wait 15
+A at ring
+C at ring
+A near C
+note LEGIT: release 2500 ms after the start
+C health
+A shoot 2500 s_Archery C
+C health
+wait 2
+note EARLY: release 200 ms after the start (must be held until the server's draw is done)
+C health
+A shoot 200 s_Archery C
+C health
+wait 2
+note EARLY2: release 1150 ms after the start (draw is ~1.42 s: held ~270 ms)
+A shoot 1150 s_Archery C
+C health
+wait 2
+note EARLY3: release 1000 ms after the start (held ~420 ms)
+A shoot 1000 s_Archery C
+C health
+wait 2
+note AT FULL DRAW: release 1430 ms after the start (a real client's release): not held
+A shoot 1430 s_Archery C
+C health
+wait 2
+note WITHIN TOLERANCE: release 1360 ms after the start: not held
+A shoot 1360 s_Archery C
+C health

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2473</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>240</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>241</ID>
+  <Name>Stones for a Breakwater</Name>
+  <QuestStartText>We are building a breakwater which will help protect New Flayed Elf against the savage winter storms we sometimes get here. If you wish to help us in this work, please bring us raw material for the construction.&#13;
+&#13;
+To gather stone, you first need to hold a pickaxe. If you don't own such a tool already, you may buy one from Azog the Merchant.&#13;
+&#13;
+Perhaps predictably, stone can be extracted from any sizable boulder. Pointing your crosshair towards it, you will be informed if the bolder is suitable for harvesting. Once you have determined that a boulder is suitable for harvesting, you may begin the procedure of extracting stone using your pickaxe. If you are a novice stonecutter, you should expect this procedure to be successful every other time. &#13;
+&#13;
+Please gather five units of stone.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Wolfork the Blacksmith. Gather five units of stone.</ShortDescription>
+  <Filename>w13_stones_for_a_breakwater.xml</Filename>
+  <TileLocation>w13</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>353</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>354</ID>
+  <Name>Against the Invaders</Name>
+  <QuestStartText>Welcome to the village of Valfather's Edge. The people here are mostly weaponsmiths and armorsmiths who fuel their furnaces and forges with lava from the active volcano which looms over town.&#13;
+&#13;
+Goods from Valfather's Edge are sold in shops throughout Dvergheim, and beyond, and we are utterly dependent on keeping our trade routes open. Unfortunately, a large tribe of goblins recently invaded from the wastelands to the north, and until we can get rid of those green-skinned pests, they remain a threat to merchants and other travelers, especially along the road which connects Valfather's Edge to the dwarven capital of {$p9}.&#13;
+&#13;
+Needless to say, the local smiths and merchants are eager to see this threat to their livelihood removed.&#13;
+&#13;
+Kill four goblins then return to me for a reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have agreed to kill four goblins in the vicinity of Valfather's Edge.</ShortDescription>
+  <Filename>q10_against_the_invaders.xml</Filename>
+  <TileLocation>q10</TileLocation>
+</SFComplexQuest>

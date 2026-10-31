@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Garn Runeshield</QuestEndNpcName>
+  <QuestFinishedText>You have reached Garn Runeshield,</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Dwarven War Mace</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Armor Banded Elbows</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Health Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>110</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Garn Runeshield at the headquarters of the Five Beards Trading Company.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Garn Runeshield</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>437.78625</x>
+        <y>0.0</y>
+        <z>9429.181</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2210</ID>
+  <Name>report back to gemstone</Name>
+  <QuestStartText>You have accepted a quest from Gardar Stonevalley. Report to Garn Runeshield at the headquarters of the Five Beards Trading Company.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>#PlayerName# , I have already been informed about all you have done for us. We are all honored to have worked with you. The Five Beards Trading Company will like to give you this reward. </QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Garn Runeshield at the headquarters of the Five Beards Trading Company.</ShortDescription>
+  <Filename>r07_report_back_to_gemstone.xml</Filename>
+  <TileLocation>r07</TileLocation>
+</SFSimpleQuest>

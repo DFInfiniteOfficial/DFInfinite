@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Test Vendor 1</QuestEndNpcName>
+  <QuestFinishedText/>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Quest a coded message</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Delivery this letter</QuestDiaryText>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>602</ID>
+  <Name>Delivery Quest 1</Name>
+  <QuestStartText>Please Delivery This Letter To Test Vendor 1</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Thank you very much for this letter.Get 10 gold pieces for your help.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Delivery this letter</ShortDescription>
+  <Filename>test_quest_tile_delivery_quest_1.xml</Filename>
+  <TileLocation>Test_Quest_Tile</TileLocation>
+</SFSimpleQuest>

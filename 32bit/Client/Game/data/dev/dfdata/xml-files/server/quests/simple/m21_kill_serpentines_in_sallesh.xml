@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Aeshanta Darkspire</QuestEndNpcName>
+  <QuestFinishedText>You have successfully killed three serpentines. Return to Aeshanta Darkspire, and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Boneblade</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>2</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>115</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Serpentine</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill three serpentines.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Aeshanta Darkspire</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-3671.318</x>
+        <y>304.79767</y>
+        <z>-4484.6855</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Old Severii Stronghold</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-2285.4458</x>
+        <y>267.21393</y>
+        <z>-3854.3396</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2954</ID>
+  <Name>kill serpentines in sallesh</Name>
+  <QuestStartText>You have accepted a quest from Aeshanta Darkspire. Go to the Shallesh region and kill three serpentines.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. I see you have successfully completed your mission. Accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three serpentines.</ShortDescription>
+  <Filename>m21_kill_serpentines_in_sallesh.xml</Filename>
+  <TileLocation>m21</TileLocation>
+</SFSimpleQuest>

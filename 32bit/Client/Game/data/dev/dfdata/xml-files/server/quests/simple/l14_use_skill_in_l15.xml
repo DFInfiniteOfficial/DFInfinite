@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Mardem-Kai the Loyal</QuestEndNpcName>
+  <QuestFinishedText>You have located the marked gravestone and successfully destroyed the markings upon it. Report back to Mardem-kai.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Grenade_01</ResourceName>
+      <Amount>2</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>45</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_l15 marked gravestone</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Weapon Skills</SkillName>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Find and destroy the gravestone used by the traitor mahirim group.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Mardem-Kai the Loyal</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-4223.3247</x>
+        <y>234.64552</y>
+        <z>2214.435</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Old Graveyard</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-4258.6914</x>
+        <y>224.536</y>
+        <z>1940.2607</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>3001</ID>
+  <Name>use skill in {$l15}</Name>
+  <QuestStartText>You are to locate and destroy the marked gravestone that is used as a message drop off point by the traitor mahirim group and the humans. You must use physical force to be able to erase the marking off the gravestone. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>You have done well. We will cut off all means of communication between the traitorous mahirim and the humans. We will force them the panic and make a mistake, and then, we will crush them. Here, accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find and destroy the gravestone used by the traitor mahirim group.</ShortDescription>
+  <Filename>l14_use_skill_in_l15.xml</Filename>
+  <TileLocation>l14</TileLocation>
+</SFSimpleQuest>

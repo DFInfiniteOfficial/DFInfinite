@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Inside the chest you find a golden, glowing amulet which matches the description given to you by Garin Silvervault. You now have the amulet in your possession. Give it to Nidstein the Mage and claim his reward. </QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_N11 chest eiradan</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search for Eiradan's amulet.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nithron Ruins</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-2415.679</x>
+        <y>438.7334</y>
+        <z>5433.639</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>3059</ID>
+  <Name>quest item in {$n11}</Name>
+  <QuestStartText>You have accepted a quest from Nidstein the Mage. Search for Eiradan's amulet.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for Eiradan's amulet.</ShortDescription>
+  <Filename>n09_quest_item_in_n11.xml</Filename>
+  <TileLocation>n09</TileLocation>
+</SFSimpleQuest>

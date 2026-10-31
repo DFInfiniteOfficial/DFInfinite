@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2741</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2742</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2743</ID>
+  <Name>The Sinister Alfar</Name>
+  <QuestStartText>Now that you have confronted the primitive mahirim, it is time for you to strike against the sinister alfar. &#13;
+&#13;
+The alfar are our most hated enemy. The are an abomination, and a disgrace to any mirdain. &#13;
+&#13;
+Under the guidance of their twisted god Melek, the alfar have be molded into a dark and hateful race, that only seek to destroy all life upon Agon. Their goal, and that of course of their god Melek, is total domination of Agon. For them, there is no room for any other race. &#13;
+&#13;
+#PlayerName#, I want you to seek out and kill three alfar. Do not feel anything for these dark twisted creatures. Remember, they are a race of pure evil.&#13;
+&#13;
+Go now, and kill three alfar.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Alfar player characters.</ShortDescription>
+  <Filename>h18_the_sinister_alfar.xml</Filename>
+  <TileLocation>h18</TileLocation>
+</SFComplexQuest>

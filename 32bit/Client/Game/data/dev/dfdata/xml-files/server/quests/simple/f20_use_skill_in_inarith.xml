@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>As you cast the Mana Missile Spell on the magical gravestone, a large book appears atop of it. On its cover it reads, “Book of Bad Magic”. You have found the lost work of Siritos. Deliver it to Caradial Elmheart at the Emerald Throne.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_h20 magic gravestone</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Mana Missile_Arcane</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Find the lost work of the great scholar Siritos.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Inarith Graveyard</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-8816.543</x>
+        <y>252.77014</y>
+        <z>-3546.6128</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>3015</ID>
+  <Name>use skill in inarith</Name>
+  <QuestStartText>Travel to Inarith, and search for the gravestone located near Siritos's tower, to find Siritos's work into the effects of the Bad Magic.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the lost work of the great scholar Siritos.</ShortDescription>
+  <Filename>f20_use_skill_in_inarith.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFSimpleQuest>

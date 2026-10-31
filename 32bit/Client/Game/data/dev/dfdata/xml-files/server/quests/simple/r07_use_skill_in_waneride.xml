@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Hidden among other, much less interesting volumes, you find a book which matches the description of the Occluded Mirror. Bring it to Gardar Stonevalley in Coldstone Harbor. You now have the Occluded Mirror in your possession. Claim a reward by bringing it to Gardar Stonevalley in Coldstone Harbor. </QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_r09 shelf</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search for the Occluded Mirror.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nithron Ruins</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>1390.2172</x>
+        <y>345.31598</y>
+        <z>8000.098</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2208</ID>
+  <Name>use skill in waneride</Name>
+  <QuestStartText>You have accepted a mission from Gardar Stonevalley. Search for the Occluded Mirror. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Occluded Mirror. </ShortDescription>
+  <Filename>r07_use_skill_in_waneride.xml</Filename>
+  <TileLocation>r07</TileLocation>
+</SFSimpleQuest>

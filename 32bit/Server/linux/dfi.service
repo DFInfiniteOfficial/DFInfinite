@@ -1,0 +1,35 @@
+# systemd unit for the Darkfall Infinite server stack on Linux (all 8 hosts, through linux/stack.sh).
+# Install (as root):  cp /opt/dfi/linux/dfi.service /etc/systemd/system/ && systemctl daemon-reload && systemctl enable --now dfi
+# Use:                systemctl start|stop|restart dfi ; journalctl -u dfi ; sudo -u dfi /opt/dfi/linux/stack.sh status
+# Single hosts (restart groups as on Windows): sudo -u dfi /opt/dfi/linux/stack.sh restart frontend
+# The JVMs stay in this unit's cgroup, so "systemctl stop dfi" (and a reboot) stops them through stack.sh stop
+# (SIGTERM = shutdown hooks run, the dbgate flushes); anything left after TimeoutStopSec (420 s: save-all max 120 s + hosts
+# 20 s each + dbgate 60 s) is killed by systemd.
+[Unit]
+Description=Darkfall Infinite server stack (dbgate, stats, GL, gld, AI, webgate, clanweb, Frontend)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+User=dfi
+Group=dfi
+WorkingDirectory=/opt/dfi
+Environment=DFI_ROOT=/opt/dfi
+# [audit 3 L1-13 / L1-23] NO DFI_HEAP_* / GC flags here any more: they live in /opt/dfi/linux/stack.env (template:
+# linux/stack.env.main; merge with linux/stack_env_merge.sh) - ONE source that the deploy scripts' "stack.sh restart gl", the
+# watchdog and this unit all read. A variable set in a unit would beat stack.env (stack.sh: "already set in the environment wins").
+# INSTALL ORDER: stack.env FIRST, then this unit - without a stack.env stack.sh falls back to the Windows heaps (GL 6g, AI 10g).
+ExecStart=/bin/bash /opt/dfi/linux/stack.sh start
+# [audit 3 L1-24] "-": a missed READY marker (brittle regex) must NOT fail the unit: a failed oneshot unit kills its cgroup without a
+# save-all and the watchdog skips a unit that is not active. A real startup problem shows in the journal and the watchdog.
+ExecStartPost=-/bin/bash /opt/dfi/linux/stack.sh check 600
+ExecStop=/bin/bash /opt/dfi/linux/stack.sh stop
+TimeoutStartSec=900
+# [persistence audit 2026-10-22] stop = Frontend down, save-all (max 120 s), then the hosts
+TimeoutStopSec=420
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

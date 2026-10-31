@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Sir Jeremiah Grace</QuestEndNpcName>
+  <QuestFinishedText>You have delivered the Noonday Moon to Sir Jeremiah Grace in Wolfhall.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>20</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Quest Noonday Moon</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>deliver amulet to wolfhall</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Sir Jeremiah Grace</Caption>
+      <MarkerIconType>Target Delivery</MarkerIconType>
+      <Position>
+        <x>2305.0708</x>
+        <y>0.0</y>
+        <z>-4311.3223</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>2383</ID>
+  <Name>deliver amulet to wolfhall</Name>
+  <QuestStartText/>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Ah, the Noonday Moon! The mirdain refugees here in Wolfhall will be most grateful when we hand this sacred item over to them.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription/>
+  <Filename>t20_deliver_amulet_to_wolfhall.xml</Filename>
+  <TileLocation>t20</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>626</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>627</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>628</ID>
+  <Name>The Chosen One</Name>
+  <QuestStartText>The hobgoblins have constantly been a nuisance in the eastern territories of the Tribelands. And the  Wolfmasks have always been successful in defeating them and driving them out of our territories.&#13;
+&#13;
+In our last battle within the {$l12} Region, we suffered many casualties in our attempt to drive them out. We had underestimated them. It was a humiliating defeat, and a {$m11} to the Wolfmask's pride. &#13;
+&#13;
+#PlayerName#.  I personal have chosen you to restore the pride of the Wolfmasks. Go report to Isinda-Dai. She will give you detail regarding you mission. Isena-dai can be found in {$k13} region, northwest of here. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Talk to Isinda-Dai.</ShortDescription>
+  <Filename>k13_the_chosen_one.xml</Filename>
+  <TileLocation>k13</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Aidan the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You have reached  Aidan the Councillor.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Aidan the Councillor.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Aidan the Councillor</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>5388.59</x>
+        <y>216.95108</y>
+        <z>-2505.6082</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2818</ID>
+  <Name>isabels report 1</Name>
+  <QuestStartText>Isabel the Merchant has asked you to report to Aidan the Councillor.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. It is good to hear that the caravans are on their way to Heart of Eanna.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Aidan the Councillor.</ShortDescription>
+  <Filename>v19_isabels_report_1.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFSimpleQuest>

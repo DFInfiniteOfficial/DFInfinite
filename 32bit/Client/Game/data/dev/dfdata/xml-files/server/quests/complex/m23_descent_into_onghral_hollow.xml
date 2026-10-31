@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>490</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>492</ID>
+  <Name>Descent into Onghral Hollow</Name>
+  <QuestStartText>Welcome to Onghral, a village which lies within the hollowed-out remains of an abandoned and partially flooded stone quarry. All around Onghral, the scars and pits left behind by centuries of stonecutting may be seen, and to the east of here, a huge, many-tiered quarry has become infested by goblins.&#13;
+&#13;
+While the people of Onghral have no use for this abandoned stoneworks, we cannot allow a goblin infestation to thrive and breed that close to our village. I want you to help us clear out the threat by killing four goblins in the swamp-inundated hollow which lies directly to the east of our village.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins. </ShortDescription>
+  <Filename>m23_descent_into_onghral_hollow.xml</Filename>
+  <TileLocation>m23</TileLocation>
+</SFComplexQuest>

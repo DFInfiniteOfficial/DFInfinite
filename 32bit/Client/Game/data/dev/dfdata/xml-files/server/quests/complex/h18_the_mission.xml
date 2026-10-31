@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3027</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3028</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3029</ID>
+  <Name>The Mission</Name>
+  <QuestStartText>Beyond our eastern borders in the Cieradan region, our agents have discovered a larger melecher stronghold. We believe that the base of operations for the melechar outside our borders is located within the dungeon complex of Cieradan.&#13;
+&#13;
+Our agents have been monitoring this melechar stronghold for a while now. In the last few days there has been an increase in activity. Many melechar have arrived and entered this stronghold. Whatever it is the melechar are preparing, we must interrupt.&#13;
+&#13;
+Five hundred years ago, we had discovered and entered another melechar stronghold. We know now that at the heart of every melechar stronghold, there is a shrine dedicated to the ever hateful alfar god Melek. The melechars faith towards Melek, is what holds the chaotic melechar communities together. It is this faith that we must take from them to disrupt their operations, and drown them in disarray and chaos. Without the faith to guild them, the melechar will be useless to the alfar.&#13;
+&#13;
+#PlayerName#. If we are to disrupt the melechar and the alfar, you must enter the stronghold, find the alter dedicated to Melek, and steal the unholy book of Melek, also known as the Words of Melek. Without the unholy book of Melek, the melechar are lost children.&#13;
+&#13;
+First you will report to Theila Brightstar in Lower Eredras. Theila has excellent knowledge of the eastern territories, and was one of the agents that did discover this hidden melechar stronghold. She will give you specific orders once you report to her for duty. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Theila Brightstar in Lower Eredras.</ShortDescription>
+  <Filename>h18_the_mission.xml</Filename>
+  <TileLocation>h18</TileLocation>
+</SFComplexQuest>

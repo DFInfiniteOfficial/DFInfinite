@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>334</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2508</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2509</ID>
+  <Name>Sulfur for Gormfinn</Name>
+  <QuestStartText>I need you to collect another ingredient that is also used in the art of spellcasting, and that is Sulfur.&#13;
+&#13;
+Sulfur can be extracted from any sizable boulder. Once you have determined that the boulder is suitable for harvesting, you may begin extracting sulfur using a pickaxe. If you don't own such a tool already, you may buy one from Ulfrid the Merchant. &#13;
+&#13;
+Another way you might get your hands on sulfur, is to hunt down one of those goblin shamans. It is known that goblin shamans, being the spellcasters they are, sometimes carry sulfur with them.&#13;
+&#13;
+It is up to you to choose, how you will gather the five units of sulfur.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of sulfur.</ShortDescription>
+  <Filename>p08_sulfur_for_gormfinn.xml</Filename>
+  <TileLocation>p08</TileLocation>
+</SFComplexQuest>

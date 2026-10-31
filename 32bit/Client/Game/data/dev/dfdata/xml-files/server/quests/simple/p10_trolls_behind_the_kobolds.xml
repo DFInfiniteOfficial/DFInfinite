@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Magnus Forkbeard</QuestEndNpcName>
+  <QuestFinishedText>With a low growl, another trolls falls. You have now killed at least four trolls. Return to Mangus Forkbeard and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>60</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Health Minor</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Minor</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Troll</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Magnus Forkbeard. Kill four trolls.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Magnus Forkbeard</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-369.37567</x>
+        <y>230.62027</y>
+        <z>6287.88</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Trolls</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-498.9041</x>
+        <y>472.60638</y>
+        <z>6809.201</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Trolls</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-393.7021</x>
+        <y>517.59973</y>
+        <z>7009.605</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2121</ID>
+  <Name>trolls behind the kobolds</Name>
+  <QuestStartText>You have accepted a quest from Magnus Forkbeard. Kill four trolls.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Ha! Is that all they are worth. Nothing. We have nothing to fear from them. Here, accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Magnus Forkbeard. Kill four trolls.</ShortDescription>
+  <Filename>p10_trolls_behind_the_kobolds.xml</Filename>
+  <TileLocation>p10</TileLocation>
+</SFSimpleQuest>

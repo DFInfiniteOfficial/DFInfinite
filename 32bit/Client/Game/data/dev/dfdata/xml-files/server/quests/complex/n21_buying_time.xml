@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>764</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>765</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>766</ID>
+  <Name>Buying time</Name>
+  <QuestStartText>So, it would seem we have a traitor giving valuable information to the Severii. We must inform headquarters of our findings. But first, there is something we can do. We will disrupt their plans, and lure their attention elsewhere.&#13;
+&#13;
+On one of the islands in the {$n21}, there is a site dedicated to the Severii god Cyriacus. The site is guarded. Take out enough Severii guards to create the illusion that they are under attack. Six should be enough. Then return to me. The Severii will not outsmart the Harn Mandean!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Severii.</ShortDescription>
+  <Filename>n21_buying_time.xml</Filename>
+  <TileLocation>n21</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2959</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2960</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2961</ID>
+  <Name>Ninseri of Espenhal</Name>
+  <QuestStartText>A report had arrived a few weeks earlier from one of our agents who had returned from the rogue city of Espenhal. Our agent managed to learn that Ninseri the Mage, who resides within Espenhal,  has come across a similar tombstone with the same ancient demonic wittings carved upon it.&#13;
+&#13;
+We must get a copy of the writings from the tombstone that Ninseri found. I want you to go to Ninseri, and get a copy from her. I myself have dealt with Ninseri in the past. She is one to not give up any of her findings for free, so be prepared to take on some difficult task in exchange for a copy of the writings from that tombstone.&#13;
+&#13;
+But, I must also warn you about Espenhal as a city itself. Espanhal is a chaotic city, with no laws of any kind. You will come across the worse kind Agon has to offer. Even an alfar like yourself must be cautious. Do not trust anybody. &#13;
+&#13;
+If you accept to go to Espanhal, I suggest you go straight to Ninseri the Mage. Here, take this letter an deliver it to her. This way she will know that I have sent you to her.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Ninseri the Mage. </ShortDescription>
+  <Filename>n23_ninseri_of_espenhal.xml</Filename>
+  <TileLocation>n23</TileLocation>
+</SFComplexQuest>

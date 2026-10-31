@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Miradan the Merchant</QuestEndNpcName>
+  <QuestFinishedText>You have successfully gathered four pieces of leather. Return to Miradan the Merchant and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Fishing Pole</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Pots and Pans</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Leather</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Gather four pieces of leather from the goblins.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Miradan the Merchant</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-7918.2603</x>
+        <y>290.10394</y>
+        <z>-1352.8547</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-8084.958</x>
+        <y>259.3588</y>
+        <z>-1091.3717</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-7313.5913</x>
+        <y>245.49721</y>
+        <z>-1667.2806</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-7493.18</x>
+        <y>244.55737</y>
+        <z>-1884.5425</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>2774</ID>
+  <Name>leather for miradan</Name>
+  <QuestStartText>Miradan the Merchant has asked you to gather four pieces of leather from the goblins.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Yes, you are good. Very well done. Here is the reward I had promised you.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four pieces of leather from the goblins.</ShortDescription>
+  <Filename>i18_leather_for_miradan.xml</Filename>
+  <TileLocation>i18</TileLocation>
+</SFSimpleQuest>

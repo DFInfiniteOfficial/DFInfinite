@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Nathar Blackorb</QuestEndNpcName>
+  <QuestFinishedText>You have handed Kaldahan Deepshadow's report to Nathar Blackorb.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Boneblade</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Armor Banded Girdle</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>90</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_quest report letter</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Nathar Blackorb.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nathar Blackorb</Caption>
+      <MarkerIconType>Target Delivery</MarkerIconType>
+      <Position>
+        <x>-821.33356</x>
+        <y>440.76392</y>
+        <z>-7550.1826</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>2950</ID>
+  <Name>report to nathar 1</Name>
+  <QuestStartText>Deliver Kaldahan Deepshadow's report to Nathar Blackorb at the Temple of the God King.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>#PlayerName#, I see once more you have successfully completed your mission. I am pleased to hear the Melechar have been dealt with. Truly you are a superior alfar! Accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Nathar Blackorb.</ShortDescription>
+  <Filename>p22_report_to_nathar_1.xml</Filename>
+  <TileLocation>p22</TileLocation>
+</SFSimpleQuest>

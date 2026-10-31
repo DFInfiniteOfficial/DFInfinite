@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Nidstein the Mage</QuestEndNpcName>
+  <QuestFinishedText>Yet another Oathbound falls before you. After killing four of these constructs, you have now formed an opinion of their relative strengths and weaknesses. Return to Nidstein the Mage and give him a verbal report.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Armor Scale Hands</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Armor Scale Boots</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>90</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Oathbound</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill four Oathbound.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nidstein the Mage</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-2602.6362</x>
+        <y>458.57324</y>
+        <z>7836.528</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Oathbound</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-2598.5227</x>
+        <y>449.5772</y>
+        <z>5652.0605</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Oathbound</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-2384.8733</x>
+        <y>441.02063</y>
+        <z>5416.951</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>3062</ID>
+  <Name>oathbound in {$n11}</Name>
+  <QuestStartText>You have accepted a quest from Nidstein the Mage. Kill four Oathbound.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>I see... In large numbers, these creatures may well pose a threat to Dvergheim's safety. Here is your well-earned reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Oathbound.</ShortDescription>
+  <Filename>n09_oathbound_in_n11.xml</Filename>
+  <TileLocation>n09</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Marhek Darkfrost</QuestEndNpcName>
+  <QuestFinishedText>Another hivekin has fallen to the ground. You have killed at least six hivekin. Return to Marhek Darkfrost and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Scimitar</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Hivekins</ResourceName>
+      <Amount>6</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill six of the hivekin.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Marhek Darkfrost</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-3241.786</x>
+        <y>0.0</y>
+        <z>-5357.125</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hivekins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-3186.451</x>
+        <y>267.9</y>
+        <z>-6021.85</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hivekins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-3342.882</x>
+        <y>260.615</y>
+        <z>-5522.353</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2064</ID>
+  <Name>plague in nagast</Name>
+  <QuestStartText>You have accepted a quest from Marhek Darkfrost. Kill six of the hivekin.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. I see that the hivekin posed not problem for you. Here, accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six of the hivekin.</ShortDescription>
+  <Filename>m22_plague_in_nagast.xml</Filename>
+  <TileLocation>m22</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Maria Hawksgate</QuestEndNpcName>
+  <QuestFinishedText>Yet another Giant Skeleton falls clattering to the ground, its bones scattering all around you. You have killed four Giant Skeletons now, and you may claim Maria Hawksgate's reward. </QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Iron Warhammer</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>75</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Giant Skeleton</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Maria Hawksgate has asked you to deal with the Giant Skeletons in {$u17}. Kill four Giant Skeletons.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Maria Hawksgate</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4960.465</x>
+        <y>226.3515</y>
+        <z>-1513.3989</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Giant Skeletons</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>4353.88</x>
+        <y>228.26477</y>
+        <z>-403.4076</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Giant Skeletons</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>4418.01</x>
+        <y>236.37259</y>
+        <z>-762.076</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2340</ID>
+  <Name>giant skeletons in {$u17}</Name>
+  <QuestStartText>Maria Hawksgate has asked you to deal with the Giant Skeletons in {$u17}. Kill four Giant Skeletons.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. Please accept this reward as a token of the White Order's gratitude.
+</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Maria Hawksgate has asked you to deal with the Giant Skeletons in {$u17}. Kill four Giant Skeletons.</ShortDescription>
+  <Filename>u18_giant_skeletons_in_u17.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFSimpleQuest>

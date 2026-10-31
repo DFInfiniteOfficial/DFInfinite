@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<SFZoneConfig>
+    <VersionInformation Incremental="0" Major="0" Minor="1"/>
+
+    <!-- Distance across a server border before an object is moved from the server. -->
+    <MigrationHysteresisRadius Value="10.0"/>
+    
+    <!--
+        Extra distance added to the broad phase intersection tests against the on world scheme.
+        This is to not miss large objects piercing a engine server region. 
+    -->
+    <ExtraIntersectionRadius Value="300.0"/>
+    
+    <!-- 
+        We set up a sensor  i the sensor sphere is leass than this distance from the
+        engine server boundary. This value must be large enough so that stuff that "poke through"
+        the border is seen. The value should be something like:
+            RadiusOfLargesObject + MigrationHysteresisRadius + SomethingExtraToBeSafe
+    -->
+    <SensorBorderRadius Value="200.0"/>
+    
+    <!-- Hysteri on the sensor addition and removal from the sensor group. -->
+    <SensorBorderHysteresis Value="10.0"/>
+    
+    <!-- These 3 values map directly to parameters in the positional report sensor used
+         by the distributor to get the position of object attached sensors. -->
+    <SensorObjAttachedPosRepPosLengthDelta Value="0.25"/>
+    <SensorObjAttachedPosRepTimeDelta Value="0.2"/>
+    <SensorObjAttachedPosRepWindowSize Value="10"/>
+          
+    <!-- Time between checks of the sensors against the world scheme.  -->
+    <SensorWorldBoundaryCheckUpdateRate Value="0.2"/>
+    
+    <!-- Time between processing the sensed object timeouts. -->
+    <SensorTimeOutCheckUpdateRate Value="0.1"/>
+    
+    <!--
+        Time before we report an object as lost from a sensor. This is to avoid object being
+        reported as lost when objects are moved between engine servers.
+    -->
+    <SensorSensedObjectsTimeOut Value="1.0"/>
+
+    <WorldScheme Type="Grid"/>
+    <ActiveZones>
+        <xxZone Name="full_agon"/>
+        <Zone Name="gamelogic_test_distributed2"/>
+    </ActiveZones>
+</SFZoneConfig>

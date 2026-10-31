@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Shadow Salient</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>825</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>818</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>826</ID>
+  <Name>Ritual of Fire</Name>
+  <QuestStartText>It is that time of the year, when the Shadow Salient prepare for the ritual of the fire. It is a ritual that is done every year when all the Moons of Agon are at their brightest. The ritual of the fire signifies Melek's burning desire to concur all. The ritual involves the burning of those elements of nature, that represent the many aspects of Agon. Once all the ingredients are collected, the Shadow Masters of the Shadow Salient, will begin the ritual at the fire shrine, which is located on one of the connected islands north of here.&#13;
+&#13;
+One of the ingredients used for the ritual is a Elemental Quartz from an earth elemental. Fortunately, near the vicinity of the fire shrine, earth elementals can be found. You are to go and harvest an Elemental Quartz from an earth elemental. When done, return here with the Elemental Quartz. You will be rewarded. Go now, the Masters are waiting.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Dekazu Fearweaver. Harvest an Elemetal Quartz from the Earth Elemental.</ShortDescription>
+  <Filename>p25_ritual_of_fire.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFComplexQuest>

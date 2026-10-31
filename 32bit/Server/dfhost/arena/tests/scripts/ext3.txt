@@ -1,0 +1,8 @@
+# [skill extensions window 2026-10-24] price + change cooldown from data/skill_extensions.properties. Run 1: the runner writes
+# "price=on" + "cooldown=20" (a pick costs its vendor price; arenatest2 carries no gold -> refused); run 2 (ext4.txt): "cooldown=20".
+login B arenatest2 last
+wait 14
+B say !ext list
+B expect [ext] begin price=1 cooldown=20
+B say !ext set melee unfazed
+B expect 400 gold

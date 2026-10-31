@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>475</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>476</ID>
+  <Name>Goblins in the Old Mine </Name>
+  <QuestStartText>Leenglow is a  mining community which exploits large deposits of Ormham, a valuable mineral which is unique to the Tribelands. The prosperity and long-term survival of our village depends to a large extent on income from the ormham trade. &#13;
+&#13;
+Before we began our current operation, the people of Leenglow exhausted an even larger ormham source, which lay a short distance to the north of here. After standing empty for years, the hollowed-out shell of this giant deposit has now become infested with goblins&#13;
+&#13;
+I want you to help us expel these creatures from the old mine. Kill four goblins then return to me for a reward. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins. </ShortDescription>
+  <Filename>j11_goblins_in_the_old_mine_.xml</Filename>
+  <TileLocation>j11</TileLocation>
+</SFComplexQuest>

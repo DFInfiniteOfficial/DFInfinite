@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2384</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2380</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2385</ID>
+  <Name>Gather Hivekin Ingredients</Name>
+  <QuestStartText>As you may know already, magical items are made using ingredients which are extracted from the bodies of slain monsters. Most monsters contain something that may be of use, including the hivekin, whose claws and eyes are prized by enchanters.&#13;
+&#13;
+I want you to harvest hivekin claws, preferably but not necessarily from the hivekin who infest {$t20}. The closest hivekin are a group of Foragers who are found to the northwest of here, along the road to Sanguine. A mixed group of Foragers and slightly tougher Soldiers has been spotted within the forest to the west.&#13;
+&#13;
+You need a skinner to extract the claws from these pests. If you don't already own one, a skinner may be bought from Thora the Merchant.&#13;
+&#13;
+Our resident enchanter has informed me that she needs the claws before three hours have passed. Gather five hivekin claws before this time limit has passed, then return to me for your reward. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five claws.</ShortDescription>
+  <Filename>u20_gather_hivekin_ingredients.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFComplexQuest>

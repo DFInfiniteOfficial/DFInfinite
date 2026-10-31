@@ -1,0 +1,1404 @@
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Cloth Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.85"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="32.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.57"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.57"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.57"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.73"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.73"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.73"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.73"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.73"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.73"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.42"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Cloth Armour - full set (4 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Padded Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.25"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="32.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.85"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.85"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.85"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.63"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Padded Armour - full set (4 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Leather Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.75"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="32.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.15"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.15"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.15"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.51"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.51"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.51"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.51"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.51"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.51"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.86"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Leather Armour - full set (10 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Studded Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.15"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="32.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.43"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.43"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.43"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.89"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.89"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.89"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.89"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.89"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.89"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.07"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Studded Armour - full set (7 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Chain Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="21.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="50.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.36"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.53"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.7"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.29"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.29"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.29"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.29"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.42"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.29"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.7"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Chain Armour - full set (3 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Bone Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="6.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="32.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.2"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.2"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.2"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.37"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.37"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.37"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.84"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.37"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.84"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.75"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Bone Armour - full set (8 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Banded Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="25.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="50.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.6"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.8"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.88"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.88"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.88"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.88"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.85"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.88"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Banded Armour - full set (8 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Scale Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="28.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="50.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="1.84"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.07"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.3"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.45"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.45"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.45"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.45"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.31"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.45"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.3"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Scale Armour - full set (10 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Plate Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="32.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="52.5"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.05"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.31"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.57"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.47"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.47"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.47"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.47"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.06"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.47"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.57"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Plate Armour - full set (6 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Full Plate Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="35.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="55.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.85"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.2"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.56"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="6.04"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="6.04"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="6.04"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="6.04"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.49"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="6.04"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="2.85"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Full Plate Armour - full set (10 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Infernal Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="39.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="60.5"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.3"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.71"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.12"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.03"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.03"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.03"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.03"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.23"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.03"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.3"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Infernal Armour - full set (8 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>
+  <SFResourceAttributeInfo>
+    <SFResourceName>
+      <SFString Value="r_Full Set Dragon Armour"/>
+    </SFResourceName>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Weight"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="0.1"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Encumbrance"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="42.0"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Durability Max"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="60.5"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Bludgeoning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.6"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Piercing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.05"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Slashing Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="4.5"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Acid Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.7"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Cold Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.7"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Fire Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.7"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Holy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.7"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Lightning Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="5.72"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Unholy Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="7.7"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+      <SFAttributeName>
+        <SFString Value="Impact Protection"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFFloat Value="3.6"/>
+      </SFValue>
+    </SFFloatAttribute>
+    <SFStringAttribute>
+      <SFAttributeName>
+        <SFString Value="Display Name"/>
+      </SFAttributeName>
+      <SFValue>
+        <SFString Value="Dragon Armour - full set (7 pieces)"/>
+      </SFValue>
+    </SFStringAttribute>
+  </SFResourceAttributeInfo>

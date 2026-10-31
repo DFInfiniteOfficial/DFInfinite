@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Shadow Salient</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>817</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>825</ID>
+  <Name>Pathetic Creatures</Name>
+  <QuestStartText>So, you have somehow managed to find your way to Niasha and to the headquarters of the Shadow Salient.  &#13;
+&#13;
+A mixture of lore and shadow, is what the Shadow Salient is really all about. An agenda not easily defined by many, a group with with no clear purpose to others. That is the way of the Shadow Salient. But, since you are here, let's give you something to do.&#13;
+&#13;
+A group of Manscorpions recently appeared north of here, on some of the connecting islands. We need those pathetic creatures removed immediately from here. You will go and kill four Manscorpions. When you have completed this simple task, return here, so we may see what else to do with you.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest form Dekazu Fearweaver. Kill four Manscorpions.</ShortDescription>
+  <Filename>p25_pathetic_creatures.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFComplexQuest>

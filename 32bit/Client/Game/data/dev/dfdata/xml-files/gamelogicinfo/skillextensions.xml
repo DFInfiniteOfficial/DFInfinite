@@ -1,0 +1,318 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+
+<!-- ############################## -->
+<!-- ##########  SKILLS  ########## -->
+<!-- ############################## -->
+
+	<SkillExtension SkillName="s_Melee Skills">
+		<Extension Name="Destroyer" Price="3000"/>
+		<Extension Name="Guardsman" Price="400"/>
+		<Extension Name="Indestructible" Price="2000"/>
+		<Extension Name="Unfazed" Price="400"/>
+		<Extension Name="Double_Jump" Price="600"/>
+		<Extension Name="Side_Step" Price="400"/>
+	</SkillExtension>
+	<SkillExtension SkillName="s_Archery Skills">
+		<Extension Name="Allow_Firing_Under_Water" Price="2000"/>
+		<Extension Name="Allow_Jumping" Price="2000"/>
+		<Extension Name="Mage_Hunter" Price="2000"/>
+		<Extension Name="Mage_Killer" Price="3000"/>
+		<Extension Name="Master_Scout" Price="200"/>
+		<Extension Name="Mana_Shield" Price="1000"/>
+	</SkillExtension>
+	<SkillExtension SkillName="s_Thrown Weapons">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+
+<!-- ############################## -->
+<!-- ##########  SPELLS  ########## -->
+<!-- ############################## -->
+
+	<SkillExtension SkillName="s_ball lightning">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_exploding charge">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_guiding wind">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_lightning strike">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_lightning weakness">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_holy weakness">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_sacred missile">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_virtuous wrath">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_acid arrow">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_corrosive blast">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_disintegrate">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_meteor strike">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_tarnish">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_fireball">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_firebolt">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_inferno">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_magma storm">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_weakening blaze">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_begone">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_confusion">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_flesh curse">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_frailty">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_missile fury">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_rend">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_shrapnel">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_venom">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_blast">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_burden">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_eldritch sphere">
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_mana drain">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_bludgeoning weakness">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_cursed bolt">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_desecration">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_evil eye">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_eye rot">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_mental weakness">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_piercing weakness">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_slashing weakness">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_undeath">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_unholy flames">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_blizzard">
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_delayed shot">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_icicle">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_shards">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Extra_Damage" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_slow">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_weakening chill">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_disease">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_exhaust">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_needles">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_ominous drain">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_palsy">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_pestilence">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_sluggish">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_spell curse">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_stupidity">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+	<SkillExtension SkillName="s_tongue rot">
+		<Extension Name="Allow_Jumping" />
+		<Extension Name="Faster_Missile" />
+		<Extension Name="Longer_Max_Travel" />
+	</SkillExtension>
+</XML>

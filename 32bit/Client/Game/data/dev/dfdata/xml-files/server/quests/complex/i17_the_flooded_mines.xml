@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2046</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2042</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2047</ID>
+  <Name>The flooded mines</Name>
+  <QuestStartText>The {$i17} region, was once known for its great mines. Many mirdain had worked here, mining for rare gems and superior metals. Unfortunately around fifty years ago, after the unnatural flooding that occurred in the region, the mines stopped working and were eventually abandoned. This didn't stop the kobolds from slowly moving in, establishing small villages, and over the years transforming the old mines into a stronghold.
+
+Now the kobolds have become a problem in the area. With their numbers increasing, they have become a plague. We must do our best to contain them, and eventually eradicate them. We could definitely do with the extra help. If you wish to assist, you can start by killing six kobolds.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six kobolds.</ShortDescription>
+  <Filename>i17_the_flooded_mines.xml</Filename>
+  <TileLocation>i17</TileLocation>
+</SFComplexQuest>

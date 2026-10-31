@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>798</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3020</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3021</ID>
+  <Name>Mercenaries</Name>
+  <QuestStartText>Your success in dealing with the Raven Standard hobgoblin war group, has reached the authorizes in Charybdis. For several weeks now, agents of Charybdis have been following groups of mercenary gray orks that have been lurking beyond the southwestern borders of Mirendil. &#13;
+&#13;
+The authorities of Charybdis feel uneasy having these dangerous murderers at our borders. Sightings of other similar gray ork war parties have been spotted also in other regions. Many agents are out gathering information, so we may better understand if this in a coordinated attack, or just a coincidence.&#13;
+&#13;
+Groups of gray orks were last seen to the west in Zardythel and to the south in Alyani. You are to kill five of these gray orks and then report to Sylanae the Councillor in Charybdis.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five gray orks.</ShortDescription>
+  <Filename>f20_mercenaries.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

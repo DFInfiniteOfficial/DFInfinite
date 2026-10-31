@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Cearl the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You now have four goblin axes in your possession. Return to Cearl the Councillor in {$t19} for your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Armor Chain Torso</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Goblin Axe</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Cearl the Councillor asked you to bring him four goblin axes, and you have accepted his challenge.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Cearl the Councillor</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>3689.8372</x>
+        <y>0.0</y>
+        <z>-2636.4624</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>3281.2266</x>
+        <y>323.29935</y>
+        <z>-2326.1636</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>3313.472</x>
+        <y>230.64525</y>
+        <z>-2824.0168</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>3937.528</x>
+        <y>231.49359</y>
+        <z>-2793.1384</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>38</ID>
+  <Name>Four goblin axes in {$t19}</Name>
+  <QuestStartText>Cearl the Councillor asked you to bring him four goblin axes, and you have accepted his challenge. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done, stranger. Here is your well-earned reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Cearl the Councillor asked you to bring him four goblin axes, and you have accepted his challenge. </ShortDescription>
+  <Filename>t19_four_goblin_axes_in_monkfield.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFSimpleQuest>

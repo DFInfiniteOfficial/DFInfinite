@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2282</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2271</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2283</ID>
+  <Name>The Horsethanes</Name>
+  <QuestStartText>Here in Elfkill Keep we are preparing to annihilate a tribe of Ciel Fey elves who live like squirrels in a forest to the west of here. But before we can strike against the squirrel people, we must deal with their allies, a group of centaurs who attack all non-sylvan creatures that enter the forest.&#13;
+&#13;
+We will deal quickly and mercilessly with these equine mutants. You can to do your part by killing five Centaurs.&#13;
+&#13;
+Sir Bonehard the Cruel has sent you on a mission against the centaurs of {$t15}. Kill five Centaurs.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Centaurs.</ShortDescription>
+  <Filename>t15_the_horsethanes.xml</Filename>
+  <TileLocation>t15</TileLocation>
+</SFComplexQuest>

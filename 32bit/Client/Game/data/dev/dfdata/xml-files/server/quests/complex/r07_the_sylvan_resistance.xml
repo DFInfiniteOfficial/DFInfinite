@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Five Beards Trading Company</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2239</int>
+    <int>2240</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2205</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2241</ID>
+  <Name>The Sylvan Resistance</Name>
+  <QuestStartText>Just beyond the tunnel to our south lies a lush and ancient forest called the Whitebough, which is home to several sylvan species that are rare elsewhere in Dvergheim, such as centaurs and elves.&#13;
+&#13;
+Unfortunately, some of these creatures are violently opposed to the establishment of Five Beards logging operations in the Whitebough forest. We need the lumber for trade and shipbuilding, and all obstacles to the exploitation of the Whitebough must be removed. &#13;
+&#13;
+Kill three Ciel Fey and five Centaurs </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Ciel Fey and five Centaurs.</ShortDescription>
+  <Filename>r07_the_sylvan_resistance.xml</Filename>
+  <TileLocation>r07</TileLocation>
+</SFComplexQuest>

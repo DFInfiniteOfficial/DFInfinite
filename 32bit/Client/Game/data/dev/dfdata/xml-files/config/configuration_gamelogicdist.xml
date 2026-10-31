@@ -1,0 +1,74 @@
+<SFConfiguration>
+<!-- Anything not in the dynamic loading levels, should be in a worlddatafile. Here -->
+    <WorldDataFile>
+        <SFString Value="worldata_empty.xml" />
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_ai.xml" />
+    </WorldDataFileAI>
+    <UseDynamicLoading>
+        <SFBool Value="false" />
+    </UseDynamicLoading>
+    <ActiveZone>
+        <xSFString Value="RickiTest" />
+        <SFString Value="empty" />
+    </ActiveZone>
+    <UserName>
+        <SFString Value="testcharacter" />
+    </UserName>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="false" />
+    </UseSeveralObjectSpaceManagers>
+	<CreateAIObjectSpaceManager>
+		<SFBool Value="false"/>
+	</CreateAIObjectSpaceManager>
+	<CreateClientObjectSpaceManager>
+		<SFBool Value="false"/>
+	</CreateClientObjectSpaceManager>
+	<SkipGhostObject>
+		<SFBool Value="false"/>
+	</SkipGhostObject>
+    <UseGUI>
+        <SFBool Value="false" />
+    </UseGUI>
+    <WorldBuilderMode>
+        <SFBool Value="false" />
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false" />
+    </WriteCharacterToFile>
+	<GuiFullDebugSuppress>
+		<SFBool Value="false"/>
+	</GuiFullDebugSuppress>
+    <CreateClientObjects>
+        <SFBool Value="false" />
+    </CreateClientObjects>
+    <Yield>
+        <SFBool Value="FALSE" />
+    </Yield>
+    <StartInitManager>
+        <SFBool Value="TRUE" />
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false" />
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="FALSE" />
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="FALSE" />
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="12.0" />
+    </EnvironmentConstantTimeValue>
+
+    <FindTestWorldObject>
+        <SFBool Value="FALSE" />
+    </FindTestWorldObject>
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 3666, 10015]" />
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 3666, 10046]" />
+    </TestWorldObjectGUID>
+</SFConfiguration>

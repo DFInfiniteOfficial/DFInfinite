@@ -1,0 +1,4841 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFWeaponReachFile>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <SFUnitPerMeter>
+    <SFFloat Value="1.0"/>
+  </SFUnitPerMeter>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Talon Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Greatsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Crystal Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Angra Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ironthorn"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Fauchard"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Halberd"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Greathammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Dawnstaff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Savage"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Doomaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Gloomblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Punisher"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Imperial Halberd"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Spiked Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Trollbane"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Crossfork Daggers"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Headsplitter"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Farbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Tarilis"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Warhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Rusty Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ravager"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Battleaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mjolnir"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Angra Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Zombie Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Spellstaff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Poleaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Anvil Warhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Greatsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Death Needles"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Rustbeard"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Hunting Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven War Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Rod of Origins"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Melee Reach"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="30.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="5.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Melee Gorra"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="30.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="8.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Slavemaster"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sarlid Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Cronus"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Demons Fury"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Beguilers Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Shadowtongue"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Ranged Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Melee Large"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="3.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Rusty Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Darkheart"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Decorated Ironhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Skull Hammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ymirsbane"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Spiked Halberd"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Hornclaw"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Preyfinder"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dagger"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Scimitar"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Shadowstealer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Rapier"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Rock Smasher"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Troll Clubber"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Dirk"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dawnrazor"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Curved Dagger"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Betrayer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.1"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Twinaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sawblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_War Maul"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Deepcurse"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Shearsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Silverbranch"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Heavy Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Serpents Kiss"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Cultist Spear"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Wooden Warhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Deathsinger"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Brutal Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Handaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Shortsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Great Maul"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Orkish Boomstick"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Knife"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Greatsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Cudgel"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Warbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Polehammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Maul"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Lightstealer"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Locust"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ghostsong"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Rusty Greatsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Revenant Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Halberd"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Large Rusty Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Skygazer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Cross Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Lightbringer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Large Spiked Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Bastard Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Flamberge"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Carvers"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Spider Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Twisted Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ildhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Greatsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sunbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Halfblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Troublemaker"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Staff of Legend"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Spetum"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Grief"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Heavy War Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Wormtusks"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Longbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ripper"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Hookblades"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Stormcaller"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.1"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Omrog"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Battlehammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dragon Tail"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Heavy Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Hookblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Beastbrand"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Bonecrippler"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Stake Daggers"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sadayel Tribal Spear"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Simple Dwarven Daggers"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Flamberge"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Taelis"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Bladeaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Broadsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Balethorn"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Kreas"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Hunting Dagger"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Fleshclaws"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Feral Edge"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Strongbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Waraxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Firestarter"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Gnoll Stomper"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Vipertongue"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Toothpick"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Feeble Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Shadebringer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.1"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Stormfang"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ravenous"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Darkscepter"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Cultist Glaive"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Deepblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Cursecaller"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Knife"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Melee Medium"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="3.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Heavy Spiked Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Iceclaw"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Waraxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Trollstaff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Hexbringer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Longsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Aldermoon"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Peoplecrusher"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Revenant Double-Bladed Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Equalizer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Skull Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Knife"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Traitors Glory"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Composite Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Spirit Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ironroot"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Large Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Double-Bladed Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Melee Small"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.2"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Widesword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Justicebringer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Icestorm"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sharktooth"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Minotaur Great Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Spiked Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Redreach"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Boulder"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Hatchet"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Gnoll Spear"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Claymore"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Partisan"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Dirk"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Minotaur Halberd"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Widowmaker"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Pester"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sadayel Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Bloodleech"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Stabber"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Cobrastaff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Crossaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Zweihander"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Handaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Brutal Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Stalker Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Bonestaff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Longsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Plaguebearer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.1"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Dagger"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Fork Daggers"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Deer Stick"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Whip Spike"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Revenant Halberd"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Dirk"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Flatbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Leafblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ilshard"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Goblin Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ornate Warhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Natural Magic Staff L4"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Natural Magic Staff L3"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Natural Magic Staff L2"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Orkish Magic Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Claw Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Waraxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Axeblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dragonfire"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Iron Warhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Throatripper"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Impaler"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sicklehead"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Thunderpick"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Bilethrower"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Moon Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Handaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Morneid"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Heavy Maul"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Spirit Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Conqueror"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.1"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Einherjar"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Spearsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sunblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Draunadan"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Triblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Composite Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Denier"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Executioners Axe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Demons Ember"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Claymore"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Revenant Dagger"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Rams Head"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Oathbreaker"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Flametrail"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Ranged Bow L3"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Doublestring Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Ranged Bow L2"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Wormtooth"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Two-handed Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Stiletto"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Thunderbolt"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Shortbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Mercian Wizard Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_War Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Knightblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Wild Hunt"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Tribal Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Heavy Spiked Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Natural Magic Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Doubleblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Shadesword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Longstaff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Nightbane"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Khothar"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Siege Hammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Manus Dei"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Smacker"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mace Simple"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Veilcutter"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Sarracenia"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Scorpio"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Greatsword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Blightmaul"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Guisarme"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Vilesword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Lightsplitter"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Aldaruk"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Kriss"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Corpsecall"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mercian Composite Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Nodachi"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Enigma"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_War Pick"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Snakesight"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Warhymn"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Zombie Twohander"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Stormsong"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Dagger"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Mercian Mage Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Lightblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Warbow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Glaive"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Wyvernclaw"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Thorgrim"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ironhand"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Aernaran"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Mace"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Souleater"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.1"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_svartdvergir pickaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Headcrusher"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Decapitator"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Conscript Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Gravesong"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Scimitar"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Two-hander"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Hunting Knives"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Baneaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Assassins Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Leensword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Gladius"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Thunderstorm"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Marilis"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Terror"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Sagaris"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Frostfall"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Revenant Scimitar"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="20.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Midwinter"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Frostbrand"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Bastard Sword"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Alfar Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Troll Tooth"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Dwarven Greataxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Cleaver"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Silverswain"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Halberd"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Alfar Mutilator"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Snowfall"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Slitblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="10.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Redeemer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.1"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Outlaw"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Tyrantsmight"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Boneblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="30.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Spetum"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Warhammer"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Bolt Thrower"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Moonblade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mahirim Heavy Club"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Jadetalons"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Seeker"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Blackbolt"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Goreaxe"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Frostbite"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Infinitus"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="65.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMageStaff>
+    <SFResourceName>
+      <SFString Value="r_Alfar Mage Staff"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+  </SFMageStaff>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ghost Claw"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="80.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orthus"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="60.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Anathema"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="50.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Mirdain Dagger"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Legbreaker"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Hellraiser"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="70.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Orkish Clubber"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Natural Melee Kraken"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="40.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="65.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Broomstick"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Pumpkin"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Skeleton Hand"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Candy Cane"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="0.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Choppa"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Squirrel Masher"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="45.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.9"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Heavy Hacker"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Face Smasher"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Falchion"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Goblin Pokers"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="70.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="1.6"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Glaive"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="90.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Blade"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.0"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Ember Composite Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Thornreaper"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.5"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFMeleeWeapon>
+    <SFResourceName>
+      <SFString Value="r_Grimjaw"/>
+    </SFResourceName>
+    <SFWeaponAngle>
+      <SFFloat Value="60.0"/>
+    </SFWeaponAngle>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+    <SFWeaponReach>
+      <SFFloat Value="2.35"/>
+    </SFWeaponReach>
+  </SFMeleeWeapon>
+  <SFRangedWeapon>
+    <SFResourceName>
+      <SFString Value="r_Cursed Bow"/>
+    </SFResourceName>
+    <SFWeaponRank>
+      <SFFloat Value="40.0"/>
+    </SFWeaponRank>
+  </SFRangedWeapon>
+</SFWeaponReachFile>

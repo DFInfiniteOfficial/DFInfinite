@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Omarandyr the Merchant</QuestEndNpcName>
+  <QuestFinishedText>You have successfully gathered four pieces of leather. Return to Omarandyr the Merchant and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Fishing Pole</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Pots and Pans</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Leather</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Gather four pieces of leather from the goblins.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Omarandyr the Merchant</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-7415.099</x>
+        <y>239.61842</y>
+        <z>4953.445</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-7359.9365</x>
+        <y>259.46475</y>
+        <z>4598.4346</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-7645.5337</x>
+        <y>296.8514</y>
+        <z>4452.312</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-7595.167</x>
+        <y>313.38074</y>
+        <z>4291.5693</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>2798</ID>
+  <Name>leather for omarandyr</Name>
+  <QuestStartText>Omarandyr the Merchant has asked you to gather four pieces of leather from the goblins. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>#PlayerName#, very well done. Here is the reward I had promised you.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four pieces of leather from the goblins.</ShortDescription>
+  <Filename>i12_leather_for_omarandyr.xml</Filename>
+  <TileLocation>i12</TileLocation>
+</SFSimpleQuest>

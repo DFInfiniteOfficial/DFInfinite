@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>659</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>660</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>661</ID>
+  <Name>Filthy Blood</Name>
+  <QuestStartText>In the creation of magical items and spells, an array of components is needed. &#13;
+&#13;
+Our researchers are experimenting with a new spell, a disease, that would weaken all of the other   pathetic race's upon Agon, and therefor bring Melek one step closer to world domination. &#13;
+&#13;
+The blood of a troll, is an ideal candidate for our new spell. These filthy horrid creatures, are known to be very resilient, but also the breeding grounds for various diseases. A considerable amount of troll blood shall be needed to create a powerful disease. Three units of troll blood should be enough.&#13;
+&#13;
+Trolls can be found roaming east of Ashatan. Go now, and return when you have acquired three units of Troll blood.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three units of Troll blood.</ShortDescription>
+  <Filename>m24_filthy_blood.xml</Filename>
+  <TileLocation>m24</TileLocation>
+</SFComplexQuest>

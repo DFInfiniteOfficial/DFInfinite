@@ -1,0 +1,55 @@
+<XML>
+	<VersionInformation Major="0" Minor="1" Incremental="0" />
+	<Mapping SkillName="s_Crafting Skills">
+		<SFConstraint>
+			<SFConstraintName>
+				<SFString Value="Object_State_Value_Constraint" />
+			</SFConstraintName>
+			<SFCheckName>
+				<SFString Value="Check_Initial_And_Performing" />
+			</SFCheckName>
+			<SFInvertCheck>
+				<SFBool Value="TRUE" />
+			</SFInvertCheck>
+			<SFModeName>
+				<SFString Value="ModeType PostureMode" />
+			</SFModeName>
+			<SFModeValueName>
+				<SFString Value="PostureMode Crouching" />
+			</SFModeValueName>
+		</SFConstraint>
+	    <SFConstraint>
+	        <SFConstraintName>
+	            <SFString Value="Inventory_Item_In_Layer_Constraint" />
+	        </SFConstraintName>
+	        <SFLayerName>
+	            <SFString Value="Layer_Shield" />
+	        </SFLayerName>
+	        <SFInvertCheck>
+	            <SFBool Value="FALSE" />
+	        </SFInvertCheck>
+	        <SFCheckName>
+	            <SFString Value="Check_Initial_And_Performing" />
+	        </SFCheckName>
+	    </SFConstraint>
+	</Mapping>
+	<Mapping SkillName="s_Spells">
+		<SFConstraint>
+			<SFConstraintName>
+				<SFString Value="Object_State_Value_Constraint" />
+			</SFConstraintName>
+			<SFCheckName>
+				<SFString Value="Check_Initial_And_Performing" />
+			</SFCheckName>
+			<SFInvertCheck>
+				<SFBool Value="TRUE" />
+			</SFInvertCheck>
+			<SFModeName>
+				<SFString Value="ModeType WaterContactMode" />
+			</SFModeName>
+			<SFModeValueName>
+				<SFString Value="WaterContactMode Submerged In Water" />
+			</SFModeValueName>
+		</SFConstraint>
+	</Mapping>
+</XML>

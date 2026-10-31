@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2103</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2100</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2105</ID>
+  <Name>Bones within the swamp</Name>
+  <QuestStartText>I have been assigned here by the Voice of Ymir, to gather as much information possible about this unusual undead outbreak. The undead seem to have somehow spawned out of nowhere, and for the time being, occupy the swampy waters of this region. I will need of you to help me gather as much information possible, so we may understand what exactly is happening here. We can begin from the group of skeleton that is near by. 
+
+These fleshless remains, now walk aimlessly here within the swamps, attacking anybody for no reason. If we allow them to move beyond this area, who knows what damage they might do to the local communities. We must do are best to contain them. 
+
+You can help be destroying six of the skeletons.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six skeletons.</ShortDescription>
+  <Filename>o10_bones_within_the_swamp.xml</Filename>
+  <TileLocation>o10</TileLocation>
+</SFComplexQuest>

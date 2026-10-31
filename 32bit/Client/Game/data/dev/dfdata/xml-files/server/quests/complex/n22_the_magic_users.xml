@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2549</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2550</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2551</ID>
+  <Name>The Magic Users</Name>
+  <QuestStartText>We have received word from the capital Shoal, that a massive military campaign against the Mirdain of Mirendil is being planned. Deep Yishku has also been asked to partake in this campaign. While most of the militia forces are ready, the campaign will not begin until all the forces of Nagast have reported ready for battle. This also includes the support of our spellcasters.&#13;
+&#13;
+It is always wise to go into battle with magical support, however strong our armies may be. And we know that the Mirdain, always use magic in their battles.&#13;
+&#13;
+Ilrak the Arcanist is in charge of organizing and preparing our spellcaster for battle. I want you to report to Ilrak, and assist him with his task.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Ilrak the Arcanist.</ShortDescription>
+  <Filename>n22_the_magic_users.xml</Filename>
+  <TileLocation>n22</TileLocation>
+</SFComplexQuest>

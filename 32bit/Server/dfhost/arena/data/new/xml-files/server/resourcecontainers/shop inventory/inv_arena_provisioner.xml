@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SFInteractionInventory>
+    <VersionInformation Incremental="0" Major="0" Minor="3"/>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Health Major"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Mana Major"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Stamina Major"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Health Moderate"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Mana Moderate"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Stamina Moderate"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Health Minor"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Mana Minor"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Stamina Minor"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Rejuvenation"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Panacea"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Remedy"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion First Aid"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Clear Mind"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Clean Slate"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Potion Suppress Weakness"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Apple"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Apple Pie"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Bread"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cheese"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Meat Stew"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Fish Stew"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Carrot Soup"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Omelette"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sausage"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Meat Jerky"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Smoked Salmon"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Grilled Swordfish"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Fried Lobster"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sheperds Pie"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Strawberries"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Wildberries"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+</SFInteractionInventory>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>As you cast the Mana Drain spell at the statue, slowly a staff starts to form in front of you in mid air. Images of Agon's ancient mysterious past fill your mind. You have found the Moonstaff of Knowledge. Return to the Circle of Neith to claim your reward.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_g12 statue for moonstaff</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Mana Drain</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Find the hidden statue and cast a Mana Drain spell on it.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Possible statue location</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-9648.547</x>
+        <y>279.29047</y>
+        <z>4333.2446</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>655</ID>
+  <Name>statue of knowledge</Name>
+  <QuestStartText>You have accepted a quest from Celetia the White. Find the hidden statue and cast a Mana Drain spell on it.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the hidden statue and cast a Mana Drain spell on it.</ShortDescription>
+  <Filename>g12_statue_of_knowledge.xml</Filename>
+  <TileLocation>g12</TileLocation>
+</SFSimpleQuest>

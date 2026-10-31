@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2961</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2962</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2963</ID>
+  <Name>A Fair Trade</Name>
+  <QuestStartText>So, my dear friend Ninnah has also come across one of these ancient demonic tombstones. And from what I understand, Shoal would like copy of the writings from the tombstone I discovered.&#13;
+&#13;
+Well, no Ninnah and definitely no Shoal will so easily take something from to me, after all they have done to me. But, that is a story for some other time.&#13;
+&#13;
+Don't you worry now. I will give you a copy of the writings, but only if you do something for me first. I so happen to be in need of Elemental Stormrunes. Two of them in fact.&#13;
+&#13;
+Northeast of here in the Nurenfau region, you will find one of the demonic cities that have spawned throughout the central plains. This city is guarded by Shadow Knights, one of the many creatures called forth be an unknown power that has emerge in the heart of the central plains. A power that is slowly destroying all natural life, and changing the central plains into what I believe is a mirror image of its own world.&#13;
+&#13;
+Now, since you are so good at following orders, why don't you go and bring me two Elemental Stormrunes. These, you will be able to harvest from the Shadow Knights, once you have killed them. &#13;
+&#13;
+I think it is a fair trade. Two Elemental Stormrunes for a copy of the demonic writings. Don't go asking for some grand reward now. I am sure Ninnah the Mage will reward you well, once you deliver the writings to her in Shoal.&#13;
+&#13;
+Bring me two Elemental Stormrunes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather two Elemental Stormrunes.</ShortDescription>
+  <Filename>p19_a_fair_trade.xml</Filename>
+  <TileLocation>p19</TileLocation>
+</SFComplexQuest>

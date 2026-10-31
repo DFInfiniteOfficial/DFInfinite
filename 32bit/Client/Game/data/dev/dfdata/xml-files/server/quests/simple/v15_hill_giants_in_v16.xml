@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Bigclubs Trollmangler</QuestEndNpcName>
+  <QuestFinishedText>Like a felled tree, the Hill Giant keels slowly over then falls to the ground with a loud thud. Report your success to Bigclubs Trollmangler in Swampton.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Orkish Spiked Halberd</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Armor Bone Pants</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Health Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>170</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Hill Giants</ResourceName>
+      <Amount>5</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill five Hill Giants</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Bigclubs Trollmangler</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4626.6865</x>
+        <y>0.0</y>
+        <z>1394.6558</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hill Giants</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>5559.168</x>
+        <y>251.883</y>
+        <z>857.035</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hill Giants</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>5906.345</x>
+        <y>230.8</y>
+        <z>520.49896</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2279</ID>
+  <Name>hill giants in {$v16}</Name>
+  <QuestStartText>Travel to the region of {$v16}. Once there, kill five Hill Giants. When you have completed your mission, report back to Bigclubs Trollmangler in Swampton.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. #PlayerName# , you have successfully executed everything the Defenders of the Swamp has asked of you. You truly are a strong and capable ally, and I am honored to say that you rank among our best agents. Here is a well earned reward, for all you have done.
+</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Hill Giants</ShortDescription>
+  <Filename>v15_hill_giants_in_v16.xml</Filename>
+  <TileLocation>v15</TileLocation>
+</SFSimpleQuest>

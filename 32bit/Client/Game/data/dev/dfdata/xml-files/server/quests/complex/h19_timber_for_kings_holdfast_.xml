@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2629</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>572</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>573</ID>
+  <Name>Timber for King's Holdfast </Name>
+  <QuestStartText>The King's Holdfast council has decided to erect a chain of guard towers which will protect the village's hinterlands against future monster incursions. &#13;
+&#13;
+In order to build these towers, we need plenty of timber. If you want to help us out, you need to bring a tool called a Wood Axe to the trees around town. If you don't already own such a tool, you may buy one from Tarhal the Merchant.&#13;
+&#13;
+Only larger trees are suitable for woodcutting. When you're facing such a tree while holding a Wood Axe, you will be informed if the tree is suitable for harvesting. When you have determined that the tree is suitable for harvesting, you may begin the procedure of extracting wood using your Wood Axe.&#13;
+&#13;
+I want you to bring me five units of wood.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of timber. </ShortDescription>
+  <Filename>h19_timber_for_kings_holdfast_.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFComplexQuest>

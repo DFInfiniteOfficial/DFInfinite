@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2288</int>
+    <int>2289</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2279</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2290</ID>
+  <Name>Bullies of the Borderlands</Name>
+  <QuestStartText>The Defenders of the Swamp are planning a raid against the human mining village of {$v17}, which is an important supplier of iron ore to the human capital. Unfortunately, {$v17} lies on the far side of a war-ravaged wasteland which is controlled by a clan of ultra-violent Hill Giants. While the strength and cruel instincts of these giants are to be respected, they are wildly unpredictably, and must deal be dealt with before a military force can marched through the region.
+
+Travel to the region of {$v16}. Once there, kill five Hill Giants. When you have completed your mission, report back to Bigclubs Trollmangler in Swampton.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Hill Giants.</ShortDescription>
+  <Filename>v15_bullies_of_the_borderlands.xml</Filename>
+  <TileLocation>v15</TileLocation>
+</SFComplexQuest>

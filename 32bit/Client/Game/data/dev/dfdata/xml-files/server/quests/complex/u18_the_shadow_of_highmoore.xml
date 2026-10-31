@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2347</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2987</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2988</ID>
+  <Name>The Shadow of Highmoore</Name>
+  <QuestStartText>Once one of the most thriving mercian communities existed in the region of {$s17}. Highmoore was a exemplary community, one bathed in the light of Auros. It was a perfect example on how mercian communities could thrive in the harshness of the outer regions of mercia. And for many years Highmoore did prosper. But all of this stopped, once the Shadow of Malaut covered the hearts and minds of  the humans of Highmoore. Now the light of Auros now longer shines in the once prosperous mercian village.&#13;
+&#13;
+Highmoore has now become home to many thugs and rogues, who regularity raid and plunder the other nearby mercian communities, for any little possessions the villages might have. They have recently even gone as far as killing those unfortunate, who are unable to provide what the guildmasters of Highmoore demand.&#13;
+&#13;
+The authorities of Sanguine have put out a call to all able heroes under the guiding light of Auros, to put an end to this village of darkness, and return Highmoore once more to its previous glory.&#13;
+&#13;
+You #PlayerName#, have proven to be a good and lawful individual, and definitely one that deserves to walk in the light of Auros. I am positive that you to wish to also put an end to the activities of these thugs. You can help be removing four Guildmasters and four Men-at-Arms.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Guildmasters and four Men-at-Arms.</ShortDescription>
+  <Filename>u18_the_shadow_of_highmoore.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

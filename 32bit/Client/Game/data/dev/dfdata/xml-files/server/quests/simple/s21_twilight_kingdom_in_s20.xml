@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Sir Jeremiah Grace</QuestEndNpcName>
+  <QuestFinishedText>Malaut's grip on Snowthorpe grows weaker as you kill yet another of his servants. You have now killed three Malaut Beguilers and three Human Highwaymen, and may claim a reward from Sir Jeremiah Grace in Wolfhall.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Armor Scale Legs</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>2</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>120</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Malaut Beguiler</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Human Highwayman</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill three Malaut Beguilers and three Human Highwaymen.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Sir Jeremiah Grace</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>2305.0708</x>
+        <y>0.0</y>
+        <z>-4311.3223</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Snowthorpe</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>2950.9756</x>
+        <y>234.70128</y>
+        <z>-3635.3826</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2323</ID>
+  <Name>twilight kingdom in {$s20}</Name>
+  <QuestStartText>You have accepted Sir Jeremiah Grace's quest.Travel to Snowthorpe and once there, three four Malaut Beguilers and three Human Highwaymen.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. You richly deserve this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Malaut Beguilers and three Human Highwaymen.</ShortDescription>
+  <Filename>s21_twilight_kingdom_in_s20.xml</Filename>
+  <TileLocation>s21</TileLocation>
+</SFSimpleQuest>

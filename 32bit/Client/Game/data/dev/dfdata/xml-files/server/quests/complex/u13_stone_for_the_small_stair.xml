@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2445</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>212</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>213</ID>
+  <Name>Stone for the Small Stair</Name>
+  <QuestStartText>In the heart of the orkish capital of {$v13} rises the Big Stair, a giant altar from which dozens of sacrifices are thrown every day. Since the death-thirst of the Fire Dragon is unquenchable, we now plan to increase our rate of sacrifice here in Chopping Necks by building our own, slightly smaller version of the Big Stair.&#13;
+&#13;
+Since many of our local goblin slaves escaped recently, we could use some help with gathering stones for this project. In order to collect stone, you first need to hold a pickaxe. If you don't own such a tool already, you may buy one from Grabgold the Merchant's shop near the center of Chopping Necks. &#13;
+&#13;
+Perhaps predictably, stone can be extracted from any sizable boulder. Pointing your crosshair towards it, you will be informed if the bolder is suitable for harvesting. Once you have determined that a boulder is suitable for harvesting, you may begin the procedure of extracting stone using your pickaxe. If you are a novice stonecutter, you should expect this procedure to be successful every other time. &#13;
+&#13;
+I want you to bring me five units of stone.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of stone.</ShortDescription>
+  <Filename>u13_stone_for_the_small_stair.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

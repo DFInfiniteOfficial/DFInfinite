@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3051</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3054</int>
+    <int>3055</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3056</ID>
+  <Name>The Demon's Scepter</Name>
+  <QuestStartText>The Voice of Ymir is searching for the long-lost scepter of Aegin, an Ice Demon who ruled the northern coast of Dvergheim until he was slain by a group of dwarven adventurers. Rumors hint that the current occupants of {$o7}, a group of Ogre Bosses, have located the scepter, and that they are keeping it hidden in their lair while they try to figure out how to activate it. &#13;
+&#13;
+The Voice of Ymir wants you to search {$o7} for the legendary scepter. Once you have successfully retrieved the Aegin's scepter, bring it to Garin Silvervault in Wintercrown.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for Aegin's Scepter.</ShortDescription>
+  <Filename>o08_the_demons_scepter.xml</Filename>
+  <TileLocation>o08</TileLocation>
+</SFComplexQuest>

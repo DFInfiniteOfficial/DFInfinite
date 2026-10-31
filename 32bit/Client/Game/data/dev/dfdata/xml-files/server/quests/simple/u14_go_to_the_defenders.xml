@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Bigclubs Trollmangler</QuestEndNpcName>
+  <QuestFinishedText>You have made contact with Bigclubs Trollmangler.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_quest report letter</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Deliver a letter to Bigclubs Trollmangler at the headquarters of the Defenders of the Swamp.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Bigclubs Trollmangler</Caption>
+      <MarkerIconType>Target Delivery</MarkerIconType>
+      <Position>
+        <x>4626.6865</x>
+        <y>0.0</y>
+        <z>1394.6558</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>2143</ID>
+  <Name>go to the defenders</Name>
+  <QuestStartText>You have accepted a quest form Ugruk Elfstabber. Deliver a letter to Bigclubs Trollmangler at the headquarters of the Defenders of the Swamp.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. I see the bandit orks have been dealt with. </QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Deliver a letter to Bigclubs Trollmangler at the headquarters of the Defenders of the Swamp.</ShortDescription>
+  <Filename>u14_go_to_the_defenders.xml</Filename>
+  <TileLocation>u14</TileLocation>
+</SFSimpleQuest>

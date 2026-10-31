@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>63</int>
+    <int>69</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2369</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2374</ID>
+  <Name>Operation Goblin Annihilation</Name>
+  <QuestStartText>Thanks to your efforts, and those of some other brave adventurers, we now have the goblin situation under control here in {$t19}. Our next move will be to clean out the breeding grounds which spawned the green-hued tidal wave that threatened to engulf us. While completely exterminating an entrenched goblin population is next to impossible, we can at least put the current batch thoroughly to the sword, thus ensuring that the greenskins won't cause any more trouble until the next generation matures in six or seven years.&#13;
+&#13;
+In this part of Mercia, the most fecund goblin hatcheries are the swamps and lakes of {$t18}, a waterlogged region which lies to the north of here. Government operatives have already been sent into this region, in preparation of a full-scale military operation against the local goblin strongholds.  &#13;
+&#13;
+If you want to participate in the slaughter which is about to ensue, please report for duty with Arduin Strayshadow, who is coordinating the Mercian government's efforts in {$t18}.&#13;
+&#13;
+You will find Strayshadow in the Lainstone region, which is to the north of here. You should find Arduin Strayshadow somewhere among the ruins of an abandoned monastery. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Arduin Strayshadow.</ShortDescription>
+  <Filename>t19_operation_goblin_annihilation.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

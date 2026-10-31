@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Irshanta the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You now have four goblin axes in your possession. Return to Irshanta the Councillor for your reward.&#13;
+</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Armor Studded Torso</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Goblin Axe</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted Irshanta's quest. Gather four goblin axes.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Irshanta the Councillor</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-1488.1462</x>
+        <y>0.0</y>
+        <z>-6362.4023</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-1972.1637</x>
+        <y>238.76524</y>
+        <z>-6417.4336</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-1378.9187</x>
+        <y>299.7611</y>
+        <z>-6727.5156</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-1174.3875</x>
+        <y>267.32248</y>
+        <z>-7010.0327</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>521</ID>
+  <Name>four goblin axes in {$o23}</Name>
+  <QuestStartText>You have accepted Irshanta's quest. Gather four goblin axes. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Very good. These axes will be used by slaves that harvest wood for the people of {$o23}.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted Irshanta's quest. Gather four goblin axes. </ShortDescription>
+  <Filename>o23_four_goblin_axes_in_akathos.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFSimpleQuest>

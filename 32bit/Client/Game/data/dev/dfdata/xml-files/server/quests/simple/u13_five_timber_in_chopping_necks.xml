@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Bigthug the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>You have collected five timber. Return to Bigthug the Blacksmith in Chopping Necks to claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Sack Blue</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Timber</ResourceName>
+      <Amount>5</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have agreed to gather five units of timber which will be used to fuel sacrificial pyres in Chopping Necks.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Bigthug the Blacksmith</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4477.3</x>
+        <y>0.0</y>
+        <z>3145.2358</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>214</ID>
+  <Name>Five timber in Chopping Necks</Name>
+  <QuestStartText>You have agreed to gather five units of timber which will be used to fuel sacrificial pyres in Chopping Necks.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Ah, fresh fuel for the pyres. Here is the reward I promised you.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have agreed to gather five units of timber which will be used to fuel sacrificial pyres in Chopping Necks.</ShortDescription>
+  <Filename>u13_five_timber_in_chopping_necks.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFSimpleQuest>

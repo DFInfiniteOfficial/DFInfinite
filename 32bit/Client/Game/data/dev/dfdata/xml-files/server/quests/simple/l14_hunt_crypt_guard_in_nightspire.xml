@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>00:30:00</TimeLimit>
+  <QuestEndNpcName>Uranyr-Kan the Fighter</QuestEndNpcName>
+  <QuestFinishedText>You have successfully completed the Nightspire Crypt Guard Hunt. Return to Uranyr-Kan the Fighter and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>90</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Crypt Guard</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>5</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill as many Crypt Guards as you can in less that half an hour.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Uranyr-Kan the Fighter</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-4184.717</x>
+        <y>234.16502</y>
+        <z>2123.5317</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>crypt guard</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-4749.954</x>
+        <y>278.293</y>
+        <z>2649.31</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2722</ID>
+  <Name>hunt crypt guard in nightspire</Name>
+  <QuestStartText>You have accepted to take part in the Nightspire Crypt Guard Hunt. Kill as many Crypt Guards as you can in less that half an hour. The more you kill, the higher the reward. At least five Crypt Guards are required to complete the Nightspire Crypt Guard Hunt.
+(Warning: Countdown continues even after logging out).</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. Here is your reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many Crypt Guards as you can in less that half an hour.</ShortDescription>
+  <Filename>l14_hunt_crypt_guard_in_nightspire.xml</Filename>
+  <TileLocation>l14</TileLocation>
+</SFSimpleQuest>

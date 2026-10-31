@@ -1,0 +1,247 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SFResource>
+    <VersionInformation Incremental="0" Major="0" Minor="3" />
+    <SFObjectName>
+        <SFString Value="SFPHYSICALOBJECT" />
+    </SFObjectName>
+    <SFResourceName>
+        <SFString Value="r_Full Set Infernal Armour" />
+    </SFResourceName>
+    <SFQuantity>
+        <SFInteger Value="1" />
+    </SFQuantity>
+    <SFMeshObjectInfo>
+        <SFMeshName>
+            <SFString Value="MESH_FOR_ITEM" />
+        </SFMeshName>
+    </SFMeshObjectInfo>
+    <SFStringAttribute>
+        <SFAttributeName>
+            <SFString Value="Display Name" />
+        </SFAttributeName>
+        <SFValue>
+            <SFString Value="Infernal Armour - full set (8 pieces)" />
+        </SFValue>
+    </SFStringAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Weight" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="5.0" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="5.0" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="5.0" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Encumbrance" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="33.0" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="33.0" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="33.0" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>          
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Durability" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="55.0" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="110.0" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="55.0" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Bludgeoning Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="2.64" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="3.04" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="3.04" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Piercing Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="2.97" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="3.42" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="3.42" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>  
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Slashing Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="3.3" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="3.8" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="3.8" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>  
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Acid Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="1.81" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Cold Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="1.81" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Fire Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="1.81" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Holy Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="1.81" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Lightning Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="1.35" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="1.85" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="1.85" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Unholy Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="1.81" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="2.31" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>
+    <SFFloatAttribute>
+        <SFAttributeName>
+            <SFString Value="Impact Protection" />
+        </SFAttributeName>
+        <SFValue>
+            <SFFloat Value="2.47" />
+        </SFValue>
+        <SFMaxMaxValue>
+            <SFFloat Value="2.97" />
+        </SFMaxMaxValue>
+        <SFMaxValue>
+            <SFFloat Value="2.97" />
+        </SFMaxValue>
+        <SFMinValue>
+            <SFFloat Value="0.0" />
+        </SFMinValue>
+    </SFFloatAttribute>    
+</SFResource>

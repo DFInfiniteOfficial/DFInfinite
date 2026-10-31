@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>768</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2954</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2955</ID>
+  <Name>Unwanted Neighbors</Name>
+  <QuestStartText>Our scouts have spotted serpentines in the Sallesh region to the northeast of here.&#13;
+&#13;
+Serpentines are known to serve powerful dragons, usually guarding their master's lair, or are out scouting and gathering recourses. &#13;
+&#13;
+Whatever the reason these serpentines have entered the Sallesh region, the Harn Mandean will not risk the possibility of a powerful dragon setting a lair at Nagast's doorstep! The serpentines must be stopped from whatever it is they're doing, and very soon.&#13;
+&#13;
+#PlayerName#, prepare yourself for a difficult task. You are to go and slay three of these serpentines</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three serpentines.</ShortDescription>
+  <Filename>m21_unwanted_neighbors.xml</Filename>
+  <TileLocation>m21</TileLocation>
+</SFComplexQuest>

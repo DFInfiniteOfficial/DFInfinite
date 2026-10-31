@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<!-- Node requirements for a game client of the dfhost server (fixed 2026-10-20 21:10): the client-side Net::RequiredNodes only ever counts the client itself (atClient), never peers, so requiring a Frontend can never be satisfied (Source/notes/client_state_gate.md). -->
+<XML>
+  <Node Type="Client" Count="1"/>
+</XML>

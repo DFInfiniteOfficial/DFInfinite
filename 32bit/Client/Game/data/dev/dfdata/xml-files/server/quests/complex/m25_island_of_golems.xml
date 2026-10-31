@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>672</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>673</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>674</ID>
+  <Name>Island of Golems</Name>
+  <QuestStartText>The Book of Greater Necromancy is proving to be a excellent source of knowledge, into the dark world of necromancy. With this newly acquired knowledge we can only add to the strength of the Alfar, and thus to the God-King Melek. Melek is surely to be pleased, especially now that the work of the traitorous necromancer Kalruk, is no longer in the hands of Cyriacus and his mindless minions.&#13;
+&#13;
+Our researchers have discovered while reading through Kalruk's wittings, not only a number of powerful spell, but instructions for creating magical items. One of these particularly has caught our attention. It is called the Staff of Rotting Flesh, and by it description, will definitely be a powerful weapon in the Alfar's quest to dominate Agon. &#13;
+&#13;
+Most of the materials required to fabricate the staff are available or easily acquired, except for one. Golem Bile. According to the book, Kalruk had created Flesh Golems a long time ago, to guard many of his secrets on a fortified island. This island is located southeast of Dun Amsharra. &#13;
+&#13;
+It is quite a trip to get to the island, but if you do accept this mission and bring us the Golem Bile, you will be well rewarded. Two units of Golem Bile will be enough.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest two units of Golem Bile.</ShortDescription>
+  <Filename>m25_island_of_golems.xml</Filename>
+  <TileLocation>m25</TileLocation>
+</SFComplexQuest>

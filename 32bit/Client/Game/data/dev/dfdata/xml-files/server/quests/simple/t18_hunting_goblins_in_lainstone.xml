@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>01:00:00</TimeLimit>
+  <QuestEndNpcName>Arduin Strayshadow</QuestEndNpcName>
+  <QuestFinishedText>You have successfully completed the Lainstone Goblin Hunt. Return to Arduin Strayshadow to collect your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>35</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Goblins</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>10</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill as many goblins as you can in less that an hour.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Arduin Strayshadow</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>3566.0571</x>
+        <y>234.48886</y>
+        <z>-1618.8126</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>3729.9927</x>
+        <y>218.0227</y>
+        <z>-1785.8064</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>3970.168</x>
+        <y>218.85342</y>
+        <z>-1308.956</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Goblins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>3437.7534</x>
+        <y>219.4579</y>
+        <z>-1314.6156</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2660</ID>
+  <Name>hunting goblins in lainstone</Name>
+  <QuestStartText>You have accepted to take part in the Lainstone Goblin Hunt. Kill as many goblins as you can in less that an hour. The more you kill, the higher the reward. Ten goblins at least are required to complete the Lainstone Goblin Hunt.
+(Warning: Countdown continues even after logging out).</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. Here is your reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many goblins as you can in less that an hour.</ShortDescription>
+  <Filename>t18_hunting_goblins_in_lainstone.xml</Filename>
+  <TileLocation>t18</TileLocation>
+</SFSimpleQuest>

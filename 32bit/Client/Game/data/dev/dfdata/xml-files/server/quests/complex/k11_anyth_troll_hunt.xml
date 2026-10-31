@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>true</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2702</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2703</ID>
+  <Name>Anyth Troll Hunt</Name>
+  <QuestStartText>The trolls that have made their home here in the Anyth region, are using the plateaus as a base to attack anybody passing through. We need to get rid of them. Therefor we have issued a troll hunt.&#13;
+&#13;
+Anybody who can kill at least ten trolls within an hour will be well rewarded. But, there is more. Every troll killed beyond the ten required for the hunt, will mean a little more added to the reward.&#13;
+&#13;
+Well, what do you think? Do you have what I takes to kill more than ten trolls within an hour? And how many can you kill? &#13;
+&#13;
+The duration of the hunt is one hour. No participants will be able to collect their reward before the end of the time limit.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many trolls as you can in less that an hour.</ShortDescription>
+  <Filename>k11_anyth_troll_hunt.xml</Filename>
+  <TileLocation>k11</TileLocation>
+</SFComplexQuest>

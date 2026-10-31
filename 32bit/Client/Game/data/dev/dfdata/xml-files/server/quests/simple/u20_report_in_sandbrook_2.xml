@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>William the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You have reached William the Councillor.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Mercian Mage Staff</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Skinner</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_quest report letter</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Carrad the Mage has asked you deliver his message to William the Councillor.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>William the Councillor</Caption>
+      <MarkerIconType>Target Delivery</MarkerIconType>
+      <Position>
+        <x>4789.309</x>
+        <y>221.57645</y>
+        <z>-3701.369</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>2428</ID>
+  <Name>report in sandbrook 2</Name>
+  <QuestStartText>Carrad the Mage has asked you deliver his message to William the Councillor.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Ah, it is good to hear that Carrad and the other spellcasters are ready to support Sandbrook with their magic spells.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Carrad the Mage has asked you deliver his message to William the Councillor.</ShortDescription>
+  <Filename>u20_report_in_sandbrook_2.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFSimpleQuest>

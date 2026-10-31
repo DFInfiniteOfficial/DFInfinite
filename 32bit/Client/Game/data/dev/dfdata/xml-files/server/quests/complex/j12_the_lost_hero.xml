@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Elders of Red Moon</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3006</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3007</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3008</ID>
+  <Name>The Lost Hero</Name>
+  <QuestStartText>You have heard by now the story of the prophet-king Amurran. It was Amurran who united the many heartland tribes, founded the city of Red Moon and laid the foundations for today's modern Mahirim society.&#13;
+&#13;
+But Amurran was not alone. One of our young scholars discovered in the hidden dark corners of our libraries, a lost diary written by Amurran himself. In this diary Amurran talks about many proud and brave mahirim that faithfully served him. Mahirim that guarded him, fought side by side with him and accompanied him on his every journey. &#13;
+&#13;
+But one name that stands out the most, is that of his faithful general Larren-Tai. Larren-Tai is referred to as the proud but quiet hero, by Amurran himself. Amurran describes how Larren-Tai gave her life for Amurran in a battle in Larethain, and it is there in the dungeons of Larethain where Larren-Tai's now rests. &#13;
+&#13;
+Time has come to restore the name and glory to this quiet hero, and lawful servant of the mahirim people. It is the story of Larren-Tai that can inspire many more mahirim to do their part in building the powerful mahirim race, while quietly working in the background. &#13;
+&#13;
+We need to locate Larren-Tai's resting place. The resting place of such a hero, should not be forgotten and lost in time.&#13;
+&#13;
+#PlayerName#. There is a portal in the Larethain region, one we are sure that leads into the maze of caves, corridors and dungeons where Larren-Tai now rests. We want you to enter this dungeon, and locate Larren-Tai's resting place. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Locate the resting place of Larren-Tai.</ShortDescription>
+  <Filename>j12_the_lost_hero.xml</Filename>
+  <TileLocation>j12</TileLocation>
+</SFComplexQuest>

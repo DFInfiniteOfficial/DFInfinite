@@ -1,0 +1,19 @@
+<SFXML>
+    <VersionInformation Incremental="0" Major="0" Minor="1" />
+<!--
+    <SFMapping>
+        <SFEventName>
+            <SFString Value="Event Character Healed" />
+        </SFEventName>
+        <SFResourceSpecialEffectMapping>
+            <SFResourceName>
+                <SFString Value="r_Player Races" />
+            </SFResourceName>
+            <SFSpecialEffectName>
+                <xSFString Value="se_bloodsplatter01" />
+                <SFString Value="se_player_on_fire" />
+            </SFSpecialEffectName>
+        </SFResourceSpecialEffectMapping>
+    </SFMapping>
+-->
+</SFXML>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2178</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2215</ID>
+  <Name>The Lair of the Winter Dragon</Name>
+  <QuestStartText>Directly underneath Wintercrown - in the heart of the glacier itself - lie the remains of a Winter Dragon who once terrorized this part of Dvergheim. Embedded in the ice, this dragon's skeleton emits a strange magic that causes creatures called Lesser Ice Elementals to manifest in tunnels and ice caves near its frozen lair. &#13;
+&#13;
+I want you to prove your valor by killing three of the Lesser Ice Elementals that guard the dead dragon's cave. You can find the the entrance into the ice caves by following the road that leads west from here. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three lesser ice elementals.</ShortDescription>
+  <Filename>n09_the_lair_of_the_winter_dragon.xml</Filename>
+  <TileLocation>n09</TileLocation>
+</SFComplexQuest>

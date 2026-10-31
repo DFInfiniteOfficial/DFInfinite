@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>true</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2736</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2737</ID>
+  <Name>Shadowbourne Hill Giant Hunt</Name>
+  <QuestStartText>The war-ravaged region of Shadowbourne to the southeast of here, is overrun by a clan of fierce Hill Giants. These Hill Giants are too unpredictable to be left wondering freely at our borders. Therefor we have issued a Hill Giant Hunt, to rid Morak of their presence.&#13;
+&#13;
+Anybody who can kill at least five hill giants within an hour will be well rewarded. But, there is more. For every hill giant killed beyond the five required for the hunt, a little more will be added to the reward.&#13;
+&#13;
+Well, what do you think? Do you have what I takes to kill more than five hill giants within an hour? And how many can you kill? &#13;
+&#13;
+The duration of the hunt is one hour. No participants will be able to collect their reward before the end of the time limit.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill at least five hill giants in less that an hour.</ShortDescription>
+  <Filename>u15_shadowbourne_hill_giant_hunt.xml</Filename>
+  <TileLocation>u15</TileLocation>
+</SFComplexQuest>

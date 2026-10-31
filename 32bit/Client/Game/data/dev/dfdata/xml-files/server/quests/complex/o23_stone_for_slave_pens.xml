@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2559</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>523</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>524</ID>
+  <Name>Stone for Slave Pens</Name>
+  <QuestStartText>The goblins that have settled to the east of here will eventually be captured and turned into slaves. Before that can happen, though, we must expand our slave pens in order to accommodate their number. I want you to help us in this work by gathering some of the stone that we need for this work.&#13;
+&#13;
+In order to harvest stone, you need a pickaxe. If you don't own such a tool already, you may buy one from Talduk the Merchant.&#13;
+&#13;
+Stone can be extracted from any sizable boulder. Pointing your crosshair towards it, you will be informed if the bolder is suitable for harvesting. Once you have determined that a boulder is suitable for harvesting, you may begin the procedure of extracting stone using your pickaxe. If you are a novice stonecutter, you should expect this procedure to be successful every other time. &#13;
+&#13;
+I want you to bring me five units of stone</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of stone. </ShortDescription>
+  <Filename>o23_stone_for_slave_pens.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFComplexQuest>

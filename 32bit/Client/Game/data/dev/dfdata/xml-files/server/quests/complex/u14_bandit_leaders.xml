@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2146</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2142</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2147</ID>
+  <Name>Bandit Leaders</Name>
+  <QuestStartText>Back to dealing with the ork bandits. It is time to strike against the leaders of this jolly band of bandits. Our scouts have discovered that the bandit leaders, the bruisers and beastmastes, are located at the highest level of the old military outpost, that is to the south of here. I want you to storm into their headquarters, and kill at least two ork bruisers and two ork beastmasters. That will surely be a major blow to the pathetic operation. And if anybody survives, we'll clean up. Well, what are you waiting for? Go!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two ork bruisers and two ork beastmasters.</ShortDescription>
+  <Filename>u14_bandit_leaders.xml</Filename>
+  <TileLocation>u14</TileLocation>
+</SFComplexQuest>

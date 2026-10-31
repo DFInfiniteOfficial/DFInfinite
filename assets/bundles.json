@@ -1,0 +1,46 @@
+{
+  "_comment": [
+    "32-bit asset bundles (see make_asset_bundles.py). Paths relative to the repository root = workspace root.",
+    "Files git tracks in this branch (server content xml-files folders, GUI dds) are excluded so a fetch never overwrites them.",
+    "NOT PACKED YET (2026-10-31): the 32-bit install is ~50 GB; pack + upload when the owner wants the 32-bit branch buildable from R2."
+  ],
+  "remote_default": "r2:dfi-share/dfi-repo-assets/32bit/v1",
+  "bundles": [
+    {
+      "name": "client32-runtime",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "The 2015 client install: Build, jre, com, override, exes, data root files",
+      "include": ["32bit/Client/Game/Build", "32bit/Client/Game/jre", "32bit/Client/Game/com", "32bit/Client/Game/override",
+                  "32bit/Client/Game/DarkfallEmu.exe", "32bit/Client/Game/SFBrowser.exe", "32bit/Client/Game/icudt38.dll",
+                  "32bit/Client/Game/data/dfdata.sfai"],
+      "exclude": ["**/screenshots/**", "**/*.log", "**/*.bak", "**/*.bak_*", "32bit/Client/Game/Build/*.7z"],
+      "reset_engine_configs": true
+    },
+    {
+      "name": "data32-core",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "xml, xml-files (minus the git-tracked server content), level, classes, bitmap, veg, pathgraphs, worldbuilder",
+      "include": ["32bit/Client/Game/data/dev/dfdata/xml", "32bit/Client/Game/data/dev/dfdata/xml-files",
+                  "32bit/Client/Game/data/dev/dfdata/level", "32bit/Client/Game/data/dev/dfdata/classes",
+                  "32bit/Client/Game/data/dev/dfdata/bitmap", "32bit/Client/Game/data/dev/dfdata/veg",
+                  "32bit/Client/Game/data/dev/dfdata/pathgraphs", "32bit/Client/Game/data/dev/dfdata/worldbuilder"],
+      "exclude": ["32bit/Client/Game/data/dev/dfdata/xml-files/config/**", "32bit/Client/Game/data/dev/dfdata/xml-files/zones/**",
+                  "32bit/Client/Game/data/dev/dfdata/xml-files/gamelogicinfo/**", "32bit/Client/Game/data/dev/dfdata/xml-files/object/spawnpoint/**",
+                  "32bit/Client/Game/data/dev/dfdata/xml-files/server/gamelogicinfo/**", "32bit/Client/Game/data/dev/dfdata/xml-files/server/quests/**",
+                  "32bit/Client/Game/data/dev/dfdata/xml-files/server/questvariables/**", "**/*.log", "**/*.bak"]
+    },
+    {"name": "data32-mesh", "version": 1, "format": "tar.gz", "description": "mesh", "include": ["32bit/Client/Game/data/dev/dfdata/mesh"]},
+    {"name": "data32-texture", "version": 1, "format": "tar.gz", "description": "texture (minus the git-tracked GUI dds)",
+     "include": ["32bit/Client/Game/data/dev/dfdata/texture"], "exclude": ["32bit/Client/Game/data/dev/dfdata/texture/dds/gui/df*/**"]},
+    {"name": "data32-collision", "version": 1, "format": "tar.gz", "description": "collision", "include": ["32bit/Client/Game/data/dev/dfdata/collision"]},
+    {"name": "data32-audio", "version": 1, "format": "tar", "description": "audio", "include": ["32bit/Client/Game/data/dev/dfdata/audio"]},
+    {"name": "data32-pathgraphs-generated", "version": 1, "format": "tar.gz", "description": "generated path graphs",
+     "include": ["32bit/Client/Game/data/dev/dfdata/pathgraphs_generated"]},
+    {"name": "data32-wb", "version": 1, "format": "tar.gz", "optional": true, "description": "worldbuilder sandbox data (data/wb)",
+     "include": ["32bit/Client/Game/data/wb"]},
+    {"name": "data32-sfad", "version": 1, "format": "tar", "optional": true, "description": "original packed archives",
+     "include": ["32bit/Client/Game/data/dfdata_00*.sfad"]}
+  ]
+}

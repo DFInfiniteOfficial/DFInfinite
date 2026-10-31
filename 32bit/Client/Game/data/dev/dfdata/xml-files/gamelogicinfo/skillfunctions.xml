@@ -1,0 +1,839 @@
+<SFSkillFunctions>
+    <VersionInformation Incremental="0" Major="0" Minor="3" />
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Bindstone Recall Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="120.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Consume Blocking Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="60.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Consume Skill Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="2.033f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Crafting Skill Check" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[MIN : 0.99f : [IF : ([GSP: Skill Check Base] + ([GSP: Skill Check Attribute Modifier] * ([A: Wisdom] - [GC: Average Strength])/(100.0f - [GC: Average Strength])) + ([GSP: Skill Check Modifier] * [GSL]/100.0f) + [CRAFTING: RecipeDifficulty])]]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Crafting Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Duration Timer Base] * [CRAFTING: RecipeDurationMultiplier]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Drink Blocking Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="60.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Duration Infinite" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="-2.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Duration Instant" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="-3.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Duration Medium" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="4.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Duration Short" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="2.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Duration Substantial" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="8.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Enchantment Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="13.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Force Large" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="3.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Force Large Negative" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="-3.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Force Medium" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="2.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Force Medium Negative" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="-2.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Force Small" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="1.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Force Small Negative" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="-1.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Gank Success Rate" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.25f + (0.15f * [GSL])/100.0f + (0.1f * [A: Strength])/100.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Gank Timer Attack" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="2.7f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Gank Timer Charging" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="1.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Grenade Damage Magnitude" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[WI: Weapon Basic Damage]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Grenade Proficiency" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="25.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Grenade Restart Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Blocking Timer Base] * [WI: Weapon Attack Time Multiplier] * (1.0f - [GSL]/133.3f) * (1.0f + [A: Ranged Restart Modifier])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Harvesting Skill Check" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Skill Check Base] + ([GSL] * [GSP: Skill Check Modifier])/100.0f + ([GSP: Skill Check Attribute Modifier] * ([A: Wisdom] - [GC: Average Strength]))/(100.0f - [GC: Average Strength]) " />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Harvesting Stamina Cost" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.4f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Harvesting Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="10.0f - 2.0f * ([GRSL: Mastery_Skill]/100.0f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Jump Stamina Cost" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="3.0f - 0.75f * ([GSL]/100.0f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Critical Damage" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="10.0f * [WI: Weapon Critical Modifier] + [GSP: Critical Modifier]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Damage Magnitude" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="25.0f * ([WI: Weapon Basic Damage] + [SC: Weapon_Magnitude_Modifier]) + (8.0f * ([A: Strength] - [GC: Average Strength])/(100.0f - [GC: Average Strength])) + 5.0f * ([GRSL: Default_Weapon_Skill]/100.0f) + (0.625f * [MIN : 0.0f : [IF : ([GRSL: Default_Weapon_Skill] - [WI: Weapon Rank])/10.0f]]) + (0.75f * [MIN : 0.0f : [IF : [SL: s_Armor Proficiency] - [SC: Total_Encumbrance] + 50.0f]]/10.0f) + [GSP: Magnitude Modifier] + ([GSL] * [GSP: Magnitude Skill Modifier])/100.0f + (0.5f * [GRSE: Mastery_Skill]) + (5.625f * [GRSL: Mastery_Skill] * [WI: Weapon Basic Damage])/100.0f + (10.0f * [MAX : 0.0f : [IF : [PG] - 3.0f]])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Proficiency" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(0.3f * [GSL]) + (0.2f * [A: Strength])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Restart Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Blocking Timer Base] * (1.0f + [A: Melee Restart Modifier]) * [TS: TimeStepList_Melee: sf_Melee TimeStep Attack]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Stamina Cost" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="2.5f * [GSP: Stamina Multiplier] * (1.0f + [A: Stamina Waste])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Threat Check" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(0.25f * [WI: Weapon Threat Modifier]) + [GSP: Threat Modifier]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee TimeStep Attack" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="25.0f * ([A: Quickness] - [GC: Average Strength])/(100.0f - [GC: Average Strength]) + 25.0f * ([GSL]/100.0f) + [A: Melee Speed Modifier] + 250.0f * ([WI: Weapon Attack Time Multiplier] - 0.5f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Timer Attack" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="1.1f * [GSP: Skill Timer General] * [TS: TimeStepList_Melee: sf_Melee TimeStep Attack]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Timer Recovery" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.7f * [GSP: Skill Timer General] * [WI: Weapon Attack Time Multiplier] * [TS: TimeStepList_Melee: sf_Melee TimeStep Attack] + [GSP: Blocking Timer Base]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Natural Melee Magnitude" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="7.5f + (8.0f * ([A: Strength] - [GC: Average Strength])/(100.0f - [GC: Average Strength])) + ((21.0f * [GSL])/100.0f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Parry Stamina Loss" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="2.4f - (1.1f * [GSL])/100.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged Damage Magnitude" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(25.0f * [WI: Weapon Basic Damage]) + (8.0f * ([A: Dexterity] - [GC: Average Strength])/(100.0f - [GC: Average Strength])) + (5.0f * [GSL]/100.0f) + (0.625f * [MIN : 0.0f : [IF :([GSL] - [WI: Weapon Rank])/10.0]]) + (0.75f * [MIN : 0.0f : [IF : 25.0f + [SL: s_Armored Archery] - [SC: Total_Encumbrance]]]/10.0f) + [A: Ranged Damage Modifier] + (0.5f * [SE: s_Sharpshooter]) + (5.625f * [SL: s_Sharpshooter] * [WI: Weapon Basic Damage])/100.0f + ([MAX : 0.0f : [IF : [PG] - 3.0f]] * 10.0f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged Proficiency" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(0.3f * [GSL]) + (0.2f * [A: Dexterity])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged Restart Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Blocking Timer Base] * (1.0f + [A: Ranged Restart Modifier])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged Stamina Cost" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Stamina Multiplier] * 5.5f * (1.0f + [A: Stamina Waste] - 0.2f * ([SL: s_Veteran Archer]/100.0f))" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged TimeStep Attack" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="25.0f * ([A: Quickness] - [GC: Average Strength])/(100.0f - [GC: Average Strength]) + 25.0f * ([SL: s_Spirited Archer]/100.0f) + [A: Ranged Speed Modifier] + 100.0f * ([WI: Weapon Attack Time Multiplier] - 0.5f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged Timer Attack" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="1.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged Timer Charging" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Skill Timer General] * [TS: TimeStepList_Ranged: sf_Ranged TimeStep Attack]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Ranged Timer Recovery" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.5f * [GSP: Blocking Timer Base]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Repairing Magnitude" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="50.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Repairing Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="6.0f - [GSL]/100.0f - ([A: Wisdom] - [GC: Average Strength])/(100.0f - [GC: Average Strength])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Restart Timer Simple" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.5f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Revive Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="4.0f - (1.25f * [GSL])/100.0f - (0.75f * [A: Wisdom])/100.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Riding Stamina Loss" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.16f - (0.08f * [SL: s_Riding]/100.0f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Skinning Skill Check" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.5f + 0.2f * ([A: Wisdom] - [GC: Average Strength])/(100.0f - [GC: Average Strength]) + 0.3f * ([GSL] / 100.0f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Skinning Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="5.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Duration Linear" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Duration Base] + ([GSP: Duration Skill Modifier] * [GSL])/100.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Duration Standard" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="([GSP: Duration Base] + ([GSP: Duration Skill Modifier] * [GSL])/100.0f) * (1.0f + (0.25f * [GRSL: Durable_Skill])/100.0f) * [A: Spell Duration Multiplier] " />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Magnitude" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="([GSP: Magnitude Base] + [GSP: Magnitude Modifier] * ( (0.3f * [PGV])/3.0f + (0.2f * [GSL])/100.0f +  0.2f * ([A: Intelligence] - [GC: Average Strength])/(100.0f - [GC: Average Strength]) + (0.1f * [GRSL: Intensify_Skill])/100.0f + 0.4f * ([SC: Weapon_Magnitude_Modifier] + [WI: Weapon Basic Damage]) - 0.29f * [MAX : 0.0f : [IF : ([WI: Weapon Rank] - [SL: s_Lesser Magic])/100.0f]] -  0.5f * [MAX : 0.0f : [IF : ([SC: Total_Encumbrance] - ([SL: s_Armored Casting]/4.0f))/100.0f]] + (0.1f * [SL: s_Archmage])/100.0f )) * (1.0f + [A: Spell Magnitude Modifier])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Mana Cost" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(2.67f + 5.33f * [GSP: Mana Cost Multiplier]) * (1.0f + [A: Mana Waste] - (0.25f * [GRSL: Mana_Efficiency_Skill])/100.0f) - 0.5f * [SE: s_Mana Conservation] - (1.5f * [SL: s_Mana Conservation])/100.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Proficiency" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(0.2f * [GSL]) + (0.1f * [GRSL: Magic_School_Skill]) + (0.2f * [A: Intelligence]) + [GSP: Proficiency Base]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Restart Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Blocking Timer Base] * (1.0f + [A: Spell Restart Modifier])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Skill Check" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[MIN : 0.99f : [IF : 0.98f - [MAX : 0.0f : [IF: 0.1f*([SC: Total_Encumbrance] - ([SL: s_Armored Casting]/5.0f))/100.0f]] + [A: Spell Success Modifier]]]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Stamina Cost" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(0.67f + 1.33f * [GSP: Mana Cost Multiplier]) * (1.0f + [A: Stamina Waste] - (0.25f * [SL: s_Veteran Mage]) / 100.0f)" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell TimeStep Charging" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.5f * [GRSL: Quicken_Skill] + [A: Casting Time Modifier] + 250.0f * ([WI: Weapon Attack Time Multiplier] - 0.5) - [MAX : 0.0f : [IF: [SC: Total_Encumbrance] - ([SL: s_Armored Casting]/5.0f)]] " />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Timer Blocking" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Blocking Timer Base] + [GSF: sf_Spell Timer Casting] + (0.8f * [GSP: Delay Timer Base] * [TS: TimeStepList_Spell: sf_Spell TimeStep Charging])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Timer Casting" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="0.75f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Timer Charging" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[GSP: Delay Timer Base] * [TS: TimeStepList_Spell: sf_Spell TimeStep Charging]" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Sprint Stamina Loss" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="(1.32f - (0.33f * [SL: s_Sprint])/100.0f) * (1.0f + [A: Stamina Waste])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Stuck Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="30.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Teleport Anchor Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="240.0f - (60.0f * [GSL])/100.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Teleport Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="120.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Throwing Damage Magnitude" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[WI: Weapon Basic Damage] + [A: Ranged Damage Modifier] + 8.0f * (([A: Strength] + [A: Dexterity])/2.0f - [GC: Average Strength])/(100-0f - [GC: Average Strength]) + 5.0f * [GSL] / 100.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Throwing Stamina Cost" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="2.0f * (1.0f + [A: Stamina Waste])" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Throwing Timer Attack" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="1.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Timer Infinite" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="1.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Timer Performing" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="1.0f" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+    <SFSkillFunction>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Unspawn Timer" />
+        </SFSkillFunctionName>
+        <SFSkillFunctionContent>
+            <SFString Value="[SC: Unspawn_Timer_Length] * (1.0f - (0.25f * [GSL]/100.0f))" />
+        </SFSkillFunctionContent>
+    </SFSkillFunction>
+</SFSkillFunctions>

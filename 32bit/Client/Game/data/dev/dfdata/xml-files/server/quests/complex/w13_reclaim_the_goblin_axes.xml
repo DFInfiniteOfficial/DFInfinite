@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>238</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>239</ID>
+  <Name>Reclaim the Stolen Axes</Name>
+  <QuestStartText>A group of goblin mutineers are currently hiding out in some coastal ruins to the northwest of here. Due to the incompetence of their recently executed slavemasters, the goblins were allowed to escape not only with their lives, but also with some nice axes that were stored aboard the ship. While goblins are expendable, we would like to get the stolen axes back. &#13;
+&#13;
+To help us with this, you need to kill each goblin first, then access his possessions. To access a fallen goblin's possessions, you must first be unarmed, and then while targeting the remains use the action button. You may then drag items from its backpack and into yours.&#13;
+&#13;
+Bring me four goblin axes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes.</ShortDescription>
+  <Filename>w13_reclaim_the_goblin_axes.xml</Filename>
+  <TileLocation>w13</TileLocation>
+</SFComplexQuest>

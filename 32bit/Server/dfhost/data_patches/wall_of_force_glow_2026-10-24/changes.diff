@@ -1,0 +1,33 @@
+239a240,271
+>         <SFRelativeStartTime>
+>             <SFDouble Value="0.0" />
+>         </SFRelativeStartTime>
+>         <SFVisibilityName>
+>             <SFString Value="Visibility_Public" />
+>         </SFVisibilityName>
+>         <SFProvideSourceObjectGUID>
+>             <SFBool Value="FALSE" />
+>         </SFProvideSourceObjectGUID>
+>         <SFProvideSourcePosition>
+>             <SFBool Value="FALSE" />
+>         </SFProvideSourcePosition>
+>         <SFProvideDuration>
+>             <SFBool Value="FALSE" />
+>         </SFProvideDuration>
+>         <SFProvidePower>
+>             <SFBool Value="FALSE" />
+>         </SFProvidePower>
+>         <SFProvideSourceRotation>
+>             <SFBool Value="FALSE" />
+>         </SFProvideSourceRotation>
+>         <SFSkillPartName>
+>             <SFString Value="SkillPart_Charging" />
+>         </SFSkillPartName>
+>         <SFTargetObjectName>
+>             <SFString Value="TargetObject_Mesh_Position" />
+>         </SFTargetObjectName>
+>         <SFSpecialEffectName>
+>             <SFString Value="se_spell_arcane_magic_charging" />
+>         </SFSpecialEffectName>
+>     </SFSpecialEffectInfo>
+>     <SFSpecialEffectInfo>

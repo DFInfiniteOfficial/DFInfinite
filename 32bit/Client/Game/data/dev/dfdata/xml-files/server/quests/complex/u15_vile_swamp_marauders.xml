@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2269</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2281</ID>
+  <Name>Vile Swamp Marauders</Name>
+  <QuestStartText>Welcome to Swampton, the chief stronghold of the Defenders of the Swamp, a knightly order dedicated to protecting the heartlands of Morak against monsters and foreign invaders.  &#13;
+&#13;
+Of all the creatures that threaten the mud-clad purity of Morak, Swamp Hags are perhaps the most revolting. Fierce, foul-smelling and dark-hearted, they will attempt to hunt down, torture, and finally eat any creature that is smaller than a gargantua and larger than a bog rat.&#13;
+&#13;
+At a time when most of our knights are occupied with more distant threats, a tar lake near Swampton has become infested by a coven of Swamp Hags. This is an embarrassment to the Defenders of the Swamp, and we want the ugly horrors exterminated as quickly as possible. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four of the Swamp Hags.</ShortDescription>
+  <Filename>u15_vile_swamp_marauders.xml</Filename>
+  <TileLocation>u15</TileLocation>
+</SFComplexQuest>

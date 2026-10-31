@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFConfiguration>
+    <WorldDataFile>
+        <SFString Value="worlddata_empty.xml"/>
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_eu1_ai19.xml"/>
+    </WorldDataFileAI>
+    <UseDynamicLoading>
+        <SFBool Value="true"/>
+    </UseDynamicLoading>
+    <LoadDynamicAIFromLevel>
+    	<SFBool Value="false"/>
+    </LoadDynamicAIFromLevel>
+    <ActiveZone>
+        <SFString Value="eu1_ai19"/>
+    </ActiveZone>
+    <UserName>
+        <SFString Value="testcharacter"/>
+    </UserName>
+    <UseGUI>
+        <SFBool Value="false"/>
+    </UseGUI>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="false"/>
+    </UseSeveralObjectSpaceManagers>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateClientObjectSpaceManager>
+    <WorldBuilderMode>
+        <SFBool Value="false"/>
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <Yield>
+        <SFBool Value="FALSE"/>
+    </Yield>
+    <FindTestWorldObject>
+        <SFBool Value="FALSE"/>
+    </FindTestWorldObject>
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 3666, 10015]"/>
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 3666, 10046]"/>
+    </TestWorldObjectGUID>
+    <StartInitManager>
+        <SFBool Value="FALSE"/>
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false"/>
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="false"/>
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="TRUE"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="12.0"/>
+    </EnvironmentConstantTimeValue>
+    <GamelogicConfigFileName>
+            <SFString Value="gamelogic_configuration_server_eu1.xml"/>
+    </GamelogicConfigFileName>
+</SFConfiguration>

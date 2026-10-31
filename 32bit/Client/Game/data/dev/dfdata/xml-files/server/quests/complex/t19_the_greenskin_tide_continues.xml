@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2405</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2406</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2407</ID>
+  <Name>The Greenskin Tide Continues</Name>
+  <QuestStartText>The goblin hordes continue to pour out of their tunnels, as if there is no ending to their numbers. &#13;
+&#13;
+Many brave souls are now out there fighting the greenskin tide. We need to move quickly, and kill as many goblins as we can. Now is the time for us to attack, and drive these vermin back into their filthy holes.&#13;
+&#13;
+#PlayerName# , are you prepared to help Monkfield one more time? We can definitely use your help again. If you are willing to help, I would ask of you to kill seven goblins in less that an hour.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill seven goblins in less that an hour.</ShortDescription>
+  <Filename>t19_the_greenskin_tide_continues.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

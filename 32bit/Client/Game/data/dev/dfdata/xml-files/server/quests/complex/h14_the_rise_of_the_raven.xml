@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Elders of Red Moon</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>749</int>
+    <int>751</int>
+    <int>753</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>815</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>816</ID>
+  <Name>The Rise of the Raven</Name>
+  <QuestStartText>Our agents have discovered a hobgoblin war party, to the south of here, not very far from our headquarters. The Hobgoblins are known to appreciate war and the glory of battle above anything else. They are a race, that is always prepared for war. But this is no ordinary hobgoblin war group. These hobgoblins are fighting under the colors of the Raven Standard.&#13;
+&#13;
+The Raven Standard Army first appeared hundreds of years ago, somewhere on the jungle continent of Yssam. It was their that a hobgoblin leader managed to unite the hobgoblins, create a powerful  kingdom, and thus creating the legendary Raven Standard Army. For many years, the hobgoblin kingdom and the Raven Standard Army had been very successful before falling apart during a vicious war of succession.&#13;
+&#13;
+We need to collect more information about this hobgoblin war group, and discover if the threat of a new Raven Standard Army is true. You are to go and assess the strength of the hobgoblin war group. This will be an extremely dangerous mission, so I suggest you prepare yourself for a difficult battle. &#13;
+Go south and find the Raven Standard camp. Once there, kill three Raven Standard hobgoblins and return here to report your findings. Go now.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Raven Standard Hobgoblins.</ShortDescription>
+  <Filename>h14_the_rise_of_the_raven.xml</Filename>
+  <TileLocation>h14</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<SFXML>
+  <VersionInformation Incremental="0" Major="0" Minor="1" />
+  <SFMineInfo>
+    <SFResourceName>
+      <SFString Value="r_Clan Spawn Farm" />
+    </SFResourceName>
+    <PrimaryResourceType0>
+      <SFString Value="r_Mandrake" />
+    </PrimaryResourceType0>
+    <PrimaryResourceType1>
+      <SFString Value="r_Hellbore" />
+    </PrimaryResourceType1>
+    <PrimaryResourceType2>
+      <SFString Value="r_Archangelica" />
+    </PrimaryResourceType2>
+    <PrimaryResourceType3>
+      <SFString Value="r_Baneberry" />
+    </PrimaryResourceType3>
+    <PrimaryResourceType4>
+      <SFString Value="r_Wheat" />
+    </PrimaryResourceType4>
+    <PrimaryResourceType5>
+      <SFString Value="r_Snakeweed" />
+    </PrimaryResourceType5>
+    <PrimaryResourceType6>
+      <SFString Value="r_Wheat" />
+    </PrimaryResourceType6>
+    <MineRegrowRate>
+      <SFFloat Value="0.01" />
+    </MineRegrowRate>
+    <MineMaxQuantity>
+      <SFInteger Value="2000" />
+    </MineMaxQuantity>
+    <PrimaryResourceTypeMaxDeliver>
+      <SFFloat Value="5" />
+    </PrimaryResourceTypeMaxDeliver>
+    <MineResourceInitialValue>
+      <SFFloat Value="2000" />
+    </MineResourceInitialValue>
+    <SecondaryResourceTypesMaxDeliver>
+      <SFFloat Value="1" />
+    </SecondaryResourceTypesMaxDeliver>
+    <SecondaryResourceTypeRandomChance>
+      <SFFloat Value="0.015" />
+    </SecondaryResourceTypeRandomChance>
+    <!-- 0 or more of these -->
+    <SecondaryResourceType0>
+      <SFString Value="r_steedgrass" />
+    </SecondaryResourceType0>
+  </SFMineInfo>
+  <SFMineInfo>
+    <SFResourceName>
+      <SFString Value="r_Clan Spawn Timber" />
+    </SFResourceName>
+    <PrimaryResourceType0>
+      <SFString Value="r_Timber" />
+    </PrimaryResourceType0>
+    <MineRegrowRate>
+      <SFFloat Value="0.01" />
+    </MineRegrowRate>
+    <MineMaxQuantity>
+      <SFInteger Value="2000" />
+    </MineMaxQuantity>
+    <PrimaryResourceTypeMaxDeliver>
+      <SFFloat Value="5" />
+    </PrimaryResourceTypeMaxDeliver>
+    <MineResourceInitialValue>
+      <SFFloat Value="2000" />
+    </MineResourceInitialValue>
+    <SecondaryResourceTypesMaxDeliver>
+      <SFFloat Value="2" />
+    </SecondaryResourceTypesMaxDeliver>
+    <SecondaryResourceTypeRandomChance>
+      <SFFloat Value="0.75" />
+    </SecondaryResourceTypeRandomChance>
+    <!-- 0 or more of these -->
+    <SecondaryResourceType0>
+      <SFString Value="r_Resin" />
+    </SecondaryResourceType0>
+  </SFMineInfo>
+  <SFMineInfo>
+    <SFResourceName>
+      <SFString Value="r_Clan Spawn Stone" />
+    </SFResourceName>
+    <PrimaryResourceType0>
+      <SFString Value="r_Stone" />
+    </PrimaryResourceType0>
+    <PrimaryResourceType1>
+      <SFString Value="r_Sulfur" />
+    </PrimaryResourceType1>
+    <MineRegrowRate>
+      <SFFloat Value="0.01" />
+    </MineRegrowRate>
+    <MineMaxQuantity>
+      <SFInteger Value="2000" />
+    </MineMaxQuantity>
+    <PrimaryResourceTypeMaxDeliver>
+      <SFFloat Value="5" />
+    </PrimaryResourceTypeMaxDeliver>
+    <MineResourceInitialValue>
+      <SFFloat Value="2000" />
+    </MineResourceInitialValue>
+    <SecondaryResourceTypesMaxDeliver>
+      <SFFloat Value="1" />
+    </SecondaryResourceTypesMaxDeliver>
+    <SecondaryResourceTypeRandomChance>
+      <SFFloat Value="0.01" />
+    </SecondaryResourceTypeRandomChance>
+    <!-- 0 or more of these -->
+    <SecondaryResourceType0>
+      <SFString Value="r_Gem Amethyst" />
+    </SecondaryResourceType0>
+    <SecondaryResourceType1>
+      <SFString Value="r_Gem Aventurine" />
+    </SecondaryResourceType1>
+    <SecondaryResourceType2>
+      <SFString Value="r_Gem Crystal" />
+    </SecondaryResourceType2>
+    <SecondaryResourceType3>
+      <SFString Value="r_Gem Diamond" />
+    </SecondaryResourceType3>
+    <SecondaryResourceType4>
+      <SFString Value="r_Gem Emerald" />
+    </SecondaryResourceType4>
+    <SecondaryResourceType5>
+      <SFString Value="r_Gem Garnet" />
+    </SecondaryResourceType5>
+    <SecondaryResourceType6>
+      <SFString Value="r_Gem Ruby" />
+    </SecondaryResourceType6>
+    <SecondaryResourceType7>
+      <SFString Value="r_Gem Sapphire" />
+    </SecondaryResourceType7>
+    <SecondaryResourceType8>
+      <SFString Value="r_Gem Turquoise" />
+    </SecondaryResourceType8>
+  </SFMineInfo>
+  <SFMineInfo>
+    <SFResourceName>
+      <SFString Value="r_Clan Spawn Metal_01" />
+    </SFResourceName>
+    <PrimaryResourceType0>
+      <SFString Value="r_Iron Ore" />
+    </PrimaryResourceType0>
+    <MineRegrowRate>
+      <SFFloat Value="0.01" />
+    </MineRegrowRate>
+    <MineMaxQuantity>
+      <SFInteger Value="2000" />
+    </MineMaxQuantity>
+    <PrimaryResourceTypeMaxDeliver>
+      <SFFloat Value="5" />
+    </PrimaryResourceTypeMaxDeliver>
+    <MineResourceInitialValue>
+      <SFFloat Value="2000" />
+    </MineResourceInitialValue>
+    <SecondaryResourceTypesMaxDeliver>
+      <SFFloat Value="2" />
+    </SecondaryResourceTypesMaxDeliver>
+    <SecondaryResourceTypeRandomChance>
+      <SFFloat Value="0.05" />
+    </SecondaryResourceTypeRandomChance>
+    <!-- 0 or more of these -->
+    <SecondaryResourceType0>
+      <SFString Value="r_Selentine Ore" />
+    </SecondaryResourceType0>
+    <SecondaryResourceType1>
+      <SFString Value="r_Veilron Ore" />
+    </SecondaryResourceType1>
+  </SFMineInfo>
+  <SFMineInfo>
+    <SFResourceName>
+      <SFString Value="r_Clan Spawn Metal_02" />
+    </SFResourceName>
+    <PrimaryResourceType0>
+      <SFString Value="r_Iron Ore" />
+    </PrimaryResourceType0>
+    <MineRegrowRate>
+      <SFFloat Value="0.01" />
+    </MineRegrowRate>
+    <MineMaxQuantity>
+      <SFInteger Value="2000" />
+    </MineMaxQuantity>
+    <PrimaryResourceTypeMaxDeliver>
+      <SFFloat Value="5" />
+    </PrimaryResourceTypeMaxDeliver>
+    <MineResourceInitialValue>
+      <SFFloat Value="2000" />
+    </MineResourceInitialValue>
+    <SecondaryResourceTypesMaxDeliver>
+      <SFFloat Value="2" />
+    </SecondaryResourceTypesMaxDeliver>
+    <SecondaryResourceTypeRandomChance>
+      <SFFloat Value="0.05" />
+    </SecondaryResourceTypeRandomChance>
+    <!-- 0 or more of these -->
+    <SecondaryResourceType0>
+      <SFString Value="r_Neithal Ore" />
+    </SecondaryResourceType0>
+    <SecondaryResourceType1>
+      <SFString Value="r_Leenspar Ore" />
+    </SecondaryResourceType1>
+  </SFMineInfo>
+  <SFMineInfo>
+    <SFResourceName>
+      <SFString Value="r_Clan Spawn Metal_03" />
+    </SFResourceName>
+    <PrimaryResourceType0>
+      <SFString Value="r_Iron Ore" />
+    </PrimaryResourceType0>
+    <MineRegrowRate>
+      <SFFloat Value="0.01" />
+    </MineRegrowRate>
+    <MineMaxQuantity>
+      <SFInteger Value="2000" />
+    </MineMaxQuantity>
+    <PrimaryResourceTypeMaxDeliver>
+      <SFFloat Value="5" />
+    </PrimaryResourceTypeMaxDeliver>
+    <MineResourceInitialValue>
+      <SFFloat Value="2000" />
+    </MineResourceInitialValue>
+    <SecondaryResourceTypesMaxDeliver>
+      <SFFloat Value="2" />
+    </SecondaryResourceTypesMaxDeliver>
+    <SecondaryResourceTypeRandomChance>
+      <SFFloat Value="0.015" />
+    </SecondaryResourceTypeRandomChance>
+    <!-- 0 or more of these -->
+    <SecondaryResourceType0>
+      <SFString Value="r_Theyril Ore" />
+    </SecondaryResourceType0>
+  </SFMineInfo>
+</SFXML>

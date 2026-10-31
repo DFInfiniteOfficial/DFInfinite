@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Maria Hawksgate</QuestEndNpcName>
+  <QuestFinishedText>You have sent a small army of the undead back to their graves, and you may now claim your reward from Maria Hawksgate.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>80</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Minor</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Skeletons Regular</ResourceName>
+      <Amount>5</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Zombies</ResourceName>
+      <Amount>5</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted Maria Hawksgate's quest. Kill five Skeleton and five Zombies.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Maria Hawksgate</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4960.465</x>
+        <y>226.3515</y>
+        <z>-1513.3989</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Skeletons</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>4657.3477</x>
+        <y>227.6761</y>
+        <z>-1370.3539</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Zombies</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>4571.4053</x>
+        <y>228.28278</y>
+        <z>-1646.8148</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2333</ID>
+  <Name>undead in {$u18}</Name>
+  <QuestStartText>You have accepted Maria Hawksgate's quest. Kill five Skeleton and five Zombies.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. Please accept this reward as a token of our gratitude.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted Maria Hawksgate's quest. Kill five Skeleton and five Zombies.</ShortDescription>
+  <Filename>u18_undead_in_u18.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFSimpleQuest>

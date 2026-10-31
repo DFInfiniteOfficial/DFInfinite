@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2155</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2151</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2156</ID>
+  <Name>Kobold Island</Name>
+  <QuestStartText>To the east of here, there is a swamp lake with an island in the middle. The island is home to a pathetic tribe of kobolds. The kobolds very rarely leave their island, and hardly ever create problems in the region. So until now, they have been allowed to live out their pathetic lives.&#13;
+&#13;
+Recently two agents from Flaming Skull had been sent to the island. Their mission was to gather a number of kobolds to work in one of the mines. It was a good agreement. The kobolds would provide labor for the mines, and the we would not attack their pathetic island.&#13;
+&#13;
+Unfortunately, the two agents where slaughtered by the kobolds. This is and outrage and an insult. It seems that the kobolds have forgotten who it is that allows them to even breath. It is time to put the kobolds back in their place, and remind them of what it is like to live in Morak. Go to the kobold island to the east of here, and kill six of them. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six kobolds.</ShortDescription>
+  <Filename>w14_kobold_island.xml</Filename>
+  <TileLocation>w14</TileLocation>
+</SFComplexQuest>

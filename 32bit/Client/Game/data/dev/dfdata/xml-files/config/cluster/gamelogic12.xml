@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+  <BasePath Value="/opt/darkfall/run/data"/>
+  <NodeID Value="311"/>
+  <GameID Value="2"/>
+  <WorldID Value="1"/>
+  <FileManager ArchiveName="/opt/darkfall/run/data/dfdata" EnablePreload="false" LoadData="false" LookupMode="NativeOnly" ReportNameFixups="false"/>
+  <HardShutdown Enabled="false"/>
+  <MaxFPS Value="50"/>
+  <FPSReportInterval Value="30"/>
+  <TimeSync Value="true"/>
+  <ProxyDebug Level="None"/>
+  <ProxyAsserts Value="true"/>
+  <Log>
+    <LogAbsoluteTime Value="true"/>
+    <LogRelativeTime Value="true"/>
+    <LogTick Value="true"/>
+    <LogTickStartTime Value="true"/>
+		<Logger Type="UDP" IP="172.16.8.6" Port="11311"/>
+     <!-- <Logger Type="STDOUT"/> -->
+<!--	  <Logger Type="SYSLOG" Ident="gamelogic12">
+	    <Rule MinLevel="debug" MaxLevel="notice" Accept="false"/>
+	  </Logger> -->
+  </Log>
+  <Module Name="ConnectionManager">
+    <ServerListener Address="0.0.0.0:10311"/>
+    <RequiredNodes File="/opt/darkfall/run/data/dfdata/xml-files/config/cluster/serverlayout.xml"/>
+  </Module>
+  <Module Name="ServerBroadcaster">
+    <BindAddress Value="0.0.0.0:10001"/>
+    <SendAddress Value="172.16.255.255:10001"/>
+  </Module>
+  <Module Name="Java">
+    <JavaVM>
+      <VMOption Value="-Djava.class.path=/opt/darkfall/run/dfserver.jar:/opt/darkfall/run/commons-collections-3.1.jar:/opt/darkfall/run/xstream-1.2.2.jar"/>
+      <VMOption Value="-Xmx512m"/>
+      <VMOption Value="-Xms32m"/>
+      <xVMOption Value="-XX:MaxNewSize=24m"/>
+      <xVMOption Value="-XX:NewSize=24m"/>
+      <xVMOption Value="-Xcheck:jni"/>
+      <VMOption Value="-enableassertions"/>
+      <VMOption Value="-Xdebug"/>
+      <VMOption Value="-Xrunjdwp:transport=dt_socket,address=9011,server=y,suspend=n"/>
+      <VMOption Value="-XX:+HeapDumpOnOutOfMemoryError"/>
+      <VMOption Value="-XX:HeapDumpPath=/tmp/cores"/>
+      <VMOption Value="-XX:+UseConcMarkSweepGC"/>
+      <VMOption Value="-XX:ErrorFile=/tmp/cores/hs_err_pid%p.log"/>
+      <VMOption Value="-Xbootclasspath/a:/opt/jprofiler5/bin/agent.jar"/>
+      <VMOption Value="-agentlib:jprofilerti=port=19011,nowait,config=/opt/darkfall/run/data/dfdata/xml-files/config/cluster/config.xml,id=112"/> 
+    </JavaVM>
+    <JavaToNativeStub ClassName="spenefett/util/jni/SFJNStub"/>
+    <NativeToJavaStub ClassName="spenefett/executioncontrol/SFExecutionStub"/>
+    <JavaConfigurationFile Value="xml-files/config/configuration_server_eu1.xml"/>
+  </Module>
+</XML>

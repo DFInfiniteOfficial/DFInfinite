@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Ninnah the Mage</QuestEndNpcName>
+  <QuestFinishedText>You have now in your possession three Elemental Cinders. Deliver them to Ninnah the Mage, so she may complete the deciphering of the demonic writings.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Alfar Deathsinger</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>100</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Elemental Cinder</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Gather three Elemental Cinders.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Ninnah the Mage</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-2767.5657</x>
+        <y>151.69742</y>
+        <z>-6563.9756</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Lesser Fire Elementals</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>-2715.542</x>
+        <y>224.772</y>
+        <z>-8789.396</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>2958</ID>
+  <Name>elemental cinder for ninnah</Name>
+  <QuestStartText>For Ninnah the Mage to complete the deciphering of the writings, you will need to bring her three Elemental Cinder from the Lesser Fire Elementals.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>I see you have returned with the elemental cinders. Your timing could not have been any better. Now, we are able to complete the deciphering of the demonic writings. Here, accept this well earned reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three Elemental Cinders.</ShortDescription>
+  <Filename>n23_elemental_cinder_for_ninnah.xml</Filename>
+  <TileLocation>n23</TileLocation>
+</SFSimpleQuest>

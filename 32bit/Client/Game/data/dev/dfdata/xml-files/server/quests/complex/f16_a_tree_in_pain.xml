@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>724</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>725</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>726</ID>
+  <Name>A Tree in Pain</Name>
+  <QuestStartText>The Forest Prophets have always been our enemies. That is a fact. This alone made us suspect them of being behind the centaurs madness. We were wrong. It seems that the Forest Prophet have also encountered similar problems with other sylvan creatures of the forest. &#13;
+&#13;
+They have managed to detect the source of this madness. Not far from their village which is located northwest of here in the {$f16} region, is an ancient underground cavern that once was the lair of a green dragon. Within this cave, there is a very special tree. They call it, the Sacred tree. This tree is spiritually connected with the sylvan creatures of the surrounding lands. &#13;
+&#13;
+The tree has fallen ill, infected by some unknown source. As a result, many of the sylvan creature throughout northwest Mirendil are slowly being driven mad, not able to withstand the tree's pain.&#13;
+&#13;
+We want you to go to this cave and see if what the Forest Prophets are telling us true. Once you have located this Sacred Tree, return to us, so we may send our best healers to revive and heal the sacred tree.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Locate the Sacred Tree.</ShortDescription>
+  <Filename>f16_a_tree_in_pain.xml</Filename>
+  <TileLocation>f16</TileLocation>
+</SFComplexQuest>

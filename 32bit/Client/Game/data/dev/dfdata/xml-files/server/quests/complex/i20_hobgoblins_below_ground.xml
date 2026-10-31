@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>703</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>704</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>705</ID>
+  <Name>Hobgoblins below ground</Name>
+  <QuestStartText>It would seem that the hobgoblins have established a stronger hold in the area than we had expected. Our scouts have reported of tunnels leading below ground, under their village. We believe that is where their main hideout is.&#13;
+&#13;
+This could be a unique chance to deal a significant blow to the hobgoblins. Enter the tunnels that lead below their village and root them out. Slay at least four Hobgoblin Grunts, one Hobgoblin Veterans and one Hobgoblin Officer. Let's show them some Mirdain hospitality.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Hobgoblin Grunts, one Hobgoblin Veterans and one Hobgoblin Officer.</ShortDescription>
+  <Filename>i20_hobgoblins_below_ground.xml</Filename>
+  <TileLocation>i20</TileLocation>
+</SFComplexQuest>

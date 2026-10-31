@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Steingrima the Arcanist</QuestEndNpcName>
+  <QuestFinishedText>You have located Steingrima the Arcanist.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Sickle</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Skuldvard the Councillor has asked you to report to Steingrima the Arcanist.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Steingrima the Arcanist</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-1312.4166</x>
+        <y>351.30832</y>
+        <z>7841.638</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2492</ID>
+  <Name>ingredients in eirhjelm</Name>
+  <QuestStartText>Skuldvard the Councillor has asked you to report to Steingrima the Arcanist.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>You have located Steingrima the Arcanist.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Skuldvard the Councillor has asked you to report to Steingrima the Arcanist.</ShortDescription>
+  <Filename>o09_ingredients_in_eirhjelm.xml</Filename>
+  <TileLocation>o09</TileLocation>
+</SFSimpleQuest>

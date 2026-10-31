@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2668</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2669</ID>
+  <Name>Magic Ingredients in Silverley</Name>
+  <QuestStartText>Here in {$v18}, we craft many of the magical weapons wielded by the Mercian army, and we therefore need a constant supply of  ingredients, that are use in the art of enchanting.  As you may know, certain monster parts have properties that render them  useful for making magical items. &#13;
+&#13;
+To the north east of here, among the swampy waters and the ruins of a long forgotten race, many monsters have found refuge. Among these, it seems the lowly and despicable kobolds has adapted quiet well, and even established a few camps.&#13;
+&#13;
+Fortunately, kobolds contains parts which may be turned into magical enchantments by skilled magesmiths. I want you to harvest four kobold bones for use in our arcane forges.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have agreed to bring four kobold bones to Oona Fern in {$v18}.</ShortDescription>
+  <Filename>v18_magic_ingredients_in_silverley.xml</Filename>
+  <TileLocation>v18</TileLocation>
+</SFComplexQuest>

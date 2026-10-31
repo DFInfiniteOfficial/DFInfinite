@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Five Beards Trading Company</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2235</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2201</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2236</ID>
+  <Name>The Darkbound Dwarves</Name>
+  <QuestStartText>A mining village called Blacktrove, which is located to the west of here,  has fallen under the curse of Sahul, a cruel deity whose shadow and faith is spreading quickly throughout Dvergheim. Worshipers of Sahul drink his liquid taint, which turns them into twisted creatures called svartdvergir. Once they've completed this rite of passage, the only way to free the fallen dwarves is by killing them.&#13;
+&#13;
+Since they began worshiping Sahul, the villagers have ceased delivery of ore and ingots which are essential trade goods for the Five Beards Trading Company. This is unacceptable. We must replace the current inhabitants of Blacktrove with settlers who are wiling to resume production.&#13;
+&#13;
+Kill six Svartdvergir.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Svartdvergir.</ShortDescription>
+  <Filename>q07_the_darkbound_dwarves.xml</Filename>
+  <TileLocation>q07</TileLocation>
+</SFComplexQuest>

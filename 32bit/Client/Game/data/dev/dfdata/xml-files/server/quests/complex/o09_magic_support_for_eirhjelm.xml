@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2495</int>
+    <int>2497</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2498</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2499</ID>
+  <Name>Magic Support for Eirhjelm</Name>
+  <QuestStartText>#PlayerName# , you have been of great help to us. Our spellcasters are ready drive back the goblin hordes with their spells.&#13;
+&#13;
+I want you to deliver this letter I have written to Skuldvard the Councillor, to inform him that Eirhjelm can rely on its spellcasters for support. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Deliver a letter to Skuldvard the Councillor.</ShortDescription>
+  <Filename>o09_magic_support_for_eirhjelm.xml</Filename>
+  <TileLocation>o09</TileLocation>
+</SFComplexQuest>

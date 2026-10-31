@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2008</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2004</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2009</ID>
+  <Name>A clear message</Name>
+  <QuestStartText>To the south of here, in the {$i14} region, there are several small human settlements. &#13;
+The humans have always kept to themselves and their pathetic little lives, and always stayed within their settlements. This is the only reason why they still live. Now it seems the humans have grown too arrogant and comfortable here within the tribelands. The humans have now started attacking our caravans along the trade routes. This is far beyond their normal behavior and what we allow. The weak humans need to be reminded where they are. &#13;
+It is the Guildmasters that have authorize the attacks upon our caravans. It is time for somebody to pay them a visit. Kill four of their Guildmasters. That should be a clear enough message.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Guildmasters. </ShortDescription>
+  <Filename>i13_a_clear_message.xml</Filename>
+  <TileLocation>i13</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Maren Winterspar</QuestEndNpcName>
+  <QuestFinishedText>After relentlessly killing dozens of members of {$v20}'s undead population, you have now retired at least four Zombies and six Skeletons. Return to Maren Winterspar.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Handaxe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Zombies</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Skeletons Regular</ResourceName>
+      <Amount>6</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have agreed to reduce the undead population of {$v20} by killing four Zombies and six Skeletons.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Maren Winterspar</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>5255.431</x>
+        <y>231.21347</y>
+        <z>-3241.1455</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Skeletons</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>5653.781</x>
+        <y>247.298</y>
+        <z>-3177.482</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Zombies and Skeletons</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>5476.483</x>
+        <y>222.399</y>
+        <z>-3286.257</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2389</ID>
+  <Name>undead in {$v20}</Name>
+  <QuestStartText>You have agreed to reduce the undead population of {$v20} by killing four Zombies and six Skeletons. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well, done. With the undead population thoroughly decimated, it is time to move against the bandits of the Unseen Hand.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have agreed to reduce the undead population of {$v20} by killing four Zombies and six Skeletons. </ShortDescription>
+  <Filename>v20_undead_in_v20.xml</Filename>
+  <TileLocation>v20</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<XML>
+    <VersionInformation Incremental="0" Major="0" Minor="1"/>
+    <UseProxyForMessages>
+        <SFBool Value="false"/>
+    </UseProxyForMessages>
+    <ContinueOnProxyError>
+        <SFBool Value="true"/>
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="false"/>
+    </UseEditorSocket>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <EnableGlobalRegeneration>
+        <SFBool Value="true"/>
+    </EnableGlobalRegeneration>
+    <EnableIdle>
+         <SFBool Value="false"/>
+    </EnableIdle>
+    <EnableGlobalSpawning>
+         <SFBool Value="false"/>
+    </EnableGlobalSpawning>
+    <EnableBattleRoyal>
+         <SFBool Value="false"/>
+    </EnableBattleRoyal>
+	<!--
+    <EnterDeath>
+        <SFBool Value="true"/>
+    </EnterDeath>
+    <EnterGankMode>
+        <SFBool Value="true"/>
+    </EnterGankMode>
+	-->
+	<!-- Look in SFAreaOfInterest
+    <AreaOfInterestRadius>
+        <SFFloat Value="300.0"/>
+    </AreaOfInterestRadius>
+	-->
+	<!--
+    <PlayerSkillLevel>
+        <SFFloat Value="45.0"/>
+    </PlayerSkillLevel>
+	-->
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <!--            EQUIPMENT FOR ALL            -->
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="new_char"/>
+        </SFUserName>
+        <SFResourceName>
+            <SFString Value="r_Leafblade"/>
+        </SFResourceName>
+    </SFUserEquipment>
+    <SFUserEquipment>
+    <SFUserName>
+      <SFString Value="all"/>
+    </SFUserName>
+    <SFResourceName Attach="true">
+      <SFString Value="r_Dwarven Staff"/>
+    </SFResourceName>
+  </SFUserEquipment>
+</XML>

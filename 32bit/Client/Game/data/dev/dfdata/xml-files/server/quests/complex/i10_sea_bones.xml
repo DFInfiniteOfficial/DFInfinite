@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>809</int>
+    <int>810</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>803</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>811</ID>
+  <Name>Sea Bones</Name>
+  <QuestStartText>To the west of here is the island of Ebonyth, once home to a thriving fishing community. Years ago, the fishing village was attacked by pirates. The inhabitants of the village where not able to sent word out for help, cut off from all by the pirates. On their own, they bravely fought the pirates, but were greatly outnumbered. It was a slaughter, and not one soul survived. The pirates took over the island and started using it as a base. And suddenly without a trace, they disappeared.&#13;
+&#13;
+Now a  group of undead pirates have started using the small  fishing village as a base for attacks upon mahirim vessels. The undead pirates appeared on the island out of nowhere overnight, the same way the pirates disappeared. It is as if the pirates who disappeared, have now returned. Until we discover the truth behind this mystery, it is imperative that we remove this threat from our boarders.&#13;
+&#13;
+There is still a ship that leaves regularly for the island of Ebonyth. You may use it if you wish. Once there, I want you to kill six Bonecrew Mutineers.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Bonecrew Mutineers.</ShortDescription>
+  <Filename>i10_sea_bones.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

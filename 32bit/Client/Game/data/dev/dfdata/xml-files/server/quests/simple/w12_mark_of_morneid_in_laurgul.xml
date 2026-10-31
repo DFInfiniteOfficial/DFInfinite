@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Inside the chest you find a silver necklace which bears a black pendant decorated with strange, softly glowing red sigils.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_W11 chest mark of morneid</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search for the Mark of Morneid in the Kobold Strongman camps of Laurgul.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Kobold Strongman Camp</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>6494.713</x>
+        <y>227.62938</y>
+        <z>5729.2876</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2305</ID>
+  <Name>mark of morneid in laurgul</Name>
+  <QuestStartText>You have embarked upon a search for an artifact known as the Mark of Morneid. Search for the Mark of Morneid in the Kobold Strongman camps of Laurgul.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Mark of Morneid in the Kobold Strongman camps of Laurgul.</ShortDescription>
+  <Filename>w12_mark_of_morneid_in_laurgul.xml</Filename>
+  <TileLocation>w12</TileLocation>
+</SFSimpleQuest>

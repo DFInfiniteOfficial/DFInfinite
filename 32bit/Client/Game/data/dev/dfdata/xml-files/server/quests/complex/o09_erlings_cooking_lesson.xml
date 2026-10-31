@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2847</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2848</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2849</ID>
+  <Name>Erling's Cooking Lesson</Name>
+  <QuestStartText>Here within Dvergheim, nothing and nobody can threaten us dwarves. We are complete rulers of these lands, are one of the strongest and most stubborn races Agon has ever seen. But, venture carelessly beyond Dvergheim, and you will discover the many dangers Agon holds. &#13;
+&#13;
+Many brave dwarves like yourself have needed a little extra help to regain health or stamina, when faced with many of the difficult life threatening situations they have come across.&#13;
+&#13;
+As I said earlier, I would teach you some basic skills. So, what about catching some fish and then cooking them? I suggest a cod for this lesson. It might not sound that exiting, or promising as drinking a magical potion, but it is a good source of nourishment that will help you recover. Also, cooking is not that difficult, so why not learn it.&#13;
+&#13;
+Two things you will need is a fishing rod and cooking utensils such as pots and pans. If you don't have any of these, which I did give you earlier, you can always buy them from me.&#13;
+&#13;
+First, you will have to catch a cod. When standing near water, equip yourself with the fishing rod. Then, slightly standing in the water, aim you crosshair in the water and begin fishing. If you don't succeed catching a fish the first time, just try again. There are many different kinds of fish you might catch.&#13;
+&#13;
+Once you have caught a cod, next step will be to cook it. Return to Erling, and search for the oven. The oven is located a little to the left of where Ragneid the Blacksmith is located. You will also recognize it from the banner with the loaf of bread and wheat on it. While unarmed, stand in front of the oven. Make sure you have with you in your backpack the cod and your cooking utensils. Then while targeting the oven use the action button to begin. From the list of recipes that appear, select the one that corespondents to the fish you have caught. It will also be highlighted. If your cooking skills fail you just try again. So I recommend that you catch more than one fish just to avoid the running around. &#13;
+&#13;
+When you have successfully cooked you meal, return to me with the cooked cod.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Fishing and Cooking.</ShortDescription>
+  <Filename>o09_erlings_cooking_lesson.xml</Filename>
+  <TileLocation>o09</TileLocation>
+</SFComplexQuest>

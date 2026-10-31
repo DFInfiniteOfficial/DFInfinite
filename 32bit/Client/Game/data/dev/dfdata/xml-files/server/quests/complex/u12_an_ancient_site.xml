@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2134</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2131</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2137</ID>
+  <Name>An Ancient Site</Name>
+  <QuestStartText>Ten years ago, King Grrak united Morak under the banner of the Fire Dragon. The very last village to surrender to Grrak's armies was Nardath, a small but heavily fortified community in {$u12}. The inhabitants of this village clung to the worship of a local swamp deity, who they naively believed would guard them against the onslaught of the Fire Dragon.&#13;
+&#13;
+In his anger and wisdom, Grrak decided to make an example of Nardath. Upon conquering it, he decreed that the village be razed and its inhabitants drowned in the swamp which they had so foolishly worshipped.&#13;
+&#13;
+Now, ten years later, the swamp has begun to spit these infidels back out. Once again the people of Nardath walk the streets of their village, but this time they do so as Bone Knights, a dangerous and disgusting type of undead.&#13;
+&#13;
+We are preparing a thorough investigation of the matter, but first we need to clear the streets of Nardath of those despicable undead monsters. If you wish to help, start by removing six of these Bone Knights.&#13;
+&#13;
+You have accepted a quest from Stranglar Bloodaks. Destroy six Bone Knights.   </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Destroy six Bone Knights.</ShortDescription>
+  <Filename>u12_an_ancient_site.xml</Filename>
+  <TileLocation>u12</TileLocation>
+</SFComplexQuest>

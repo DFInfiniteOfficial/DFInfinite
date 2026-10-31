@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>637</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>638</ID>
+  <Name>Low on Ingredients</Name>
+  <QuestStartText>Welcome. You have arrived at Moonclaw, home to the Circle of Neith. We the Circle of Neith, are keepers of all magic provided to Agon by the red moon Neith.&#13;
+&#13;
+For years now, our researchers and scholars have been collecting magical items and artifacts from all corners of  Agon, to study them and unlock secrets of the past. Many have been sent to strange and far lands to locate such items of greater importance.&#13;
+&#13;
+But before the Circle can entrust you with such important missions, it seems that we are running low on  a particular ingredient used in enchanting items, Arachnid Darktaint. Fortunately, Ghost Spiders have been spotted roaming southeast of here. &#13;
+&#13;
+Should you accept to assist the Circle of Neith, hunt down these Ghost Spiders and harvest two units of Arachnid Darktaint from them.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest two units of Arachnid Darktaint from the Ghost Spiders.</ShortDescription>
+  <Filename>h12_low_on_ingredients.xml</Filename>
+  <TileLocation>h12</TileLocation>
+</SFComplexQuest>

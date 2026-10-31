@@ -1,0 +1,9 @@
+# [skill extensions window 2026-10-24] run 2 of ext3.txt: "cooldown=20" (free): one change goes through, the next one within 20 s is refused.
+login B arenatest2 last
+wait 14
+B say !ext set melee unfazed
+B expect Melee: Unfazed
+B say !ext set melee guardsman
+B expect recently - wait
+B say !ext list
+B expect left=

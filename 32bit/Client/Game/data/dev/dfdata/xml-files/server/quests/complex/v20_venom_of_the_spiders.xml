@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2396</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2392</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2397</ID>
+  <Name>Venom of the Spiders</Name>
+  <QuestStartText>Thank you for all you have done here in Caldcote. I will conduct a report and sent it to Aidan the Councillor. You have been of great help.&#13;
+&#13;
+There is one more request I have for you. I had promised Iain Deepwode in Hildershall, who is a very good friend of mine, that I would harvest an arachnid venom sack from the ghost spiders that have appeared in {$u21}. But I am finding it difficult to make time at the moment. &#13;
+&#13;
+If you wouldn't mind, would you be able to do harvest the arachnid venom sack from one of the ghost spiders for me, and deliver it to Iain Deepwode  in Hildershall. I am sure he will reward you for your efforts. &#13;
+&#13;
+Harvest an arachnid venom sack from the ghost spiders in the {$u21} region, and deliver it to Iain Deepwode  in Hildershall.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest an arachnid venom sack from a ghost spiders.</ShortDescription>
+  <Filename>v20_venom_of_the_spiders.xml</Filename>
+  <TileLocation>v20</TileLocation>
+</SFComplexQuest>

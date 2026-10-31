@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>792</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>784</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>794</ID>
+  <Name>Expanding</Name>
+  <QuestStartText>The Emerald Throne is planning to building a new trading port. The goal of this project is to improve and strengthen Mirendil's trading relationships with its allies. The location for the new port is just to the north of here, along the northern banks of the river Sirith. &#13;
+&#13;
+But very little progress has been made. Reports have arrived mentioning that Forest Prophets have moved into the area where the new trading port will be built. It seems that the Forest Prophets do not approve of the new port and have started attacking the workers, therefore delaying the construction of the new trading port.&#13;
+&#13;
+The Elflords will not tolerate such interference in the progress of Mirendil, and that of its people the mirdain. It should be made clear to the Forest Prophets that Mirendil belongs to the mirdain, and that the Elflords rule Mirendil. &#13;
+&#13;
+Construction of our new trading port shall continue. This is the will of the Elflords. The Emerald Throne asks of you to kill five Forest Prophets. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Forest Prophets.</ShortDescription>
+  <Filename>f20_expanding.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

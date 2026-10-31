@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>557</int>
+    <int>559</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2644</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2645</ID>
+  <Name>Defenses in Beladins's Rest</Name>
+  <QuestStartText>We have collected enough raw materials to start the construction of the both the guard towers and guard houses. Soon, Beladin's Rest and its surrounds lands will be well protected, and no goblin hordes or other unwanted monsters will pose a threat to our beautiful lake district in the future.&#13;
+&#13;
+#PlayerName# , I want you to report to Lysandir the Councillor, and inform him that the construction of both the guard towers and houses will soon begin.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Lysandir the Councillor.</ShortDescription>
+  <Filename>i18_defenses_in_beladinss_rest.xml</Filename>
+  <TileLocation>i18</TileLocation>
+</SFComplexQuest>

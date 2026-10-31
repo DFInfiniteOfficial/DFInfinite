@@ -1,0 +1,69 @@
+  <Level>
+    <Guid>
+      <SFInteger Value="955" />
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="7755.000" Y="222.000" Z="-10752.000" />
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.000" Y="1.571" Z="0.000" />
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex" />
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Heart of Eanna" />
+        </DisplayName>
+        <KeyResource>
+          <SFString Value="" />
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE" />
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="5392.000" Y="217.500" Z="-2528.000" />
+          </Target>
+          <Target>
+            <SFVector3 X="5388.000" Y="217.500" Z="-2534.000" />
+          </Target>
+          <Target>
+            <SFVector3 X="5394.000" Y="217.500" Z="-2536.000" />
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="7605.000" Y="222.000" Z="-10752.000" />
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.000" Y="-1.571" Z="0.000" />
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex" />
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Heart of Eanna" />
+        </DisplayName>
+        <KeyResource>
+          <SFString Value="" />
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE" />
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="5392.000" Y="217.500" Z="-2528.000" />
+          </Target>
+          <Target>
+            <SFVector3 X="5388.000" Y="217.500" Z="-2534.000" />
+          </Target>
+          <Target>
+            <SFVector3 X="5394.000" Y="217.500" Z="-2536.000" />
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>

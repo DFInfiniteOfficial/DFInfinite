@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Krushar Breakskull</QuestEndNpcName>
+  <QuestFinishedText>Sparks, smoke and ashes scatter in all directions as you deal the final blow. After killing two Lesser Fire Elementals, you are ready for the next part of Krushar Breakskull's test.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Potion Health Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>90</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Fire Elemental Lesser</ResourceName>
+      <Amount>2</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill two Lesser Fire Elementals.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Krushar Breakskull</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>3960.4807</x>
+        <y>0.0</y>
+        <z>4584.4517</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>lesser fire elementals</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>3667.124</x>
+        <y>306.5456</y>
+        <z>4217.9307</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2247</ID>
+  <Name>lesser fire elemental</Name>
+  <QuestStartText>You have been given a test by Krushar Breakskull. Kill two Lesser Fire Elementals. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. You may well have what it takes to become an Iron Ork.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Lesser Fire Elementals.</ShortDescription>
+  <Filename>t12_lesser_fire_elemental.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFSimpleQuest>

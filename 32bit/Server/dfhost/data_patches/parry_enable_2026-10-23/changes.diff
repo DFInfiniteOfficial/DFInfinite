@@ -1,0 +1,230 @@
+diff -ru "orig/resource/r_alfar female.xml" "new/resource/r_alfar female.xml"
+--- "orig/resource/r_alfar female.xml"	2026-10-23 17:37:30.711477000 -0400
++++ "new/resource/r_alfar female.xml"	2026-10-23 17:55:00.235792700 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_alfar male.xml" "new/resource/r_alfar male.xml"
+--- "orig/resource/r_alfar male.xml"	2026-10-23 17:37:30.710475400 -0400
++++ "new/resource/r_alfar male.xml"	2026-10-23 17:55:00.234793900 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_dwarf female.xml" "new/resource/r_dwarf female.xml"
+--- "orig/resource/r_dwarf female.xml"	2026-10-23 17:37:30.714476400 -0400
++++ "new/resource/r_dwarf female.xml"	2026-10-23 17:55:00.238304900 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_dwarf male.xml" "new/resource/r_dwarf male.xml"
+--- "orig/resource/r_dwarf male.xml"	2026-10-23 17:37:30.712478900 -0400
++++ "new/resource/r_dwarf male.xml"	2026-10-23 17:55:00.237299100 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_human female.xml" "new/resource/r_human female.xml"
+--- "orig/resource/r_human female.xml"	2026-10-23 17:37:30.716478600 -0400
++++ "new/resource/r_human female.xml"	2026-10-23 17:55:00.240311100 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_human male.xml" "new/resource/r_human male.xml"
+--- "orig/resource/r_human male.xml"	2026-10-23 17:37:30.715475600 -0400
++++ "new/resource/r_human male.xml"	2026-10-23 17:55:00.239305800 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_mahirim female.xml" "new/resource/r_mahirim female.xml"
+--- "orig/resource/r_mahirim female.xml"	2026-10-23 17:37:30.719475600 -0400
++++ "new/resource/r_mahirim female.xml"	2026-10-23 17:55:00.242311400 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_mahirim male.xml" "new/resource/r_mahirim male.xml"
+--- "orig/resource/r_mahirim male.xml"	2026-10-23 17:37:30.717475500 -0400
++++ "new/resource/r_mahirim male.xml"	2026-10-23 17:55:00.241311900 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_mirdain female.xml" "new/resource/r_mirdain female.xml"
+--- "orig/resource/r_mirdain female.xml"	2026-10-23 17:37:30.720914200 -0400
++++ "new/resource/r_mirdain female.xml"	2026-10-23 17:55:00.244822700 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_mirdain male.xml" "new/resource/r_mirdain male.xml"
+--- "orig/resource/r_mirdain male.xml"	2026-10-23 17:37:30.719475600 -0400
++++ "new/resource/r_mirdain male.xml"	2026-10-23 17:55:00.243817400 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_ork female.xml" "new/resource/r_ork female.xml"
+--- "orig/resource/r_ork female.xml"	2026-10-23 17:37:30.723121300 -0400
++++ "new/resource/r_ork female.xml"	2026-10-23 17:55:00.245823000 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru "orig/resource/r_ork male.xml" "new/resource/r_ork male.xml"
+--- "orig/resource/r_ork male.xml"	2026-10-23 17:37:30.721912300 -0400
++++ "new/resource/r_ork male.xml"	2026-10-23 17:55:00.245823000 -0400
+@@ -106,6 +106,14 @@
+             <SFBool Value="false"/>
+         </SFValue>
+     </SFBooleanAttribute>
++    <SFBooleanAttribute>
++        <SFAttributeName>
++            <SFString Value="Enable Parry"/>
++        </SFAttributeName>
++        <SFValue>
++            <SFBool Value="true"/>
++        </SFValue>
++    </SFBooleanAttribute>
+ 
+ <!-- ################################################ -->
+ <!-- ##########     PRIMARY ATTRIBUTES     ########## -->
+diff -ru orig/subscription/stateobjectdefinitions.xml new/subscription/stateobjectdefinitions.xml
+--- orig/subscription/stateobjectdefinitions.xml	2026-10-23 17:55:00.142054900 -0400
++++ new/subscription/stateobjectdefinitions.xml	2026-10-23 17:55:11.031778400 -0400
+@@ -1033,6 +1033,10 @@
+                                 <SFPropertyName>
+                                         <SFString Value="Weight"/>
+                                 </SFPropertyName>
++                                <!-- [parry 2026-10-23] Enable Parry reaches the owner: the client's s_Parry checks it before it sends the start -->
++                                <SFPropertyName>
++                                        <SFString Value="Enable Parry"/>
++                                </SFPropertyName>
+                         </SFEventPropertySet>
+                 </SFPropertyDefinitionSpecific>
+  

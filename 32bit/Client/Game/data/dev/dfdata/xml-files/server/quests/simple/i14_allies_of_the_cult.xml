@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You have now killed at least four Human Guildmasters. As the last of the humans fall, you discover a letter in his possession. You pick it up at quickly read through it. It is a letter that has been sent to the Humans from the Cult of the Moon-Beast. Return to Symyr-dan the Firm to report your findings.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Human Guildmaster</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Kill four Human Guildmasters.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Human Guildmasters</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-7338.0</x>
+        <y>0.0</y>
+        <z>2600.0</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>737</ID>
+  <Name>allies of the cult</Name>
+  <QuestStartText>You have accepted a quest from Symyr-Dan the Firm. Kill four Human Guildmasters.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Human Guildmasters.</ShortDescription>
+  <Filename>i14_allies_of_the_cult.xml</Filename>
+  <TileLocation>i14</TileLocation>
+</SFSimpleQuest>

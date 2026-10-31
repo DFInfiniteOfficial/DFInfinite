@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2944</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2945</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2946</ID>
+  <Name>Shoal's Iron Fist</Name>
+  <QuestStartText>So, the patients of Shoal has run out with these arrogant Melechar! What did they think? Just because they were once the chosen of Melek, that Shoal and the alfar would ignore their lack of commitment. It seems the Melechar have become lazy of lately, and lazy is something that does not sit well with the alfar.&#13;
+&#13;
+Shoal wishes to make an example out of these Melechar, to all that entertain the thought of disobeying Shoal and the word of Melek. &#13;
+&#13;
+#PlayerName#, you are to become Shoal's iron fist, and crush these traitors. You are to deliver pain to these Melechar! We must move quickly, before others of their kind begin to grow similar ideas of their own! The Melechar belong to Melek, and will obey his every word, and every command out of Shoal.&#13;
+&#13;
+There are three Melechar villages in the outer regions to the east of here. You are to go to these villages and kill at least seven of these traitorous Melechar. But be aware of wondering Melechar scouting parties. They are well trained fighters, so be well prepared.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill seven Melechar.</ShortDescription>
+  <Filename>p22_shoals_iron_fist.xml</Filename>
+  <TileLocation>p22</TileLocation>
+</SFComplexQuest>

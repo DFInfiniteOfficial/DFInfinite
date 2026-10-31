@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>709</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>710</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>711</ID>
+  <Name>A spreading disease</Name>
+  <QuestStartText>I have been looking into a mysterious illness that has appeared in these parts of Merendil. &#13;
+&#13;
+One of our scouts found the dead body of the powerful mage Siledin just outside his castle, which is to the north of here. After examining the body, I discovered that the cause of the death was a disease. A powerful and deadly disease indeed, if it could defeat Siledin.&#13;
+&#13;
+Reports have also arrived from local communities which live nearby the mage's castle, also falling ill to some unknown illness or disease. This is disturbing news, and the Arrowheads cannot allow such a disease to spread across the lands.&#13;
+&#13;
+I believe that somewhere inside Siledin's castle, there are answers to be found. Answers regarding the origins of this disease. Two of our scouts are ready to enter the mage's castle to search for clues. I would greatly appreciate it, if you could help us. &#13;
+&#13;
+Now that Siledin is no longer with us, his castle is overrun by Ciel Fey. If you could take care of at least six Ciel Fey, that should give our scouts enough time to search the castle.&#13;
+&#13;
+Kill six Ciel Fey within Siledin's castle.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six of Ciel Fey.</ShortDescription>
+  <Filename>j18_a_spreading_disease.xml</Filename>
+  <TileLocation>j18</TileLocation>
+</SFComplexQuest>

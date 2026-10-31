@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Iain Deepwode</QuestEndNpcName>
+  <QuestFinishedText>You have reached Iain Deepwode and have handed over the Wainfold Tapestry.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>50</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Quest The Wainfold Tapestry</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Deliver the Wainfold Tapestry to Iain Deepwode in {$u21}.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Iain Deepwode</Caption>
+      <MarkerIconType>Target Delivery</MarkerIconType>
+      <Position>
+        <x>4614.642</x>
+        <y>284.41718</y>
+        <z>-4818.8315</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>2356</ID>
+  <Name>return with the tapestry</Name>
+  <QuestStartText>You now have the Wainfold Tapestry in your possession. Bring it to Iain Deepwode in {$u21}, so that he may continue his research into the nature and provenance of the Nithron artifact which you retrieved from the Troll Lords.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Ah, the Tapestry! Hopefully, this unique book will help us unlock the mysteries of the strange crown that you found in the troll hollow.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Deliver the Wainfold Tapestry to Iain Deepwode in {$u21}.</ShortDescription>
+  <Filename>w19_return_with_the_tapestry.xml</Filename>
+  <TileLocation>w19</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,11 @@
+# [arena 2026-10-23] One watchdog check of the ARENA stack (the same watchdog.sh as the main server's, root-owned copy
+# /usr/local/sbin/dfi-arena-watchdog; state /var/lib/dfi-arena-watchdog; log /opt/dfi-arena/data/watchdog.log).
+[Unit]
+Description=Darkfall Infinite ARENA host watchdog (one check)
+After=dfi-arena.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /usr/local/sbin/dfi-arena-watchdog
+Environment=DFI_ROOT=/opt/dfi-arena DFI_PORT_OFFSET=1000 DFI_WATCHDOG_UNIT=dfi-arena DFI_WATCHDOG_STATE=/var/lib/dfi-arena-watchdog
+TimeoutStartSec=900

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Ugruk Elfstabber</QuestEndNpcName>
+  <QuestFinishedText>With a low growl, another bandit ork crushes to the ground. You have killed three ork thugs and three ork protectors. Return to Ugruk Elfstabber and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Throatripper</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Ork Thug</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Ork Protector</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill three ork thugs and three ork protectors.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Ugruk Elfstabber</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4897.02</x>
+        <y>268.89078</y>
+        <z>2605.294</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Ork Thugs and Ork Protectors</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>4393.1665</x>
+        <y>267.0014</y>
+        <z>2261.667</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Ork Thugs and Ork Protectors</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>4687.959</x>
+        <y>318.813</y>
+        <z>2340.805</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2140</ID>
+  <Name>kill ork bandits</Name>
+  <QuestStartText>You have accepted a quest from Ugruk Elfstabber. Kill three ork thugs and three ork protectors.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Let this be a lesson to all who would turn against the might of the orks. You have done well.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three ork thugs and three ork protectors.</ShortDescription>
+  <Filename>u14_kill_ork_bandits.xml</Filename>
+  <TileLocation>u14</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2376</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2372</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2377</ID>
+  <Name>The Assassination of Archduke Stabby</Name>
+  <QuestStartText>All larger goblin tribes are ruled by warlords, who tend to be both stronger, smarter and more resourceful than their subjects. According to the White Order, the local warlord is an ambitious individual who has adorned himself with the somewhat overstated title of Archduke Stabby XII.&#13;
+&#13;
+The White Order believes that killing Stabby should seriously delay a full-scale goblin invasion of the mining town of {$t19}, which lies to the south of here, and it might even lead to a power struggle as pretenders scramble to replace their fallen leader. &#13;
+&#13;
+While agents have been sent out to locate and kill Archduke Stabby himself, the White Order has asked that we locate able heroes to deal with Stabby's henchmen. To the northwest of here, in the middle of a fetid fly-infested swamp, resides in a large palisaded goblin village. There, are located some of  Archduke Stabby's strongest units, the Goblin Warlords. By killing at least two of these Goblin Warlords, we should be able to weaken the resolve of the goblins within the region.&#13;
+&#13;
+Kill two Goblin Warlords.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Goblin Warlords.</ShortDescription>
+  <Filename>t18_the_assassination_of_archduke_stabby.xml</Filename>
+  <TileLocation>t18</TileLocation>
+</SFComplexQuest>

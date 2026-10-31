@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Thain Strongforge</QuestEndNpcName>
+  <QuestFinishedText>Black liquid oozes from the svartdvergir as he falls down dead. You have now killed at least eight Svartdvergir. Return to Stonevault and claim Thain Strongforge's reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Dwarven Halberd</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Armor Scale Shoulders</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Health Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>125</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Svartdvergirs</ResourceName>
+      <Amount>8</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill eight Svartdvergir.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Thain Strongforge</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-486.86926</x>
+        <y>0.0</y>
+        <z>5501.0083</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Svartdvergir Initiate</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>1526.2788</x>
+        <y>237.44464</y>
+        <z>6481.2744</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Svartdvergir Nightaxe</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>1618.8154</x>
+        <y>251.13486</y>
+        <z>6362.3447</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Svartdvergir Summoner</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>1652.9224</x>
+        <y>264.62375</y>
+        <z>6375.0015</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2197</ID>
+  <Name>svartdvergir in waneride</Name>
+  <QuestStartText>You have accepted a quest from Thain Strongforge. Kill eight Svartdvergir.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>You have done well. Only death can remove Sahul's taint from a dwarf once he has become infected. 
+#PlayerName# , the Order of the Axe is honored to have met one as yourself. Please accept this reward for all you have done. </QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill eight Svartdvergir.</ShortDescription>
+  <Filename>p11_svartdvergir_in_waneride.xml</Filename>
+  <TileLocation>p11</TileLocation>
+</SFSimpleQuest>

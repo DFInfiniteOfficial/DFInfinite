@@ -1,0 +1,45 @@
+# [parry debuff 2026-10-24] A (Red) hits C (Blue, parrying) with Disabling Blow: C's parry stops, "Parry Disabled" for the
+# configured seconds (staging test: 12 s via data/parry_disabled.properties); a hit inside the window gets no parry
+# reduction and stops a re-raised parry; after the window parry works again. GL log: "[parrydisable] ...".
+login A arenatest1 last
+login B arenatest2 last
+login C arenatest3 last
+wait 10
+A say !arena reset
+wait 4
+A say !mode hello 1
+B say !mode hello 1
+C say !mode hello 1
+A say !mode join red
+B say !mode join red
+C say !mode join blue
+wait 3
+A say !mode vote tvt
+B say !mode vote tvt
+A say !mode ready on
+B say !mode ready on
+C say !mode ready on
+wait 15
+A at ring
+C at ring
+A expect [mode] state phase=fight
+A equip r_Leafblade
+C equip r_Leafblade
+A wield r_Leafblade
+C wield r_Leafblade
+C attr 10448
+C parry
+A near C
+C health
+A cast s_Disabling Blow_Sword C
+C health
+C attr 10448
+C parry
+A cast s_Power Attack_Sword C
+C health
+C attr 10448
+wait 14
+C attr 10448
+C parry
+A cast s_Power Attack_Sword C
+C health

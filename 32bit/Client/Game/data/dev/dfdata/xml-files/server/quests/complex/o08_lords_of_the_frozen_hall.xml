@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3051</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3052</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3053</ID>
+  <Name>Lords of the Frozen Hall</Name>
+  <QuestStartText>Many years ago, an Ice Demon called Aegin carved out a fleeting kingdom along the Frostgap coast. The demon was slain by dwarven heroes, but his glacier-carved fortress remains a favored haunt of the creatures that once served in his army.&#13;
+&#13;
+Quite recently, a group of Ogre Bosses took control of {$o7} and began organizing its inhabitants into a rag-tag army. The Voice of Ymir wants you to strike against this gathering threat immediately, before the ogre-led monsters become a threat to nearby dwarven communities.&#13;
+&#13;
+The easiest way to reach {$o7} is to travel eastward along the coast until you reach the ice bridge which connects it to the mainland. &#13;
+&#13;
+Go there and kill three Hobgoblins, one Lesser Ice Elemental and two Ogre Bosses. Once you have completed the mission, report your success to Garin Silvervault in Wintercrown.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Hobgoblins, one Lesser Ice Elemental and two Ogre Bosses.</ShortDescription>
+  <Filename>o08_lords_of_the_frozen_hall.xml</Filename>
+  <TileLocation>o08</TileLocation>
+</SFComplexQuest>

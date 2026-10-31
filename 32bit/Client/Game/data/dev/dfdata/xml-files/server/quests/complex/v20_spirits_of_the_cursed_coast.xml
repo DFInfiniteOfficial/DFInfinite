@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2393</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2389</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2394</ID>
+  <Name>Spirits of the Cursed Coast</Name>
+  <QuestStartText>Caldcote is a dark an unfriendly place, which has long felt the influence of the Unseen Hand, a sinister organization with ties to the Church of Malaut, the arch-enemies of Mercian civilization. &#13;
+&#13;
+Recently, the king tried to stamp his authority on Caldcote, with lamentable results. So far, his efforts have only succeeded in provoking a wildly successful popular revolt. To make matters worse, the Unseen Hand has assembled a large undead army, which it now uses as an unliving shield around the rebel village.&#13;
+&#13;
+Before dealing with the Unseen Hand themselves, we need to deal with their undead army. I want you to decimate the grave-spawned horde that is gathering in the ruins on the opposite shore, by killing four Zombies and six Skeletons.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Zombies and six Skeletons. </ShortDescription>
+  <Filename>v20_spirits_of_the_cursed_coast.xml</Filename>
+  <TileLocation>v20</TileLocation>
+</SFComplexQuest>

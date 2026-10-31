@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Iron Orks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2259</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2248</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2260</ID>
+  <Name>Valley of the Hunter</Name>
+  <QuestStartText>You performed quite admirably against the fire creatures, but now you must face a far sterner test. In a wide verdant valley to the west of here, live giant lizards of a kind which is usually only found on the jungle-clad continent of Yssam. These ferocious predators, known as Raptors, are among the most dangerous predators in Morak, and facing them is a fitting test for prospective members of the Iron Orks.&#13;
+&#13;
+The raptor valley lies on the far side of the tall mountain range behind us. The shortest way there is via a subterranean passageway which branches off from the tunnel that connects the two sections of Iron Maiden.&#13;
+&#13;
+Kill two Raptors then return here to receive your first proper mission for the Iron Orks.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Raptors.</ShortDescription>
+  <Filename>t12_valley_of_the_hunter.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2431</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2165</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2172</ID>
+  <Name>Stones for Defenses</Name>
+  <QuestStartText>To safeguard the trade which is our lifeblood, we need to build guard towers along the roads leading to and from our town. We are, however, short on raw materials, and I want you to help us by gathering stone from boulders found in the wilderness around town.&#13;
+&#13;
+In order to gather stone, you need a pickaxe. If you don't own such a tool already, you may buy one from Isabel the Merchant, or from any other general store.&#13;
+&#13;
+Perhaps predictably, stone can be extracted from any sizable boulder. Pointing your crosshair towards it, you will be informed if the bolder is suitable for harvesting. Once you have determined that a boulder is suitable for harvesting, you may begin the procedure of extracting stone using your pickaxe. If you are a novice stonecutter, you should expect this procedure to succeed every other time. &#13;
+&#13;
+Please gather five units of stone.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of stone.</ShortDescription>
+  <Filename>v19_stones_for_defenses.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFComplexQuest>

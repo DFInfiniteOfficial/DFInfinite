@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>00:05:00</TimeLimit>
+  <QuestEndNpcName>Cearl the Councillor</QuestEndNpcName>
+  <QuestFinishedText>Return back to the cancelor to claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10000</Amount>
+      <Probability>0.01</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Bread</ResourceName>
+      <Amount>2</Amount>
+      <Probability>0.5</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Grilled Swordfish</ResourceName>
+      <Amount>5</Amount>
+      <Probability>0.15</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Goblin Axe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>0.1</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Goblins</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>2</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill as many goblins you can in 5 minutes and report back to me for your reward.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Cearl the Councillor</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>3689.8372</x>
+        <y>229.37321</y>
+        <z>-2636.4624</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>594</ID>
+  <Name>Test Kill Time Limit Quest</Name>
+  <QuestStartText>You have 5 minutes to kill as many goblins you can,so Run!!!!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>I hope that you are happy with my generous reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many goblins you can in 5 minutes and report back to me for your reward.</ShortDescription>
+  <Filename>t19_test_kill_time_limit_quest.xml</Filename>
+  <TileLocation>T19</TileLocation>
+</SFSimpleQuest>

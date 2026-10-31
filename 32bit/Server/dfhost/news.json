@@ -1,0 +1,10 @@
+{
+  "motd": "Welcome to Darkfall Infinite.",
+  "items": [
+    {
+      "date": "2026-10-21",
+      "title": "Accounts are open",
+      "body": "Create your account at http://<server>:21080/register or in the launcher, then log in with it. Change your password at /account."
+    }
+  ]
+}

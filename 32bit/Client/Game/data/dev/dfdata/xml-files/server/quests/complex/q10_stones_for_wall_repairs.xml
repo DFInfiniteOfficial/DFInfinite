@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2515</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>357</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2516</ID>
+  <Name>Stones for Wall Repairs</Name>
+  <QuestStartText>Hastily reconstructed after a volcanic eruption some years back, the northeastern part of Valfather's Edge's walls are in dire need of repair and restoration. This work is planned for the near future, but first we need to make sure that we have all the raw materials that we need, such as blocks of stone.&#13;
+&#13;
+In order to gather stone, you need a pickaxe. If you don't own such a tool already, you may buy one from Agnor the Merchant, or from any other general store.&#13;
+&#13;
+Perhaps predictably, stone can be extracted from any sizable boulder. Pointing your crosshair towards it, you will be informed if the bolder is suitable for harvesting. Once you have determined that a boulder is suitable for harvesting, you may begin the procedure of extracting stone using your pickaxe. If you are a novice stonecutter, you should expect this procedure to succeed every other time. &#13;
+&#13;
+Please bring me five units of stone. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of stone.</ShortDescription>
+  <Filename>q10_stones_for_wall_repairs.xml</Filename>
+  <TileLocation>q10</TileLocation>
+</SFComplexQuest>

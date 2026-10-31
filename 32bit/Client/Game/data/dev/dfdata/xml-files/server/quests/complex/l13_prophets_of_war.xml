@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>622</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>625</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>626</ID>
+  <Name>Prophets of War</Name>
+  <QuestStartText>The Forest Prophets and the rest of the Ciel Fey are now demanding revenge for their tortured kin, and have declared war against us. Reasoning with them is not an option. Their minds have been poisoned by revenge and hatred, and are too blind to see the truth. Truly disappointing. I expected a little more wisdom from them. If they can so easily be manipulated by these cultists, then they are weak! Go now, and put them all out of their misery. 
+
+Kill two Forest Prophets, two Ciel Fey Druids and two Ciel Fey Foresters. They are situated in {$l13} Forest.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Forest Prophets, two Ciel Fey Druids and two Ciel Fey Foresters.</ShortDescription>
+  <Filename>l13_prophets_of_war.xml</Filename>
+  <TileLocation>l13</TileLocation>
+</SFComplexQuest>

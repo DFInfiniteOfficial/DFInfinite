@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dragonbound</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2310</int>
+    <int>2311</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2299</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2312</ID>
+  <Name>Seeds of Prophecy</Name>
+  <QuestStartText>The swamps of Morak are infested with a race that is so abominable, so perverted that the only reasonable response to their presence is a campaign of annihilation. Known as the sadayel, these loathsome swamp-vermin are more resourceful and more culturally advanced relations of the common lizardman, and they are the implacable and eternal blood-enemies of the orkish race. &#13;
+&#13;
+The feather-clad shamans of the sadayel recently begun to prophesy the rebirth of a legendary sadayel warlord called Antares, who they say will sweep the orks out of their home-swamps and lead the sadayel into a new golden age. All nonsense, of course, but the sadayel people seem to have found courage and strength in the promise, and throughout Morak, they have taken the offensive against orkish communities that occupy what they consider to be their ancestral land.&#13;
+&#13;
+Shrines have sprung up in sadayel villages throughout Morak, each containing a sadayel egg that was laid on the same night as a meteor appeared in the sky. According to the sadayel shamans, the warlord Antares will hatch and be reborn from one of these eggs. &#13;
+&#13;
+By crushing these eggs, we can simultaneously destroy the resurgent morale of the sadayel tribes. Agents have been dispatched to most sites, but we recently learned of a hitherto unknown shrine in a region known as the {$v11}. I want you to travel there and destroy both the egg and the shrine that holds it. You must use physical force to achieve this, as the eggs seem somehow impervious to magical damage.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Destroy the sadayel shrine in the {$v11}.</ShortDescription>
+  <Filename>w12_seeds_of_prophecy.xml</Filename>
+  <TileLocation>w12</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>811</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>804</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>812</ID>
+  <Name>Bone Warriors</Name>
+  <QuestStartText>We have received a request to assist the Circle of Neith, a group of spellcasters who take special interest in magical item and ancient artifacts. They are searching for lost ancient artifacts of the past, and it seems they have acquired information about an artifact buried somewhere within an ancient city to the northeast of here, in the Yithmore region. The Circle of Neith plan to send a group of researchers to the site. They have asked of us to clear the site out. Usually we don't accept requests of this kind, but this request coincides with our own needs. We were planning to clear out the ancient city, but only because we had discovered that the ancient city is build on a site rich in metal.&#13;
+&#13;
+Go to the ancient city northeast of here in the Yithmore region, and destroy four Shroud Knights. That should be enough for the Circle of Neith to start their research. And if any more undead appear, well, the Circle of Neith can do some work for a change.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Destroy four Shroud Knights.</ShortDescription>
+  <Filename>i10_bone_warriors.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

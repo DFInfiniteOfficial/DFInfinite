@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>648</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>651</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>652</ID>
+  <Name>Two Little Spikes</Name>
+  <QuestStartText>With the divine guidance of the red moon Neith, our scholars and researchers are very close to complete deciphering the ancient writing from the Nithron city. But for them to compete their work, and therefor discover the secret location of the artifact, three Vile Spikes are needed.  &#13;
+&#13;
+Vile Spikes can be harvested from Crogs which often roam the grounds southwest of here. Go now, locate the Crogs and harvest two Vile Spikes. We are so close to acquiring the secrets of the past. &#13;
+&#13;
+Locate the Crogs and harvest two Vile Spikes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest two Vile Spikes.</ShortDescription>
+  <Filename>g13_two_little_spikes.xml</Filename>
+  <TileLocation>g13</TileLocation>
+</SFComplexQuest>

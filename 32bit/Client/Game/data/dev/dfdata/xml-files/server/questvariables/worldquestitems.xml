@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorldQuestItemFile>
+    <VersionInformation Incremental="1" Major="0" Minor="0"/>
+    <QuestItem>
+        <Guid>
+            <SFGUID NodeID="3" ObjectGuid="108933" ObjectSpaceGuid="5193"/>
+        </Guid>
+        <SFResource>
+            <SFString Value="prop\all\all_practice_dummie001"/>
+        </SFResource>
+        <SFVector3>
+            <SFVector3 X="4334.8594" Y="247.67746" Z="-2556.5625"/>
+        </SFVector3>
+    </QuestItem>
+    <QuestItem>
+        <Guid>
+            <SFGUID NodeID="3" ObjectGuid="139254" ObjectSpaceGuid="5193"/>
+        </Guid>
+        <SFResource>
+            <SFString Value="prop\all\all_scroll002"/>
+        </SFResource>
+        <SFVector3>
+            <SFVector3 X="4325.0103" Y="248.6733" Z="-2546.4182"/>
+        </SFVector3>
+    </QuestItem>
+    <QuestItem>
+        <Guid>
+            <SFGUID NodeID="3" ObjectGuid="229484" ObjectSpaceGuid="5193"/>
+        </Guid>
+        <SFResource>
+            <SFString Value="building\human\lowpoly_houses\human_barracks_01"/>
+        </SFResource>
+        <SFVector3>
+            <SFVector3 X="4318.281" Y="248.16364" Z="-2551.4648"/>
+        </SFVector3>
+    </QuestItem>
+    <QuestItem>
+        <Guid>
+            <SFGUID NodeID="3" ObjectGuid="89873" ObjectSpaceGuid="5193"/>
+        </Guid>
+        <SFResource>
+            <SFString Value="prop\all\all_target001"/>
+        </SFResource>
+        <SFVector3>
+            <SFVector3 X="4330.1777" Y="247.67746" Z="-2532.6926"/>
+        </SFVector3>
+    </QuestItem>
+    <QuestItem>
+        <Guid>
+            <SFGUID NodeID="3" ObjectGuid="264051" ObjectSpaceGuid="5193"/>
+        </Guid>
+        <SFResource>
+            <SFString Value="prop\all\all_barrels_with_sack_001"/>
+        </SFResource>
+        <SFVector3>
+            <SFVector3 X="4467.285" Y="244.4427" Z="-2638.5037"/>
+        </SFVector3>
+    </QuestItem>
+    <QuestItem>
+        <Guid>
+            <SFGUID NodeID="3" ObjectGuid="201240" ObjectSpaceGuid="5193"/>
+        </Guid>
+        <SFResource>
+            <SFString Value="prop\all\all_pottery_v1_001"/>
+        </SFResource>
+        <SFVector3>
+            <SFVector3 X="4325.323" Y="248.6733" Z="-2544.8767"/>
+        </SFVector3>
+    </QuestItem>
+</WorldQuestItemFile>

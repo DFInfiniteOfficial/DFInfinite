@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Iron Orks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2247</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2259</ID>
+  <Name>Tested in Fire</Name>
+  <QuestStartText>Welcome to Iron Maiden, the chief stronghold of the Iron Orks. We are an elite unit of Morak's army, feared by all enemies of the orks, and famous for our ironclad loyalty to the Big Head in {$v13}. &#13;
+&#13;
+Those who wish to work for the Iron Orks must first show their valor in two carefully husbanded proving grounds near Iron Maiden. The first of these is a colony of fire creatures that live among among some lava pits just southwest of town. &#13;
+&#13;
+Kill two Lesser Fire Elementals, then return to me for instructions of the next test.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Lesser Fire Elementals.</ShortDescription>
+  <Filename>t12_tested_in_fire.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2366</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2352</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2362</ID>
+  <Name>Guardians of Theyril Hall</Name>
+  <QuestStartText>The Sons of Riada recently began excavations in Theyril Hall, an abandoned dwarven  mining village which lies just a short distance east of here. It is dwarven custom to bury the dead with some choice possessions, and since the inhabitants of Theyril Hall were famously rich until the eponymous theyril ran out, we hope to find vast treasures in catacombs beneath the village.&#13;
+&#13;
+Unfortunately, the dwarven dead have reacted rather badly to our incursions. Almost as soon as the first spade hit the ground, large numbers of dwarven corpses began to emerge from the ground. Groaning and shambling around their old home, these undead dwarves now attack anyone who enters Theyril Hall, including archaeologists, and we have been forced to temporarily abandon the site.&#13;
+&#13;
+Theyril Hall lies within a mountain peak which, through centuries of exploitation, was reduced to a hollow shell by dwarven miners and quarrymen. One of the location's most interesting features, is a small rock island which floats in the air directly above Theyril Hall. We can only assume that this island is kept afloat by some sort of dwarven rock magic.&#13;
+&#13;
+I want you to help us clear Theyril Hall site for excavation. Kill four Undead Dwarves. According to our scouts, Undead Foremen are only found on the floating island, which can only be reached via a teleportation portal. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Undead Dwarves.</ShortDescription>
+  <Filename>u21_guardians_of_theyril_hall.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFComplexQuest>

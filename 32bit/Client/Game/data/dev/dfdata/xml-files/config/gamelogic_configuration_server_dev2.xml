@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+    <VersionInformation Incremental="0" Major="0" Minor="1"/>
+    <UseProxyForMessages>
+        <SFBool Value="false"/>
+    </UseProxyForMessages>
+    <ContinueOnProxyError>
+        <SFBool Value="true"/>
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="false"/>
+    </UseEditorSocket>
+    <EnableRegeneration>
+        <SFBool Value="true"/>
+        <xSFBool Value="false"/>
+    </EnableRegeneration>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <FindTestWorldObject>
+        <SFBool Value="false"/>
+    </FindTestWorldObject>
+    <FailureSkillName>
+        <xSFString Value="s_Mana Missile"/>
+        <SFString Value="NULL"/>
+    </FailureSkillName>
+    <SuccessSkillName>
+        <SFString Value="s_Archery"/>
+        <xSFString Value="s_Swordplay"/>
+        <xSFString Value="s_Lightning Bolt"/>
+    </SuccessSkillName>
+    <DefaultResourceName>
+        <SFString Value="r_Human Male"/>
+    </DefaultResourceName>
+    <DefaultSpawnPosition>
+        <!-- x20 tile with water -->
+        <SFVector3 X="7476.4927" Y="221.60619" Z="-3781.0254"/>
+    </DefaultSpawnPosition>
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <!--            EQUIPMENT FOR ALL            -->
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="new_char"/>
+        </SFUserName>
+        <SFResourceName>
+            <SFString Value="r_Wormtooth"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Aldermoon"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Leafblade"/>
+        </SFResourceName>
+    </SFUserEquipment>
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="all"/>
+        </SFUserName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Banded Elbows"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Banded Girdle"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Armor Banded Helmet"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Banded Legs"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Banded Pants"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Banded Shoulders"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Banded Torso"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Chain Arms"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Full Plate Footwear"/>
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Armor Full Plate Hands"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Arrow_01"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Assassins Hood"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Bastard Sword"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurine Death Pig"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurine Eradan"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurine Garmir"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurine Horse"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurine Shulgan Drake"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Gold"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Hammer"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Iron Ingot"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Longbow"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Hunters Shield"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Two-handed Sword"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Broadsword"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Heater"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Longsword"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Mage Staff"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Wizard Staff"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Robe Fine_01"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Scimitar"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_War Club"/>
+        </SFResourceName>
+    </SFUserEquipment>
+</XML>

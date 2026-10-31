@@ -1,0 +1,7 @@
+s_heal mount.xml       SFBlockingTimerBase 3.0 -> 10.0 (cooldown base)
+s_unholy caress.xml    SFBlockingTimerBase 13.0 -> 10.0 (cooldown base)
+s_eye rot.xml          SFDelayTimerBase 1.5 -> 2.0 (charge time base)
+s_guiding wind.xml     SFDelayTimerBase 1.2 -> 1.4 (charge time base)
+s_impale.xml           SFDelayTimerBase 1.2 -> 1.5 (charge time base)
+s_rend.xml             SFDelayTimerBase 1.2 -> 2.0 (charge time base)
+s_unburden.xml         SFDelayTimerBase 1.2 -> 1.5 (charge time base)

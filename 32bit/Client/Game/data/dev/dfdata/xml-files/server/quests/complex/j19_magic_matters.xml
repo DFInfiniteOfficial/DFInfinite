@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>705</int>
+    <int>707</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>708</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>709</ID>
+  <Name>Magic Matters</Name>
+  <QuestStartText>Seirinna is our local mage, and one of the high ranking Arrowheads. Do not let her title or appearance fool you. Besides being a mage, she is also a gifted archer. Seirinna has been looking into the more, lets say, magical matters for the Arrowheads. &#13;
+&#13;
+Recently she has been looking into a mysterious illness that has started spreading throughout these lands. I suggest that you go pay her a visit, and see if you could assist her. I would go myself to help her, but I have other more pressing matters to attend to. Seirinna is usually found somewhere around here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Talk to Seirinna the mage.</ShortDescription>
+  <Filename>j19_magic_matters.xml</Filename>
+  <TileLocation>j19</TileLocation>
+</SFComplexQuest>

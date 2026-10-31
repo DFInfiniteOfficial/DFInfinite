@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2403</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>44</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>45</ID>
+  <Name>Stone for {$t19}'s Defenses</Name>
+  <QuestStartText>Goblins have gathered in record numbers in the Greycloak Mountains, and we have little doubt that they are preparing an all-out assault on Monkfield. This year's crop is easily the largest goblin horde of my lifetime, and if we fail to prepare properly, the greenskins might actually overwhelm us this time. &#13;
+&#13;
+In order to avoid such an ignominious fate, we need to improve our defenses. I want you gather stone that we may use to strengthen the town wall.&#13;
+&#13;
+Stone can be extracted from any sizable boulder. Pointing your crosshair towards it, you will be informed if the bolder is suitable for harvesting. Once you have determined that a boulder is suitable for harvesting, you may begin the procedure of extracting stone using your pickaxe. If you don't own such a tool already, you may buy one from Eanna the Merchant, or from any other general store. If you are a novice stonecutter, the procedure will be successful approximately every other time. &#13;
+&#13;
+I want you to gather five units of stone.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of stone.</ShortDescription>
+  <Filename>t19_stone_for_monkfields_defenses.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

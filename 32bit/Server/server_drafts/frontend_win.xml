@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<!-- DRAFT 2026-10-20: Windows port of cluster/frontend1.xml. Launch: SFClient.exe -c ..\..\..\..\..\Server\server_drafts\frontend_win.xml  (from 32bit\Client\Game\Build\All\Bin; every path here is relative to that folder). Untested. -->
+<XML>
+  <BasePath Value="..\..\..\data\dev"/>
+  <HardShutdown Enabled="false"/>
+  <NodeID Value="1"/>
+  <GameID Value="2"/>
+  <WorldID Value="1"/>
+  <MaxFPS Value="200"/>
+  <FPSReportInterval Value="30"/>
+  <FileManager ArchiveName="..\..\..\data\dfdata" EnablePreload="false" LoadData="false" LookupMode="NativeOnly" ReportNameFixups="true" ReportNativeFallbacks="true"/>
+  <TimeSync Value="true"/>
+  <ProxyDebug Level="None"/>
+  <ProxyAsserts Value="true"/>
+  <FileKeys>
+    <Key Index="1" Value="kaUfXlUujjmg0JGamJtP11m8EZhKPg4nur0hQ3sW"/>
+    <Key Index="2" Value="tAanVcl4tw6yEu8EH3gbAY11Rm3KtvRQ3s0K5l78"/>
+    <Key Index="3" Value="Utood9dRzY2ugHYi9jl9ug2UNytIIxjk6Ptouaig"/>
+    <Key Index="4" Value="wEhdfGXzbPYhmdIWAz8MGGbo39jXPCS6kuQO1v3b"/>
+  </FileKeys>
+  <Log>
+    <LogAbsoluteTime Value="true"/>
+    <LogRelativeTime Value="true"/>
+    <LogTick Value="true"/>
+    <LogTickStartTime Value="true"/>
+    <Logger Filename="..\..\..\data\frontend_%InstanceID%.log" Type="FILE"/>
+  </Log>
+  <Module Name="ConnectionManager">
+    <ServerListener Address="0.0.0.0:10001"/>
+    <ClientListener Address="0.0.0.0:21000"/>
+    <AdminListener Address="127.0.0.1:30001"/>
+    <RequiredNodes File="..\..\..\..\..\Server\server_drafts\serverlayout_win.xml"/>
+    <NodeIDRange Begin="1024" End="2047"/>
+    <ClientInitTimeout Value="120000"/>
+    <ClientInitPingInterval Value="200"/>
+    <ClientRunTimeout Value="300000"/>
+    <ClientRunPingInterval Value="500"/>
+  </Module>
+  <Module Name="ServerBroadcaster">
+    <BindAddress Value="0.0.0.0:10001"/>
+    <SendAddress Value="127.255.255.255:10001"/>
+  </Module>
+  <Module Name="Frontend">
+    <StatusFile Value="..\..\..\data\frontend.status"/>
+    <AdminXMLListener Address="127.0.0.1:1112" Compression="false" NeedAuth="false"/>
+    <AdminXMLAccount Username="admin" Password="change-me" Access="Admin"/>
+  </Module>
+</XML>

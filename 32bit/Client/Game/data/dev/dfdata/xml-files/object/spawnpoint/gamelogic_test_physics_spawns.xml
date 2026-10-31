@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSpawnPoint>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Guid>
+    <SFGUID NodeID="3" ObjectGuid="10001" ObjectSpaceGuid="2004"/>
+  </Guid>
+  <SpawnPointName>
+    <SFString Value="gamelogic_test_physics_spawns"/>
+  </SpawnPointName>
+  <Type>
+    <SFString Value="STANDARD"/>
+  </Type>
+  <Radius>
+    <SFFloat Value="50.0"/>
+  </Radius>
+  <ResourceSpawnList>
+    <ResourceSpawn>
+      <SFResourceName>
+		<!--<SFString Value="r_dragon fire"/>-->
+		<!--<SFString Value="r_Minotaur King"/>-->
+		<!--<SFString Value="r_Troll Lord"/>-->
+		<!--<SFString Value="r_Black Knight"/>-->
+		<!--<SFString Value="r_Air Elemental"/>-->
+		<!--<SFString Value="r_Centaur Huntress"/>-->
+		<!--<SFString Value="r_Ogre Bully"/>-->
+		<!--<SFString Value="r_Goblin Warlord"/>-->
+		<!--<SFString Value="r_Goblin Fighter"/>-->
+		<!--<SFString Value="r_bear polar"/>-->
+		<!--<SFString Value="r_Moonbeast Ravager"/>-->
+		<!--<SFString Value="r_crog"/>-->
+		<!--<SFString Value="r_Human Guildmaster"/>-->
+		<!--<SFString Value="r_Giant Skeleton"/>-->
+		<SFString Value="r_Human Brawler"/>
+		<!--<SFString Value="r_Goblin Shaman"/>-->
+		<!--<SFString Value="r_Skeleton"/>-->
+		<!--<SFString Value="r_lizardman"/>-->
+		<!--<SFString Value="r_undead dwarf"/>-->
+		<!--<SFString Value="r_human man-at-arms"/>-->
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="100"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+  </ResourceSpawnList>
+  <SpawnPointMOBSNumber>
+    <SpawnPointMOBSNumberMin>
+      <SFInteger Value="1"/>
+    </SpawnPointMOBSNumberMin>
+    <SpawnPointMOBSNumberMax>
+      <SFInteger Value="2"/>
+    </SpawnPointMOBSNumberMax>
+  </SpawnPointMOBSNumber>
+  <RespawnIndividualDelay>
+    <SpawnPointRespawnIndividualDelayMin>
+      <SFFloat Value="1.0"/>
+    </SpawnPointRespawnIndividualDelayMin>
+    <SpawnPointRespawnIndividualDelayMax>
+      <SFFloat Value="1.0"/>
+    </SpawnPointRespawnIndividualDelayMax>
+  </RespawnIndividualDelay>
+  <SpawnPointRevengeMemory>
+    <SFDouble Value="1.0"/>
+  </SpawnPointRevengeMemory>
+  <SFNavMesh>
+    <SpawnPointNavMeshName>
+      <SFString Value="nm_gamelogic_test_physics_spawns"/>
+    </SpawnPointNavMeshName>
+    <SpawnPointNavMeshType>
+      <SFString Value="BIG"/>
+    </SpawnPointNavMeshType>
+  </SFNavMesh>
+  <SpawnPointTimeDriven>
+    <SFString Value="DAY EVENING MORNING NIGHT"/>
+  </SpawnPointTimeDriven>
+</SFSpawnPoint>

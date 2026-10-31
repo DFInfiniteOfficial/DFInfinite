@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Order of The Axe</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2228</int>
+    <int>2227</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2191</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2229</ID>
+  <Name>The Fire Standard</Name>
+  <QuestStartText>A tribe of fire-worshiping hobgoblins have settled in the foothills of an active volcano to the east of here. This particularly fierce group of monsters have already launched several raids against nearby dwarven communities, and they seem to be getting bolder with every passing day. It is almost as if they draw strength from the steadily increasing activity of the volcano which threatens to devour their conspicuously flammable wooden camp.&#13;
+&#13;
+While we wait for the volcano to do the inevitable to the camp, The Order of the Axe wants you to reduce its strength by killing six hobgoblins. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six hobgoblins.</ShortDescription>
+  <Filename>p11_the_fire_standard.xml</Filename>
+  <TileLocation>p11</TileLocation>
+</SFComplexQuest>

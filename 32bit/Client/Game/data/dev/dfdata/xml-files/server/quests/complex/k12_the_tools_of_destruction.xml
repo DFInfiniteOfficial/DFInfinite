@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>463</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>464</ID>
+  <Name>The Tools of Destruction</Name>
+  <QuestStartText>This region has been overrun by a tribe of goblins who have devoured or simply displaced the herds of prey animals that previously inhabited the plains to the east of here. We want to eradicate the goblins and reestablish this region as one of the prime hunting grounds in the Tribelands. &#13;
+&#13;
+When hunting and skinning, as well as in combat, goblins use primitive axes made of flint. Despite their rudimentary nature, these axes are highly prized by the greenskins, since only a few of them are capable of making such tools. &#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed, and then while targeting the remains use the action button. You may then drag items from his backpack and into yours.&#13;
+&#13;
+I want you to bring me four goblin axes taken from the greenskins that infest the wilderness around Hunter's Moon. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes. </ShortDescription>
+  <Filename>k12_the_tools_of_destruction.xml</Filename>
+  <TileLocation>k12</TileLocation>
+</SFComplexQuest>

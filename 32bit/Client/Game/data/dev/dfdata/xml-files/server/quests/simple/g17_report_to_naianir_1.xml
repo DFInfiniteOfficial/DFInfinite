@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Naianir Treedancer</QuestEndNpcName>
+  <QuestFinishedText>You have reached Naianir Treedancer.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Naianir Treedancer in Mir Gelien.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Naianir Treedancer</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-7627.9243</x>
+        <y>234.28606</y>
+        <z>-232.42523</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>3033</ID>
+  <Name>report to naianir 1</Name>
+  <QuestStartText>You have accepted to search for the Rod of Bad Magic. Report to Naianir Treedancer in Mir Gelien for further instructions.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>The crystal green tower you say. Yes, I am aware of it, but why would you want to go there?</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Naianir Treedancer in Mir Gelien.</ShortDescription>
+  <Filename>g17_report_to_naianir_1.xml</Filename>
+  <TileLocation>g17</TileLocation>
+</SFSimpleQuest>

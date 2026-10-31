@@ -1,0 +1,46 @@
+# [skill extensions window 2026-10-24, notes/skill_extensions.md] !ext: list, set, change, clear, invalid picks, magic lockout on/off.
+# Run 2 (ext2.txt) relogs the same character and checks the picks persisted.
+login A arenatest1 last
+wait 12
+A say !ext list
+A expect [ext] begin price=0 cooldown=0
+A expect [ext] skills
+A expect [ext] end
+A attr 386
+A say !ext clear melee
+A say !ext clear archery
+A say !ext set melee destroyer
+A expect Skill extensions changed: Melee: Destroyer
+A expect [ext] end 1
+A attr 386
+A say !ext set melee guardsman
+A expect Skill extensions changed: Melee: Guardsman
+A expect [ext] end 0
+A say !ext set archery mage killer
+A expect Archery: Mage Killer
+A expect [ext] end 1
+A say !ext set archery mana shield
+A expect Archery: Mana Shield
+A expect [ext] end 0
+A say !ext clear archery
+A expect Archery: Mana Shield removed
+A say !ext set melee mana shield
+A expect is not an extension of Melee
+A say !ext apply 99999999:1:6
+A expect unknown skill
+A say !ext apply bogus
+A expect not understood
+A say !ext set ball lightning increased velocity
+A expect Ball Lightning: Increased Velocity
+A say !ext set ball lightning jump shot
+A expect Ball Lightning: Jump Shot
+A say !ext set melee double jump
+A expect Melee: Double Jump
+A say !ext set melee destroyer
+A expect Melee: Destroyer
+A expect [ext] end 1
+A say !ext
+A expect Melee: [Destroyer]
+A expect lock Air, Arcane, Earth, Fire, Water and Necromancy
+A attr 386
+wait 3

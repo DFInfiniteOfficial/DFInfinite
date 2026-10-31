@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Elvallie the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You have reached Elvallie the Councillor.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Mirdain Spellstaff</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Skinner</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_quest report letter</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Aergeir the Arcanist has asked you deliver a letter to Elvallie the Councillor.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Elvallie the Councillor</Caption>
+      <MarkerIconType>Target Delivery</MarkerIconType>
+      <Position>
+        <x>-8443.882</x>
+        <y>228.73035</y>
+        <z>-2718.9036</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>2640</ID>
+  <Name>report in kings holdfast 2</Name>
+  <QuestStartText>Aergeir the Arcanist has asked you deliver a letter to Elvallie the Councillor.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>It is good to hear that Aergeir and the other spellcaster are ready to protect King's Holdfast with their magic. The council will be pleased to hear about this.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Aergeir the Arcanist has asked you deliver a letter to Elvallie the Councillor.</ShortDescription>
+  <Filename>h19_report_in_kings_holdfast_2.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFSimpleQuest>

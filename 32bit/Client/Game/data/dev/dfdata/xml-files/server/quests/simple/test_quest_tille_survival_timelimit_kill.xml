@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>true</SurvivalMode>
+  <TimeLimit>00:01:00</TimeLimit>
+  <QuestEndNpcName>Test Vendor 2</QuestEndNpcName>
+  <QuestFinishedText>You killed 2 living creatures.Now go back to Test Vendor 2 to get your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>11</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Living Creatures</ResourceName>
+      <Amount>2</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>A Survival Kill Test Quest With Time Limit</QuestDiaryText>
+  <Type>KILL_QUEST</Type>
+  <ID>592</ID>
+  <Name>Survival TimeLimit Kill</Name>
+  <QuestStartText>You have one minute to kill 2 living creatures.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Finally my friend.Thank you very much for your help.Unfortunately i am very poor so 11 gold pieces is the only thing i can give you.
+</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>A Survival Kill Test Quest With Time Limit</ShortDescription>
+  <Filename>test_quest_tille_survival_timelimit_kill.xml</Filename>
+  <TileLocation>Test_Quest_Tille</TileLocation>
+</SFSimpleQuest>

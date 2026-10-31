@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>679</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>680</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>681</ID>
+  <Name>The Slaves are gone.</Name>
+  <QuestStartText>Slaves are an important part of  Alfar society. It is only natural that the other races of Agon serve as slaves to the superior Alfar. The slaves depending on their race, are assigned to different tasks. Stronger races like the humans and dwarfs are either used for woodcutting or mining, where weaker races such that of the Sarkih are kept for more simple domestic tasks.&#13;
+&#13;
+Recently a group of Human slaves escaped while working in the forest area surrounding Sorgom lake. It is highly unlikely that the inferior humans escaped without any outside help.&#13;
+&#13;
+It seems that the forest dwellers, Ciel Fey and Centaurs, do not approve of our woodcutting activities. I want you to go to the forest area located to the east of here, and create enough confusion so that our agents may move in and assess their strength.&#13;
+&#13;
+Kill three Centaurs and three Ciel Fey! That should be enough to disturb them!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Centaurs and three Ciel Fey.</ShortDescription>
+  <Filename>p24_the_slaves_are_gone.xml</Filename>
+  <TileLocation>p24</TileLocation>
+</SFComplexQuest>

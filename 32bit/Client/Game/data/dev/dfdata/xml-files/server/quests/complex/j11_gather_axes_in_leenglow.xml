@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>477</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>478</ID>
+  <Name>Gather Axes in Leenglow</Name>
+  <QuestStartText>A group of goblins have occupied an abandoned mine to the north of here, and they're using it as a base for raids against farms and small caravans. We wish to exterminate these goblins and make the area north of Leenglow safe again.&#13;
+&#13;
+Goblins are deeply stupid creatures, who have trouble engineering anything more advanced than a sharpened stick. For this reason, the traditional goblin axes are highly prized among the greenskins, only a few of whom are able to actually make such tools from scratch.&#13;
+&#13;
+For this reason, I want you to loot the axe from any goblin that you kill in the vicinity of Leenglow.  Using this tactic, we will eventually limit the number of armed defenders of the old ormham mine. &#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed, and then while targeting the remains use the action button. You may then drag items from his backpack and into yours.&#13;
+&#13;
+Please bring me four goblin axes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Collect four goblin axes. </ShortDescription>
+  <Filename>j11_gather_axes_in_leenglow.xml</Filename>
+  <TileLocation>j11</TileLocation>
+</SFComplexQuest>

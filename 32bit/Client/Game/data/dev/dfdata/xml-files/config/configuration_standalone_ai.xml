@@ -1,0 +1,124 @@
+<!--  Standalone configuration for AI  -->
+<SFConfiguration>
+    <WorldDataFile>
+        <notSFString Value="worlddata.xml"/>
+        <notSFString Value="worldata_preview.xml"/>
+        <SFString Value="gamelogic_test.xml"/>
+        <notSFString Value="worlddata_empty.xml"/>
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_ai.xml"/>
+    </WorldDataFileAI>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="true"/>
+    </UseSeveralObjectSpaceManagers>
+
+<!-- ################################ -->
+<!-- ##### Client and AI config ##### -->
+<!-- ################################ -->
+
+    <UserName>
+        <SFString Value="gltester"/>
+    </UserName>
+    <ChangeSkillDirectories>
+        <SFBool Value="false"/>
+    </ChangeSkillDirectories>
+    <CreateAIObjectSpaceManager>
+        <xSFBool Value="false"/>
+        <SFBool Value="true"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="true"/>
+    </CreateClientObjectSpaceManager>
+    <SkipGhostObject>
+        <SFBool Value="true"/>
+        <xSFBool Value="false"/>
+    </SkipGhostObject>
+
+<!-- ################################ -->
+<!-- #####  Client only config  ##### -->
+<!-- ################################ -->
+<!--
+    <UserName>
+        <SFString Value="gltester"/>
+    </UserName>
+    <ChangeSkillDirectories>
+        <SFBool Value="false"/>
+    </ChangeSkillDirectories>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="true"/>
+    </CreateClientObjectSpaceManager>
+    <SkipGhostObject>
+        <SFBool Value="false"/>
+    </SkipGhostObject>
+-->
+<!-- ################################ -->
+<!-- #####  Skilltester config  ##### -->
+<!-- ################################ -->
+<!--
+    <UserName>
+        <SFString Value="skilltester"/>
+    </UserName>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="true"/>
+    </CreateClientObjectSpaceManager>
+    <SkipGhostObject>
+        <SFBool Value="false"/>
+    </SkipGhostObject>
+    <ChangeSkillDirectories>
+        <SFBool Value="true"/>
+    </ChangeSkillDirectories>
+-->
+
+    <UseDynamicLoading>
+        <SFBool Value="TRUE"/>
+        <aSFBool Value="FALSE"/>
+    </UseDynamicLoading>
+    <ActiveZone>
+        <SFString Value="gamelogic_test"/>
+        <xSFString Value="gamelogic_test_physics"/>
+        <xSFString Value="u19_empty"/>
+        <xSFString Value="v12"/>
+        <xSFString Value="s20"/>
+        <xSFString Value="RickiTest"/>
+        <xSFString Value="b22"/>
+    </ActiveZone>
+    <UseGUI>
+        <SFBool Value="true"/>
+    </UseGUI>
+    <WorldBuilderMode>
+        <SFBool Value="false"/>
+    </WorldBuilderMode>
+    <GuiFullDebugSuppress>
+        <SFBool Value="false"/>
+    </GuiFullDebugSuppress>
+    <Yield>
+        <SFBool Value="TRUE"/>
+    </Yield>
+    <StartInitManager>
+        <SFBool Value="FALSE" />
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false"/>
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="FALSE"/>
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="TRUE"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="9.0"/>
+    </EnvironmentConstantTimeValue>
+
+    <GamelogicConfigFileName>
+        <SFString Value="gamelogic_configuration_ai.xml" />
+    </GamelogicConfigFileName>
+
+</SFConfiguration>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2631</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2632</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2633</ID>
+  <Name>A Doomed Army</Name>
+  <QuestStartText>Our scout have return with reports, that there is an increase in the number of goblin war bands approaching King's Holdfast. As absurd as it may sound, it seems that the goblins are in the process of organizing an army, and preparing for an all out attack onto our town.&#13;
+&#13;
+The council has decided that we must attack the greenskins now, and stop any plans they have of organizing a large army. We cannot allow a goblin army to assemble anywhere near King's Holdfast.&#13;
+&#13;
+#PlayerName#, we attack now. You can help us by killing at least seven goblins in less that an hour.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill seven goblins in less that an hour.</ShortDescription>
+  <Filename>h19_a_doomed_army.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFComplexQuest>

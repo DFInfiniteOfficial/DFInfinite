@@ -1,0 +1,193 @@
+#!/usr/bin/python3
+"""dfiwatch-ro - forced command of the read-only log watcher key (installed root:root 0755).
+Accepts ONLY these requests (SSH_ORIGINAL_COMMAND):
+  help | ls | tail <name> <offset> | pull log:<name>:<off>... deploy:<name>... | status | backups | deploys | deploy <name> | disk
+Everything is read-only. It serves only the root-written mirror in /var/lib/dfiwatch (log text, no secrets).
+"""
+import os, re, sys, shutil, time
+
+MIRROR = "/var/lib/dfiwatch/logs"
+SNAP = "/var/lib/dfiwatch"
+MAXCHUNK = 1500000
+BUDGET = 22000          # bytes per pull answer (see cmd_pull)
+SMALL_RESERVE = 7000    # status + backups + deploys + ls
+NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,80}$")
+LOG_RE = re.compile(r"^[A-Za-z0-9_.-]+\.(log|log\.err)$")
+
+
+def out(s):
+    sys.stdout.write(s)
+    sys.stdout.flush()
+
+
+def fail(msg, code=2):
+    sys.stderr.write("dfiwatch-ro: " + msg + "\n")
+    sys.exit(code)
+
+
+def cat_snapshot(rel):
+    with open(os.path.join(SNAP, rel), "rb") as f:
+        sys.stdout.buffer.write(f.read())
+    sys.stdout.buffer.flush()
+
+
+def meta_of(name):
+    import json
+    with open(os.path.join(MIRROR, name + ".meta")) as f:
+        return json.load(f)
+
+
+def cmd_ls():
+    for n in sorted(os.listdir(MIRROR)):
+        if n.endswith(".meta"):
+            name = n[:-5]
+            try:
+                m = meta_of(name)
+                out("%s %d %d %d\n" % (name, m["total"], m.get("src_mtime", 0), m["stream"]))
+            except (OSError, ValueError, KeyError):
+                pass
+
+
+def read_log(name, offset, limit=None):
+    """returns (header dict, bytes). Offsets are virtual stream offsets (see dfiwatch-mirror)."""
+    if not (NAME_RE.match(name) and LOG_RE.match(name)):
+        fail("name not allowed")
+    m = meta_of(name)
+    fd = os.open(os.path.join(MIRROR, m["file"]), os.O_RDONLY | os.O_NOFOLLOW)
+    try:
+        fsize = os.fstat(fd).st_size
+        base = m["base"]
+        total = min(m["total"], base + fsize)          # what the file really holds
+        start = offset
+        if start < base or start > total:
+            start = base                                # trimmed away / stream restarted: read what we have
+        skipped = 0
+        if limit is None and total - start > MAXCHUNK:
+            skipped = total - start - MAXCHUNK
+            start = total - MAXCHUNK
+        os.lseek(fd, start - base, os.SEEK_SET)
+        want = total - start if limit is None else min(total - start, limit)
+        data = os.read(fd, want) if want > 0 else b""
+        if data and not data.endswith(b"\n"):
+            cut = data.rfind(b"\n")
+            data = data[:cut + 1] if cut >= 0 else b""
+        hdr = dict(name=name, size=total, stream=m["stream"], mtime=m.get("src_mtime", 0), frm=start,
+                   to=start + len(data), skipped=skipped, now=int(time.time()), len=len(data))
+        return hdr, data
+    finally:
+        os.close(fd)
+
+
+def cmd_tail(name, offset):
+    h, data = read_log(name, int(offset))
+    out("#DFW name=%(name)s size=%(size)d stream=%(stream)d mtime=%(mtime)d from=%(frm)d to=%(to)d "
+        "skipped=%(skipped)d now=%(now)d\n" % h)
+    sys.stdout.buffer.write(data)
+    sys.stdout.buffer.flush()
+
+
+def section(kind, name, data, extra="", z=False):
+    if z:
+        extra += " z=1"
+    sys.stdout.buffer.write(("#SECTION %s %s len=%d %s\n" % (kind, name, len(data), extra)).encode())
+    sys.stdout.buffer.write(data)
+    sys.stdout.buffer.write(b"\n")
+
+
+def snap_bytes(rel):
+    try:
+        with open(os.path.join(SNAP, rel), "rb") as f:
+            return f.read()
+    except OSError:
+        return b""
+
+
+def cmd_pull(args):
+    """pull log:<name>:<offset> ... deploy:<name> ...  -> status, backups, deploy list, log list, then the parts asked for"""
+    import io
+    section("status", "-", snap_bytes("status.txt"))
+    section("backups", "-", snap_bytes("backups.txt"))
+    buf = io.StringIO()
+    d = os.path.join(SNAP, "deploys")
+    for n in sorted(os.listdir(d)):
+        st = os.stat(os.path.join(d, n))
+        buf.write("%s %d %d\n" % (n, st.st_size, int(st.st_mtime)))
+    section("deploys", "-", buf.getvalue().encode())
+    buf = io.StringIO()
+    old, sys.stdout = sys.stdout, buf
+    try:
+        cmd_ls()
+    finally:
+        sys.stdout = old
+    section("ls", "-", buf.getvalue().encode())
+    # The Windows ssh client on the watcher PC stalls when one answer is bigger than about 64 KB (seen 2026-10-22),
+    # so the whole answer is kept under BUDGET bytes: logs are zlib-compressed and cut at a line boundary; what does
+    # not fit is simply delivered by the next pull (the watcher keeps its offsets).
+    import zlib
+    remaining = BUDGET - SMALL_RESERVE
+    left = sum(1 for a in args if a.startswith("log:"))
+    for a in args:
+        p = a.split(":")
+        if len(p) == 3 and p[0] == "log" and p[2].isdigit():
+            share = max(1500, remaining // max(1, left))     # fair share: a big log cannot starve the later ones
+            left -= 1
+            limit = 800000
+            h = None
+            while True:
+                try:
+                    h, data = read_log(p[1], int(p[2]), limit)
+                except (OSError, ValueError, KeyError):
+                    h = None
+                    break
+                comp = zlib.compress(data, 6) if data else b""
+                if len(comp) <= share or limit < 4000:
+                    break
+                limit //= 2
+            if h is None or len(comp) > remaining or remaining < 600:
+                continue
+            remaining -= len(comp) + 120
+            section("log", p[1], comp, "size=%(size)d stream=%(stream)d mtime=%(mtime)d from=%(frm)d to=%(to)d "
+                    "skipped=%(skipped)d now=%(now)d" % h, z=True)
+        elif len(p) == 2 and p[0] == "deploy" and NAME_RE.match(p[1]) and not p[1].startswith("."):
+            import zlib as _z
+            comp = _z.compress(snap_bytes("deploys/" + p[1]))
+            if len(comp) <= remaining:
+                remaining -= len(comp) + 120
+                section("deploy", p[1], comp, z=True)
+    sys.stdout.buffer.write(b"#END" + chr(10).encode())   # the client kills a hanging ssh.exe once it sees this
+    sys.stdout.buffer.flush()
+
+
+def main():
+    parts = os.environ.get("SSH_ORIGINAL_COMMAND", "help").split() or ["help"]
+    c, a = parts[0], parts[1:]
+    if c == "help":
+        out(__doc__)
+    elif c == "ls" and not a:
+        cmd_ls()
+    elif c == "tail" and len(a) == 2 and a[1].isdigit():
+        cmd_tail(a[0], a[1])
+    elif c == "pull" and len(a) <= 60:
+        cmd_pull(a)
+    elif c == "status" and not a:
+        cat_snapshot("status.txt")
+    elif c == "backups" and not a:
+        cat_snapshot("backups.txt")
+    elif c == "deploys" and not a:
+        d = os.path.join(SNAP, "deploys")
+        for n in sorted(os.listdir(d)):
+            st = os.stat(os.path.join(d, n))
+            out("%s %d %d\n" % (n, st.st_size, int(st.st_mtime)))
+    elif c == "deploy" and len(a) == 1 and NAME_RE.match(a[0]) and not a[0].startswith("."):
+        cat_snapshot("deploys/" + a[0])
+    elif c == "disk" and not a:
+        u = shutil.disk_usage("/")
+        out("disk_root_total=%d\ndisk_root_used=%d\ndisk_root_avail=%d\n" % (u.total, u.used, u.free))
+    else:
+        fail("refused")
+
+
+try:
+    main()
+except (OSError, ValueError) as e:
+    fail("error: %s" % e.__class__.__name__, 3)

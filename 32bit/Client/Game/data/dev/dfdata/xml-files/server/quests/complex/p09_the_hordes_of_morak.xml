@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2911</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2912</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2913</ID>
+  <Name>The Hordes of Morak</Name>
+  <QuestStartText>Welcome. You have reached Ymir's Tear, the dwarven capital city located in the heart of Dvergheim. It is here within the borders of Dvergheim that we dwarves under the guidence of Ymir, have lived for thousands of years, and intent to live here for thousands more to come.&#13;
+&#13;
+Together with the help of our lawful allies, the mirdain of Mirendil and the humans of Mercia, we intend to strengthen this alliance, so all three races may continue to live in peace.&#13;
+&#13;
+#PlayerName#, you have been sent here to assist us deal with the orks of Morak.&#13;
+&#13;
+The orks, a race that live for the thrill of battle, are convinced that through pure brute strength, will eventually concur all of Agon while enslaving all the other races, including your race the mirdain.&#13;
+&#13;
+The orks of Morak have managed to forge an alliance with our common neighbor, the mahirim of the Tribelands. This has boosted their confidence, and from the reports I have received, it seems the  orks have increased their raids within our borders the last few weeks.&#13;
+&#13;
+Now, having two of the most battle hungry races of Agon from an alliance, does not leave us, the mirdain or the humans with many options. &#13;
+&#13;
+Your task #PlayerName#, will be to strike out at the orks of Morak to the southeast of Dvergheim, and kill at least four of them. If all dwarf, mirdain and human do our part, we will surely stop the growing ork hordes of Morak.&#13;
+&#13;
+Go now, and slay four orks.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Ork player characters.</ShortDescription>
+  <Filename>p09_the_hordes_of_morak.xml</Filename>
+  <TileLocation>p09</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>447</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>448</ID>
+  <Name>Goblins of the Verdant Plateau</Name>
+  <QuestStartText>Welcome to Silverspear, a village which started life as a site for trademeets between nomadic mahirim tribes which once occupied this part of the Tribelands. Under the civilizing influence of the Elders of {$j12}, these tribes grew steadily more sophisticated and sedentary, before finally settling permanently in Silverspear and other villages like it.  &#13;
+&#13;
+Until quite recently, a large mirdain village lay a short distance west of Silverspear, atop a huge, two-tiered plateau. During one of the many wars between the mahirim and the mirdain nation of Mirendil, this village of exiles was attacked, and its inhabitants were either killed or driven south towards the great forest.&#13;
+&#13;
+As an unforeseen consequence of this purge, a tribe of goblins have settled in the abandoned mirdain village. With access to plenty of food and shelter, this tribe is now breeding out of control, threatening to overwhelm Silverspear with their sheer numbers.&#13;
+&#13;
+Help us get the situation under control by killing four goblins. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>i12_goblins_of_the_verdant_plateau.xml</Filename>
+  <TileLocation>i12</TileLocation>
+</SFComplexQuest>

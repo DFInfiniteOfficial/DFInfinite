@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>true</SurvivalMode>
+  <TimeLimit>00:01:00</TimeLimit>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Ok,you deserve something more this time.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>100</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Living Creatures</ResourceName>
+      <Amount>2</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Kill 2 living creatures</QuestDiaryText>
+  <Type>KILL_QUEST</Type>
+  <ID>599</ID>
+  <Name>Chain Time Survival</Name>
+  <QuestStartText> This Time your task is more difficult.You have to kill 2 of these bastards without dying in 1 minute.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Get this 100 gold pieces and i hope that you will never be my enemy.Go in peace :).</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill 2 living creatures</ShortDescription>
+  <Filename>test_quest_chain_time_survival.xml</Filename>
+  <TileLocation>Test_Quest_Tile</TileLocation>
+</SFSimpleQuest>

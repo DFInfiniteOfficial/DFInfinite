@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>807</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>800</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>808</ID>
+  <Name>Ancestral Enemy</Name>
+  <QuestStartText>The Longclaw for many years, have been successfully running the mines here within the {$i10} mountains.  And for many years more to come, this is the way we want to continue. But these mountains are not the only area we want our mining operations restricted to. Recently we have discovered a new site rich in ore to the east of here. It is imperative that the Longclaw establish a mining camp in the area. &#13;
+ &#13;
+The problem is that gnolls, our beloved ancestral enemies, have set camp near our mining site, doing whatever they can to disrupt our work and the progress of the mahirim race. For many centuries the two races, mahirim and gnoll, have fought for control over these lands. Although in recent centuries the gnolls have lost ground to the superior mahirim, many large and small tribes still roam the Tribelands, creating problems whenever they can. And the fact that the gnolls may be racial relatives to us, does not change a thing. The gnoll camp is situated east of here. You are to go and kill five gnoll hunters. This must end!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Gnoll Hunters.</ShortDescription>
+  <Filename>i10_ancestral_enemy.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

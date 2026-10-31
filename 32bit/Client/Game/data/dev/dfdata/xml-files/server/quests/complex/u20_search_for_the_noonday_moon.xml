@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2386</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2382</int>
+    <int>2383</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2387</ID>
+  <Name>Search for the Noonday Moon</Name>
+  <QuestStartText>A request has arrived from Sir Jeremiah Grace in Wolfhall.&#13;
+&#13;
+A small mirdain village called Willowstone recently succumbed to the hivekin onslaught. Though the mirdain defended their homes valiantly, they were horrendously outnumbered, and stood no real chance against the invading horde. Many died before the last handful of survivors retreated to the relative safety of Wolfhall in the {$s21} region.&#13;
+&#13;
+Among the slain was Coruan Willowstone, who was the guardian of the Noonday Moon, a lapis lazuli gemstone that is sacred to the Mirdain. Since it can't be eaten, the hivekin presumably still keep this artifact somewhere, perhaps in their queen's hoard. I suggest you search for some kind of container, either a crate or a chest. Use the action button to investigate. &#13;
+&#13;
+Once you find the Noonday Moon, please deliver it to Sir Jeremiah Grace in Wolfhall in the {$s21} region.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the necklace called the Noonday Moon.</ShortDescription>
+  <Filename>u20_search_for_the_noonday_moon.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>31</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>32</ID>
+  <Name>The Green-Skinned Tide</Name>
+  <QuestStartText>Monkfield is a prosperous mining community which supplies much of the raw material for the foundries and forges of Sanguine, Mercia's capital.&#13;
+&#13;
+Unfortunately, the mountains north of Monkfield are almost as rich in goblins as they are in iron ore. Every six or seven years a new generation of goblins reach plundering age, and in such years, green-skinned hordes pour out of the caves and valleys, threatening to engulf our community.&#13;
+&#13;
+Judging by the early signs, this could become the worst goblin year in decades. Scouts have reported record numbers of spawnlings, and hunger-driven goblin foragers have already staged tentative raids on outlying farms. &#13;
+&#13;
+To lessen the impact of the impending onslaught, we are trying to kill off as many  goblins as we possibly can. You are more than welcome to help us in this endeavor.&#13;
+&#13;
+The closest goblins are a group of Goblin Scouts who were spotted just southwest of town, by the shores of a small lake. There is a small goblin camp to the southeast, and a larger one in the mountains to the northeast.&#13;
+&#13;
+Kill four goblins and you will be rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>t19_the_greenskinned_tide.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

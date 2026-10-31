@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Order of The Axe</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2229</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2195</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2232</ID>
+  <Name>The Aerie of the Gravelord</Name>
+  <QuestStartText>Perched on a mountain to the northwest of here, the Whiteforge  Monastery lies on the plateau where Ymir revealed the third stage of his sacred Path. Ever since that day, a group of dwarven monks have maintained a monastery in Whiteforge, teaching the lessons of the third stage to pilgrims from all corners of Dvergheim.&#13;
+&#13;
+Unfortunately, the monastery was recently attack by a group of Flesh Golems led by a Gravelord, which is a very powerful type of skeletal undead. Any attempt at driving the monsters out will be complicated by the fact that ogres control the tunnels which lead from Stormlord Valley to the mountaintop plateau on which the monastery stands.&#13;
+&#13;
+Go to Whiteforge Monastery and kill the Gravelord as well as four of his Flesh Golem servants.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill one Gravelord and four Flesh Golems.</ShortDescription>
+  <Filename>p11_the_aerie_of_the_gravelord.xml</Filename>
+  <TileLocation>p11</TileLocation>
+</SFComplexQuest>

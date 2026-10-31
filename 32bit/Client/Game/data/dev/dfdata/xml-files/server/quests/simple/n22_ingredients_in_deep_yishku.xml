@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Ilrak the Arcanist</QuestEndNpcName>
+  <QuestFinishedText>You have located Ilrak the Arcanist.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Sickle</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Nirgash the Councillor has asked you report to Ilrak the Arcanist.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Ilrak the Arcanist</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-2953.787</x>
+        <y>212.5982</y>
+        <z>-5736.575</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2550</ID>
+  <Name>ingredients in deep yishku</Name>
+  <QuestStartText>Nirgash the Councillor has asked you report to Ilrak the Arcanist.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>I am Ilrak the Arcanist. There are a few things you could do to help me prepare our spellcasters.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Nirgash the Councillor has asked you report to Ilrak the Arcanist.</ShortDescription>
+  <Filename>n22_ingredients_in_deep_yishku.xml</Filename>
+  <TileLocation>n22</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Iron Orks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2263</int>
+    <int>2264</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2254</int>
+    <int>2255</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2265</ID>
+  <Name>The Source of Magic</Name>
+  <QuestStartText>All orkish attempts at taking a Sadayel city called Silmah have failed, largely because its inhabitants wield powerful protective spells which have traditionally been beyond their magical reach.&#13;
+&#13;
+This new magical strength might well originate with some artifact or spellbook found in the nearby ruins of {$t14}. As you know, several strange objects have appeared in that location recently, and it is quite possible that the Sadayel have stumbled upon something of interest.   &#13;
+&#13;
+Search the Sadayel city of Silmah for the source of its new-found magical strength. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the source of Silmah's magical power.</ShortDescription>
+  <Filename>t12_the_source_of_magic.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,115 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <UseProxyForMessages>
+        <xSFBool Value="true" />
+        <SFBool Value="false" />
+    </UseProxyForMessages>
+    <ContinueOnProxyError>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </UseEditorSocket>
+    <EnableRegeneration>
+        <SFBool Value="true" />
+    </EnableRegeneration>
+	<WriteCharacterToFile>
+		<SFBool Value="false"/>
+	</WriteCharacterToFile>
+    <FindTestWorldObject>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </FindTestWorldObject>
+
+	<!-- ##  testcharacter or skilltester  ## -->
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 3666, 5015]" />
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 3666, 5046]" />
+    </TestWorldObjectGUID>
+
+    <FailureSkillName>
+        <xSFString Value="s_Mana Missile" />
+        <SFString Value="NULL" />
+    </FailureSkillName>
+    <SuccessSkillName>
+        <SFString Value="s_Archery" />
+        <xSFString Value="s_Swordplay" />
+        <xSFString Value="s_Lightning Bolt" />
+    </SuccessSkillName>
+
+<!-- ####################################### -->
+<!-- ####################################### -->
+<!--       EQUIPMENT FOR TESTCHARACTER       -->
+<!-- ####################################### -->
+<!-- ####################################### -->
+
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="testcharacter" />
+        </SFUserName>
+
+<!-- Weapons -->
+<!--
+        <SFResourceName>
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Goblin Axe" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Large Spiked Club" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Greatsword" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Halberd" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Heater" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Knife" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Round Shield" />
+        </SFResourceName>
+		<SFResourceName>
+            <SFString Value="r_Mercian Waraxe" />
+        </SFResourceName>
+-->
+        <SFResourceName>
+            <SFString Value="r_Mercian Wizard Staff" />
+        </SFResourceName>
+		<SFResourceName>
+            <SFString Value="r_Shortsword" />
+        </SFResourceName>
+        <SFResourceName>
+		    <SFString Value="r_Small Shortbow" />
+        </SFResourceName>
+		<SFResourceName>
+            <SFString Value="r_Warhammer" />
+        </SFResourceName>
+
+<!-- Armor -->
+		<SFResourceName>
+            <SFString Value="r_Armor Bone" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Armor Chain" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Armor Full Plate" />
+        </SFResourceName>
+<!-- Figurines -->
+<!--
+        <SFResourceName>
+            <SFString Value="r_Figurines" />
+        </SFResourceName>
+-->
+    </SFUserEquipment>
+</XML>

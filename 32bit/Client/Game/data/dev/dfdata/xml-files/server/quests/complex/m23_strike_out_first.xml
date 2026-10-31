@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>502</int>
+    <int>504</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2063</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2069</ID>
+  <Name>Strike Out First</Name>
+  <QuestStartText>With your help, we have successfully dealt with the goblin infestation. You have proven yourself to be quite a valuable and capable ally. It will be a while before the greenskins ever bother us again. Onghral has nothing to fear. But beware. Just because we have repelled the goblins, it does not mean that we will sit here and wait for the next enemy to arrive at our door step. We must always be ready to strike out first.&#13;
+&#13;
+Reports have arrived of another intruder. It is the Hivekin. The Hivekin are a race of foragers, whose instincts and appetites lead them to invade territories that contain large amounts of edible material and consume them. They are a pest, they are a plague. We must stop the hivekin before their destructive appetite reaches Onghral.&#13;
+&#13;
+If you believe you can continue to be of service to us, report to Marhek Darkfrost. You will find him to the north of here in the {$m22} region.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Marhek Darkfrost.</ShortDescription>
+  <Filename>m23_strike_out_first.xml</Filename>
+  <TileLocation>m23</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SFInteractionInventory>
+    <VersionInformation Incremental="0" Major="0" Minor="3"/>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Mutilator"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Anathema"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cleaver"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cronus"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Equalizer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Firestarter"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gloomblade"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Goblin Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Handaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Hatchet"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Locust"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Handaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Midwinter"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Handaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Moon Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Troublemaker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orthus"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Revenant Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sagaris"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Scorpio"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Serpents Kiss"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_svartdvergir pickaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Terror"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Thunderstorm"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_War Pick"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ymirsbane"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Aernaran"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Aldaruk"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Bladeaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Large Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Baneaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Beastbrand"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Decapitator"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Doomaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Battleaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Greataxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Executioners Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Feral Edge"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Goreaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Hexbringer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Hornclaw"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ironhand"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Khothar"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Large Rusty Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Heavy Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Twinaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Double-Bladed Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Waraxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Minotaur Great Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Crossaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Waraxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Headsplitter"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Waraxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ravager"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Revenant Double-Bladed Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Savage"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sicklehead"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spirit Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Talon Axe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Trollbane"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Bonecrippler"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Brutal Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Composite Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cudgel"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven War Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Enigma"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gnoll Stomper"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Heavy Spiked Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Heavy Spiked Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Heavy War Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Large Spiked Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mace Simple"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Heavy Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Manus Dei"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mjolnir"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Clubber"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Punisher"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Rusty Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Skull Mace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Smacker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spiked Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spirit Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_War Club"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Anvil Warhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Blightmaul"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Boulder"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Decorated Ironhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Demons Fury"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Greathammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Maul"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Einherjar"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Great Maul"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Grief"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Headcrusher"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Heavy Maul"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ildhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Iron Warhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Kreas"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Legbreaker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Battlehammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Oathbreaker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Warhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ornate Warhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Outlaw"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Peoplecrusher"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Rams Head"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Rock Smasher"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Skull Hammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Skygazer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Slavemaster"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Thorgrim"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Thunderpick"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_War Maul"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Warhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Warhymn"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Wild Hunt"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Wooden Warhammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Poleaxe"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Balethorn"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cultist Glaive"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cultist Spear"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dragon Tail"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Halberd"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Fauchard"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Glaive"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gnoll Spear"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Guisarme"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ilshard"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Impaler"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Imperial Halberd"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ironroot"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Halberd"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Halberd"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Minotaur Halberd"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Spetum"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Nightbane"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Spiked Halberd"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Partisan"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Polehammer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Revenant Halberd"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ripper"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sadayel Tribal Spear"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spetum"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Taelis"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Veilcutter"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Wyvernclaw"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+</SFInteractionInventory>

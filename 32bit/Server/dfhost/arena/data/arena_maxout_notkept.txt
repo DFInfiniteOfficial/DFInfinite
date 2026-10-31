@@ -1,0 +1,253 @@
+# [arena max-out] skill types the game does not keep on a character (gone after a relog); learned by DfArena
+s_Stamina Leech_1
+s_Lightning Strike_1
+s_Fireball_2
+s_Impetus_1
+s_Exploding Charge_Area
+s_Power Attack_Greataxe_1
+s_Seize_Greatclub_1
+s_Physics Test E_1
+s_Knockback_Greataxe_1
+s_Lay on Hands_1
+s_Siege Hammer_1
+s_Hymn of Skill_1
+s_Thunderstorm_1
+s_Spell Curse_Penalty
+s_Fire Ward_prot
+s_Volcano_1
+s_Physics Test C_1
+s_Throwing Impact_medium
+s_Blast_1
+s_Stoneskin_1
+s_Frailty_1
+s_Explosion_fire
+s_Antitank Attack_Greatclubs_1
+s_Come Hither_1
+s_Insect Swarm_1
+s_Delayed Shot_1
+s_Telekinesis_1
+s_Weakening Chill_1
+s_Whirlwind Attack_Sword_1
+s_Heal Mount_1
+s_Earthquake_1
+s_Exhaust_1
+s_Power Attack_Axe_1
+s_Unburden_1
+s_Quicken Spells_Ritual Magic
+s_Wall of Fire_1
+s_Dragon Lightning Blast_impact
+s_Power Attack_Club_1
+s_Spell Immunity_1
+s_Confusion_1
+s_Seize_Greatsword_1
+s_Needles_1
+s_Antitank Attack_Knives_1
+s_Mental Weakness_1
+s_Ice Storm_1
+s_Dragon Cold Blast_impact
+s_Knockback_Polearm_1
+s_Blessing_1
+s_Sithras_Whirlwind_1
+s_Fireball_Area
+s_Natural Attack Pierce_1
+s_Impale_1
+s_Clubs and Maces_1
+s_Lend Mana_1
+s_Lightning Bolt_1
+s_Skinning_1
+s_Corrosive Blast_1
+s_Flesh Curse_1
+s_Whirlwind Attack_Polearm_1
+s_Launch_1
+s_Knockback_Sword_1
+s_Natural Attack Bleed_1
+s_Acid Arrow_1
+s_Insight_1
+s_Mystic Ward_1
+s_Fire Shield_prot
+s_Greataxes_1
+s_Burden_1
+s_Icicle_Cold
+s_Dragon Cold Blast_cold
+s_Seize_Axe_1
+s_Whirlwind Attack_Club_1
+s_Seize_Sword_1
+s_Flames of Vengeance_1
+s_Shards_2
+s_Soothing Chant_1
+s_Power Attack_Polearm_1
+s_Hymn of Might_1
+s_Unholy Flames_area
+s_Bless Other_1
+s_Rend_2
+s_Arrow Ward_1
+s_Knives_1
+s_Knockback_Greatclub_1
+s_Infliction Ward_1
+s_Natural Attack Stamina_1
+s_Slow_1
+s_Tornado_1
+s_Clear Thoughts_1
+s_Swords_1
+s_Lightning Ward_1
+s_Natural Attack Impact_1
+s_Smoke Signal_1
+s_Insect Swarm_2
+s_Antitank Attack_Polearms_1
+s_Slashing Weakness_1
+s_Gills_1
+s_Whirlwind Attack_Greatclub_1
+s_Max Mana Bonus_1
+s_Acid Explosion_1
+s_Dragon Fire Blast_impact
+s_Throwing Impact_small
+s_Blast_2
+s_Missile Fury_1
+s_Heal Self_1
+s_Dragonbreath_1
+s_Infernal Shield_1
+s_Whirlwind Attack_Axe_1
+s_Magic Ward_resist
+s_Lightning Shield_1
+s_Evil Eye_1
+s_Natural Attack Slash_1
+s_Disease_1
+s_Natural Attack Strength_1
+s_Ball Lightning_1
+s_Mana Leech_1
+s_Dragon Acid Blast_impact
+s_Venom_2
+s_Witches Brew_1
+s_Natural Attack Blunt_1
+s_Sacrifice_1
+s_Knockback_Club_1
+s_Ironskin_1
+s_Fly
+s_Corrosive Blast_2
+s_Seize_Knife_1
+s_Palsy_1
+s_Pestilence_1
+s_Lightning Weakness_1
+s_Max Health Bonus_1
+s_Gravity_1
+s_Begone_1
+s_Dragon Fire Blast_fire
+s_Antitank_Attack_Axes_1
+s_Holy Shield_1
+s_Virtuous Wrath_1
+s_Ominous Drain_1
+s_Haste_1
+s_Eldritch Sphere_1
+s_Frostbite_1
+s_Knockback_Knife_1
+s_Venom_Acid
+s_Stupidity_1
+s_Dragon Lightning Blast_lightning
+s_Cold Shield_prot
+s_Health to Mana_1
+s_Piercing Weakness_1
+s_Max Stamina Bonus_1
+s_Cursed Bolt_1
+s_Archery_1
+s_Sithras_Stab_1
+s_Undeath_1
+s_Stamina to Health_1
+s_Holy Ward_1
+s_Shrapnel_1
+s_Knockback_Axe_1
+s_Greatswords_1
+s_Disintegrate_1
+s_Arrow Shield_1
+s_Antitank Archery_1
+s_Brawn_1
+s_Acid Shield_1
+s_Dragon Fire Breath_1
+s_Seize_Club_1
+s_Holy Weakness_1
+s_Dragon Lightning Breath_1
+s_Antitank Attack_Greatswords_1
+s_Mana to Stamina_1
+s_Cold Ward_1
+s_Magic Shield_resist
+s_Magma Strom_fire
+s_Lightning Strike_2
+s_Mystic Shield_1
+s_Natural Attack Acid_1
+s_Heal Other_1
+s_Knockback_Greatsword_1
+s_Beacon_1
+s_Unholy Caress_1
+s_Mount Attack_1
+s_Throwing Impact_large
+s_Antitank Attack_Club_1
+s_Power Attack_Knife_1
+s_Desecration_1
+s_Toxic Rain_1
+s_Gank_1
+s_Natural Attack Bow_1
+s_Seize_Greataxe_1
+s_Whirlwind Attack_Greatsword_1
+s_Water Breathing_1
+s_Weakening Blaze_1
+s_Dragon Acid Breath_1
+s_Power Attack_Greatsword_1
+s_Bludgeoning Weakness_1
+s_Revive_1
+s_Adept_1
+s_Agility_1
+s_Meteor Strike_Impact
+s_Infliction Shield_1
+s_Sluggish_1
+s_Antitank Attack_Greataxes_1
+s_Hymn of Swiftness_1
+s_Acid Ward_1
+s_Light_1
+s_Mana Drain_Drain
+s_Greatclubs_1
+s_Natural Attack Arcane_1
+s_Acid Rain_1
+s_Antitank Attack_Swords_1
+s_Whirlwind Attack_Knife_1
+s_Dragon Acid Blast_acid
+s_Whirlwind Attack_Greataxe_1
+s_Infernal Ward_1
+s_Blizzard_1
+s_Levitation_1
+s_Pungent Mist_1
+s_Axes_1
+s_Firebolt_area
+s_Mana Blast_1
+s_Eye Rot_1
+s_Physics Test A_1
+s_Rend_1
+s_Reflect Spell_1
+s_Rest_1
+s_Power Attack_Sword_sub
+s_Hymn of Intellect_1
+s_Shards_Cold
+s_Hasten Spells_1
+s_Natural Attack Poison_1
+s_Natural Attack Knockback_1
+s_Polearms_1
+s_Rapid Shot_1
+s_Hymn of Vigor_1
+s_Stormblast_1
+s_Physics Test B_1
+s_Physics Test D_1
+s_Durable Spells_Ritual Magic
+s_Sacred Missile_HolyDam
+s_Inferno_area
+s_Wall of Force_force
+s_Seize_Polearm_1
+s_Antitank Spell_1
+s_Guiding Wind_1
+s_Mana Missile_Arcane
+s_Vampiric Touch_1
+s_Dragon Cold Breath_1
+s_Tarnish_1
+s_Healing Chant_1
+s_Death Fog_1
+s_Mana Efficiency_Ritual Magic
+s_Sithras_1
+s_Tongue Rot_Penalty
+s_Power Attack_Greatclub_1

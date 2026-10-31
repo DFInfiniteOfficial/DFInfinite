@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>638</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>639</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>640</ID>
+  <Name>A Researcher in Need</Name>
+  <QuestStartText>Long now has the {$j12} Neith guided the Circle, in it's quest for ancient lore and magic.&#13;
+&#13;
+Recently we have acquired information on the whereabouts of an ancient scroll, that speaks of a ancient artifact that the Circle wishes to acquire. It is said that this artifact may hold many secrets of Agon's past, knowledge to us now lost to all, by the passing of time.&#13;
+&#13;
+We believe that this scroll might be hidden in one of the ancient Nirthron cities located north of here. Avarran-yth, one of our researchers, has been sent to search for  this scroll, but we haven't heard from him for a while now. Go find him, and assist him anyway possible in our search for this scroll. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Talk to Avarran-Yth.</ShortDescription>
+  <Filename>h11_a_researcher_in_need.xml</Filename>
+  <TileLocation>h11</TileLocation>
+</SFComplexQuest>

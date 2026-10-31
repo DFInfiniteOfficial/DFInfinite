@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2069</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2064</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2070</ID>
+  <Name>A plague in Nagast</Name>
+  <QuestStartText>These rat-like creatures called the hivekin, are becoming quiet a  problem. Only recently have their numbers started rapidly to increase. The hivekins only purpose in life is to multiply and consume the land. And when they have destroyed everything, they then move on to elsewhere, and repeat their destructive cycle. They are a plague. &#13;
+&#13;
+The best solution is to round them all up, and dump them onto mirdain soil. Unfortunately, that is not possible at the moment, so the only thing left for us to do, is to reduce their numbers as much as possible. I want you to go and kill six of those hivekin.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six of the hivekin.</ShortDescription>
+  <Filename>m22_a_plague_in_nagast.xml</Filename>
+  <TileLocation>m22</TileLocation>
+</SFComplexQuest>

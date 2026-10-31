@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>355</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>356</ID>
+  <Name>Disarm the Goblin Tribe</Name>
+  <QuestStartText>The flint used in goblin axes is rare in this part of Dvergheim, and since their tools are primitive and their skills rudimentary, goblins are unable to make weapons from other, harder types of material. For these reasons, looting goblin axes is an effective way of limiting the size of their armies.&#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed. Then while targeting the remains, use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+I want you to bring me four goblin axes. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four axes to claim her reward.</ShortDescription>
+  <Filename>q10_disarm_the_goblin_tribe.xml</Filename>
+  <TileLocation>q10</TileLocation>
+</SFComplexQuest>

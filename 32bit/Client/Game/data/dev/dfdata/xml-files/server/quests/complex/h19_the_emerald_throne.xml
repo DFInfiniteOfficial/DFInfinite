@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2061</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2056</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2062</ID>
+  <Name>The Emerald Throne</Name>
+  <QuestStartText>The Emerald throne has asked for our assistance. They have been looking into the recent outbreak of undead that have been reported throughout Mirendil. The Emerald Throne is collecting information on all undead that can been found. We have received information about a Ghoul Devouer been sighted within a cave to the southwest of here. I would ask for you to locate this ghoul, destroy it, and then go straight to the Emerald Throne to report your assessment of it. Once you arrive at the Emerald Throne, report to Caradial Elmheart.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>YDestoy the Ghoul Devouer and report to Caradial Elmheart at the Emerald Throne.</ShortDescription>
+  <Filename>h19_the_emerald_throne.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFComplexQuest>

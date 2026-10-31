@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Garn Runeshield</QuestEndNpcName>
+  <QuestFinishedText>You have made contact with Garn Runeshield.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_quest horn of the five</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Skathi Shieldmaiden. Deliver the Horn of the Five to Garn Runeshield at the Five Beards Trading Company's headquarters.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Garn Runeshield</Caption>
+      <MarkerIconType>Target Delivery</MarkerIconType>
+      <Position>
+        <x>437.78625</x>
+        <y>0.0</y>
+        <z>9429.181</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>DELIVERY_QUEST</Type>
+  <ID>2113</ID>
+  <Name>go to five beards</Name>
+  <QuestStartText>You have accepted a quest from Skathi Shieldmaiden. Deliver the Horn of the Five to Garn Runeshield at the Five Beards Trading Company's headquarters.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>The Horn of the Five. This is most pleasant news. I thank you for finding it and delivering it to us. Please, do accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Skathi Shieldmaiden. Deliver the Horn of the Five to Garn Runeshield at the Five Beards Trading Company's headquarters.</ShortDescription>
+  <Filename>q08_go_to_five_beards.xml</Filename>
+  <TileLocation>q08</TileLocation>
+</SFSimpleQuest>

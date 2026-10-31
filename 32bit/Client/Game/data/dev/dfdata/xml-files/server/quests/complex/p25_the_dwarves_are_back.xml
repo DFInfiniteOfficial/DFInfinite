@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Shadow Salient</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>826</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>819</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>827</ID>
+  <Name>The Dwarves are back</Name>
+  <QuestStartText>Hundreds of years ago, a dwarven kingdom to the west of here was destroyed by the eruption of a volcano. The volcano had lain dormant for so long that it was thought to be dead. Unfortunately for the pathetic dwarves, the sudden reawakening of a volcano put an end to their little reign of glory. &#13;
+&#13;
+Our agents have discovered that the dwarves have returned to their city. With one difference. The dwarves have returned as undead, and seem to be busy rebuilding and fortifying their old city. &#13;
+&#13;
+These pathetic lifeless shells must be destroyed. You are to go and destroy six of these undead dwarves.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six undead dwarves.</ShortDescription>
+  <Filename>p25_the_dwarves_are_back.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFComplexQuest>

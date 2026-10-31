@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2385</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2381</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2386</ID>
+  <Name>Striking against the Source</Name>
+  <QuestStartText>The source of the Hivekin infestation appears to be a small swamp to the southwest of here. All Foragers return to this location with their loot, presumably feeding most of it to the local Hivekin Queen.&#13;
+&#13;
+The swamp is guarded by the Queen's firstborn, who grow into warrior-protectors called Broodguards. These elite hivekin never stray far from their mother's side, and fight to the death to defend her from attackers. Unlike their lesser relatives, Broodguards are half-decent fighters, and they tend to be equipped with decent, though scrounged-together weapons and armor. &#13;
+&#13;
+I want you to kill six Hivekin Broodguards and the Hivekin Queen.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Hivekin Broodguards and one Hivekin Queen.</ShortDescription>
+  <Filename>u20_striking_against_the_source.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFComplexQuest>

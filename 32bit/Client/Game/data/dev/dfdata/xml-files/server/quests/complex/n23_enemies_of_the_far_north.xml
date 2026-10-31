@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2763</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2908</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2909</ID>
+  <Name>Enemies of the Far North</Name>
+  <QuestStartText>Now that you have confronted both of our pathetic neighbors, its time for you to venture out to the far north. To the north, you will find our other three remaining enemies. The mahirim of the Tribelands far to the northwest, the dwarves of Dvergheim to the far north, and the orks of Morak to the far northeast. &#13;
+&#13;
+As you previously disposed of our pathetic neighbors, it is also the will of Melek to exterminate these races of the north. Nothing will stand in the way of Melek and the superior alfar!&#13;
+&#13;
+Just to inform you, the mahirim are a race of wolf-like predators, that have only recently earned the right to call themselves a civilized race, if one can call these two-legged beasts anything but civilized. The mahirim are a wild and primitive race, so be well prepared to do some serious battle. Then we have the dwarves, a short-statured race, that make up for what they lack in height with raw strength and endurance. But be careful. The dwarves area a stubborn and proud race, always ready for battle. And last but not least the orks, a battle hungry race, convinced that through pure brute strength they will eventually concur all of Agon, while enslaving all the other races. &#13;
+&#13;
+All three of them, weak and pathetic! All three of them doomed to die!&#13;
+&#13;
+#PlayerName#, I want you to seek out and kill two Mahirim, two Dwarves and two Orks.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Mahirim player characters, two Dwarf player characters and two Ork player characters.</ShortDescription>
+  <Filename>n23_enemies_of_the_far_north.xml</Filename>
+  <TileLocation>n23</TileLocation>
+</SFComplexQuest>

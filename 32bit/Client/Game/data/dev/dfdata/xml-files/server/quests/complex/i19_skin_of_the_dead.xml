@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2057</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2054</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2060</ID>
+  <Name>Skin of the Dead</Name>
+  <QuestStartText>It is possible to extract specific materials from the bodies of slain monsters, that can be used to enchant items with magical properties. At the bottom of the crater, the dead have risen from their graves, and now walk mindlessly around as zombies. Of course, our duty is the put these tormented souls back to rest, but it is also an opportunity to extract from their bodies corpseflesh, an ingredients that can be used to make magical items. &#13;
+I would like of you, if it is possible, to extract four units of zombie corpseflesh. You will need a skinner to extract the corpseflesh from the zombies.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Extract four units of corpseflesh from the zombies.</ShortDescription>
+  <Filename>i19_skin_of_the_dead.xml</Filename>
+  <TileLocation>i19</TileLocation>
+</SFComplexQuest>

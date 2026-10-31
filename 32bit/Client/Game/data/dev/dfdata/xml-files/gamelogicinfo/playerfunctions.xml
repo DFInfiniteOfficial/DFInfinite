@@ -1,0 +1,13 @@
+<XML>
+    <VersionInformation Incremental="0" Major="0" Minor="3" />
+
+    <PlayerFunction Name="pf_Test Of System" >
+        <Param Name="Param1" Type="float" />
+        <Content Value="120.0f" />
+    </PlayerFunction>
+
+    <xPLayerFunction Name="pf_Another Test">
+        <Content Value="[GSP: Skill Check Base] + ([GSP: Skill Check Attribute Modifier] * ([A: Wisdom] - [GC: Average Strength])/(100.0f - [GC: Average Strength])) + ([GSP: Skill Check Modifier] * [GSL]/100.0f) + [CRAFTING: RecipeDifficulty] " />
+    </xPLayerFunction>
+
+</XML>

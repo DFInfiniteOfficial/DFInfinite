@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Bigclubs Trollmangler</QuestEndNpcName>
+  <QuestFinishedText>You carve an unspeakable insult into the side of the human statue. Report your success to Bigclubs Trollmangler in Swampton.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_V17 human statue</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Weapon Skills</SkillName>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Disfigure a human statue in {$v17}.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Bigclubs Trollmangler</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4626.6865</x>
+        <y>0.0</y>
+        <z>1394.6558</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2280</ID>
+  <Name>use skill in {$v17}</Name>
+  <QuestStartText>You have accepted a mission from Bigclubs Trollmangler. Disfigure a human statue in {$v17}. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. The humans must be taught that nothing of theirs is sacred to the orks. #PlayerName# , you have successfully executed everything the Defenders of the Swamp has asked of you. You truly are a strong and capable ally, and I am honored to say that you rank among our best agents. Here is a well earned reward, for all you have done.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Disfigure a human statue in {$v17}.</ShortDescription>
+  <Filename>u15_use_skill_in_v17.xml</Filename>
+  <TileLocation>u15</TileLocation>
+</SFSimpleQuest>

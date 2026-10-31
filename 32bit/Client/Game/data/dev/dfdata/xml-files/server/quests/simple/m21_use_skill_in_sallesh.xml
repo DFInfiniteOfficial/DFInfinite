@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Aeshanta Darkspire</QuestEndNpcName>
+  <QuestFinishedText>You come across an old weather-torn tombstone, with strange symbols carved upon it. The symbols does not appear to be of severii origin. Perhaps these symbols offers a clue to the identity of who or what is behind the sudden serpentine appearance? You copy the symbols on a piece of parchment. Report this find to Aeshanta Darkspire.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Potion Stamina Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>95</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_n20 demonic tombstone</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Search the severii stronghold for clues.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Aeshanta Darkspire</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-3671.318</x>
+        <y>304.79767</y>
+        <z>-4484.6855</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Old Severii Stronghold</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-2285.4458</x>
+        <y>267.21393</y>
+        <z>-3854.3396</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2952</ID>
+  <Name>use skill in sallesh</Name>
+  <QuestStartText>You have accepted a quest from Aeshanta Darkspire. Search for clues for the sudden appearance of the serpentines within the old severii stronghold.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>What is this? Ancient texts of unknown origin. #PlayerName#, you have done well bringing to us this find. We will need help in deciphering these texts. Here, accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search the severii stronghold for clues.</ShortDescription>
+  <Filename>m21_use_skill_in_sallesh.xml</Filename>
+  <TileLocation>m21</TileLocation>
+</SFSimpleQuest>

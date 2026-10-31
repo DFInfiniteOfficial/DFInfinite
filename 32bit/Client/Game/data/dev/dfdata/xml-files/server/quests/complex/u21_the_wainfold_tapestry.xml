@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2361</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2353</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2363</ID>
+  <Name>The Wainfold Tapestry</Name>
+  <QuestStartText>We have examined  the nithron crown thoroughly. There is no doubt that it is a genuine Nithron artifact, and that vast and terrible power seems to reside within it. However, we have not yet been able to determine unequivocally that the crown is the legendary Diadem of Dawn, and we have been unable to tap into or activate its power.&#13;
+&#13;
+If our research is to progress, we need access to the Wainfold Tapestry, an extremely rare and ancient book, which is filled with rambling prophecies, and which contains a surprisingly detailed description of Iyarthessa the Frostbringer and her realm.&#13;
+&#13;
+As far as we know, the only extant copy of the Wainfold Tapestry is in the possession of Eva Rainbird, the sage of {$w19}. I want you to go to {$w19}, which is located to the northeast of here, and convince her that right now, we need that book more than she does.&#13;
+&#13;
+Return to me with the Wainfold Tapestry, and you will be rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Seek out Eva Rainbird in {$w19}.</ShortDescription>
+  <Filename>u21_the_wainfold_tapestry.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFComplexQuest>

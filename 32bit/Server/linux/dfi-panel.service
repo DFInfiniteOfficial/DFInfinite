@@ -1,0 +1,27 @@
+# systemd unit for the Darkfall Infinite ADMIN PANEL on the Linux server (Source/admin_panel/admin_panel.py).
+# HTTPS on 21190/tcp, every page and API behind the admin password (or token). Install / remove: linux/install_panel.sh.
+# Use: systemctl start|stop|restart|status dfi-panel ; journalctl -u dfi-panel ; logins in state/audit.log + state/auth.log
+# KillMode=process: hosts started or restarted from the panel (linux/stack.sh) keep running when the panel stops or
+# restarts. dfi.service still stops them (stack.sh stop finds every host by its stackId, whoever started it).
+[Unit]
+Description=Darkfall Infinite admin panel (HTTPS 21190, login required)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dfi
+Group=dfi
+WorkingDirectory=/opt/dfi/Source/admin_panel
+Environment=DFI_ROOT=/opt/dfi
+ExecStart=/usr/bin/python3 -I /opt/dfi/Source/admin_panel/admin_panel.py --public --bind 0.0.0.0 --port 21190 \
+  --tls-cert /opt/dfi/Source/admin_panel/state/tls/panel_cert.pem --tls-key /opt/dfi/Source/admin_panel/state/tls/panel_key.pem \
+  --allow-host @DFI_VPS_HOST@ --allow-host vps.example.invalid
+Restart=on-failure
+RestartSec=5
+KillMode=process
+NoNewPrivileges=yes
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

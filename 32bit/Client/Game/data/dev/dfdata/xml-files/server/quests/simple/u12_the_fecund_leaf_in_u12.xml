@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Inside the chest you find a badly decayed, mold-covered copy of the Fecund Leaf. Despite the  book's relatively poor condition, large sections of  text appear to be legible. </QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_U12 chest fecund leaf</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Stranglar Bloodaks asked you to search for the Fecund Leaf, and you accepted the mission.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nardath Ruins</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>4565.945</x>
+        <y>359.0841</y>
+        <z>4658.13</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2301</ID>
+  <Name>the fecund leaf in {$u12}</Name>
+  <QuestStartText>Stranglar Bloodaks asked you to search for the Fecund Leaf, and you accepted the mission.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Stranglar Bloodaks asked you to search for the Fecund Leaf, and you accepted the mission.</ShortDescription>
+  <Filename>u12_the_fecund_leaf_in_u12.xml</Filename>
+  <TileLocation>u12</TileLocation>
+</SFSimpleQuest>

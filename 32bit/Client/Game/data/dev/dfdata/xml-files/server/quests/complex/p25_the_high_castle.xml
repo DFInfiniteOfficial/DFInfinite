@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Shadow Salient</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>828</int>
+    <int>829</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>824</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>830</ID>
+  <Name>The High Castle</Name>
+  <QuestStartText>The Shadow Masters need one more ingredient for the Ritual of Fire. Sparkstones. Further west, where the lava from the volcano spills into a lava lake, there is a abandoned city. Once powerful wizards lived their, conducting experiments, researching powerful spells and creating magical items. Above the lava lake is an island, an on it is the castle where the wizards lived and worked. &#13;
+&#13;
+The castle is guarded by powerful Black Knights. These spirits of demonic origin will attack anyone or anything entering the castle. The Masters of the Shadow Salient have a request. You are to enter the castle above the lava lake and harvest one sparkstones from these Black Knights. The sparkstone is the final ingredient that is need for the ritual. Do this for the Shadow Salient. Do this for the Alfar. Do this for Melek.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest one sparkstone from the Black Knights.</ShortDescription>
+  <Filename>p25_the_high_castle.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFComplexQuest>

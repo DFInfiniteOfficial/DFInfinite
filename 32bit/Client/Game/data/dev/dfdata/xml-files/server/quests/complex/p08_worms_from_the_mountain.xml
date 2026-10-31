@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>325</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>326</ID>
+  <Name>Worms from the Mountain</Name>
+  <QuestStartText>Hammerdelve is an ancient village which lies on the shores of a small glacial lake. To the south of here lies the dwarven capital of {$p9}, while the port town of Frostgap lies to the northeast. Most people in Hammerdelve are hunters or furriers who supply these larger communities with furs and cured meats.&#13;
+&#13;
+Unfortunately, the mountains around our village are almost as rich in goblins as they are in fur-clad mammals. Recently, some of these goblins migrated down from their mountain warrens and into the Hammerdelve valley itself. While these greenskins don't pose much of a threat to a seasoned dwarven trapper, they hunt the animals that we depend on for meat and furs, and therefore they need to be eradicated.&#13;
+&#13;
+The closest goblins are a group of Scouts who are foraging to the north of here, Follow the eastern shore of the glacial lake and you should soon spot the annoying little pests.&#13;
+&#13;
+Kill four goblins then return to me for a reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>p08_worms_from_the_mountain.xml</Filename>
+  <TileLocation>p08</TileLocation>
+</SFComplexQuest>

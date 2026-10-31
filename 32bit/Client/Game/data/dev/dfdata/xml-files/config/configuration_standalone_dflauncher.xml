@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Standalone configuration for Lars Erik  -->
+<SFConfiguration>
+    <ResolutionWidth>
+        <SFInteger Value="1024"/>
+    </ResolutionWidth>
+    <ResolutionHeight>
+        <SFInteger Value="768"/>
+    </ResolutionHeight>
+    <WorldDataFile>
+        <notSFString Value="worlddata.xml"/>
+        <notSFString Value="worldata_preview.xml"/>
+        <SFString Value="worlddata_dflauncher.xml"/>
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_dflauncher_ai.xml"/>
+    </WorldDataFileAI>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="true"/>
+    </UseSeveralObjectSpaceManagers>
+    <UseProxyForMessages>
+        <aSFBool Value="true"/>
+        <SFBool Value="false"/>
+    </UseProxyForMessages>
+    <UseEditorSocket>
+        <SFBool Value="true"/>
+        <aSFBool Value="false"/>
+    </UseEditorSocket>
+    <!-- ################################ -->
+    <!-- #####  Client only config  ##### -->
+    <!-- ################################ -->
+    <UserName>
+        <SFString Value="dflauncher df"/>
+    </UserName>
+    <ChangeSkillDirectories>
+        <SFBool Value="false"/>
+    </ChangeSkillDirectories>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="true"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="true"/>
+    </CreateClientObjectSpaceManager>
+    <SkipGhostObject>
+        <SFBool Value="true"/>
+    </SkipGhostObject>
+    <UseDynamicLoading>
+        <SFBool Value="TRUE"/>
+        <aSFBool Value="FALSE"/>
+    </UseDynamicLoading>
+    <ActiveZone>
+        <xSFString Value="o21"/>
+        <SFString Value="gamelogic_test_physics"/>
+        <xSFString Value="RickiTest"/>
+    </ActiveZone>
+    <UseGUI>
+        <SFBool Value="true"/>
+    </UseGUI>
+    <WorldBuilderMode>
+        <SFBool Value="false"/>
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <GuiFullDebugSuppress>
+        <SFBool Value="false"/>
+    </GuiFullDebugSuppress>
+    <Yield>
+        <SFBool Value="TRUE"/>
+    </Yield>
+    <StartInitManager>
+        <SFBool Value="FALSE"/>
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false"/>
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="FALSE"/>
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="TRUE"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="9.0"/>
+    </EnvironmentConstantTimeValue>
+    <FindTestWorldObject>
+        <SFBool Value="false"/>
+        <aSFBool Value="true"/>
+    </FindTestWorldObject>
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 3666, 5015]"/>
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 3666, 5046]"/>
+    </TestWorldObjectGUID>
+    <FailureSkillName>
+        <notSFString Value="s_Mana Missile"/>
+        <SFString Value="NULL"/>
+    </FailureSkillName>
+    <SuccessSkillName>
+        <SFString Value="s_Archery"/>
+        <notSFString Value="s_Swordplay"/>
+        <notSFString Value="s_Lightning Bolt"/>
+    </SuccessSkillName>
+    <GamelogicConfigFileName>
+        <SFString Value="gamelogic_configuration_dflauncher.xml"/>
+    </GamelogicConfigFileName>
+    <EnableCharacterCreator>
+        <SFBool Value="false"/>
+    </EnableCharacterCreator>
+</SFConfiguration>

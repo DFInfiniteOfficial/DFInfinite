@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>38</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>39</ID>
+  <Name>Disarm the Goblin Army</Name>
+  <QuestStartText>Our mines in the Greycowl mountains have fallen to a massive, seemingly quite well-coordinated goblin assault. Emerging in their hundreds from secret tunnels, the greenskins swiftly overran our defenses, killing many miners and chasing the rest back to Monkfield.&#13;
+&#13;
+In preparation for a counterattack, we now seek to reduce the fighting capability of the goblin army. The standard goblin axe may not look like much, but since few goblins have the skill and patience required to make new weapons, looting them from fallen greenskins is a surprisingly effective way of crippling their armies.&#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed, and then while targeting the remains use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+The goblins closest to Monkfield are a group of Scouts who were spotted along a lake to the southwest. Other groups are found to the southeast and in the mountains to the northeast.&#13;
+&#13;
+I want you to bring me four goblin axes.&#13;
+&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes.</ShortDescription>
+  <Filename>t19_disarm_the_goblin_army.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

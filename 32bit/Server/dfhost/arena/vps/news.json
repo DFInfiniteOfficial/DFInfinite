@@ -1,0 +1,10 @@
+{
+  "motd": "Welcome to The Black Ring - the Darkfall Infinite arena (test server).",
+  "items": [
+    {
+      "date": "2026-10-23",
+      "title": "The arena is open for testing",
+      "body": "Create an arena account in the launcher (accounts are separate from the main server). Pick a side at the Team Stones (F), use a Match Board (F) or /arena start ffa|tvt, then /ready. Gear at the stalls is free."
+    }
+  ]
+}

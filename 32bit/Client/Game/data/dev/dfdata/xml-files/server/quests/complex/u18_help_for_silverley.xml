@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2659</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2983</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2984</ID>
+  <Name>Help for Silverley</Name>
+  <QuestStartText>Situated to the east of here is the town of Silverley. It is there that many of the magical weapons wielded by the Mercian army are made. And in charge of overseeing the manufacturing of  the enchanted weapons wielded by the Mercian army, is my dear friend Oona Fern.&#13;
+&#13;
+A letter has arrive from Oona Fern, asking of the White Order to send help to Silverley. In her letter Oona states that many of her people have been attacked by a group of gray orks in {$v17}, while out gathering many of the materials needed for the crafting of the enchanted weapons.&#13;
+&#13;
+I would like of you to report to Oona Fern and to please see if you could be of any help to her. Here, please hand this letter I have written, to know that I have personally sent you to her. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Oona Fern.</ShortDescription>
+  <Filename>u18_help_for_silverley.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

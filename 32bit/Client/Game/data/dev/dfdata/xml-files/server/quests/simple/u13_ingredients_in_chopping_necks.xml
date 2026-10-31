@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Bloodzkul the Mage</QuestEndNpcName>
+  <QuestFinishedText>You have made contact with Bloodzkul the Mage.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Sickle</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Urzok the Councillor has asked you report to Bloodzkul the Mage.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Bloodzkul the Mage</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>4483.1387</x>
+        <y>343.09692</y>
+        <z>3273.9705</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2450</ID>
+  <Name>ingredients in chopping necks</Name>
+  <QuestStartText>Urzok the Councillor has asked you report to Bloodzkul the Mage.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>So, you are here to help with the preparation of the mages. Good, i can use the extra help.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Urzok the Councillor has asked you report to Bloodzkul the Mage.</ShortDescription>
+  <Filename>u13_ingredients_in_chopping_necks.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFSimpleQuest>

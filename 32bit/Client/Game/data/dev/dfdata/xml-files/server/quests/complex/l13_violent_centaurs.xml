@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>618</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>619</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>620</ID>
+  <Name>Violent Centaurs</Name>
+  <QuestStartText>The forest of {$l13} is located to the north of here. Within the forest dwell several sylvan species, amongst them the Centaur and the Ciel Fey.&#13;
+&#13;
+We have learned that the tribe of Centaurs based at {$l13} forest have viciously attacked and slaughtered one of our scouting parties. Minor attacks against our scouting parties are known to happen, especially when we enter their forest, but brutality of this kind has never been heard of. Until we can discover the cause behind these savage attacks against us, the centaurs must be dealt with.&#13;
+&#13;
+Go to Hornwood forest and deal with these centaurs. I want you to take the time to cut out their hearts. Such an act will definitely put some fear into them. Bring me back two Centaur Hearts.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather two Centaur Hearts</ShortDescription>
+  <Filename>l13_violent_centaurs.xml</Filename>
+  <TileLocation>l13</TileLocation>
+</SFComplexQuest>

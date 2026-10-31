@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>795</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>787</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>796</ID>
+  <Name>Island of the Dead</Name>
+  <QuestStartText>Over a hundred years ago, the Elflords had financed a campaign against a pirate island located southwest of here, at the mouth of the river Sirith. It was imperative that the Elflords gained control of this island because of it's strategical position. The military campaign against the pirates was successful. The pirates where beaten, but the Elflords had suffered many losses. Most of the brave mirdain warriors who had taken part in the campaign had fallen. It is said that the battle was so terrible, that the grounds upon the island remained blood stained red with the blood of the fallen for a hundred years.&#13;
+&#13;
+Now undead pirates have started appearing upon the island. If they traveled to the island by sea, or if the island itself spawned them, still remains a mystery. The undead pirates are using the island as a base for attacks on merchant ships. It is imperative that we remove this threat to Mirendil's trade. The Emerald Throne wishes to clear the island of these wondering undead pirates, and use it for the benefit of the mirdain people by establishing a naval base upon it.&#13;
+&#13;
+The Emerald Throne asks that you go to the pirate island and kill three Bonecrew Mutineers and one Bonecrew Marineer. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Bonecrew Mutineers and one Bonecrew Marineer.</ShortDescription>
+  <Filename>f20_island_of_the_dead.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

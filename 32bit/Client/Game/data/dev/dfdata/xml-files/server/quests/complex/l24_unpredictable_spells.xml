@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>658</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>659</ID>
+  <Name>Unpredictable Spells</Name>
+  <QuestStartText>In Melek's name I greet you. This is Dun Amsharra, base of the Radiant Circle.&#13;
+&#13;
+Here within these hollow remains of a once fierce and powerful dragon, the Mages of the Radiant Circle strive to create spells and magical items for the God-King Melek, in his quest for world domination.&#13;
+&#13;
+Recently we have been researching new spells, that have yet to be tested. Because of the unpredictable nature of each new spell, our Mages are in need of an area to safely conduct their experiments. Such an area has been located, ideal for our experiments, except for one problem. &#13;
+&#13;
+Revenants, magical constructs left behind by the once powerful Nithron, now occupy this area. Clear out the area to the west, so our Mages may conduct their experiments. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Leopard Revenants.</ShortDescription>
+  <Filename>l24_unpredictable_spells.xml</Filename>
+  <TileLocation>l24</TileLocation>
+</SFComplexQuest>

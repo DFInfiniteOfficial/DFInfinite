@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>674</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>675</int>
+    <int>676</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>677</ID>
+  <Name>An Eye for an Eye</Name>
+  <QuestStartText>Word had reached the Horned Circle in {$n23}, about our success in acquiring the Book of Greater Necromancy. While this has bought much satisfaction to the Circle, it has also reminded them of how the Skeleton Dragon God Cyriacus, managed to robe Melek, of one of his most gifted mage's. Now they feel it is time for a little revenge.&#13;
+&#13;
+The Horned Circle are a group of powerful individuals chosen by Melek, and no Alfar alive would dare to oppose them. Their word, is the word of Melek, and it seems we of the Radiant Circle have been given a task. We have been chosen by the Horned Circle to deliver a message to Cyriacus. To the south of here, is  situated a Severii Citadel, one of the largest in Nagast. It is known to us, that inside this fortified city is located the resting place of one of Cyriacus's most favored servant's. Kalruk. We are to infiltrate the city, find the Kalruk's tomb, and remove his skull. Use the action button, once you have found the tomb.&#13;
+&#13;
+The tomb is located in the southern part of the city. Should you accept to take on this mission, be prepared to do battle. Many of Cyriacus's undead minions are surely to be within the city, guarding the city from any intruder. Return with Kalruk's skull, and you will be well rewarded. Now go!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Locate the Kalruk's tomb, and bring back his skull.</ShortDescription>
+  <Filename>l24_an_eye_for_an_eye.xml</Filename>
+  <TileLocation>l24</TileLocation>
+</SFComplexQuest>

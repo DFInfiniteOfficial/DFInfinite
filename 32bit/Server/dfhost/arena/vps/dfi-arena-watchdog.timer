@@ -1,0 +1,11 @@
+# [arena 2026-10-23] Runs dfi-arena-watchdog.service every 60 s (first check 4 min after boot, after dfi-arena.service's own start).
+[Unit]
+Description=Darkfall Infinite ARENA host watchdog, every 60 s
+
+[Timer]
+OnBootSec=4min
+OnUnitInactiveSec=60s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

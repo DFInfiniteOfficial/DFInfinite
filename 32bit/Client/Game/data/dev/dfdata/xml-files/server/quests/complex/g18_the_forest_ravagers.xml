@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>540</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>541</ID>
+  <Name>The Forest Ravagers</Name>
+  <QuestStartText>The wilderness around our beautiful town has become infested with an elusive group of goblin brigands. Needless to say, these filthy degenerates have no respect for sacred trees or natural beauty, and they have already inflicted ugly scars on our precious forest. &#13;
+&#13;
+In order to prevent further defilement, we not only seek to kill as many goblins as possible, but also to confiscate their primitive axes, which might otherwise be picked up and used by other goblins. Since goblins are notoriously inept and lazy, it will take them a long time to make and replace any axes that are taken by us.&#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed, and then while targeting the remains use the action button. You may then drag items from his backpack and into your&#13;
+&#13;
+Return to me with four goblin axes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes. </ShortDescription>
+  <Filename>g18_the_forest_ravagers.xml</Filename>
+  <TileLocation>g18</TileLocation>
+</SFComplexQuest>

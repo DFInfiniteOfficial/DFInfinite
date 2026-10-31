@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3029</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3030</int>
+    <int>3031</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3032</ID>
+  <Name>Stealing their Faith</Name>
+  <QuestStartText>#PlayerName#. Your mission will be to enter the the melechar stronghold in Cieradan, locate the shrine or altar dedicated to Melek, and steal the unholy book of Melek. If you manage to complete this task, you would have definitely destroyed the faith and will of the melechar, but also delivered a powerful blow to the sinister alfar and their evil plans.&#13;
+&#13;
+Before you enter the melechar stronghold in Cieradan, I suggest you prepare yourself well. Many melechar have gathered within the Cieradan dungeon, and they will not be pleased to see you.&#13;
+&#13;
+Succeeding in this mission, will only the beginning. Once you have stolen the unholy book of Melek, therefor considerably weakening the melechar, the agents of Charybdis will launch a coordinated attack against all melechar in the region. &#13;
+&#13;
+If the alfar so badly desire to destroy us let them come themselves, and stop using others for their dirty work. This only proves how weak and cowardly the alfar really are. Just like their weak god.&#13;
+&#13;
+Now, back to the mission. The melechar stronghold is located in the Cieradan dungeon complex. It is to the northeast of here. The entrance to the dungeon is a hidden forest portal gate, locate among the many trees of the region. This I will mark on your map.&#13;
+&#13;
+Once inside, I cannot guide you to the exact location of the altar or shrine. When you have successfully found the unholy book of Melek, search for the portal to exit the dungeon, and head straight for Charybdis. Deliver the unholy book of Melek to Sylanae the Councillor.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Steal the unholy book of Melek.</ShortDescription>
+  <Filename>j18_stealing_their_faith.xml</Filename>
+  <TileLocation>j18</TileLocation>
+</SFComplexQuest>

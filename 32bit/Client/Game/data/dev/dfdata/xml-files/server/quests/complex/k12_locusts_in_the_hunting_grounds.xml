@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>461</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>462</ID>
+  <Name>Locusts in the Hunting Grounds</Name>
+  <QuestStartText>Welcome to Hunter's Moon, a village located near some of the finest hunting grounds in the Tribelands. Unfortunately, these grounds have become infested by hordes of goblins who are stripping the vegetation clean of anything that is even vaguely edible, while hunting prey animals to the verge of extinction. &#13;
+&#13;
+The plague of goblins must be dealt with as quickly as possible, before they do irreparable damage to the local hunting grounds. Hunt down and kill four of the goblins that have infested the once-beautiful lake district to the east of here. &#13;
+&#13;
+You have accepted Andor-kai s quest. Kill four goblins, then return to Hunter's Moon for your reward.  </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>k12_locusts_in_the_hunting_grounds.xml</Filename>
+  <TileLocation>k12</TileLocation>
+</SFComplexQuest>

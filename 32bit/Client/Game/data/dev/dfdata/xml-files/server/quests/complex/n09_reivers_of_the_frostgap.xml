@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2214</int>
+    <int>2215</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2179</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2216</ID>
+  <Name>Reivers of the Frostgap</Name>
+  <QuestStartText>You have proven yourself in combat against both the windlords and the children of the ice. It is my belief that you deserve to be given important missions for the Voice of Ymir.&#13;
+&#13;
+Your first task involves a group of pirates who are preying on trade ships along Dvergheim's northern coast. I want you to travel to the port village of Leengate and report for duty with Thargal {$n9}, the Voice of Ymir agent on the north coast. Leengate lies to the northwest of here, on the shore of the Frostgap sea. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Travel to Leengate and talk to Thargal {$n9}.</ShortDescription>
+  <Filename>n09_reivers_of_the_frostgap.xml</Filename>
+  <TileLocation>n09</TileLocation>
+</SFComplexQuest>

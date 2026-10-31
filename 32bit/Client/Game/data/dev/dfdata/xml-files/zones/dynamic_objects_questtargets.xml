@@ -1,0 +1,1109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Darkfall Infinite: quest skill-use target objects, placed by the GameLogic at start (DfQuestTargets).
+     Written by Source/tools/quest_check/make_quest_targets.py from the quests' "Target Use Skill" markers;
+     y = the walkable surface (terrain or placed level geometry) nearest to the marker height. Server data only. -->
+<SFLevelInfoFile>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Level>
+    <Guid>
+      <SFInteger Value="680"/>
+    </Guid>
+    <!-- e19 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- f20_use_skill_in_danathil.xml; marker "Wizards Tower" y 264.25; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_e19 statue for orb of history"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/e19 statue for orb of history.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Statue for Orb of History"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-11407.083" Y="264.360" Z="-2793.715"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="585"/>
+    </Guid>
+    <!-- f16 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- f16_the_sacred_tree.xml; marker "Green Dragon Lair" y 106.99; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_f16 the sacred tree"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/f16_the_sacred_tree.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="The Sacred Tree"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-10450.578" Y="107.028" Z="831.342"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="458"/>
+    </Guid>
+    <!-- g12 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- g12_statue_of_knowledge.xml; marker "Possible statue location" y 279.29; skill s_Mana Drain -->
+        <ResourceName>
+          <SFString Value="r_g12 statue for moonstaff"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/g12_statue_for_moonstaff.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Statue for Moonstaff"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-9648.547" Y="278.345" Z="4333.245"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="746"/>
+    </Guid>
+    <!-- g21 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- f20_use_skill_in_lake_garnadar.xml; marker "Lake Garnadar Ruins" y 223.43; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_g21 trapdoor for orb of history"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/g21 trapdoor for orb of history.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Trapdoor for Orb of History"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-9850.353" Y="223.704" Z="-4686.225"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="715"/>
+    </Guid>
+    <!-- h20 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- f20_use_skill_in_inarith.xml; marker "Inarith Graveyard" y 252.77; skill s_Mana Missile_Arcane -->
+        <ResourceName>
+          <SFString Value="r_h20 magic gravestone"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/h20_magic_gravestone.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Magic Gravestone"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-8816.543" Y="252.847" Z="-3546.613"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="524"/>
+    </Guid>
+    <!-- i14 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- i14_the_lone_tower.xml; marker "The Lone Tower" y 275.79; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_i14 chest for stone tablet"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/i14_chest_for_stone_tablet.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest for Stone Tablet"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-7512.547" Y="275.799" Z="2442.166"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="6931"/>
+    </Guid>
+    <!-- j13_dungeon1 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- j12_find_larren_tai_in_j13.xml; marker "Larethain Portal" y -2010.93; skill s_Use Object; marker (-6766.3, 344.6, 3643.5) is the Larethain dungeon entrance; placed inside j13_dungeon1 at its far end, beside spawnpoint j13_dungeon1_spawns_03.xml (204 m from the arrival point) -->
+        <ResourceName>
+          <SFString Value="r_j13 tomb of larren tai"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/j13_tomb_larren_tai.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Tomb of Larren Tai"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-6605.766" Y="-2012.554" Z="3627.017"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="589"/>
+    </Guid>
+    <!-- j16 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- i17_find_staff_in_j16.xml; marker "Green Crystal Tower" y 204.08; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_j16 tomb bad magic rod"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/j16_tomb_bad_magic_rod.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Tomb Bad Magic Rod"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-6668.859" Y="204.634" Z="587.275"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="653"/>
+    </Guid>
+    <!-- j18 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- j18_orb_within_a_statue.xml; marker "Statue" y 339.13; skill s_Mana Drain -->
+        <ResourceName>
+          <SFString Value="r_j18 statue for disease orb"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/j18_statue_for_disease_orb.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Statue for Disease Orb"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-6759.587" Y="339.320" Z="-1822.258"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="8541"/>
+    </Guid>
+    <!-- k18_dungeon1 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- j18_melechar_in_k18_dungeon.xml; marker "Cieradan Dungeon" y -2002.60; skill s_Use Object; marker (-5353.7, 254.1, -1987.1) is the Cieradan dungeon entrance; placed inside k18_dungeon1 at its far end, beside spawnpoint k18_dungeon1_spawns_02.xml (175 m from the arrival point) -->
+        <ResourceName>
+          <SFString Value="r_k18 altar melek"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/k18_altar_melek.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Altar Melek"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-5575.106" Y="-2004.060" Z="-1445.967"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="559"/>
+    </Guid>
+    <!-- l15 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- l14_use_skill_in_l15.xml; marker "Old Graveyard" y 224.54; skill s_Weapon Skills -->
+        <ResourceName>
+          <SFString Value="r_l15 marked gravestone"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/l15_marked_gravestone.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Marked Gravestone"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-4258.691" Y="224.681" Z="1940.261"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="783"/>
+    </Guid>
+    <!-- l22 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- l23_search_for_demon_hand.xml; marker "Windlord Village" y 280.18; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_l22 windlord chest"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/l22_windlord_chest.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Windlord Chest"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-4483.073" Y="280.257" Z="-5728.204"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="879"/>
+    </Guid>
+    <!-- l25 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- l25_a_little_revenge.xml; marker "Kalruk's Tomb" y 236.84; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_l25 tomb for kalruk skull"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/l25_tomb_for_kalruk_skull.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Tomb for Kalruk Skull"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-4512.007" Y="236.662" Z="-8722.436"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="401"/>
+    </Guid>
+    <!-- n10 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- n09_use_skill_in_gyldendard.xml; marker "Strange Pyramid" y 373.97; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_N10 strange mural"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/n10_strange_mural.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Strange Mural"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-2625.082" Y="363.736" Z="6666.606"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="433"/>
+    </Guid>
+    <!-- n11 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- n09_quest_item_in_n11.xml; marker "Nithron Ruins" y 438.73; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_N11 chest eiradan"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/n11_chest_eiradan.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Eiradan"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-2415.679" Y="438.761" Z="5433.639"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="721"/>
+    </Guid>
+    <!-- n20 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- m21_use_skill_in_sallesh.xml; marker "Old Severii Stronghold" y 267.21; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_n20 demonic tombstone"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/n20_demonic_tombstone.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Demonic Tombstone"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-2285.446" Y="264.292" Z="-3854.340"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="306"/>
+    </Guid>
+    <!-- o07 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- o08_quest_object_in_aegins_hall.xml; marker "Ogre Bosses" y 254.32; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_O07 chest aegin"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/o07_chest_aegin.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Aegin"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-1252.072" Y="249.010" Z="9887.934"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="434"/>
+    </Guid>
+    <!-- o11 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- p11_use_skill_in_stormlord_valley.xml; marker "Ogre Camp" y 228.40; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_O11 skeleton"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/o11_skeleton.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Skeleton"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-1386.058" Y="228.420" Z="5899.169"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="754"/>
+    </Guid>
+    <!-- o21 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- o21_for_the_temple.xml; marker "Severii fortress" y 322.07; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_o21 chest for symbol n map"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/o21_chest_for_symbol _n_map.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest for Symbol n Map"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-1371.834" Y="322.109" Z="-4479.367"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="882"/>
+    </Guid>
+    <!-- o25 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- p25_artifact_in_saenal.xml; marker "Chamber of Fire" y 283.01; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_o25 shrine for durganon"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/r_o25 shrine for durganon.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Shrine for Durganon"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-1656.701" Y="282.955" Z="-8676.872"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="10821"/>
+    </Guid>
+    <!-- o25_dungeon1 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- p25_rune_stone_in_saenal.xml; marker "Undead Dwarven City" y -2018.67; skill s_Use Object; marker (-1471.0, 249.0, -8773.9) is the Saenal dungeon entrance; placed inside o25_dungeon1 at its far end, beside spawnpoint o25_dungeon1_spawns_01.xml (283 m from the arrival point) -->
+        <ResourceName>
+          <SFString Value="r_o25 shrine for rune"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/r_o25 shrine for rune.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Shrine for Rune"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="-1562.491" Y="-2019.128" Z="-8582.971"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="340"/>
+    </Guid>
+    <!-- q08 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- q08_search_for_the_horn_of_the_five.xml; marker "Kobold Camp" y 220.15; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_q08 chest horn of five"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/q08_chest horn of five.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Horn of Five"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="704.374" Y="220.161" Z="8354.407"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="436"/>
+    </Guid>
+    <!-- q11 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- p11_use_skill_in_fire_hall.xml; marker "Veilron Hall" y 241.53; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_Q11 master blade"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/q11_master_blade.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Master Blade"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="409.804" Y="241.518" Z="5528.601"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="788"/>
+    </Guid>
+    <!-- q22 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- p22_find_the_symbol_1.xml; marker "Melechar Village" y 312.98; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_q23 melechar chest"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/q23_melechar_chest.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Melechar Chest"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="944.309" Y="308.048" Z="-5331.509"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+      <SFLevelObjectQuestTarget>
+        <!-- p22_find_the_symbol_1.xml; marker "Melechar Village" y 241.60; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_q23 melechar chest"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/q23_melechar_chest.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Melechar Chest"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="955.011" Y="236.571" Z="-6071.056"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="820"/>
+    </Guid>
+    <!-- q23 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- p22_find_the_symbol_1.xml; marker "Melechar Village" y 257.85; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_q23 melechar chest"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/q23_melechar_chest.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Melechar Chest"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="991.960" Y="255.932" Z="-6940.840"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="373"/>
+    </Guid>
+    <!-- r09 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- r07_use_skill_in_waneride.xml; marker "override" y 341.48; skill s_Use Object; marker (1390.2, 345.3, 8000.1) floats 24 m over the ground (321.3); the only floor near that height is the Nithron tower's upper floor (341.5) with a desk collection at (1384.6, 341.5, 8022.2): the shelf stands beside it -->
+        <ResourceName>
+          <SFString Value="r_r09 shelf"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/r09_shelf.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Shelf"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="1382.840" Y="341.567" Z="8022.230"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="8941"/>
+    </Guid>
+    <!-- s19_dungeon1 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- u19_use_skill_in_s19.xml; marker "Malaut Stronghold" y -2013.19; skill s_Use Object; marker (2506.8, 222.4, -2763.1) is the Northern Broadherne dungeon entrance; placed inside s19_dungeon1 at its far end, beside spawnpoint s19_dungeon1_spawns_01.xml (171 m from the arrival point) -->
+        <ResourceName>
+          <SFString Value="r_s19 malaut shrine"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/s19_malaut_shrine.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Malaut Shrine"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="2648.733" Y="-2015.250" Z="-2551.636"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="503"/>
+    </Guid>
+    <!-- t13 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- t12_use_skill_in_t13.xml; marker "Nithron Ruins" y 374.12; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_t13 chest endemoniad"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/t13_chest_endemoniad.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Endemoniad"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="3664.166" Y="374.225" Z="3819.789"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="535"/>
+    </Guid>
+    <!-- t14 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- t12_use_skill_in_silmah.xml; marker "Ruins" y 230.39; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_T14 tome of legend"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/t14_tome_of_legend.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Tome of Legend"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="3440.050" Y="230.359" Z="2204.946"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="567"/>
+    </Guid>
+    <!-- t15 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- t15_quest_item_in_t15.xml; marker "Ciel Fey Village" y 347.60; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_T15 chest sacred bough"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/t15_chest_sacred_bough.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Sacred Bough"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="3761.816" Y="347.623" Z="1117.614"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="727"/>
+    </Guid>
+    <!-- t20 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- u20_noonday_moon_in_t20.xml; marker "Queen's hoard" y 226.29; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_t20 chest for noonday"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/t20_chest for noonday.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest for Noonday"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="3311.343" Y="226.297" Z="-3875.780"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="791"/>
+    </Guid>
+    <!-- t22 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- u21_quest_object_in_t22.xml; marker "Nithron Ruins" y 237.97; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_T22 Chest"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/t22_chest002.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="3863.701" Y="237.984" Z="-5515.207"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="472"/>
+    </Guid>
+    <!-- u12 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- u12_the_fecund_leaf_in_u12.xml; marker "Nardath Ruins" y 359.08; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_U12 chest fecund leaf"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/u12_chest_fecund_leaf.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Fecund Leaf"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="4565.945" Y="359.105" Z="4658.130"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+      <SFLevelObjectQuestTarget>
+        <!-- u12_orb_of_decay_in_u12.xml; marker "Troll Lair" y 346.56; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_U12 chest orb of decay"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/u12_chest_orb_of_decay.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Orb of Decay"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="5045.617" Y="346.591" Z="4232.239"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="664"/>
+    </Guid>
+    <!-- u18 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- u18_shadow_tree_in_u18.xml; marker "Shadow Tree" y 231.11; skill s_Mana Drain -->
+        <ResourceName>
+          <SFString Value="r_U19 malevolent tree"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/u18_malevolent_tree002.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Malevolent Tree"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="4264.583" Y="231.252" Z="-1511.321"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="792"/>
+    </Guid>
+    <!-- u22 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- u21_quest_object_in_u22.xml; marker "Trolls hollow" y 216.88; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_U22 Chest"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/u22_chest002.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="4813.390" Y="216.904" Z="-5314.205"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="441"/>
+    </Guid>
+    <!-- v11 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- w12_use_skill_in_the_v11.xml; marker "Sadayel Shrine" y 308.87; skill s_Weapon Skills -->
+        <ResourceName>
+          <SFString Value="r_V11 shrine sadayel"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/v11_shrine_sadayel.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Shrine Sadayel"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="5373.535" Y="310.118" Z="5341.095"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="569"/>
+    </Guid>
+    <!-- v15 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- v15_shrine_in_v15.xml; marker "The Shrine of Memory" y 329.04; skill s_Weapon Skills -->
+        <ResourceName>
+          <SFString Value="r_V15 shrine of memory"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/v15_shrine_of_memory.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Shrine of Memory"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="5497.384" Y="327.622" Z="1744.076"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="442"/>
+    </Guid>
+    <!-- w11 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- w12_mark_of_morneid_in_laurgul.xml; marker "Kobold Strongman Camp" y 227.63; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_W11 chest mark of morneid"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/w11_chest_mark_of_morneid.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Mark of Morneid"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="6494.713" Y="227.658" Z="5729.288"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="443"/>
+    </Guid>
+    <!-- x11 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- x11_amber_harp_in_ital_laurgul.xml; marker "Sunken Nithron Ruins" y 224.67; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_x11 chest for amber harp"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/x11_chest_amber_lyre.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest for Amber Harp"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="8038.800" Y="224.680" Z="5841.981"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="475"/>
+    </Guid>
+    <!-- x12 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- w12_banegrail_in_x12.xml; marker "Selengard" y 236.44; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_X12 chest banegrail"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/x12_chest_banegrail.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Chest Banegrail"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="7847.753" Y="237.231" Z="4281.758"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="731"/>
+    </Guid>
+    <!-- x20 -->
+    <LevelObjectList>
+      <SFLevelObjectQuestTarget>
+        <!-- u21_find_the_chronicles_of_the_firstborn.xml; marker "Nithron Ruins" y 323.31; skill s_Use Object -->
+        <ResourceName>
+          <SFString Value="r_X20 shelf desk collection"/>
+        </ResourceName>
+        <DescriptionFilename>
+          <SFString Value="prop/all/quest_targets/x20_shelf_misc_desk_collection_01.xml"/>
+        </DescriptionFilename>
+        <DisplayName>
+          <SFString Value="Shelf Desk Collection"/>
+        </DisplayName>
+        <Position>
+          <SFVector3 X="7704.341" Y="323.282" Z="-3356.407"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+      </SFLevelObjectQuestTarget>
+    </LevelObjectList>
+  </Level>
+</SFLevelInfoFile>

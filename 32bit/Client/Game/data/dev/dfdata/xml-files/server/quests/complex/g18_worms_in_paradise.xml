@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>538</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>539</ID>
+  <Name>Worms in Paradise</Name>
+  <QuestStartText>Welcome to Leafhelm, a village which is thrice blessed by the waters of the sacred Caelie river. Due to its natural beauty and its many seasonal festivals, Leafhelm is a popular destination for both pilgrims and more pleasure-seeking travellers. The Mirdain capital of {$h18} lies to the east of here, while the Serene Spire - an ancient center of magical study - lies to the north. &#13;
+&#13;
+Unfortunately, the tranquility of Leafhelm has recently been disturbed by the arrival of a wandering band of goblins. These green-skinned brigands have proved to be quite resourceful, and so far they have eluded the hunting parties of our city guard. &#13;
+&#13;
+The village council would like you to seek out and kill the goblins, who were last seen to the northeast of Leafhelm, dangerously close to the {$h18} road. Kill four goblins then return to me for your reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>g18_worms_in_paradise.xml</Filename>
+  <TileLocation>g18</TileLocation>
+</SFComplexQuest>

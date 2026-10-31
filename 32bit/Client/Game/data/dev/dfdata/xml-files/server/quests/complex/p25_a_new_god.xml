@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Shadow Salient</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>827</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>820</int>
+    <int>821</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>828</ID>
+  <Name>A New God?</Name>
+  <QuestStartText>After the dwarves came back as undead, not only have they rebuilt their city, but also found faith in a new god. We must discover who this new god is. Only then would we be able to weaken the strength of the undead dwarves.&#13;
+&#13;
+Our agents have returned with information about a shrine inside the undead city. Inside this shine there is an item, an artifact. This artifact is believed to be from their new found god. It is this item, this artifact, that is giving new found strength to the undead dwarves. It is this item that seems to have brought the dwarves back from the dead. &#13;
+&#13;
+You will infiltrate the city, find the shine, and bring back this artifact. Go into the undead city, and bring back this artifact of this unknown god the undead dwarves are worshiping.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Dekazu Fearweaver. Go and retrieve the artifact from the city of the undead dwarves.</ShortDescription>
+  <Filename>p25_a_new_god.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFComplexQuest>

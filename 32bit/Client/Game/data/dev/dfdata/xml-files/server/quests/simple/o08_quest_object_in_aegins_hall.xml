@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Inside the badly scratched and dented chest you find a golden scepter which seems to glow with untapped power. It matches the description of the fabled, long-lost scepter which was once wielded by the Ice Demon Aegin. Bring Aegin's Scepter to Garin Silvervault in Wintercrown.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_O07 chest aegin</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search for Aegin's Scepter.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Ogre Bosses</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-1252.0718</x>
+        <y>254.31953</y>
+        <z>9887.934</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>3054</ID>
+  <Name>quest object in aegins hall</Name>
+  <QuestStartText>You have accepted a quest from Kanute Wayfarer. You have been asked to search for Aegin's Scepter. Once you have successfully retrieved the Aegin's scepter, bring it to Garin Silvervault in Wintercrown.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for Aegin's Scepter. </ShortDescription>
+  <Filename>o08_quest_object_in_aegins_hall.xml</Filename>
+  <TileLocation>o08</TileLocation>
+</SFSimpleQuest>

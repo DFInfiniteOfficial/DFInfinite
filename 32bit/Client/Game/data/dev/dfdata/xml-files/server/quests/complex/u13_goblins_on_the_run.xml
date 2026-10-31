@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>208</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>209</ID>
+  <Name>Goblins on the Run</Name>
+  <QuestStartText>There are some goblins who don't know their place in the world, which is to always do what the orks tell them. Two days ago, a goblin slave gang overwhelmed and killed their masters before fleeing into a nearby swamp. We must hunt down each and every one of these rebels, thereby showing all goblins that insubordination carries a terrible cost.&#13;
+&#13;
+Luckily, goblins are helplessly lost without an ork to whip them around and shout orders at them. In fact, some of the escaped slaves have already begun to drift back towards Chopping Necks in search of food and shelter. Yesterday, travelers reported seeing small, green-skinned creatures which were skulking about in the ruins just north of town.&#13;
+&#13;
+I want you to teach the escaped goblins a lesson by killing four of them.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>u13_goblins_on_the_run.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

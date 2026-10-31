@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2559</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>525</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>526</ID>
+  <Name>Timber for neissur</Name>
+  <QuestStartText>We are planning to build a series of new watchtowers along the roads to {$n23} and Yishku. In order to complete this project, we first need to accumulate large amounts of timber, which is the most important building material in the towers we plan to build.&#13;
+&#13;
+If you want to help us with this, you need to bring a tool called a Wood Axe to the trees around town. If you don't already own such a tool, you may buy one from Talduk the Merchant.&#13;
+&#13;
+Only larger trees are suitable for woodcutting. When you're facing such a tree while holding a Wood Axe, you will be informed if the tree is suitable for harvesting. When you have determined that the tree is suitable for harvesting, you may begin the procedure of extracting wood using your Wood Axe.&#13;
+&#13;
+I want you to bring me five units of timber.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Neissur the Blacksmith. Gather five units of timber. </ShortDescription>
+  <Filename>o23_timber_for_neissur.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFComplexQuest>

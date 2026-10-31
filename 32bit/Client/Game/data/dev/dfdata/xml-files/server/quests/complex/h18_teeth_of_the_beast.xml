@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3045</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3046</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3047</ID>
+  <Name>Teeth of the Beast</Name>
+  <QuestStartText>There is one more ingredient that I need at the moment, but gathering it is a very dangerous task.&#13;
+&#13;
+To the east of here, in the region of Lower Eredras, next to the castle of the once powerful wizard Siledin, there is a Beastman village. Now, if you didn't know, Beastmen are one of our most hated and ancient enemies. Not as hated as the alfar, but hated enough that any excuse to kill Beastmen is always welcomed.&#13;
+&#13;
+As I see it, since the Beastmen can provide us with a very good material that can be used for creating magical weapons and armors, I believe it is time to kill some Beastmen. This material happens to be their teeth. &#13;
+&#13;
+I want you to go to the Beastman village in Lower Eredras and to harvest for me gather for me three Beastman Teeth.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three Beastman Teeth.</ShortDescription>
+  <Filename>h18_teeth_of_the_beast.xml</Filename>
+  <TileLocation>h18</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2217</int>
+    <int>2218</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2181</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2246</ID>
+  <Name>The Tainted Harvest</Name>
+  <QuestStartText>There are those dwarves who find the Path of Ymir to be too arduous, and who abandon it in preference of the dark teachings of Sahul, a deity whose home is the trackless and nameless caverns at the center of the world. &#13;
+&#13;
+Upon drinking Sahul's liquid taint, these fallen dwarves become svartdvergir, cursed creatures whose only release lies in death. When they are slain, the taint of Sahul may be extracted from their bodies and destroyed. &#13;
+&#13;
+The Voice of Ymir wants you to remove three units of Sahul's Darktaint from svartdvergir.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three units of Sahul's Darktaint.</ShortDescription>
+  <Filename>n08_the_tainted_harvest.xml</Filename>
+  <TileLocation>n08</TileLocation>
+</SFComplexQuest>

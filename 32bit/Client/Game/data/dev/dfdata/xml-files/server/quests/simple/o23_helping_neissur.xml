@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Neissur the Blacksmith </QuestEndNpcName>
+  <QuestFinishedText>You have located Neissur the Blacksmith.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Pickaxe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Wood Axe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Irshanta the Councillor has asked you to report to Neissur the Blacksmith.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Neissur the Blacksmith</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-1317.0986</x>
+        <y>265.77603</y>
+        <z>-6397.2524</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2558</ID>
+  <Name>helping neissur</Name>
+  <QuestStartText>Irshanta the Councillor has asked you to report to Neissur the Blacksmith.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>So, Irshanta has managed to find the time to send somebody to help me. Good then, let us get to work.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Irshanta the Councillor has asked you to report to Neissur the Blacksmith.</ShortDescription>
+  <Filename>o23_helping_neissur.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFSimpleQuest>

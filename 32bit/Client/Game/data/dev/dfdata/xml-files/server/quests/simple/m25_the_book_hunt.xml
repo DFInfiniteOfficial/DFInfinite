@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>The chest contains a large black book. The cover is engraved with blood red writings which read the Book of Greater Necromancy. As you hold the book, you temporarily feel a sudden loss in strength, as if life itself was leaving your body. Return the book to Nealah to claim your reward.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_m25 shelf for necromancy book</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search the Severii Citadel for Kalruk's book of necromancy.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Severii Citadel</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-3587.512</x>
+        <y>297.3985</y>
+        <z>-8961.18</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>664</ID>
+  <Name>the book hunt</Name>
+  <QuestStartText>You have accepted a quest from Naelah Ghostshard. Search the Severii Citadel for Kalruk's book of necromancy.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search the Severii Citadel for Kalruk's book of necromancy.</ShortDescription>
+  <Filename>m25_the_book_hunt.xml</Filename>
+  <TileLocation>m25</TileLocation>
+</SFSimpleQuest>

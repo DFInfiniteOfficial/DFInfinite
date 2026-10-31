@@ -1,0 +1,183 @@
+r_Armor Full Plate Arms	LAYER_ARMS
+r_Armor Full Plate Elbows	LAYER_ELBOW
+r_Armor Full Plate Footwear	LAYER_SHOES
+r_Armor Full Plate Girdle	LAYER_GIRDLE
+r_Armor Full Plate Hands	LAYER_GLOVES
+r_Armor Full Plate Helmet	LAYER_HELMET
+r_Armor Full Plate Legs	LAYER_GREAVES
+r_Armor Full Plate Pants	LAYER_PANTSARMOR
+r_Armor Full Plate Shoulders	LAYER_SHOULDERS
+r_Armor Full Plate Torso	LAYER_TORSO
+r_Armor Plate Elbows	LAYER_ELBOW
+r_Armor Plate Girdle	LAYER_GIRDLE
+r_Armor Plate Helmet	LAYER_HELMET
+r_Armor Plate Legs	LAYER_GREAVES
+r_Armor Plate Shoulders	LAYER_SHOULDERS
+r_Armor Plate Torso	LAYER_TORSO
+r_Armor Chain Arms	LAYER_ARMS
+r_Armor Chain Pants	LAYER_PANTSARMOR
+r_Armor Chain Torso	LAYER_TORSO
+r_Armor Scale Arms	LAYER_ARMS
+r_Armor Scale Boots	LAYER_SHOES
+r_Armor Scale Elbows	LAYER_ELBOW
+r_Armor Scale Girdle	LAYER_GIRDLE
+r_Armor Scale Hands	LAYER_GLOVES
+r_Armor Scale Helmet	LAYER_HELMET
+r_Armor Scale Legs	LAYER_GREAVES
+r_Armor Scale Pants	LAYER_PANTSARMOR
+r_Armor Scale Shoulders	LAYER_SHOULDERS
+r_Armor Scale Torso	LAYER_TORSO
+r_Armor Studded Arms	LAYER_ARMS
+r_Armor Studded Elbows	LAYER_ELBOW
+r_Armor Studded Girdle	LAYER_GIRDLE
+r_Armor Studded Legs	LAYER_GREAVES
+r_Armor Studded Pants	LAYER_PANTSARMOR
+r_Armor Studded Shoulders	LAYER_SHOULDERS
+r_Armor Studded Torso	LAYER_TORSO
+r_Armor Leather Arms	LAYER_ARMS
+r_Armor Leather Boots	LAYER_SHOES
+r_Armor Leather Elbows	LAYER_ELBOW
+r_Armor Leather Girdle	LAYER_GIRDLE
+r_Armor Leather Hands	LAYER_GLOVES
+r_Armor Leather Helmet	LAYER_HELMET
+r_Armor Leather Legs	LAYER_GREAVES
+r_Armor Leather Pants	LAYER_PANTSARMOR
+r_Armor Leather Shoulders	LAYER_SHOULDERS
+r_Armor Leather Torso	LAYER_TORSO
+r_Armor Padded Arms	LAYER_ARMS
+r_Armor Padded Helmet	LAYER_HELMET
+r_Armor Padded Pants	LAYER_PANTSARMOR
+r_Armor Padded Torso	LAYER_TORSO
+r_Armor Bone Arms	LAYER_ARMS
+r_Armor Bone Elbows	LAYER_ELBOW
+r_Armor Bone Girdle	LAYER_GIRDLE
+r_Armor Bone Helmet	LAYER_HELMET
+r_Armor Bone Legs	LAYER_GREAVES
+r_Armor Bone Pants	LAYER_PANTSARMOR
+r_Armor Bone Shoulders	LAYER_SHOULDERS
+r_Armor Bone Torso	LAYER_TORSO
+r_Armor Banded Arms	LAYER_ARMS
+r_Armor Banded Elbows	LAYER_ELBOW
+r_Armor Banded Girdle	LAYER_GIRDLE
+r_Armor Banded Helmet	LAYER_HELMET
+r_Armor Banded Legs	LAYER_GREAVES
+r_Armor Banded Pants	LAYER_PANTSARMOR
+r_Armor Banded Shoulders	LAYER_SHOULDERS
+r_Armor Banded Torso	LAYER_TORSO
+r_Bastard Sword	LAYER_WEAPON
+r_Blightmaul	LAYER_WEAPON
+r_Bloodleech	LAYER_WEAPON
+r_Broomstick	LAYER_WEAPON
+r_Brutal Mace	LAYER_WEAPON
+r_Brutal Sword	LAYER_WEAPON
+r_Composite Club	LAYER_WEAPON
+r_Cronus	LAYER_WEAPON
+r_Dawnrazor	LAYER_WEAPON
+r_Decapitator	LAYER_WEAPON
+r_Deepblade	LAYER_WEAPON
+r_Dwarven Greatsword	LAYER_WEAPON
+r_Ember Squirrel Masher	LAYER_WEAPON
+r_Hexbringer	LAYER_WEAPON
+r_Icestorm	LAYER_WEAPON
+r_Ironthorn	LAYER_WEAPON
+r_Mercian Mace	LAYER_WEAPON
+r_Nodachi	LAYER_WEAPON
+r_Orkish Waraxe	LAYER_WEAPON
+r_Orkish Warhammer	LAYER_WEAPON
+r_Rams Head	LAYER_WEAPON
+r_Redeemer	LAYER_WEAPON
+r_Revenant Halberd	LAYER_WEAPON
+r_Spetum	LAYER_WEAPON
+r_Throatripper	LAYER_WEAPON
+r_Veilcutter	LAYER_WEAPON
+r_Warhymn	LAYER_WEAPON
+r_Wormtusks	LAYER_WEAPON
+r_Zombie Sword	LAYER_WEAPON
+r_Zombie Twohander	LAYER_WEAPON
+r_Alfar Buckler	LAYER_SHIELD
+r_Blade Shield	LAYER_SHIELD
+r_Corner Shield	LAYER_SHIELD
+r_Cultist Shield	LAYER_SHIELD
+r_Earthrune	LAYER_SHIELD
+r_Guardian	LAYER_SHIELD
+r_Heater	LAYER_SHIELD
+r_Masquerade	LAYER_SHIELD
+r_Orkish Round Shield	LAYER_SHIELD
+r_Reinforced Blade Shield	LAYER_SHIELD
+r_Round Shield	LAYER_SHIELD
+r_Wooden Buckler	LAYER_SHIELD
+r_Bolt Thrower	LAYER_WEAPON
+r_Conscript Bow	LAYER_WEAPON
+r_Cursed Bow	LAYER_WEAPON
+r_Feeble Bow	LAYER_WEAPON
+r_Mercian Composite Bow	LAYER_WEAPON
+r_Orkish Strongbow	LAYER_WEAPON
+r_Ravenous	LAYER_WEAPON
+r_Spider Bow	LAYER_WEAPON
+r_Spiked Bow	LAYER_WEAPON
+r_Warbow	LAYER_WEAPON
+r_Alfar Staff	LAYER_WEAPON
+r_Blackbolt	LAYER_WEAPON
+r_Cursecaller	LAYER_WEAPON
+r_Lightstealer	LAYER_WEAPON
+r_Mahirim Tribal Staff	LAYER_WEAPON
+r_Mercian Mage Staff	LAYER_WEAPON
+r_Mercian Wizard Staff	LAYER_WEAPON
+r_Mirdain Spellstaff	LAYER_WEAPON
+r_Orkish Boomstick	LAYER_WEAPON
+r_Tyrantsmight	LAYER_WEAPON
+r_Arcane Ring	LAYER_RINGS
+r_Band	LAYER_RINGS
+r_Beads	LAYER_NECK
+r_Beast Charm	LAYER_NECK
+r_Bone Amulet	LAYER_NECK
+r_Bone Earrings	LAYER_RIGHT_EAR
+r_Choker	LAYER_NECK
+r_Crystal Earrings	LAYER_RIGHT_EAR
+r_Crystal Ring	LAYER_RINGS
+r_Diamond Earrings	LAYER_RIGHT_EAR
+r_Gemstone Carcanet	LAYER_NECK
+r_Gnoll Collar	LAYER_NECK
+r_Goblin Choker	LAYER_NECK
+r_Gold Earrings	LAYER_RIGHT_EAR
+r_Gold Ring	LAYER_RINGS
+r_Heart Locket	LAYER_NECK
+r_Iron Ring	LAYER_RINGS
+r_Medallion	LAYER_NECK
+r_Ornated Ring	LAYER_RINGS
+r_Pearl Earrings	LAYER_RIGHT_EAR
+r_Ring	LAYER_RINGS
+r_Ruby Ring	LAYER_RINGS
+r_Runic Band	LAYER_RINGS
+r_Serpent Ring	LAYER_RINGS
+r_Signet Ring	LAYER_RINGS
+r_Silver Necklace	LAYER_NECK
+r_Silver Ring	LAYER_RINGS
+r_Simple Earrings	LAYER_RIGHT_EAR
+r_Simple Ring	LAYER_RINGS
+r_Small Earrings	LAYER_RIGHT_EAR
+r_Spiked Collar	LAYER_NECK
+r_Star Pendant	LAYER_NECK
+r_Troll Amulet	LAYER_NECK
+r_Wyrd Amulet	LAYER_NECK
+r_Elixir of Life	LAYER_NONE
+r_Elixirs	LAYER_NONE
+r_Potion Clean Slate	LAYER_NONE
+r_Potion Clear Mind	LAYER_NONE
+r_Potion First Aid	LAYER_NONE
+r_Potion Health Major	LAYER_NONE
+r_Potion Health Minor	LAYER_NONE
+r_Potion Health Moderate	LAYER_NONE
+r_Potion Mana Major	LAYER_NONE
+r_Potion Mana Minor	LAYER_NONE
+r_Apple	LAYER_NONE
+r_Apple Pie	LAYER_NONE
+r_Bass Sushi	LAYER_NONE
+r_Blueberries	LAYER_NONE
+r_Bread	LAYER_NONE
+r_Carrot	LAYER_NONE
+r_Carrot Soup	LAYER_NONE
+r_Cheese	LAYER_NONE
+r_Cod Sushi	LAYER_NONE
+r_Cooked Cod	LAYER_NONE
+r_Arrows	LAYER_NONE

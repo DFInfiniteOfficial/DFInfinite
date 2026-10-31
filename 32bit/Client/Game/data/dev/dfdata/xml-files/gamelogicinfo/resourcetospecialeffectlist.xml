@@ -1,0 +1,29 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+	<SFMapping ResourceName="r_Kraken" SpecialEffectName="se_kraken_water_splashes_01" />
+	<SFMapping ResourceName="r_Demon" SpecialEffectName="se_demon_fire_01" />
+	<SFMapping ResourceName="r_Shadow Spirit" SpecialEffectName="se_mob_shadow_glow_01" />
+	<SFMapping ResourceName="r_Sea Fortress Base" SpecialEffectName="se_fs_no_touch" />
+	<SFMapping ResourceName="r_Player Use Flag 01" SpecialEffectName="se_treasure_marker_01" />
+	<SFMapping ResourceName="r_Player Use Flag 02" SpecialEffectName="se_treasure_marker_02" />
+	<SFMapping ResourceName="r_Player Use Flag 03" SpecialEffectName="se_treasure_marker_03" />
+	<!--
+    <SFMapping ResourceName="r_Kobold Scrounger" SpecialEffectName="pumpkin_head_03" />
+    <SFMapping ResourceName="r_Kobold Scrapper" SpecialEffectName="pumpkin_head_03" />
+    <SFMapping ResourceName="r_Kobold Raider" SpecialEffectName="pumpkin_head_04" />
+    <SFMapping ResourceName="r_Kobold Shaman" SpecialEffectName="pumpkin_head_03" />
+    <SFMapping ResourceName="r_Kobold Strongman" SpecialEffectName="pumpkin_head_04" />
+    <SFMapping ResourceName="r_Hivekin Broodguard" SpecialEffectName="pumpkin_head_05" />
+    <SFMapping ResourceName="r_Hivekin Forager" SpecialEffectName="pumpkin_head_05" />
+    <SFMapping ResourceName="r_Hivekin Soldier" SpecialEffectName="pumpkin_head_05" />
+    <SFMapping ResourceName="r_Hivekin Queen" SpecialEffectName="pumpkin_head_06" />
+    <SFMapping ResourceName="r_Scumling Worker" SpecialEffectName="pumpkin_head_05" />
+    <SFMapping ResourceName="r_Scumling Guard" SpecialEffectName="pumpkin_head_05" />
+    <SFMapping ResourceName="r_Scumling Queen" SpecialEffectName="pumpkin_head_06" />
+    <SFMapping ResourceName="r_Goblin Fighter" SpecialEffectName="pumpkin_head_01" />
+    <SFMapping ResourceName="r_Goblin Marauder" SpecialEffectName="pumpkin_head_01" />
+    <SFMapping ResourceName="r_Goblin Scout" SpecialEffectName="pumpkin_head_01" />
+    <SFMapping ResourceName="r_Goblin Shaman" SpecialEffectName="pumpkin_head_01" />
+    <SFMapping ResourceName="r_Goblin Warlord" SpecialEffectName="pumpkin_head_02" />
+	-->
+</XML>

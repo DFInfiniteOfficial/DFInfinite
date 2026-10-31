@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>648</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>649</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>650</ID>
+  <Name>Trouble with Svartdvergir</Name>
+  <QuestStartText>Many legends and ancient books, talk about artifacts and magical items once created by the powerful Nithron, a race of giants who ruled Agon for centuries, before disappearing without a trace. These artifact can prove to be a curse to us all, if they find their way into the wrong hands.&#13;
+&#13;
+As you might understand, the Circle of Neith is very keen in locating and retrieving such items.  But it seems that we are not alone in this quest. One of our agents has informed us of a group of Svartdvergir, worshippers of the vile god Sahul, moving towards our headquarters, here in  Moonclaw.&#13;
+&#13;
+These Svartdvergir must be swiftly dealt with, so we may send a message to all that nobody can interfere with the Circle of Neith. They were last seen in the Mathyra region south of here. Kill six Svartdvergir. &#13;
+&#13;
+&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Svartdvergir.</ShortDescription>
+  <Filename>h13_trouble_with_svartdvergir.xml</Filename>
+  <TileLocation>h13</TileLocation>
+</SFComplexQuest>

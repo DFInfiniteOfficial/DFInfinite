@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2641</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>578</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>579</ID>
+  <Name>A Warning in King's Holdfast</Name>
+  <QuestStartText>For some unknown reason, most goblins share an irrational fear of magic. We should try to exploit this fear in our efforts to drive the invading goblins out of our lands. &#13;
+ &#13;
+Every mirdain who travels through greenskin territory is asked to cast twenty Mana Missiles against the Goblins, just to remind them that all mirdain master at least some rudimentary magic.&#13;
+&#13;
+In order to cast Mana Missile, or any other spell, you need to wield a magestaff. If you don't own one already, you may purchase one from any arcanist shop, such as Aergeir the Arcanist. Once you own a staff, you may equip it by dragging it from your inventory and onto your character's paperdoll. &#13;
+&#13;
+While wielding your magestaff, from your Spells options select Lesser Magic. Finally choose Mana Missile to ready this specific spell for use. You may now unleash Mana Missile repeatedly. &#13;
+&#13;
+Cast twenty Mana Missiles against the Goblins.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Cast twenty Mana Missiles against the Goblins.</ShortDescription>
+  <Filename>h19_a_warning_in_kings_holdfast.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFComplexQuest>

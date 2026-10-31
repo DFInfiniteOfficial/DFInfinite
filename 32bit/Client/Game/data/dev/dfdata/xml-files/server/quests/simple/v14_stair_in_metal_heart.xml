@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Strongar the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>You have located Strongar the Blacksmith.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Pickaxe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Wood Axe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Bosork. Report to Strongar the Blacksmith.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Strongar the Blacksmith</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>5935.12</x>
+        <y>244.05473</y>
+        <z>2969.726</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2458</ID>
+  <Name>stair in metal heart</Name>
+  <QuestStartText>You have accepted a quest from Bosork. Report to Strongar the Blacksmith.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>The Small Stair is almost complete. Only a little more work is need for its completion.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Bosork. Report to Strongar the Blacksmith.</ShortDescription>
+  <Filename>v14_stair_in_metal_heart.xml</Filename>
+  <TileLocation>v14</TileLocation>
+</SFSimpleQuest>

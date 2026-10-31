@@ -1,0 +1,2587 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFLevelInfoFile>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Level>
+    <Guid>
+      <SFInteger Value="550"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-13400.952" Y="270.6712" Z="1044.7566"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Fulhanyth"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="822"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="2224.5427" Y="223.38496" Z="-6551.8296"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Nekaria"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="817"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-2546.8623" Y="221.30667" Z="-6982.0"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Shoal"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="816"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-3711.6917" Y="282.31885" Z="-7058.291"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.44000006" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Bel-Melek"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="818"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-1462.3807" Y="261.30267" Z="-6369.2554"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Northern Sorgom"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="282"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="6622.514" Y="229.75143" Z="11110.95"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Yachlan"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="557"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6752.4766" Y="226.19116" Z="2031.6895"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Cloudshield"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="286"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="11235.619" Y="225.23769" Z="11248.577"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Tlaloc"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="284"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="8597.403" Y="250.81763" Z="10639.877"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.17499988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Tolenque"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="257"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="13814.481" Y="231.73851" Z="11410.685"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Seranal"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="574"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="10870.618" Y="240.86897" Z="1542.4572"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Seatusk"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="814"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-5344.8633" Y="228.61401" Z="-6794.5874"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Obad"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="572"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="8321.71" Y="229.68033" Z="1155.3812"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ahraghat"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="270"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-5468.9507" Y="226.21182" Z="10723.398"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Infarek"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="810"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-9815.353" Y="226.42525" Z="-6301.7085"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.13749927" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Kayil"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="568"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4735.6226" Y="223.86505" Z="1431.1335"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater ork"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ondmark"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="306"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-1484.9496" Y="219.96007" Z="9407.036"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.4725007" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Aegin's Hall"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="309"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="1178.7537" Y="219.80835" Z="9664.008"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.2075001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Nordakyst"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="308"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="409.73315" Y="224.45021" Z="9408.362"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.077499956" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater dwarf"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ringfain"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="785"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-2895.5735" Y="230.2733" Z="-6027.3896"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Deep Yishku"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="796"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="9080.585" Y="220.2898" Z="-5832.484"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.31999984" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Lower Silvertown"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="527"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-4264.494" Y="233.76578" Z="2177.24"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.7824996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mahirim"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Nightspire"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="521"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-10272.8955" Y="293.6234" Z="2869.329"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Buckmere"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="319"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="11309.38" Y="256.71466" Z="9849.942"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Lake Kitnatl"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="523"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-8759.709" Y="309.24014" Z="2616.6426"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.114999995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mahirim"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Amurranyr"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="288"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="12502.419" Y="327.13373" Z="10867.873"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Iyrtan's Shadow"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="773"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-15020.274" Y="218.57672" Z="-5797.285"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.06250001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Mirrorsea"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="294"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-13352.117" Y="226.09438" Z="10019.151"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Hvergelmir"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="780"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-7840.303" Y="257.2699" Z="-5502.0303"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Fanhadar"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="537"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="5853.534" Y="247.53212" Z="2888.8545"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.65999997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater ork"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Fire Run"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="883"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-888.42377" Y="220.52054" Z="-8912.009"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Niasha"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1036"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-7436.5327" Y="225.8823" Z="-13635.402"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ikhanlaj"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="339"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-210.61482" Y="244.30916" Z="8509.756"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater dwarf"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Southwestern Ringfain"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="618"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-9855.553" Y="478.82294" Z="-786.7744"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mirdain"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Iriendir"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="350"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="11211.991" Y="254.39072" Z="8828.456"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Xilandau"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="616"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-12084.075" Y="244.31017" Z="-608.42944"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Lisaedan"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="622"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-5661.411" Y="229.56299" Z="-877.6547"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Thandil"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="892"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="8452.4375" Y="220.97287" Z="-8618.109"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Simiran"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1030"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-14308.834" Y="286.5351" Z="-14311.27"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Fahnark"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="870"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-13515.89" Y="223.27835" Z="-8405.219"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Wadiyat"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="635"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="7496.7905" Y="227.3819" Z="-864.745"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.22500002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Wetstone"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="333"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6512.2324" Y="230.03906" Z="8572.145"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Sorvats"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="875"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-8700.166" Y="219.27782" Z="-9046.63"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="El'Kali"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1047"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="3187.3662" Y="222.28946" Z="-14108.353"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Bindarlak"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="329"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-10819.668" Y="226.2263" Z="8371.697"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Snow Run"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="851"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-832.3563" Y="341.0852" Z="-7426.847"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Sorgom"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="375"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="3324.1614" Y="227.48311" Z="7818.3525"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Osdnak"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1064"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-12096.225" Y="226.02582" Z="-15210.934"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Elhoujiar"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="369"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-2565.4045" Y="442.17938" Z="7836.155"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.05750001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater dwarf"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Thorsland"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="371"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-515.55225" Y="349.91748" Z="7325.7764"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater dwarf"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ymir's Tear"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="370"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-1058.0476" Y="339.37787" Z="7697.4976"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.5649999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater dwarf"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Western Heimdal Plains"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="383"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="12160.368" Y="226.16833" Z="7927.4834"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Alemtau"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1061"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-15086.088" Y="227.61446" Z="-15347.066"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ardanat"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="593"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-2669.3047" Y="218.07028" Z="151.12854"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Hintenfau"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="352"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="12497.249" Y="226.17464" Z="8327.702"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Kecculti"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="597"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="1521.0991" Y="226.12996" Z="972.53577"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.4099999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ellindel"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="601"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="5562.4043" Y="220.31262" Z="625.8432"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Shadowbourne"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="847"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-4406.946" Y="218.19685" Z="-7777.458"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Dun Amsharra"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="845"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-7056.5044" Y="219.18315" Z="-7576.73"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Azundar"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="957"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="10097.64" Y="230.4261" Z="-10926.738"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.13999966" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Nahenar"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="411"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="7759.8477" Y="223.67542" Z="6800.811"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Orshak"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="685"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6723.066" Y="290.9391" Z="-2689.8555"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mirdain"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Krisathel"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="952"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4457.0703" Y="224.66531" Z="-11255.029"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.20499998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Dungalak"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="683"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-8451.384" Y="228.14229" Z="-2751.716"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-2.0372681E-10" Y="-0.022499483" Z="0.03249998"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mirdain"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Western Valahir"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="954"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="6226.9214" Y="231.66501" Z="-10520.631"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.2349999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Kasdim"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="680"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-11491.822" Y="227.46985" Z="-2444.1384"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Danathil"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="406"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="2594.373" Y="338.1769" Z="6782.444"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.12249988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Jarngrim"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="404"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="190.45432" Y="228.34125" Z="6533.631"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater dwarf"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Eastern Idawoll"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="941"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6853.699" Y="226.74327" Z="-10601.433"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.1349999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Jhali"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="937"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-10965.955" Y="278.79468" Z="-10947.434"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Irrarat"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="939"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-8983.171" Y="225.63013" Z="-10964.134"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ozenlat"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="696"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4776.5083" Y="233.04018" Z="-2635.5405"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.009999968" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater human"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Sanguine"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="697"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="5385.259" Y="217.46112" Z="-2532.6912"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.11000008" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater human"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Heart of Eanna"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="695"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="3697.7751" Y="229.0162" Z="-2668.6953"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.11749998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater human"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Monkfield"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="935"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-12938.708" Y="234.97546" Z="-10484.271"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Tahonrah"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="691"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-761.35583" Y="277.05508" Z="-2364.6536"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Espenhal"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="652"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-8023.708" Y="296.43964" Z="-1276.3304"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.4425" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mirdain"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Northern Valahir"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="651"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-8473.925" Y="300.1961" Z="-1476.3618"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mirdain"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Charybdis"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="447"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="12284.444" Y="226.00792" Z="6046.3013"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ossematl"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="650"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-9601.989" Y="229.36317" Z="-1230.799"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.8575" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mirdain"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Southern Iriendir"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="432"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-3903.0618" Y="352.93747" Z="6120.3516"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.717498" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Hymeland"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="435"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-504.14014" Y="403.67776" Z="5507.632"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.7149993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater dwarf"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Maghnir"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="914"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-1040.7717" Y="231.03879" Z="-9326.208"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Nerghum"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="429"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6712.6616" Y="226.0598" Z="5692.144"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.65999955" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mahirim"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Inner Ormhold"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="664"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4894.0903" Y="226.40485" Z="-1435.1144"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater human"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Copperdale"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="416"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="12849.768" Y="229.48914" Z="6983.4673"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Kwontun"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="902"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-13655.307" Y="218.49496" Z="-9728.282"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Janhalek"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="661"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="1085.087" Y="240.39606" Z="-1148.0273"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Hawkmoore"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="656"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-3891.9902" Y="276.50616" Z="-1327.105"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Rehnagar"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1016"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4979.363" Y="233.12897" Z="-12382.706"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Banlak"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="746"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-9740.4375" Y="223.08269" Z="-4325.6226"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Lake Garnadar"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1020"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="8300.652" Y="226.2226" Z="-12335.576"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.89500004" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Goghrak"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="474"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="6277.6553" Y="217.26837" Z="4525.7583"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.15749994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater ork"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Dragrenoth"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="471"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="3822.266" Y="312.0246" Z="4477.0845"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.19749986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater ork"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Naergur"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1010"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-1261.5541" Y="230.98842" Z="-13273.839"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Namlit"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="469"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="1060.8832" Y="313.1604" Z="4167.6514"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.16999994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Bay of Tears"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1000"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-11862.649" Y="265.12457" Z="-12584.003"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Olhemmaraz"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="763"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="7564.737" Y="223.95573" Z="-4342.0"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.7924999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Gulton"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="462"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6061.1787" Y="259.24707" Z="4613.4517"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mahirim"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Southern Whiteclaw"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="461"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6393.47" Y="223.14369" Z="4902.744"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.6324993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mahirim"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Red Moon"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="760"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4644.345" Y="284.19196" Z="-4819.2534"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.24500002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater human"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Hildershall"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="460"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-7499.623" Y="217.74524" Z="4828.8706"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mahirim"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Northern Sarthain"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1002"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-9586.831" Y="225.88228" Z="-13278.033"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Khuraz"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="459"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-9011.074" Y="234.16339" Z="4364.268"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0025000018" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mahirim"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Moonclaw"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="216"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4249.585" Y="223.57571" Z="12519.221"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Caxul"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="218"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="6232.0225" Y="241.69942" Z="12778.7705"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Chileler"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="752"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-3695.856" Y="305.2268" Z="-4496.579"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater alfar"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Dulguna"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="758"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="2398.966" Y="228.1466" Z="-4252.1494"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.6874994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater human"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Chilbourne"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="997"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-15177.463" Y="223.39534" Z="-13127.789"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.1849998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Thanakh"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="209"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-2952.545" Y="282.76154" Z="12521.279"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="3.0224996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Svadenruk"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="757"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="1205.3873" Y="269.84314" Z="-4606.699"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.41499937" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Drydale"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="713"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-10556.8955" Y="236.2528" Z="-3650.8813"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater mirdain"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Imathir"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="508"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="9164.8545" Y="226.09805" Z="3328.921"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Nalathrak"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="504"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4280.5723" Y="317.06033" Z="3168.9204"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater ork"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Lesser Faukul"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="505"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="5950.9365" Y="222.97456" Z="3636.0273"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater ork"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Flaming Skull"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="719"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-4920.8" Y="295.5669" Z="-3941.7717"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Fulznar"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="506"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="6435.623" Y="225.62881" Z="3229.4233"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.7449999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater ork"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Western Spiderfang"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="232"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-12068.103" Y="220.98949" Z="11926.455"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.32499993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Snowrock"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="224"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="13116.319" Y="251.67766" Z="12576.023"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Itzacatl"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="728"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="4816.194" Y="221.82074" Z="-3707.3806"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.42500013" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone greater human"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="East Sandbrook"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="255"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="11962.291" Y="306.75214" Z="11547.994"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Axtal Run"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="251"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="7841.6494" Y="251.69582" Z="11336.729"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Ehetil"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="973"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectBindstone>
+        <Position>
+          <SFVector3 X="-6899.32" Y="222.00478" Z="-12140.195"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_bindstone chaos"/>
+        </SFResourceName>
+        <SFName>
+          <SFString Value="Thalaj"/>
+        </SFName>
+      </SFLevelObjectBindstone>
+    </LevelObjectList>
+  </Level>
+</SFLevelInfoFile>

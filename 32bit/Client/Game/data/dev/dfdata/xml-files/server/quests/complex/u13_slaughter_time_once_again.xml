@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>219</int>
+    <int>221</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2129</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2134</ID>
+  <Name>Slaughter time once again</Name>
+  <QuestStartText>The goblins slaves have been put back into their place, and life as we know it here in Chopping Neck's is back to normal. #PlayerName# , you have done well. &#13;
+&#13;
+A report has arrived from the Iron Orks about a large number of trolls entering the {$u12} region to the north of here. Among the Trolls, some of their stronger units have been seen, such as the Troll Shamans and the Trolls Lords. This is a clear indication that we are not just dealing with a simple group of trolls who just happen to be wandering into Morak. It is as if the last campaign against them didn't teach them anything. But, what else can you expect from stupid creatures like the trolls. Ten years have past and they are back for more. All the better I say. Slaughter time once again.&#13;
+&#13;
+Stranglar Bloodaks is already in the region, gathering information. I want you to go and report to him, and see how you may be useful once more. But before you leave, I would ask of you to encounter the weakest of these troll, and extract from them three units of troll blood. You see, Stranglar has a fondness of collecting the blood of his enemies. It's smart to be on his good side. You will need a skinner to complete this task.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest three units of troll blood.</ShortDescription>
+  <Filename>u13_slaughter_time_once_again.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

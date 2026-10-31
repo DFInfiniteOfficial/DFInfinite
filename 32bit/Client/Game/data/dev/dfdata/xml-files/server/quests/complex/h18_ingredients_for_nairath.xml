@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3043</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3044</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3045</ID>
+  <Name>Ingredients for Nairath</Name>
+  <QuestStartText>I am collecting various ingredients that can be used in creating enchanted magical items, mostly weapons an armors.&#13;
+&#13;
+A rare opportunity has presented itself. To the north of here in Roendel, Swamp Hags and Trolls have been spotted roaming. I don't know for how long these creature will still be in the region, since many will want to hunt them down and collect a reward.&#13;
+&#13;
+What I need, is for somebody to harvest four units of Troll Blood for the Trolls and two Hag Hearts for the Swamp Hags. But this must be done soon, before the hunters wipe them out completely.&#13;
+&#13;
+I would appreciate it if you could gather these ingredients for me within the next three hours.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four units of Troll Blood and two Hag Hearts within the next three hours.</ShortDescription>
+  <Filename>h18_ingredients_for_nairath.xml</Filename>
+  <TileLocation>h18</TileLocation>
+</SFComplexQuest>

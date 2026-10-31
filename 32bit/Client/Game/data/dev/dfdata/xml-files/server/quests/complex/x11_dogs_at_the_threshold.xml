@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dragonbound</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2309</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2296</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2310</ID>
+  <Name>Dogs at the Threshold</Name>
+  <QuestStartText>The ruins around us were left by the Nithron, an ancient race of giants who did not suffer age, and who were as powerful as minor deities. The admittedly limited historical source material from the period indicates that the Nithron disappeared almost overnight, leaving their cities in the hands of advanced guardian constructs which maintain their vigil to this day.&#13;
+&#13;
+As soon as we set foot on {$x11}, ancient creatures called revenants sprang to life and began attacking our excavation teams. If we are to continue our search for the artifacts which the Fire Dragon craves, we must first get rid of these ancient yet untiring guardians.&#13;
+&#13;
+Kill five Hawk Revenants on the small island to the northwest of here, and three Leopard Revenants on the island to the south. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Hawk Revenants and three Leopard Revenants.</ShortDescription>
+  <Filename>x11_dogs_at_the_threshold.xml</Filename>
+  <TileLocation>x11</TileLocation>
+</SFComplexQuest>

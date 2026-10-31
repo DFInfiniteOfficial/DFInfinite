@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>532</int>
+    <int>530</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2088</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2093</ID>
+  <Name>A request from the Temple</Name>
+  <QuestStartText>Now that the goblin infestation has been dealt with, it is time to focus on other problems. The Temple of the God King has requested our help. &#13;
+&#13;
+Many years ago, several mining camps were planned to be built in the {$o24} region to the south of here. It was an operation overseen by the Temple of the God King. As the mining camps were completed, and the mining was about to begin, the slaves that were to work at the mines mysteriously died all in the same day, to only return back a few years later as undead. Now the mining camps are overrun by skeletons and zombies. The Temple of the God King wants to clear the mining camps of these lifeless shells. &#13;
+&#13;
+You are to go to the {$o24} region and report to Mugash Blackhaunt. Mugash will give you the details on what is needed to be done.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Mugash Blackhaunt.</ShortDescription>
+  <Filename>o23_a_request_from_the_temple.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>814</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2995</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2996</ID>
+  <Name>Proof of Existence</Name>
+  <QuestStartText>About a month ago, a merchant traveling through the Meldanyr region reported seeing Lesser Fire Elementals. The last time a Fire Elemental was seen within the Tribelands was over a hundred years ago. Immediately sent two of our agents to investigate, but were unable to locate any Lesser Fire Elementals in the region.&#13;
+&#13;
+Now, a letter has arrived from the Circle of Neith, who are always interested when hearing about rare monster sightings. They are asking if it is possible for us to investigate the dungeon complex in Meldanyr, as maybe this could be home to these well hidden creatures of fire.&#13;
+&#13;
+Our agents have managed to locate a portal in the Meldanyr region, which could possibly lead into the hidden lair of the Fire Elementals.&#13;
+&#13;
+I want you to go to this portal and enter the dungeon and investigate. Once inside, I want you to search for proof for the existence of these Lesser Fire Elementals. If you do locate these creatures of fire, take the time to harvest from the one Elemental Cinder. &#13;
+&#13;
+Unfortunately, because we have no knowledge of the interior of this dungeon, it is up to you to search and locate these creatures. What we do know about this dungeon, is that you cannot exit the way you enter them. You must also search for another portal inside, that will lead you again to the surface. &#13;
+&#13;
+Go now, find these Lesser Fire Elementals and bring back one Elemental Cinder.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather one Elemental Cinder.</ShortDescription>
+  <Filename>i10_proof_of_existence.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

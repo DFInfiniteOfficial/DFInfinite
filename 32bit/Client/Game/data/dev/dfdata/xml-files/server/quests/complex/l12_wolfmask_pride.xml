@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>628</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>629</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>630</ID>
+  <Name>Wolfmask Pride</Name>
+  <QuestStartText>The Hobgoblins managed the impossible in our last battle. They defeated us. It was a slaughter. Many of my comrades had fallen in that battle. From that day on, many Wolfmasks do not dare walk into the {$l12} region. Not out of fear, but out of shame.&#13;
+&#13;
+Now the Hobgoblins have established a hold in the {$l12} Region, which is located to the northeast of here. The time has come to amend for our fallen comrades, so that their sacrifice may not go in vain. We cannot afford to be careless this time. &#13;
+&#13;
+#PlayerName# , this mission has been given to you by the Wolfmasks. Show the Wolfmasks what you are truly made of. Go now, and restore the pride of the Wolfmasks. Slay seven hobgoblins.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill seven Hobgoblins.</ShortDescription>
+  <Filename>l12_wolfmask_pride.xml</Filename>
+  <TileLocation>l12</TileLocation>
+</SFComplexQuest>

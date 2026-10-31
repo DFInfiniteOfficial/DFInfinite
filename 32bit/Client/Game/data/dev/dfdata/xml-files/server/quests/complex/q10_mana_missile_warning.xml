@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2529</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>365</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>366</ID>
+  <Name>A Mana Missile Warning</Name>
+  <QuestStartText>For some unknown reason, most goblins share an irrational fear of magic. We should try to exploit this fear in our efforts to drive the invading goblins out. &#13;
+ &#13;
+Every dwarf who travels through goblin territory is asked to cast twenty Mana Missiles against the Goblins, just to jog their memory of the fact that all dwarves master at least some of the more rudimentary magical skills.&#13;
+&#13;
+In order to cast Mana Missile, or any other spell, you need to wield a magestaff. If you don't own one already, you may purchase one from any arcanist shop, such as Yngfell's, here in Valfather's Edge. Once you own a staff, you may equip it by dragging it from your inventory and onto your character's paperdoll. &#13;
+&#13;
+While wielding your magestaff, from your Spells options select Lesser Magic. Finally choose Mana Missile to ready this specific spell for use. You may now unleash Mana Missile repeatedly. &#13;
+&#13;
+I want you to cast twenty Mana Missiles against the Goblins.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Cast twenty Mana Missiles against the Goblins to complete it.</ShortDescription>
+  <Filename>q10_mana_missile_warning.xml</Filename>
+  <TileLocation>q10</TileLocation>
+</SFComplexQuest>

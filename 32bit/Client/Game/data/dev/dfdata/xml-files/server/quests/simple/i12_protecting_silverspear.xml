@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Sa-Imdor the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>You have located  Sa-Imdor the Blacksmith.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Pickaxe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Wood Axe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Sa-Imdor the Blacksmith.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Sa-Imdor the Blacksmith</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-7391.158</x>
+        <y>234.3496</y>
+        <z>5040.3223</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2572</ID>
+  <Name>protecting silverspear</Name>
+  <QuestStartText>Report to Sa-Imdor the Blacksmith.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Welcome. I am Sa-Imdor the Blacksmith. We must do our best to improve Silverspear's defenses.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Sa-Imdor the Blacksmith.</ShortDescription>
+  <Filename>i12_protecting_silverspear.xml</Filename>
+  <TileLocation>i12</TileLocation>
+</SFSimpleQuest>

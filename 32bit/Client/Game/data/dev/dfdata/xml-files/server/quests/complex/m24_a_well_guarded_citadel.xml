@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>663</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>664</int>
+    <int>665</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>666</ID>
+  <Name>A well guarded Citadel</Name>
+  <QuestStartText>I have located the citadel which we believe is where the life's work of the traitorous necromancer Kalruk is to be found. The citadel is located to the south of here.  The difficulty is that the citadel is well guarded. The entrance is guarded by a Gravelord, an extremely dangerous foe, and inside many Severii, skeleton minions of the skeleton Dragon God Cyriacus.&#13;
+&#13;
+You will definitely need to fight your way into the guarded city. Once inside, look out for either bookcases or chests that might hold the book. Use the action button to investigate more closely. Return with the book, and you will be rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search the Severii Citadel for Kalruk's book of necromancy.</ShortDescription>
+  <Filename>m24_a_well_guarded_citadel.xml</Filename>
+  <TileLocation>m24</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<XML>
+  <BasePath Value="/opt/darkfall/run/data"/>
+  <HardShutdown Enabled="false"/>
+  <NodeID Value="1"/>
+  <GameID Value="2"/>
+  <WorldID Value="1"/>
+  <MaxFPS Value="200"/>
+  <FPSReportInterval Value="30"/>
+  <FileManager ArchiveName="/opt/darkfall/run/data/dfdata" EnablePreload="false" LoadData="false" LookupMode="NativeOnly" ReportNameFixups="false"/>
+  <TimeSync Value="true"/>
+  <ProxyDebug Level="None"/>
+  <ProxyAsserts Value="true"/>
+    <FileKeys>
+        <Key Index="1" Value="gaRd3ccyt6UJQtPVogoaDmdIwd3bEesNOfDYkkTw" />
+        <Key Index="2" Value="8BenzhTS1hRFa5uuFzjwQQmsjRO6ZuvOiEeootPv" />
+        <Key Index="3" Value="lhKldFEfGwtGcFTm349b0py8yucNOhGWpMciFDEb" />
+        <Key Index="4" Value="kX1cyio7khkCf2V4FFsk1JnjOAGw8aeaX1NTeSxj" />
+    </FileKeys>
+  <Log>
+    <LogAbsoluteTime Value="true"/>
+    <LogRelativeTime Value="true"/>
+    <LogTick Value="true"/>
+    <LogTickStartTime Value="true"/>
+		<Logger Type="UDP" IP="172.16.8.6" Port="11001"/>
+  </Log>
+  <Module Name="ConnectionManager">
+    <ServerListener Address="0.0.0.0:10001"/>
+    <ClientListener Address="0.0.0.0:21000"/>
+    <AdminListener Address="0.0.0.0:30001"/>
+    <RequiredNodes File="/opt/darkfall/run/data/dfdata/xml-files/config/cluster/serverlayout.xml"/>
+    <NodeIDRange Begin="1024" End="2047"/>
+    <ClientInitTimeout Value="120000"/>
+    <ClientInitPingInterval Value="200"/>
+    <ClientRunTimeout Value="300000"/>
+    <ClientRunPingInterval Value="500"/>
+  </Module>
+  <Module Name="ServerBroadcaster">
+    <BindAddress Value="0.0.0.0:10001"/>
+    <SendAddress Value="172.16.255.255:10001"/>
+  </Module>
+  <Module Name="Frontend">
+    <StatusFile Value="/tmp/frontend.status"/>
+    <AdminXMLListener Address="0.0.0.0:1111"/>
+		<AdminXMLListener Address="0.0.0.0:1112" Compression="false" NeedAuth="false"/>
+    <AdminXMLAccount Username="Kjetil" Password="KM4N" Access="Admin"/>
+    <AdminXMLAccount Username="Ricki" Password="Tricky" Access="Admin"/>
+    <AdminXMLAccount Username="Erik" Password="b00bs" Access="Admin"/>
+    <AdminXMLAccount Username="GeorgeP" Password="Tzadziki" Access="Admin"/>
+    <AdminXMLAccount Username="Rasmus" Password="Rullefj0l" Access="Admin"/>
+    <AdminXMLAccount Username="Mirco" Password="Italia" Access="Manager"/>
+<!--
+    <AdminXMLAccount Username="" Password="" Access="User"/>
+-->
+  </Module>
+</XML>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Lysandir the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You have located Lysandir the Councillor.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Tiyawen the Blacksmith has asked you to report to Lysandir the Councillor.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Lysandir the Councillor</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-8037.794</x>
+        <y>298.17554</y>
+        <z>-1250.6531</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2644</ID>
+  <Name>report in beladins rest 1</Name>
+  <QuestStartText>Tiyawen the Blacksmith has asked you to report to Lysandir the Councillor.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>So, the construction of the guard towers is soon to begin. This is most excellent news. Thank you.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Tiyawen the Blacksmith has asked you to report to Lysandir the Councillor.</ShortDescription>
+  <Filename>i18_report_in_beladins_rest_1.xml</Filename>
+  <TileLocation>i18</TileLocation>
+</SFSimpleQuest>

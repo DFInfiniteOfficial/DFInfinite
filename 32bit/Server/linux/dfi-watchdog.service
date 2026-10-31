@@ -1,0 +1,13 @@
+# [stats OOM 2026-10-23, Source/notes/stats_oom_watchdog.md] One watchdog check of the dfi stack (restarts DOWN hosts through
+# stack.sh, skips during deploys, max 3 restarts per host per hour). Started every 60 s by dfi-watchdog.timer. Root: it reads
+# /proc of the deploy scripts, holds its state in /var/lib/dfi-watchdog and runs stack.sh as dfi. Installed by install_watchdog.sh.
+[Unit]
+Description=Darkfall Infinite host watchdog (one check)
+After=dfi.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /usr/local/sbin/dfi-watchdog
+Environment=DFI_ROOT=/opt/dfi
+# a restart + stack.sh check 600 must finish; the timer never starts a second instance while this one runs
+TimeoutStartSec=900

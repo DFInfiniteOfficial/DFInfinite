@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2923</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2924</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2925</ID>
+  <Name>The Weaklings of Mirendil</Name>
+  <QuestStartText>Welcome. You have reached Red Moon, the mahirim capital city located in the heart of the Tribelands. It is here within the Tribelands that the prophet-warrior Amurran united many of the heartland tribes under his rule, and laid the foundations for today's modern mahirim society. And it is our duty, to continue the work of the prophet-king Amurran, by following his teachings.&#13;
+&#13;
+Together with the help of our powerful allies the orks of Morak, we will grow stronger as a race, while strengthening the alliance. This alliance between mahirim and ork, is destined to become one of the most powerful alliances ever to exist on Agon, and one surely to be feared by many of the other races.&#13;
+&#13;
+#PlayerName#, you have been sent here to assist us deal with the mirdain of Mirendil.&#13;
+&#13;
+The mirdain are a weak and pathetic race, that foolishly continue to live by their ancient ways, blindly refusing to accept the growing power of our race, and that of our alliance. &#13;
+&#13;
+Together with the humans of Mercia and the Dwarves of Dvergheim, they have formed a pathetic alliance, believing that somehow this alliance will save all three of them. How foolish of them to not be able to see the truth, they they are all weak and doomed to die be our hand!&#13;
+&#13;
+It is time for them to learn the hard way!&#13;
+&#13;
+Your task #PlayerName#, will be to strike out at the mirdain of Mirendil to the south of the Tribelands, and kill at least four of them. If all mahirim and ork do our part, we will surely dispose of the pathetic and weak mirdain.&#13;
+&#13;
+Go now, and slay four of these weak mirdain.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Mirdain player characters.</ShortDescription>
+  <Filename>j12_the_weaklings_of_mirendil.xml</Filename>
+  <TileLocation>j12</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2333</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2341</ID>
+  <Name>Not Quite Dead Enough</Name>
+  <QuestStartText>All that is good and just in Agon emanates from the god Auros, while chaos and cruelty is breathed forth by Malaut, his ancient enemy. Malaut's reach and influence - called his Shadow - is growing stronger in Mercia, and as a result, his servants grow numerous and powerful. Even here, in the Mercian heartland, the shadows are lengthening, and places that once were havens of peace are now threatened by growing monster populations.&#13;
+&#13;
+I belong to the White Order, a religious group which is dedicated to the worship of Auros, and to dispersing Malaut's shadow wherever it falls. One of the most important tasks performed by the Order, is the interment of the dead and the subsequent guarding of their remains, which could otherwise fall prey to threats such as ghouls and necromancers. Our graveyard here in {$t18} is the largest in Mercia, and most citizens of Sanguine eventually end up here, under the Order's protection. &#13;
+&#13;
+To the Order's horror, the dead of {$u18} graveyard have begun to claw their way out of the ground - and at an astonishing rate. While we investigate the causes behind this embarrassing and dangerous development, we need help with containing the outbreak. &#13;
+&#13;
+Help us control the number of undead by killing five Skeleton and five Zombies.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Skeleton and five Zombies.</ShortDescription>
+  <Filename>u18_not_quite_dead_enough.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

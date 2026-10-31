@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You have found the second orb of history. As you look into the orb, hundreds of images of Mirendil's past swirl in your mind. Return the orb of history to the Emerald Throne and claim your reward.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_g21 trapdoor for orb of history</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from the Emerald Throne. Search the ruins at {$g21} for a sealed well and the orb of history.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Lake Garnadar Ruins</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-9850.353</x>
+        <y>223.42917</y>
+        <z>-4686.225</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>788</ID>
+  <Name>use skill in {$g21}</Name>
+  <QuestStartText>You have accepted a quest from the Emerald Throne. Search the ruins at lake Garnadar for a sealed well and the orb of history.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from the Emerald Throne. Search the ruins at {$g21} for a sealed well and the orb of history.</ShortDescription>
+  <Filename>f20_use_skill_in_lake_garnadar.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>716</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3024</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3025</ID>
+  <Name>Hidden agents of Melek</Name>
+  <QuestStartText>Charybdis have sent an order to the Arrowheads. We are to investigate the dungeon complex in Baradron for melechar.&#13;
+&#13;
+The melechar are an evil race, that fanatically serve Melek and the alfar. It is said that the alfar god king Melek had chosen himself the melechar to serve him and to be sent out into the world to destroy his enemies. Melek had imbued the melechar with both great strength and madness, thus making them extremely dangerous.&#13;
+&#13;
+#PlayerName#, you have proven yourself until now to be a very capable and resourceful individual. Should you accept, I want you to investigate the Baradron dungeon. You are to discover if there are melechar hiding in the Baradron dungeon, and return with a report of their strengths and weaknesses. Killing four of them should be enough for you to evaluate their strength.&#13;
+&#13;
+We currently have no knowledge of the interior of the dungeon complex. It is up to you to find the melechar, gather information, and make your own way out.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four melechar.</ShortDescription>
+  <Filename>j19_hidden_agents_of_melek.xml</Filename>
+  <TileLocation>j19</TileLocation>
+</SFComplexQuest>

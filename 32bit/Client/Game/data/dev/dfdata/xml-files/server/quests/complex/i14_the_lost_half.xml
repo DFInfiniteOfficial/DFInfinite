@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Elders of Red Moon</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>743</int>
+    <int>745</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>746</int>
+    <int>747</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>748</ID>
+  <Name>The Lost Half</Name>
+  <QuestStartText>We have received a report from the Wolfmasks. They have managed to extract valuable information from one of the cult's high ranking priests. The humans had been recruited by the Cult, to safe keep an item. An item that is of greatest value to us. An item which can install a sense of unity amongst the Mahirim. The item I am referring to is the missing half of the legendary stone tablet called, the Words of Amurran. &#13;
+&#13;
+It is said that when the prophet-king Amurran founded the city of {$j12} and laid the path for todays modern Mahirim society, he had ordered the construction of a stone tablet. This stone tablet would carry a few simple words, that Amurran had spoken. These simple words embody the essence of Amurran's vision of a united and powerful Mahirim nation. The sacred tablet came to be  known as the Words of Amurran. When and how the sacred tablet was divided into two parts nobody knows. Our sources have discovered that the Lone Tower is where the humans have hidden the tablet. We must quickly find the other half of the tablet. To have the sacred tablet whole, to be able to read  the Words of Amurran as once spoken my the prophet-king himself, has only been a lost dream until now. &#13;
+&#13;
+Go to the Lone Tower and search for the other half of the stone tablet. I suggest that you search for a chest or a crate. Use the action button to investigate more closely. The Lone Tower is located to the east of here, near the human settlements. Return with it, and you will be well rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the lost half of the sacred stone tablet.</ShortDescription>
+  <Filename>i14_the_lost_half.xml</Filename>
+  <TileLocation>i14</TileLocation>
+</SFComplexQuest>

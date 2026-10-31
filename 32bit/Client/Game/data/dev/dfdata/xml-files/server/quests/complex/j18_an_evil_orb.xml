@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>711</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>712</int>
+    <int>713</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>714</ID>
+  <Name>An Evil Orb</Name>
+  <QuestStartText>It seems that the Alfar are behind the disease outbreak within east Mirendil. In his diary, Siledin mentions about finding an Alfar, near his castle. This Alfar was greatly ill and very soon died, but in his possession was a strange magical orb. &#13;
+&#13;
+It was only to late, when Siledin realized that he had been tricked by the Alfar. The Alfar knew that the powerful mage would not pass such an opportunity to study this strange orb, and therefor bring it into Mirdain territory. By the time he had discovered that the orb was spreading the powerful disease, Siledin was too weak to do anything. He didn't even have enough strength left in him to cast a simple healing spell. Barely alive, he managed to write in his diary instructions on how to destroy the orb and where he has hidden it, in the hope somebody would find it.&#13;
+&#13;
+The Orb of Disease as he calls it,  is magically hidden within a statue in his castle. The statue is described as a Female Mirdain Warrior.  A simple Mana Drain spell should reveal the orb. Go to Siledin's castle, locate the statue and cast a Mana Drain spell on it.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the Orb of Disease.</ShortDescription>
+  <Filename>j18_an_evil_orb.xml</Filename>
+  <TileLocation>j18</TileLocation>
+</SFComplexQuest>

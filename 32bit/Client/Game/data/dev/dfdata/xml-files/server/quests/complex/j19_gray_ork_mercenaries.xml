@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>705</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3022</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3023</ID>
+  <Name>Gray Ork Mercenaries</Name>
+  <QuestStartText>We have successfully learned after interrogating one of the hobgoblin officers, that the hobgoblins were not working alone. While raiding our villages, the hobgoblins had the support of a clan of gray orks. These gray ork mercenaries have set their camp to the southeast of here in the Eberathil region.&#13;
+&#13;
+I will not allow these gray orks to get away with what thy have done. The problem is that I am running low on men at the moment, but this cannot wait. We must attack the gray ork camp before they learn of the downfall of their hobgoblin friends, and choose the flee the area.&#13;
+&#13;
+#PlayerName#, would you feel the need to punish these gray orks for their crimes, you could revenge the fallen by killing four gray orks. But as I said,  this cannot wait. Kill four gray orks before three hours have passed.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four gray orks before three hours have passed.</ShortDescription>
+  <Filename>j19_gray_ork_mercenaries.xml</Filename>
+  <TileLocation>j19</TileLocation>
+</SFComplexQuest>

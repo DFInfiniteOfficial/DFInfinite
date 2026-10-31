@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>326</int>
+    <int>328</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2500</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2501</ID>
+  <Name>Protecting Trade</Name>
+  <QuestStartText>Many of Hammerdelve's hunters and merchants rely on selling their goods to the nearby larger communities to make a living. Therefor it is imperative to keep the trade routes safe to and from Hammerdelve. &#13;
+&#13;
+The latest goblin attacks onto our town have made this issue much more obvious. The council has decided that we must begin constructing a series of guard towers along our trade routes.&#13;
+&#13;
+Tordar the Blacksmith is in charge of the construction of the guard towers along the trade routes. I want you to go and help Tordar with his task. Please report to him as soon as you can.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Tordar the Blacksmith.</ShortDescription>
+  <Filename>p08_protecting_trade.xml</Filename>
+  <TileLocation>p08</TileLocation>
+</SFComplexQuest>

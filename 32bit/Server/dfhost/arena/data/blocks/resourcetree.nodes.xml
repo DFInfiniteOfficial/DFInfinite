@@ -1,0 +1,456 @@
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Cloth Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104300" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="900" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Cloth set (4 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//d1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="58.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Padded Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104301" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="901" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Padded set (4 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//f1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="103.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Leather Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104302" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="902" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Leather set (10 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//e1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="310.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Studded Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104303" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="903" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Studded set (7 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//g1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="280.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Chain Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104304" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="904" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Chain set (3 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//i1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="135.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Bone Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104305" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="905" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Bone set (8 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//h1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="470.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Banded Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104306" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="906" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Banded set (8 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//k1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="500.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Scale Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104307" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="907" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Scale set (10 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//j1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="1040.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Plate Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104308" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="908" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Plate set (6 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//l1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="1315.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Full Plate Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104309" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="909" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Full Plate set (10 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//m1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="3765.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Infernal Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104310" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="910" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Infernal set (8 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//p1_torso.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="7816.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="r_Full Set Dragon Armour" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="104311" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="911" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value="Arena quartermaster token: buy it and the whole Dragon set (7 pieces) appears in your backpack." />
+                    </SFDescription>
+                    <SFIconFileName>
+                        <SFString Value="gui//resources//n1_torso_h.dds" />
+                    </SFIconFileName>
+                    <SFMeshFileName>
+                        <SFString Value="NULL" />
+                    </SFMeshFileName>
+                    <SFActivatableActionName>
+                        <SFString Value="Activatable_Action_None" />
+                    </SFActivatableActionName>
+                    <SFHasResourceFile>
+                        <SFBool Value="TRUE" />
+                    </SFHasResourceFile>
+                    <SFStackable>
+                        <SFBool Value="FALSE" />
+                    </SFStackable>
+                    <SFLayerName>
+                        <SFString Value="LAYER_NONE" />
+                    </SFLayerName>
+                    <SFBaseCostValue>
+                        <SFFloat Value="10900.0" />
+                    </SFBaseCostValue>
+                    <SFTargetingIconFileName>
+                        <SFString Value="NULL" />
+                    </SFTargetingIconFileName>
+                </SFListItem>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>247</int>
+    <int>249</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2149</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2154</ID>
+  <Name>Slaughter time again</Name>
+  <QuestStartText>A few years ago, a  military campaign was launched to eradicate all trolls from Morak. The Trolls had increased so much in numbers, that it became almost impossible to travel between the settlements without a daily skirmish. Trolls are fearless and tireless hunters, who never stop trying to kill an enemy until the last troll lies dead on the ground. The campaign later on came to be known as the troll slaughter.&#13;
+&#13;
+Reports have arrived of trolls being sighted within the {$w14} region. It is time for another troll slaughter. If you feel that you are ready to participate in the troll slaughter which is about to begin once more, report for duty with Amhard Blackfists. You will find Amhard Blackfists in the {$w14} region south of here. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Amhard Blackfists in the {$w14} region.</ShortDescription>
+  <Filename>w13_slaughter_time_again.xml</Filename>
+  <TileLocation>w13</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>812</int>
+    <int>813</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>806</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>814</ID>
+  <Name>Exploring the North</Name>
+  <QuestStartText>The Longclaw, besides mining and guarding of the northern tribelands, are also interested in exploring new lands beyond the boarders. We are planning to send an expedition party across the seas onto the ice continent of Niflheim. The expedition has a double purpose. To search for new recourses upon the frozen continent, and to seek out new lands for the Longclaw and the Mahirin to expand to.&#13;
+&#13;
+But for such an operation to succeed, we must first clear the path toward the continent, and establish safe camps along the way. The island of {$h9} to the northwest of here, is ideal because of it's position, except for one minor problem. Our agents have reported that hobgoblins have been seen upon the island of Fangwall. &#13;
+&#13;
+We need to eliminate the hobgoblin presents on the island of Fangwall. You can help by killing five Hobgoblin Veterans and two Hobgoblin Officers.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Hobgoblin Veterans and two Hobgoblin Officers.</ShortDescription>
+  <Filename>i10_exploring_the_north.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2669</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2670</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2671</ID>
+  <Name>Cunning Trolls in Silverley</Name>
+  <QuestStartText>The local kobolds are the vassals of a clan of trolls who live on three mesas that rise in the center of the swamp. Quite probably, the trolls instigated the recent kobold raids, sending their thralls out to raid and plunder on their behalf. &#13;
+&#13;
+Trolls may be a primitive species, but they are fierce fighters who possess a certain malevolent cunning. Unlike the bottom-feeding kobolds, trolls should be taken somewhat seriously as opponents. Make your way onto the swamp-mesas they inhabit and kill four trolls.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted Oona Fern's challenge. Kill four trolls to claim your reward.</ShortDescription>
+  <Filename>v18_cunning_trolls_in_silverley.xml</Filename>
+  <TileLocation>v18</TileLocation>
+</SFComplexQuest>

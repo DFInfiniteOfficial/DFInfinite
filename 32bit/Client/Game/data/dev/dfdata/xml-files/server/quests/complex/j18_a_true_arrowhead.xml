@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>703</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>706</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>707</ID>
+  <Name>A True Arrowhead</Name>
+  <QuestStartText>One of the most ancient enemies of the Mirdain are the Beastmen.&#13;
+&#13;
+To slay a Beastman, has always been a true test of valor for any Mirdain. And the Arrowheads have no reason not to continue such a tradition. Actually, to be considered a true Arrowhead, one must venture into a beastman village alone, and slay four of them.&#13;
+&#13;
+Luckily for you, there is a Beastman village to the north. Such a grand opportunity should not go wasted. I won't even bother to ask if you will accept the challenge. All I will tell you is that you must kill at least four of them.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Beastmen.</ShortDescription>
+  <Filename>j18_a_true_arrowhead.xml</Filename>
+  <TileLocation>j18</TileLocation>
+</SFComplexQuest>

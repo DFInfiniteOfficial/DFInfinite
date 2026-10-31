@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2752</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2753</ID>
+  <Name>Weak Mirdain</Name>
+  <QuestStartText>Welcome. You have reached Red Moon, the mahirim capital city located in the heart of the Tribelands. &#13;
+&#13;
+It is here within the Tribelands that the prophet-warrior Amurran united many of the heartland tribes under his rule, and laid the foundations for today's modern mahirim society. And it is our duty, to continue the work of the prophet-king Amurran, by following his teachings&#13;
+&#13;
+But the Tribelands are only a part of the vast world of Agon, and we are only but one of the many races that dwell upon it. Among those races, there are those that have seen the growing power of the mahirim, and have accepted to form an alliance with us. It is the Orks of Morak who have seen and understand how powerful the united tribes of the heartland are, and wisely enough have allied themselves with us.&#13;
+&#13;
+But there are also those races, which foolishly have become our enemies. Races such as the Mirdain of Mirendil to the south of the Tribelands, the Dwarves of Dvergheim to the northeast of the Tribelands, and the Humans of Mercia far to the southeast. It is with these enemies that we and our allies are at constants war with, my friend.&#13;
+&#13;
+#PlayerName#, if you are to survive upon Agon, you must be ready to do battle with these foolish enemies of ours. You must learn to strike out, without any fear at those who wish to harm us, and not sit within the safety of city walls living a life of ignorance, or even worse, a life full of fear.&#13;
+&#13;
+First, you will strike against the mirdain of Mirendil to the south of the Tribelands. The mirdain, a pathetic weak ancient race, that continue foolishly to live by their ancient ways, blindly refusing to accept the growing power of our race. It is time for them to learn the hard way!&#13;
+&#13;
+Your task will be to seek out and kill at least three mirdain. It may sound as a small number, but if we all do our part, the mirdain will eventually listen, and understand that their time is almost over, and that the mahirim are here to concur! &#13;
+&#13;
+Go now, and slay three mirdain.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Mirdain player characters.</ShortDescription>
+  <Filename>j12_weak_mirdain.xml</Filename>
+  <TileLocation>j12</TileLocation>
+</SFComplexQuest>

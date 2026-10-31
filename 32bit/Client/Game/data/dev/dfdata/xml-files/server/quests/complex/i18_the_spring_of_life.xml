@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>552</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>553</ID>
+  <Name>The Spring of Life</Name>
+  <QuestStartText>Welcome to Beladin's Rest, a mirdain village built among the roots and branches of Eryasil, the world's largest and oldest tree. This living giant is nourished by the waters of a nearby sacred pool, which gives strength and life to everything that grows within the reach of its waters. Unfortunately, the magic of the pool also attracts wild creatures of every kind, including monsters such as a group of goblins who are currently camped along its shore. &#13;
+&#13;
+The goblins must be cleared out before their presence further befouls the spring. Hunt down and kill four of the goblins that have infested the once-beautiful lake district to the southeast of here. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins. </ShortDescription>
+  <Filename>i18_the_spring_of_life.xml</Filename>
+  <TileLocation>i18</TileLocation>
+</SFComplexQuest>

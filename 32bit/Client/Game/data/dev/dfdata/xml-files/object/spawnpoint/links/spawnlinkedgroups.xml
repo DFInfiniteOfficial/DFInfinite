@@ -1,0 +1,1585 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SpawnLinkedGroups>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="aa08_spawns_04.xml" />
+        <SFString Value="aa08_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="cc08_spawns_03.xml" />
+        <SFString Value="cc08_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb09_spawns_06.xml" />
+        <SFString Value="bb09_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="cc09_spawns_04.xml" />
+        <SFString Value="cc09_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb09_spawns_05.xml" />
+        <SFString Value="bb09_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y11_spawns_03.xml" />
+        <SFString Value="y11_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u09_spawns_04.xml" />
+        <SFString Value="u09_spawns_05.xml" />
+        <SFString Value="u09_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb07_spawns_05.xml" />
+        <SFString Value="bb07_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w06_spawns_03.xml" />
+        <SFString Value="w06_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="aa06_spawns_02.xml" />
+        <SFString Value="aa06_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb06_spawns_03.xml" />
+        <SFString Value="aa06_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb06_spawns_04.xml" />
+        <SFString Value="bb06_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="dd06_spawns_01.xml" />
+        <SFString Value="dd06_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w05_spawns_02.xml" />
+        <SFString Value="w05_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i20_spawns_06.xml" />
+        <SFString Value="i20_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w05_spawns_05.xml" />
+        <SFString Value="w05_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x05_spawns_03.xml" />
+        <SFString Value="x05_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x05_spawns_02.xml" />
+        <SFString Value="x05_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="aa05_spawns_07.xml" />
+        <SFString Value="aa05_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb05_spawns_04.xml" />
+        <SFString Value="bb06_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u04_spawns_02.xml" />
+        <SFString Value="u04_spawns_04.xml" />
+        <SFString Value="u04_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w04_spawns_03.xml" />
+        <SFString Value="w04_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w04_spawns_04.xml" />
+        <SFString Value="x04_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="cc04_spawns_05.xml" />
+        <SFString Value="cc04_spawns_01.xml" />
+        <SFString Value="cc04_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="gamelogic_test_physics_link1.xml" />
+        <SFString Value="gamelogic_test_physics_link2.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w03_spawns_02.xml" />
+        <SFString Value="w03_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x03_spawns_01.xml" />
+        <SFString Value="x03_spawns_03.xml" />
+        <SFString Value="x03_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb03_spawns_03.xml" />
+        <SFString Value="bb03_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="dd03_spawns_01.xml" />
+        <SFString Value="dd03_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="dd03_spawns_03.xml" />
+        <SFString Value="dd03_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r17_spawns_06.xml" />
+        <SFString Value="r17_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r20_spawns_05.xml" />
+        <SFString Value="r20_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s23_spawns_04.xml" />
+        <SFString Value="s23_spawns_03.xml" />
+        <SFString Value="s23_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w17_spawns_02.xml" />
+        <SFString Value="w17_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x25_spawns_03.xml" />
+        <SFString Value="x25_spawns_05.xml" />
+        <SFString Value="x25_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u26_spawns_03.xml" />
+        <SFString Value="u26_spawns_02.xml" />
+        <SFString Value="u26_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s31_spawns_01.xml" />
+        <SFString Value="s31_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u29_spawns_06.xml" />
+        <SFString Value="u30_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v30_spawns_04.xml" />
+        <SFString Value="v30_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w29_spawns_01.xml" />
+        <SFString Value="w29_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t15_spawns_01.xml" />
+        <SFString Value="t15_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x13_spawns_01.xml" />
+        <SFString Value="x13_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l20_spawns_04.xml" />
+        <SFString Value="l20_spawns_03.xml" />
+        <SFString Value="l20_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n20_spawns_04.xml" />
+        <SFString Value="n20_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o20_spawns_01.xml" />
+        <SFString Value="o20_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l21_spawns_06.xml" />
+        <SFString Value="l21_spawns_08.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m20_spawns_03.xml" />
+        <SFString Value="m21_spawns_06.xml" />
+        <SFString Value="m21_spawns_07.xml" />
+        <SFString Value="m20_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l21_spawns_01.xml" />
+        <SFString Value="l21_spawns_05.xml" />
+        <SFString Value="l21_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n21_spawns_05.xml" />
+        <SFString Value="n21_spawns_06.xml" />
+        <SFString Value="n21_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p20_spawns_05.xml" />
+        <SFString Value="q20_spawns_05.xml" />
+        <SFString Value="p20_spawns_06.xml" />
+        <SFString Value="q20_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p21_spawns_05.xml" />
+        <SFString Value="q21_spawns_03.xml" />
+        <SFString Value="q21_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o21_spawns_07.xml" />
+        <SFString Value="o21_spawns_06.xml" />
+        <SFString Value="o21_spawns_09.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q22_spawns_05.xml" />
+        <SFString Value="q22_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q22_spawns_04.xml" />
+        <SFString Value="q22_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p22_spawns_05.xml" />
+        <SFString Value="p22_spawns_06.xml" />
+        <SFString Value="p22_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o22_spawns_04.xml" />
+        <SFString Value="o22_spawns_05.xml" />
+        <SFString Value="o22_spawns_02.xml" />
+        <SFString Value="o22_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r23_spawns_05.xml" />
+        <SFString Value="q23_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q23_spawns_01.xml" />
+        <SFString Value="q23_spawns_02.xml" />
+        <SFString Value="q23_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q23_spawns_03.xml" />
+        <SFString Value="q23_spawns_04.xml" />
+        <SFString Value="q23_spawns_08.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p24_spawns_06.xml" />
+        <SFString Value="p24_spawns_08.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p24_spawns_07.xml" />
+        <SFString Value="p24_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p23_spawns_08.xml" />
+        <SFString Value="p23_spawns_04.xml" />
+        <SFString Value="p23_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p23_spawns_02.xml" />
+        <SFString Value="p23_spawns_06.xml" />
+        <SFString Value="p23_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q24_spawns_02.xml" />
+        <SFString Value="q24_spawns_03.xml" />
+        <SFString Value="q24_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l23_spawns_04.xml" />
+        <SFString Value="l22_spawns_04.xml" />
+        <SFString Value="l22_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="c25_spawns_04.xml" />
+        <SFString Value="c25_spawns_06.xml" />
+        <SFString Value="c25_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d27_spawns_06.xml" />
+        <SFString Value="d28_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="c28_spawns_02.xml" />
+        <SFString Value="c28_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g26_spawns_02.xml" />
+        <SFString Value="g26_spawns_01.xml" />
+        <SFString Value="g26_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h27_spawns_01.xml" />
+        <SFString Value="g27_spawns_03.xml" />
+        <SFString Value="h26_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b28_spawns_01.xml" />
+        <SFString Value="b28_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e28_spawns_03.xml" />
+        <SFString Value="e28_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f28_spawns_02.xml" />
+        <SFString Value="f28_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f28_spawns_06.xml" />
+        <SFString Value="f28_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b29_spawns_07.xml" />
+        <SFString Value="b29_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b29_spawns_06.xml" />
+        <SFString Value="b29_spawns_05.xml" />
+        <SFString Value="b29_spawns_08.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w10_spawns_01.xml" />
+        <SFString Value="w10_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k21_spawns_06.xml" />
+        <SFString Value="k21_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l09_spawns_02.xml" />
+        <SFString Value="l09_spawns_03.xml" />
+        <SFString Value="l09_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb08_spawns_04.xml" />
+        <SFString Value="bb08_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o18_spawns_02.xml" />
+        <SFString Value="p17_spawns_02.xml" />
+        <SFString Value="o18_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q17_spawns_01.xml" />
+        <SFString Value="q17_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q17_spawns_03.xml" />
+        <SFString Value="q17_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n17_spawns_06.xml" />
+        <SFString Value="n17_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n18_spawns_03.xml" />
+        <SFString Value="n18_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m18_spawns_03.xml" />
+        <SFString Value="n18_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m18_spawns_04.xml" />
+        <SFString Value="m17_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o18_spawns_04.xml" />
+        <SFString Value="p18_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p18_spawns_01.xml" />
+        <SFString Value="p17_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p17_spawns_04.xml" />
+        <SFString Value="p16_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p17_spawns_03.xml" />
+        <SFString Value="n17_spawns_04.xml" />
+        <SFString Value="o17_spawns_02.xml" />
+        <SFString Value="o16_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o15_spawns_03.xml" />
+        <SFString Value="p15_spawns_03.xml" />
+        <SFString Value="p15_spawns_04.xml" />
+        <SFString Value="o15_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m15_spawns_04.xml" />
+        <SFString Value="n15_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q16_spawns_01.xml" />
+        <SFString Value="q16_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q15_spawns_04.xml" />
+        <SFString Value="q16_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m16_spawns_06.xml" />
+        <SFString Value="m16_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i16_spawns_03.xml" />
+        <SFString Value="i16_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n24_spawns_02.xml" />
+        <SFString Value="n24_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u13_spawns_04.xml" />
+        <SFString Value="u13_spawns_06.xml" />
+        <SFString Value="u13_spawns_08.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w14_spawns_09.xml" />
+        <SFString Value="w14_spawns_08.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m16_spawns_04.xml" />
+        <SFString Value="m16_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p10_spawns_03.xml" />
+        <SFString Value="p10_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f16_spawns_05.xml" />
+        <SFString Value="f16_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f16_spawns_03.xml" />
+        <SFString Value="f15_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k23_spawns_02.xml" />
+        <SFString Value="k23_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o15_spawns_06.xml" />
+        <SFString Value="n15_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n10_spawns_01.xml" />
+        <SFString Value="n10_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u10_spawns_04.xml" />
+        <SFString Value="u10_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u13_spawns_07.xml" />
+        <SFString Value="u13_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o21_spawns_08.xml" />
+        <SFString Value="o21_spawns_04.xml" />
+        <SFString Value="o21_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t23_spawns_04.xml" />
+        <SFString Value="t22_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d29_spawns_02.xml" />
+        <SFString Value="c29_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d29_spawns_03.xml" />
+        <SFString Value="c29_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="c29_spawns_04.xml" />
+        <SFString Value="c29_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b30_spawns_01.xml" />
+        <SFString Value="c30_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b30_spawns_02.xml" />
+        <SFString Value="b30_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="c31_spawns_01.xml" />
+        <SFString Value="c31_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b32_spawns_01.xml" />
+        <SFString Value="b32_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g30_spawns_05.xml" />
+        <SFString Value="g30_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g30_spawns_03.xml" />
+        <SFString Value="g30_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h30_spawns_03.xml" />
+        <SFString Value="h30_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e30_spawns_02.xml" />
+        <SFString Value="e30_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f30_spawns_02.xml" />
+        <SFString Value="f30_spawns_03.xml" />
+        <SFString Value="e30_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h30_spawns_04.xml" />
+        <SFString Value="i30_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j30_spawns_03.xml" />
+        <SFString Value="j30_spawns_04.xml" />
+        <SFString Value="j30_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j29_spawns_04.xml" />
+        <SFString Value="j29_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j28_spawns_02.xml" />
+        <SFString Value="j28_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j28_spawns_03.xml" />
+        <SFString Value="j28_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j28_spawns_06.xml" />
+        <SFString Value="j28_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="c25_spawns_01.xml" />
+        <SFString Value="c26_spawns_01.xml" />
+        <SFString Value="d26_spawns_04.xml" />
+        <SFString Value="d26_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="c26_spawns_03.xml" />
+        <SFString Value="c26_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d28_spawns_03.xml" />
+        <SFString Value="d28_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d28_spawns_04.xml" />
+        <SFString Value="d28_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d27_spawns_05.xml" />
+        <SFString Value="d27_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="c28_spawns_01.xml" />
+        <SFString Value="c28_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b29_spawns_01.xml" />
+        <SFString Value="b29_spawns_02.xml" />
+        <SFString Value="b29_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e29_spawns_02.xml" />
+        <SFString Value="d29_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d29_spawns_05.xml" />
+        <SFString Value="e29_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f28_spawns_03.xml" />
+        <SFString Value="f28_spawns_04.xml" />
+        <SFString Value="f27_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p29_spawns_01.xml" />
+        <SFString Value="o29_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h25_spawns_02.xml" />
+        <SFString Value="h25_spawns_03.xml" />
+        <SFString Value="h25_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h26_spawns_04.xml" />
+        <SFString Value="h26_spawns_01.xml" />
+        <SFString Value="h26_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s31_spawns_03.xml" />
+        <SFString Value="s31_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t29_spawns_01.xml" />
+        <SFString Value="t29_spawns_02.xml" />
+        <SFString Value="u29_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s30_spawns_01.xml" />
+        <SFString Value="s30_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t30_spawns_01.xml" />
+        <SFString Value="t30_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v30_spawns_05.xml" />
+        <SFString Value="u30_spawns_05.xml" />
+        <SFString Value="v30_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t30_spawns_04.xml" />
+        <SFString Value="s31_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s28_spawns_01.xml" />
+        <SFString Value="s28_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y27_spawns_03.xml" />
+        <SFString Value="y27_spawns_04.xml" />
+        <SFString Value="y27_spawns_02.xml" />
+        <SFString Value="y27_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y28_spawns_02.xml" />
+        <SFString Value="y28_spawns_03.xml" />
+        <SFString Value="y29_spawns_03.xml" />
+        <SFString Value="x28_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y28_spawns_04.xml" />
+        <SFString Value="y28_spawns_06.xml" />
+        <SFString Value="x27_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y28_spawns_01.xml" />
+        <SFString Value="y28_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z28_spawns_02.xml" />
+        <SFString Value="z28_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y27_spawns_06.xml" />
+        <SFString Value="y29_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x28_spawns_05.xml" />
+        <SFString Value="x28_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x29_spawns_03.xml" />
+        <SFString Value="x28_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x29_spawns_02.xml" />
+        <SFString Value="x29_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y28_spawns_05.xml" />
+        <SFString Value="x27_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w27_spawns_02.xml" />
+        <SFString Value="v28_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w27_spawns_01.xml" />
+        <SFString Value="w28_spawns_06.xml" />
+        <SFString Value="w28_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u28_spawns_03.xml" />
+        <SFString Value="u28_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u28_spawns_01.xml" />
+        <SFString Value="u28_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u29_spawns_01.xml" />
+        <SFString Value="u29_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v26_spawns_01.xml" />
+        <SFString Value="v26_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w26_spawns_05.xml" />
+        <SFString Value="w26_spawns_03.xml" />
+        <SFString Value="w26_spawns_01.xml" />
+        <SFString Value="w26_spawns_02.xml" />
+        <SFString Value="w26_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u27_spawns_05.xml" />
+        <SFString Value="u27_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u28_spawns_04.xml" />
+        <SFString Value="u27_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z27_spawns_03.xml" />
+        <SFString Value="z27_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x26_spawns_05.xml" />
+        <SFString Value="x26_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w25_spawns_01.xml" />
+        <SFString Value="w25_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y26_spawns_05.xml" />
+        <SFString Value="y26_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="aa26_spawns_01.xml" />
+        <SFString Value="aa26_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z25_spawns_01.xml" />
+        <SFString Value="z25_spawns_02.xml" />
+        <SFString Value="z26_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb26_spawns_01.xml" />
+        <SFString Value="bb26_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v25_spawns_03.xml" />
+        <SFString Value="w24_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s26_spawns_01.xml" />
+        <SFString Value="t26_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t27_spawns_02.xml" />
+        <SFString Value="t25_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r23_spawns_06.xml" />
+        <SFString Value="s23_spawns_02.xml" />
+        <SFString Value="s24_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r23_spawns_02.xml" />
+        <SFString Value="r23_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r24_spawns_05.xml" />
+        <SFString Value="r24_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s22_spawns_02.xml" />
+        <SFString Value="s22_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t22_spawns_02.xml" />
+        <SFString Value="t22_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r21_spawns_05.xml" />
+        <SFString Value="r21_spawns_04.xml" />
+        <SFString Value="r22_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r22_spawns_01.xml" />
+        <SFString Value="r21_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r21_spawns_02.xml" />
+        <SFString Value="r21_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r22_spawns_03.xml" />
+        <SFString Value="s22_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s21_spawns_05.xml" />
+        <SFString Value="s21_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t21_spawns_02.xml" />
+        <SFString Value="t21_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u21_spawns_01.xml" />
+        <SFString Value="u21_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v22_spawns_01.xml" />
+        <SFString Value="v21_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v21_spawns_05.xml" />
+        <SFString Value="v22_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y21_spawns_01.xml" />
+        <SFString Value="y21_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z21_spawns_02.xml" />
+        <SFString Value="z21_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x21_spawns_01.xml" />
+        <SFString Value="x21_spawns_03.xml" />
+        <SFString Value="x22_spawns_05.xml" />
+        <SFString Value="y21_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w21_spawns_02.xml" />
+        <SFString Value="w21_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w20_spawns_04.xml" />
+        <SFString Value="w20_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v20_spawns_02.xml" />
+        <SFString Value="v20_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v20_spawns_05.xml" />
+        <SFString Value="v20_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w19_spawns_05.xml" />
+        <SFString Value="w19_spawns_02.xml" />
+        <SFString Value="w19_spawns_03.xml" />
+        <SFString Value="x19_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x18_spawns_01.xml" />
+        <SFString Value="x18_spawns_03.xml" />
+        <SFString Value="x18_spawns_02.xml" />
+        <SFString Value="x18_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v18_spawns_05.xml" />
+        <SFString Value="v18_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v18_spawns_01.xml" />
+        <SFString Value="v18_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u18_spawns_06.xml" />
+        <SFString Value="u18_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u18_spawns_05.xml" />
+        <SFString Value="u18_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w18_spawns_05.xml" />
+        <SFString Value="w18_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x17_spawns_04.xml" />
+        <SFString Value="x17_spawns_06.xml" />
+        <SFString Value="x17_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y17_spawns_02.xml" />
+        <SFString Value="x17_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y16_spawns_02.xml" />
+        <SFString Value="y16_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x16_spawns_03.xml" />
+        <SFString Value="x16_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y16_spawns_03.xml" />
+        <SFString Value="x16_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z14_spawns_02.xml" />
+        <SFString Value="z14_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="aa16_spawns_01.xml" />
+        <SFString Value="aa16_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z15_spawns_01.xml" />
+        <SFString Value="z15_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z16_spawns_01.xml" />
+        <SFString Value="z16_spawns_03.xml" />
+        <SFString Value="z16_spawns_04.xml" />
+        <SFString Value="z16_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y15_spawns_02.xml" />
+        <SFString Value="y15_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y15_spawns_03.xml" />
+        <SFString Value="y15_spawns_01.xml" />
+        <SFString Value="y15_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y14_spawns_02.xml" />
+        <SFString Value="y14_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v17_spawns_05.xml" />
+        <SFString Value="v17_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u17_spawns_02.xml" />
+        <SFString Value="u17_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t17_spawns_04.xml" />
+        <SFString Value="t17_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u16_spawns_04.xml" />
+        <SFString Value="u16_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v16_spawns_02.xml" />
+        <SFString Value="v16_spawns_01.xml" />
+        <SFString Value="v16_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s16_spawns_03.xml" />
+        <SFString Value="s16_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x15_spawns_07.xml" />
+        <SFString Value="x15_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x15_spawns_04.xml" />
+        <SFString Value="x15_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w15_spawns_02.xml" />
+        <SFString Value="w15_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w15_spawns_06.xml" />
+        <SFString Value="w15_spawns_03.xml" />
+        <SFString Value="w15_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x14_spawns_06.xml" />
+        <SFString Value="x14_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w14_spawns_11.xml" />
+        <SFString Value="w14_spawns_03.xml" />
+        <SFString Value="w14_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w14_spawns_02.xml" />
+        <SFString Value="w14_spawns_10.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w14_spawns_06.xml" />
+        <SFString Value="w14_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x14_spawns_01.xml" />
+        <SFString Value="w14_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v14_spawns_11.xml" />
+        <SFString Value="v14_spawns_10.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v14_spawns_02.xml" />
+        <SFString Value="v14_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v14_spawns_06.xml" />
+        <SFString Value="v14_spawns_09.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v12_spawns_06.xml" />
+        <SFString Value="v12_spawns_08.xml" />
+        <SFString Value="v12_spawns_13.xml" />
+        <SFString Value="v12_spawns_09.xml" />
+        <SFString Value="v12_spawns_14.xml" />
+        <SFString Value="v12_spawns_10.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v12_spawns_12.xml" />
+        <SFString Value="v12_spawns_11.xml" />
+        <SFString Value="v12_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u12_spawns_08.xml" />
+        <SFString Value="u12_spawns_07.xml" />
+        <SFString Value="u12_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u12_spawns_10.xml" />
+        <SFString Value="u12_spawns_11.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w12_spawns_01.xml" />
+        <SFString Value="w12_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w12_spawns_07.xml" />
+        <SFString Value="w12_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x12_spawns_01.xml" />
+        <SFString Value="x12_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x10_spawns_02.xml" />
+        <SFString Value="x10_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u11_spawns_03.xml" />
+        <SFString Value="u11_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w11_spawns_03.xml" />
+        <SFString Value="w11_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s13_spawns_01.xml" />
+        <SFString Value="s13_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r13_spawns_02.xml" />
+        <SFString Value="r13_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q13_spawns_03.xml" />
+        <SFString Value="q13_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r14_spawns_02.xml" />
+        <SFString Value="r14_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o14_spawns_02.xml" />
+        <SFString Value="o14_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o13_spawns_03.xml" />
+        <SFString Value="o13_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n13_spawns_03.xml" />
+        <SFString Value="n13_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n12_spawns_03.xml" />
+        <SFString Value="n12_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb11_spawns_04.xml" />
+        <SFString Value="bb11_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="cc10_spawns_05.xml" />
+        <SFString Value="bb10_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb10_spawns_02.xml" />
+        <SFString Value="cc10_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="dd09_spawns_01.xml" />
+        <SFString Value="dd09_spawns_03.xml" />
+        <SFString Value="dd09_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="bb09_spawns_03.xml" />
+        <SFString Value="cc09_spawns_02.xml" />
+        <SFString Value="bb09_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z09_spawns_01.xml" />
+        <SFString Value="z09_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y09_spawns_02.xml" />
+        <SFString Value="y09_spawns_03.xml" />
+        <SFString Value="y09_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y08_spawns_04.xml" />
+        <SFString Value="y08_spawns_02.xml" />
+        <SFString Value="y08_spawns_03.xml" />
+        <SFString Value="y08_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x07_spawns_02.xml" />
+        <SFString Value="x07_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v08_spawns_04.xml" />
+        <SFString Value="v08_spawns_02.xml" />
+        <SFString Value="v08_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="dd05_spawns_01.xml" />
+        <SFString Value="dd05_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="cc05_spawns_04.xml" />
+        <SFString Value="cc05_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z03_spawns_03.xml" />
+        <SFString Value="y04_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y04_spawns_04.xml" />
+        <SFString Value="y04_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="z03_spawns_02.xml" />
+        <SFString Value="aa03_spawns_02.xml" />
+        <SFString Value="y03_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x02_spawns_01.xml" />
+        <SFString Value="x02_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="w04_spawns_05.xml" />
+        <SFString Value="w03_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v03_spawns_02.xml" />
+        <SFString Value="v03_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="x06_spawns_01.xml" />
+        <SFString Value="x06_spawns_02.xml" />
+        <SFString Value="x06_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r08_spawns_03.xml" />
+        <SFString Value="r08_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q08_spawns_03.xml" />
+        <SFString Value="q08_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="r09_spawns_01.xml" />
+        <SFString Value="r09_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q09_spawns_02.xml" />
+        <SFString Value="q09_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q11_spawns_02.xml" />
+        <SFString Value="q11_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t09_spawns_02.xml" />
+        <SFString Value="t09_spawns_01.xml" />
+        <SFString Value="s09_spawns_04.xml" />
+        <SFString Value="s09_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n10_spawns_04.xml" />
+        <SFString Value="n10_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o10_spawns_02.xml" />
+        <SFString Value="o10_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p10_spawns_05.xml" />
+        <SFString Value="p10_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n11_spawns_01.xml" />
+        <SFString Value="n11_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l12_spawns_02.xml" />
+        <SFString Value="l12_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l11_spawns_03.xml" />
+        <SFString Value="l11_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k11_spawns_03.xml" />
+        <SFString Value="k11_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k03_spawns_01.xml" />
+        <SFString Value="k04_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j06_spawns_03.xml" />
+        <SFString Value="j06_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i05_spawns_04.xml" />
+        <SFString Value="i05_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i05_spawns_01.xml" />
+        <SFString Value="i04_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i04_spawns_02.xml" />
+        <SFString Value="i05_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g03_spawns_02.xml" />
+        <SFString Value="g03_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f04_spawns_03.xml" />
+        <SFString Value="f04_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f03_spawns_01.xml" />
+        <SFString Value="g03_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e03_spawns_01.xml" />
+        <SFString Value="f03_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="b06_spawns_01.xml" />
+        <SFString Value="a06_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e05_spawns_02.xml" />
+        <SFString Value="e05_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e06_spawns_03.xml" />
+        <SFString Value="e07_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e06_spawns_04.xml" />
+        <SFString Value="e06_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e08_spawns_04.xml" />
+        <SFString Value="e08_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e09_spawns_03.xml" />
+        <SFString Value="f09_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f08_spawns_02.xml" />
+        <SFString Value="g07_spawns_01.xml" />
+        <SFString Value="g08_spawns_02.xml" />
+        <SFString Value="f08_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g08_spawns_05.xml" />
+        <SFString Value="g08_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h07_spawns_04.xml" />
+        <SFString Value="i07_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h06_spawns_01.xml" />
+        <SFString Value="h07_spawns_01.xml" />
+        <SFString Value="i07_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j09_spawns_01.xml" />
+        <SFString Value="j08_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j09_spawns_02.xml" />
+        <SFString Value="i09_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h10_spawns_02.xml" />
+        <SFString Value="h10_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h11_spawns_03.xml" />
+        <SFString Value="h11_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o17_spawns_04.xml" />
+        <SFString Value="o17_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m18_spawns_01.xml" />
+        <SFString Value="m18_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k18_spawns_04.xml" />
+        <SFString Value="k18_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j17_spawns_01.xml" />
+        <SFString Value="j17_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i17_spawns_03.xml" />
+        <SFString Value="i17_spawns_04.xml" />
+        <SFString Value="i17_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h16_spawns_06.xml" />
+        <SFString Value="h16_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g16_spawns_02.xml" />
+        <SFString Value="g16_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f16_spawns_01.xml" />
+        <SFString Value="f16_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e16_spawns_02.xml" />
+        <SFString Value="e16_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e15_spawns_01.xml" />
+        <SFString Value="e14_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="e14_spawns_02.xml" />
+        <SFString Value="e15_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="d16_spawns_01.xml" />
+        <SFString Value="c16_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f18_spawns_01.xml" />
+        <SFString Value="f18_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f19_spawns_04.xml" />
+        <SFString Value="f19_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f19_spawns_01.xml" />
+        <SFString Value="f19_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g20_spawns_01.xml" />
+        <SFString Value="g20_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f20_spawns_02.xml" />
+        <SFString Value="f20_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g22_spawns_01.xml" />
+        <SFString Value="g22_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f22_spawns_03.xml" />
+        <SFString Value="f22_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g23_spawns_05.xml" />
+        <SFString Value="g23_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l24_spawns_01.xml" />
+        <SFString Value="l24_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l25_spawns_05.xml" />
+        <SFString Value="l25_spawns_04.xml" />
+        <SFString Value="l24_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p25_spawns_01.xml" />
+        <SFString Value="p25_spawns_03.xml" />
+        <SFString Value="p25_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="g28_spawns_04.xml" />
+        <SFString Value="g28_spawns_02.xml" />
+        <SFString Value="g28_spawns_03.xml" />
+        <SFString Value="g28_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f29_spawns_03.xml" />
+        <SFString Value="f29_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k20_spawns_06.xml" />
+        <SFString Value="k20_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j20_spawns_01.xml" />
+        <SFString Value="j20_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l22_spawns_02.xml" />
+        <SFString Value="l22_spawns_01.xml" />
+        <SFString Value="l22_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n24_spawns_05.xml" />
+        <SFString Value="o23_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n24_spawns_07.xml" />
+        <SFString Value="n24_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l23_spawns_05.xml" />
+        <SFString Value="l23_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l23_spawns_01.xml" />
+        <SFString Value="l23_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="f06_spawns_02.xml" />
+        <SFString Value="f06_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o18_spawns_05.xml" />
+        <SFString Value="p18_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p16_spawns_04.xml" />
+        <SFString Value="p16_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p16_spawns_05.xml" />
+        <SFString Value="o16_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j13_spawns_04.xml" />
+        <SFString Value="j13_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k13_spawns_02.xml" />
+        <SFString Value="k13_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j14_spawns_01.xml" />
+        <SFString Value="j14_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h13_spawns_03.xml" />
+        <SFString Value="h13_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i13_spawns_03.xml" />
+        <SFString Value="i13_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="i13_spawns_02.xml" />
+        <SFString Value="i13_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="j16_spawns_02.xml" />
+        <SFString Value="j16_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="q21_spawns_06.xml" />
+        <SFString Value="q21_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o22_spawns_01.xml" />
+        <SFString Value="o22_spawns_03.xml" />
+        <SFString Value="o22_spawns_07.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p22_spawns_02.xml" />
+        <SFString Value="p22_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="n20_spawns_02.xml" />
+        <SFString Value="n20_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="t23_spawns_01.xml" />
+        <SFString Value="t23_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p21_spawns_02.xml" />
+        <SFString Value="p21_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="p21_spawns_04.xml" />
+        <SFString Value="p21_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o21_spawns_05.xml" />
+        <SFString Value="p21_spawns_06.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h21_spawns_03.xml" />
+        <SFString Value="i21_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="h22_spawns_01.xml" />
+        <SFString Value="i21_spawns_05.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="k20_spawns_05.xml" />
+        <SFString Value="l20_spawns_08.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="l20_spawns_07.xml" />
+        <SFString Value="k20_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="y26_spawns_02.xml" />
+        <SFString Value="z27_spawns_04.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="v30_spawns_01.xml" />
+        <SFString Value="w30_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="u30_spawns_02.xml" />
+        <SFString Value="u30_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="s32_spawns_03.xml" />
+        <SFString Value="s32_spawns_01.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="o25_spawns_01.xml" />
+        <SFString Value="o25_spawns_02.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m24_spawns_02.xml" />
+        <SFString Value="m24_spawns_03.xml" />
+    </LinkedGroup>
+    <LinkedGroup Value="EXCLUSIVE">
+        <SFString Value="m22_spawns_02.xml" />
+        <SFString Value="m22_spawns_01.xml" />
+    </LinkedGroup>
+</SpawnLinkedGroups>

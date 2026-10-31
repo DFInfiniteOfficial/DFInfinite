@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2116</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2111</int>
+    <int>2112</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2117</ID>
+  <Name>The Horn of the Five</Name>
+  <QuestStartText>A request has arrived from the Five beards Trading Company. One of their caravans had been ambushed by a group of kobolds. In that ambush most of their cargo was lost, among which was a very important item. An item that has been with the Five Beards Trading Company almost from the beginning of their founding. This item is the Horn of the Five. It is of major importance to the Five Beards Trading Company, and they are very keen in having it return to their headquarters. &#13;
+&#13;
+Our agents have located the kobold bandits that now have in their possession the Horn of the Five. This bandit kobolds have set their base on the island to the southeast of here. From what our scouts tell me, the Horn of the Fives should be located at the heart of their camp. If you accept this mission, I suggest you search for a chest. Once you locate it, use the action button to investigate more closely.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the Horn of the Five.</ShortDescription>
+  <Filename>q08_the_horn_of_the_five.xml</Filename>
+  <TileLocation>q08</TileLocation>
+</SFComplexQuest>

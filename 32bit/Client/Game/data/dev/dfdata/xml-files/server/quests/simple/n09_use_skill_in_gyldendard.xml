@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You discover a strange mural. This mural does not appear to be of dwarven origin. It depicts a striding lion with a head that appears to be monstrous or deformed. Perhaps this symbol offers a clue to the identity of the pyramid's creator or creators? You should report this find to Garin Silvervault in Wintercrown.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_N10 strange mural</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search for clues to the nature and heritage of a strange pyramid.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Strange Pyramid</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-2625.0823</x>
+        <y>373.9676</y>
+        <z>6666.6064</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2183</ID>
+  <Name>use skill in gyldendard</Name>
+  <QuestStartText>You have accepted a quest from Garin Silvervault. Search for clues to the nature and heritage of a strange pyramid.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for clues to the nature and heritage of a strange pyramid.</ShortDescription>
+  <Filename>n09_use_skill_in_gyldendard.xml</Filename>
+  <TileLocation>n09</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>759</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>760</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>761</ID>
+  <Name>The skeletons are moving</Name>
+  <QuestStartText>The Ishtra regions are home to two of the larges Severii cities. It is here that the undead Severii worship and serve their god Cyriacus. For centuries, Cyriacus and his mindless minions have been a thorn in our side. And every time they have attempted to move against Shoal, the Harn Mandean have been there to stop them.    &#13;
+Once more it would seem, that the Severii are up to something. There has been an increased amount of movement between the two Severii cities in this region. History has shown us, that the Severii do not move between their cities unless they are preparing for war. Against who, we do not know yet. That is why we must immediately investigate.&#13;
+&#13;
+I have sent an agent to gather information from their island city located here in the Lake Ishtra. You on the other hand, will go to their fortress city in the Ahu Ishtra region. That is to the east of here. You will enter the city, destroy six Severii, and return to me with an assessment of the strength. We must be prepared.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Destroy six Severii.</ShortDescription>
+  <Filename>o21_the_skeletons_are_moving.xml</Filename>
+  <TileLocation>o21</TileLocation>
+</SFComplexQuest>

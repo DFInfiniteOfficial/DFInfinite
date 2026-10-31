@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>670</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>671</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>672</ID>
+  <Name>Manscorpon Alert</Name>
+  <QuestStartText>North of {$l24} exists a large acid lake divided into two levels, which are connected via a waterfall. The acid lake is an important site for the Radiant Circle. It is an area of rare materials and a source of strange and powerful magic.&#13;
+&#13;
+Occasionally Manscorpions have been seen roaming by the lake. The Manscorpions where never of much interest to us, except when we needed some willing subjects for our experiments. All that until recently. Reports have arrived of a growing number of Manscorpions moving into the area surrounding the acid lake, and setting up camps. I do believe that they wish to stay there, and maybe even call it their home. How pathetic. &#13;
+&#13;
+The Radiant Circle wants you to rid the area of the unwanted Manscorpion infestation. Killing six Manscorpions should be suffice. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Manscorpions.</ShortDescription>
+  <Filename>l23_manscorpon_alert.xml</Filename>
+  <TileLocation>l23</TileLocation>
+</SFComplexQuest>

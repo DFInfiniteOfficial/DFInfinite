@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Iron Orks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2260</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2249</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2261</ID>
+  <Name>Take the town back</Name>
+  <QuestStartText>The mining town of Stone Wall is located just to the northeast of here. Once a busy town, now only an empty deserted town. The sudden spider infestation that struck the town five years ago, found everybody unprepared, and in less that a week everybody was dead. It was as if all the spiders of Agon had appeared all together at Stone Wall. For many years, it was believed that the town was cursed, and nobody would dare approach it. Now the time has come to claim Stone Wall back. &#13;
+&#13;
+Our agents have scouted the perimeters of the town, and have noticed that many of the spiders are now gone. Still, there remains a large number of doom spiders in the city together with their masters the Sarlid. &#13;
+&#13;
+It is time to move. Go into Stone wall and kill four Doom Spiders and two Sarlid Defenders.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Doom Spiders and two Sarlid Defenders.</ShortDescription>
+  <Filename>t12_take_the_town_back.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFComplexQuest>

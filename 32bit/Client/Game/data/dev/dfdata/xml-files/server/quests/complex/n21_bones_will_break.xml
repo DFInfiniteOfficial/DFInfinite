@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>770</int>
+    <int>772</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>773</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>774</ID>
+  <Name>Bones will Break.</Name>
+  <QuestStartText>Word has arrived from Shoal that a  full scale military operation against the Severii is underway. Alfar superiority at it's finest. The Harn Mandean has been asked to do its part in this military operation. We are to weaken the Severii by destroying as many as we can. &#13;
+&#13;
+Until now, you have proven yourself worthy, and successfully executed every assignment the Harn Mandean has entrusted you with. Therefor, I see no reason why you should not be partake in this very important mission.&#13;
+&#13;
+We are going to attack the island city located within the Lake Ishtra. It is well guarded, and the Severii have some of their finest units within the city. Gravelords. But we are the Harn Mandean, and this is what we do best! Go now, and send those undead back to their graves! Kill seven Severii and one Gravelord. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill seven Severii and one Gravelord. </ShortDescription>
+  <Filename>n21_bones_will_break.xml</Filename>
+  <TileLocation>n21</TileLocation>
+</SFComplexQuest>

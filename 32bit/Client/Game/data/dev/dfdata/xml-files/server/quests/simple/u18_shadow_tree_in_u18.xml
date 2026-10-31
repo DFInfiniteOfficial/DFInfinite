@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Maria Hawksgate</QuestEndNpcName>
+  <QuestFinishedText>As you cast the mana drain spell onto the Shadow Tree, the river around its trunk seems to grow clearer and to flow with a gentler sound. Return to Maria Hawksgate.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Potion Mana Minor</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>50</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_U19 malevolent tree</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Mana Drain</SkillName>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You are cast a mana drain spell on the foul shadow-tree in {$u18}.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Maria Hawksgate</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4960.465</x>
+        <y>226.3515</y>
+        <z>-1513.3989</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Shadow Tree</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>4264.5825</x>
+        <y>231.11171</y>
+        <z>-1511.3208</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2334</ID>
+  <Name>shadow tree in {$u18}</Name>
+  <QuestStartText>You have accepted a quest from Maria Hawksgate. You are cast a mana drain spell on the foul shadow-tree in {$u18}.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. Please accept this reward as a token of our gratitude.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You are cast a mana drain spell on the foul shadow-tree in {$u18}.</ShortDescription>
+  <Filename>u18_shadow_tree_in_u18.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFSimpleQuest>

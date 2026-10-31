@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>666</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>667</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>668</ID>
+  <Name>Stubborn Trolls</Name>
+  <QuestStartText>It seems that I have underestimated the will and stubbornness of the trolls. Though I could take care of them, time is pressing me to continue my work here for the Radiant Circle. The trolls just seem set on the idea of annoying me, until I leave the area. How insulting! As if this area belonged to them! This is Nagast, and it belongs only to the Alfar. &#13;
+&#13;
+These trolls need to be taught a lesson. Go now, and kill six Trolls and two Troll Shamans. That should be enough to make them think of ever even looking at an Alfar again!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Trolls and two Troll Shamans.</ShortDescription>
+  <Filename>m24_stubborn_trolls.xml</Filename>
+  <TileLocation>m24</TileLocation>
+</SFComplexQuest>

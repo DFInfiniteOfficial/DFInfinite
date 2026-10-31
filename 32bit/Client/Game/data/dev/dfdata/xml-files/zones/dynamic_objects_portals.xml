@@ -1,0 +1,2803 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFLevelInfoFile>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Level>
+    <Guid>
+      <SFInteger Value="8261"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1519.2233" Y="-2080.917" Z="-884.7286"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.2449999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ubelenfau"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1533.9386" Y="303.59866" Z="-47.000946"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1547.4226" Y="305.02927" Z="-62.8665"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1555.2231" Y="300.618" Z="-40.861725"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1562.7383" Y="301.62952" Z="-51.167175"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1515.7411" Y="309.13663" Z="-74.773865"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1495.7806" Y="315.40588" Z="-81.6102"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1548.1877" Y="-2081.484" Z="-870.81866"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.26999962" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ubelenfau"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1273.0974" Y="-1936.7966" Z="-510.6708"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1280.8195" Y="-1936.4739" Z="-505.01202"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1298.2959" Y="-1937.4568" Z="-500.05914"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1319.2382" Y="-1937.6599" Z="-507.59274"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1309.4274" Y="-1937.7482" Z="-482.9702"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1308.3461" Y="-1937.3728" Z="-502.85333"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1206.7037" Y="-1974.0804" Z="-663.1796"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.4850001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ubelenfau"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1379.2172" Y="-1980.9517" Z="-541.9083"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1405.9508" Y="-1980.6644" Z="-534.6693"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1382.454" Y="-1981.0293" Z="-535.7669"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1401.6711" Y="-1981.0752" Z="-529.9742"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1393.99" Y="-1981.0143" Z="-539.37866"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1393.0327" Y="-1981.4331" Z="-531.0481"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1201.5548" Y="-1973.9731" Z="-672.65173"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.5199992" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ubelenfau"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1630.0338" Y="301.98245" Z="-949.048"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1627.1064" Y="299.79803" Z="-925.0554"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1597.0525" Y="301.97452" Z="-929.4004"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1599.0344" Y="304.4604" Z="-975.01855"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1623.5349" Y="306.4781" Z="-992.8708"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1606.9668" Y="306.8071" Z="-999.5072"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1901.2653" Y="-1972.5599" Z="-429.88324"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.39000025" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ubelenfau"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1455.4333" Y="-1937.6312" Z="-443.14722"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1453.5994" Y="-1937.9688" Z="-431.5281"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1447.6935" Y="-1937.5942" Z="-441.98782"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1441.126" Y="-1937.625" Z="-443.46533"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1435.6437" Y="-1937.6621" Z="-437.77362"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1444.2018" Y="-1937.5479" Z="-434.4001"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1905.7719" Y="-1972.6218" Z="-419.71033"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.39500013" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ubelenfau"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1733.4344" Y="277.78522" Z="-73.43089"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1746.7789" Y="283.22766" Z="-50.735764"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1766.6174" Y="287.8063" Z="-36.2881"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1786.2197" Y="286.62637" Z="-56.350983"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1794.9617" Y="284.24884" Z="-75.224335"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1819.5273" Y="284.7774" Z="-82.03792"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="8941"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="2649.0767" Y="-2015.441" Z="-2542.2126"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.79250014" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Stone"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Northern Broadherne"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="2680.238" Y="258.91016" Z="-2569.8474"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="2604.7947" Y="-2005.8677" Z="-2546.856"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.737498" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Northern Broadherne"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="2631.8154" Y="-2014.3328" Z="-2551.7498"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="952"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="4916.9165" Y="225.19771" Z="-10526.778"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Southwestern Serruk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="4634.6772" Y="-1999.8285" Z="-10674.317"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4645.6567" Y="-1999.9115" Z="-10679.18"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="681"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-11149.044" Y="226.38943" Z="-2199.914"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.3374993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Sirith Dain"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-10685.21" Y="-2014.1018" Z="-2583.6123"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10657.027" Y="-2015.4076" Z="-2569.2568"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10644.573" Y="-2015.2932" Z="-2526.3867"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10685.0" Y="-2015.3596" Z="-2527.3774"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="4881"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="12788.942" Y="-1959.6188" Z="10316.199"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.19500001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Iyrtan's Shadow"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="12674.837" Y="220.65671" Z="10891.02"/>
+          </Target>
+          <Target>
+            <SFVector3 X="12713.9795" Y="220.44093" Z="10891.191"/>
+          </Target>
+          <Target>
+            <SFVector3 X="12709.646" Y="220.41275" Z="10929.518"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="5981"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-5718.3447" Y="-2012.3075" Z="6597.897"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.1049994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Meldanyr"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-5296.775" Y="293.23138" Z="6751.5835"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5326.879" Y="293.18884" Z="6773.912"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5325.666" Y="294.20718" Z="6746.326"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="9901"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="2598.5156" Y="-2006.0165" Z="-5600.5894"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.5299995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Scarbourne"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="2861.2988" Y="209.89967" Z="-5679.9614"/>
+          </Target>
+          <Target>
+            <SFVector3 X="2841.3413" Y="213.22495" Z="-5652.916"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1502"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="8.566162" Y="0.3258667" Z="28.116867"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="KukPortal"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-10.0" Y="5.0" Z="20.0"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="8541"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-5645.019" Y="-1976.5292" Z="-1583.2273"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Stone"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Cieradan"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-5287.6577" Y="272.11258" Z="-1915.3342"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5341.262" Y="259.7948" Z="-1945.7406"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5370.713" Y="257.40585" Z="-2025.708"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5322.199" Y="259.46222" Z="-2030.5846"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="11521"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="4642.9463" Y="-2009.9352" Z="-10763.626"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Southwestern Serruk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="4919.036" Y="237.33096" Z="-10484.279"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1503"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-2619.2017" Y="160.50201" Z="-6396.249"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Shoal"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-2646.356" Y="163.76793" Z="-6748.342"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-2616.1145" Y="160.43492" Z="-6736.89"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Shoal"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-2642.183" Y="161.42528" Z="-6393.4717"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="8811"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-10619.352" Y="-2001.6812" Z="-2395.7224"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.154999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Sirith Dain"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-11190.142" Y="226.37708" Z="-2209.683"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-11192.664" Y="227.55896" Z="-2164.7156"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-11227.98" Y="226.91737" Z="-2181.5684"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-11154.605" Y="230.12608" Z="-2237.651"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="824"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="4499.065" Y="236.32611" Z="-6665.6753"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.28" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Central Sandstone"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="4604.1006" Y="-1979.7786" Z="-6693.9385"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4599.2485" Y="-1979.3641" Z="-6703.3276"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4597.8896" Y="-1979.555" Z="-6693.35"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="398"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-5302.9966" Y="291.81055" Z="6772.8745"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.47999993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Meldanyr"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-5603.083" Y="-1990.8666" Z="6663.9136"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5589.2217" Y="-1991.1326" Z="6678.426"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5587.057" Y="-1991.0385" Z="6665.984"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="6931"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6376.693" Y="-2018.8773" Z="3715.002"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Larethain"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6826.9097" Y="346.0633" Z="3602.9866"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6836.1396" Y="345.27457" Z="3640.1885"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6862.8203" Y="345.11005" Z="3614.9353"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="694"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="2506.7988" Y="222.39488" Z="-2763.1038"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Northern Broadherne"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="2480.43" Y="-1988.916" Z="-2593.704"/>
+          </Target>
+          <Target>
+            <SFVector3 X="2485.4956" Y="-1988.7542" Z="-2605.0671"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="7881"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-7722.7964" Y="-1998.2217" Z="670.8371"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.6149995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Kaerdan"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-8005.993" Y="232.17494" Z="99.524475"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-8062.809" Y="229.87976" Z="54.740616"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-8019.0815" Y="230.21611" Z="144.79477"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-7986.2188" Y="232.70041" Z="147.54692"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="569"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="5555.0806" Y="300.4839" Z="1255.9817"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.23499969" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Helungar"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="5550.5923" Y="-1987.2778" Z="1256.5012"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5556.369" Y="-1987.5815" Z="1246.3892"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5545.6597" Y="-1987.7272" Z="1245.2161"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5552.8643" Y="-1987.6198" Z="1239.596"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="269"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6875.819" Y="464.97583" Z="10900.632"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.0825003" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Khanruk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6885.85" Y="-1999.0339" Z="10730.842"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6858.074" Y="-1998.991" Z="10757.426"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6835.656" Y="-1998.459" Z="10715.366"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6870.383" Y="-1998.8685" Z="10690.201"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="790"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="2878.8335" Y="208.94077" Z="-5691.9883"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.105" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Scarbourne"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="2567.6604" Y="-2011.3644" Z="-5654.4287"/>
+          </Target>
+          <Target>
+            <SFVector3 X="2525.2192" Y="-2008.9729" Z="-5630.254"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="441"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="5961.7793" Y="243.57925" Z="5403.321"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.604999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Natural"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Banegorge"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="5504.767" Y="-1970.1326" Z="5780.34"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5532.28" Y="-1971.3107" Z="5733.1533"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5570.547" Y="-1970.3763" Z="5684.97"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5506.52" Y="-1971.6572" Z="5687.167"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5487.4795" Y="-1971.0094" Z="5745.2036"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="307"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-509.0452" Y="382.25128" Z="9636.046"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.22749999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Svartvann"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-346.46188" Y="-2009.5717" Z="9697.143"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-321.31073" Y="-2006.8645" Z="9721.75"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-344.78397" Y="-2009.815" Z="9744.857"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="654"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-5353.6685" Y="254.1282" Z="-1987.1484"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.09499987" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Forest Gate"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Cieradan"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-5641.474" Y="-2037.1433" Z="-1608.3531"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5592.834" Y="-2037.2686" Z="-1612.6135"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5613.377" Y="-2037.4138" Z="-1608.167"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="787"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-269.5832" Y="252.59338" Z="-5774.9053"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="2.0850008" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Zahnal"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-673.54236" Y="-2005.1157" Z="-6019.221"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-671.746" Y="-2004.7704" Z="-5985.523"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-732.885" Y="-2004.6168" Z="-5984.7725"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-741.4955" Y="-2004.5999" Z="-6010.3013"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="9871"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-397.4818" Y="-2018.571" Z="-5214.4546"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.6299986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Zahnal"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-247.11017" Y="249.8225" Z="-5766.59"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-239.46262" Y="250.09055" Z="-5792.497"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-288.28308" Y="249.28664" Z="-5781.799"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-296.5127" Y="249.66228" Z="-5752.3403"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="6411"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="5667.8306" Y="-2006.5928" Z="5365.103"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.34250024" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Banegorge"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="5955.064" Y="246.2616" Z="5322.649"/>
+          </Target>
+          <Target>
+            <SFVector3 X="6032.382" Y="246.01015" Z="5377.804"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5963.6416" Y="245.38603" Z="5457.4946"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5905.9546" Y="245.78917" Z="5341.86"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="525"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6375.8823" Y="273.5291" Z="2217.9595"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-2.5699997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Romanyr"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6681.6094" Y="-1974.0807" Z="2475.3857"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6674.729" Y="-1974.0916" Z="2463.713"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6672.579" Y="-1974.3955" Z="2474.3418"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="9171"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6771.141" Y="-2017.6965" Z="-3621.8735"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0049999924" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Baradron"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6401.3325" Y="238.29832" Z="-3494.6045"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6408.3057" Y="233.4473" Z="-3549.1794"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6367.2" Y="236.06587" Z="-3525.9836"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="436"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="440.34515" Y="229.10228" Z="5960.521"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.81499904" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Fire Hall"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="511.26984" Y="-1985.3462" Z="5582.3735"/>
+          </Target>
+          <Target>
+            <SFVector3 X="527.062" Y="-1985.7047" Z="5580.403"/>
+          </Target>
+          <Target>
+            <SFVector3 X="531.0235" Y="-1985.7781" Z="5566.0933"/>
+          </Target>
+          <Target>
+            <SFVector3 X="489.0384" Y="-1992.6212" Z="5579.305"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="4921"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-15986.318" Y="-2013.0298" Z="9716.273"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.4824996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Helgardh"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-15901.618" Y="229.22148" Z="9262.797"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-15886.747" Y="220.85335" Z="9304.416"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-15919.981" Y="227.31056" Z="9357.1045"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="7251"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6659.6016" Y="-2016.8145" Z="2680.485"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.47499973" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Romanyr"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6417.2603" Y="275.83588" Z="2212.8047"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6422.784" Y="275.91785" Z="2248.3098"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6400.708" Y="282.29306" Z="2305.4563"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="4381"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-5683.7056" Y="-2015.4073" Z="11961.008"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Tentacle"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Nanerak"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-5464.262" Y="228.1178" Z="12107.567"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5398.568" Y="227.76129" Z="12108.279"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5326.191" Y="227.70177" Z="12094.291"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="288"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="12693.417" Y="217.14165" Z="10912.044"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-1.513392E-8" Y="-0.020000314" Z="1.8041124E-15"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Iyrtan's Shadow"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="13125.129" Y="-2001.1075" Z="10642.614"/>
+          </Target>
+          <Target>
+            <SFVector3 X="13159.534" Y="-2000.0515" Z="10698.64"/>
+          </Target>
+          <Target>
+            <SFVector3 X="13158.0205" Y="-1997.1106" Z="10649.826"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="6281"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-7607.489" Y="-1990.9784" Z="5626.771"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.6032965" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Marthnyr"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-8142.858" Y="226.68896" Z="5244.4624"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-8147.663" Y="227.14801" Z="5193.2095"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-8123.215" Y="223.76613" Z="5221.163"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1508"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-156.6897" Y="-25.423935" Z="88.88223"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="North East Watcher Wastes"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="90.36572" Y="-24.352142" Z="93.802826"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="92.63655" Y="-25.361847" Z="97.40048"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Southwestern Caldcote"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-150.5436" Y="-23.888351" Z="86.413895"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="292"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-16100.179" Y="240.57964" Z="9329.162"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2175" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Tentacle"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Helgardh"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-15811.164" Y="-1975.2365" Z="9793.517"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-15804.748" Y="-1975.2867" Z="9792.546"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-15805.303" Y="-1975.3063" Z="9785.651"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="428"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-8157.5073" Y="225.58237" Z="5216.6626"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.5149997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Marthnyr"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-7811.7417" Y="-1996.9133" Z="5670.3833"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-7802.3335" Y="-1996.8168" Z="5665.7095"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-7804.541" Y="-1996.844" Z="5674.8496"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="10821"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1564.0815" Y="-2013.9153" Z="-8562.85"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Saenal"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1441.5405" Y="248.73494" Z="-8723.693"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1455.8574" Y="248.81085" Z="-8787.586"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1513.7427" Y="248.32782" Z="-8799.194"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1484.501" Y="248.5411" Z="-8821.202"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="783"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-4185.675" Y="321.56067" Z="-5425.427"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.06749992" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Velmuna"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-4986.8237" Y="-2023.0887" Z="-5724.3315"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-4987.8594" Y="-2022.2843" Z="-5758.66"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5005.9565" Y="-2022.877" Z="-5730.44"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5003.684" Y="-2022.688" Z="-5716.961"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="12051"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6777.452" Y="-2025.9125" Z="-13129.694"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.8924999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ahbelaj"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6735.421" Y="303.6427" Z="-12498.583"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6711.3193" Y="303.52713" Z="-12510.483"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6720.5" Y="303.31952" Z="-12533.12"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6745.281" Y="303.2382" Z="-12522.427"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="882"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1473.2574" Y="247.80463" Z="-8775.844"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.39749944" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Saenal"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1517.4686" Y="-1974.9701" Z="-8862.595"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1509.9598" Y="-1975.0321" Z="-8869.915"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1503.7025" Y="-1974.8154" Z="-8862.171"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1511.5261" Y="-1974.91" Z="-8854.783"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="340"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="1012.1105" Y="228.62726" Z="8971.3125"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.8825001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Otredale"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="438.27972" Y="-1995.3174" Z="8725.603"/>
+          </Target>
+          <Target>
+            <SFVector3 X="435.58597" Y="-1995.2601" Z="8756.437"/>
+          </Target>
+          <Target>
+            <SFVector3 X="406.5721" Y="-1994.7102" Z="8693.821"/>
+          </Target>
+          <Target>
+            <SFVector3 X="395.44855" Y="-1994.8864" Z="8739.732"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="472"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="4552.437" Y="350.39792" Z="4662.772"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.7774994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Hardruk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="4437.314" Y="-1996.1112" Z="4609.227"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4439.0503" Y="-1996.7991" Z="4633.2056"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4447.685" Y="-1996.1359" Z="4618.2217"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="9831"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-4459.7324" Y="-1986.6525" Z="-5465.1357"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.4525005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Velmuna"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-4216.113" Y="327.74744" Z="-5350.518"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-4211.4336" Y="327.20404" Z="-5379.697"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-4230.9854" Y="327.93274" Z="-5456.874"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-4198.225" Y="324.97705" Z="-5438.6855"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="6721"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="4724.284" Y="-2028.9634" Z="4473.0513"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.5949994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Hardruk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="4599.251" Y="352.3084" Z="4667.8945"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4549.3604" Y="351.6606" Z="4683.893"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4553.418" Y="351.54712" Z="4712.6606"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="626"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1342.3485" Y="433.42065" Z="-620.1959"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.5949981" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ubelenfau"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1371.1675" Y="-2000.6371" Z="-486.73346"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1362.8894" Y="-2000.9835" Z="-480.1037"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1372.7043" Y="-2000.4609" Z="-468.81302"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1382.2786" Y="-2000.7515" Z="-473.8192"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1380.7238" Y="-2000.3496" Z="-482.8706"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1366.0844" Y="-2000.7272" Z="-472.93246"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="10241"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="4643.146" Y="-2044.3737" Z="-6612.538"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.6075007" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Central Sandstone"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="4508.7505" Y="238.42691" Z="-6667.5723"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4512.3096" Y="238.71928" Z="-6640.148"/>
+          </Target>
+          <Target>
+            <SFVector3 X="4494.983" Y="239.51422" Z="-6644.7046"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="4691"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6475.8115" Y="-2008.3563" Z="10872.398"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.6375006" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Khanruk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6900.4126" Y="466.67944" Z="10873.672"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6873.349" Y="466.4441" Z="10913.2705"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6897.22" Y="466.38257" Z="10908.616"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1005"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6728.6816" Y="303.62283" Z="-12515.14"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.1506854" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Dragon"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ahbelaj"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6542.01" Y="-2031.1118" Z="-12433.61"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6547.593" Y="-2031.1157" Z="-12449.039"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6530.907" Y="-2031.1052" Z="-12439.19"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6534.683" Y="-2031.3334" Z="-12451.905"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="5071"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-698.9719" Y="-1987.4282" Z="9829.498"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.049203612" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Svartvann"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-469.60236" Y="383.6811" Z="9644.597"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-493.9628" Y="382.70184" Z="9656.65"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-526.68524" Y="383.7906" Z="9607.909"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="7691"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="5823.587" Y="-2015.8348" Z="1493.565"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.049999945" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Helungar"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="5571.0845" Y="301.6673" Z="1270.4567"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5600.0854" Y="299.45303" Z="1265.0494"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5580.535" Y="300.88232" Z="1252.5276"/>
+          </Target>
+          <Target>
+            <SFVector3 X="5541.765" Y="300.6105" Z="1239.2462"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="754"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1624.3301" Y="350.13916" Z="-4709.733"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.78249925" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ahu Ishtra"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1741.9994" Y="-1993.9203" Z="-4744.129"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1768.3137" Y="-1993.6091" Z="-4733.6"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1748.9612" Y="-1993.9491" Z="-4702.4814"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1759.3267" Y="-1990.9419" Z="-4680.784"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="634"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="6413.824" Y="366.38373" Z="-787.1477"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.1724986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Forest Gate"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Winterworth"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="6669.699" Y="-2004.9596" Z="-530.811"/>
+          </Target>
+          <Target>
+            <SFVector3 X="6663.595" Y="-2005.3643" Z="-536.6758"/>
+          </Target>
+          <Target>
+            <SFVector3 X="6651.7" Y="-2003.7899" Z="-559.28674"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="9541"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-1207.4519" Y="-2042.1163" Z="-4420.973"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.34249955" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Ahu Ishtra"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-1635.8901" Y="352.31927" Z="-4680.11"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1602.7467" Y="352.28122" Z="-4706.1616"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1622.2133" Y="352.51483" Z="-4689.5977"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-1645.627" Y="352.04175" Z="-4698.226"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="8341"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="6634.845" Y="-2003.6687" Z="-488.4204"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.8600006" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Winterworth"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="6397.028" Y="368.53818" Z="-809.84753"/>
+          </Target>
+          <Target>
+            <SFVector3 X="6399.7856" Y="367.6898" Z="-789.76074"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="238"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-5470.69" Y="225.5739" Z="12126.48"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.86250013" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Tentacle"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Nanerak"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-5646.6797" Y="-2001.4291" Z="11662.11"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5699.682" Y="-2001.1627" Z="11665.869"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-5606.5317" Y="-2001.6649" Z="11666.725"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="5401"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="507.90167" Y="-2027.9722" Z="8750.683"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.6200011" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal vortex"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Otredale"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="873.53864" Y="223.28242" Z="8662.727"/>
+          </Target>
+          <Target>
+            <SFVector3 X="831.12823" Y="223.48984" Z="8667.109"/>
+          </Target>
+          <Target>
+            <SFVector3 X="857.89844" Y="223.43575" Z="8674.665"/>
+          </Target>
+          <Target>
+            <SFVector3 X="858.26746" Y="225.36537" Z="8714.869"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="6361"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="684.38245" Y="-2019.9844" Z="5473.53"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.097499914" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Fire Hall"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="415.4248" Y="227.46428" Z="6076.072"/>
+          </Target>
+          <Target>
+            <SFVector3 X="412.4314" Y="232.05295" Z="5937.2666"/>
+          </Target>
+          <Target>
+            <SFVector3 X="475.2091" Y="230.99539" Z="5928.7646"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="717"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6470.945" Y="252.03445" Z="-3751.8958"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.015000014" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Baradron"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6590.0864" Y="-1966.2703" Z="-3560.9597"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6588.428" Y="-1966.3584" Z="-3577.0325"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6606.2905" Y="-1966.5691" Z="-3578.2834"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="585"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-10536.478" Y="181.38045" Z="698.5929"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.1350002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Myntharn"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-10776.49" Y="-2035.0802" Z="335.38202"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10741.711" Y="-2036.0867" Z="353.37106"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10796.436" Y="-2033.2777" Z="355.63446"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10785.947" Y="-2035.436" Z="319.0409"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="503"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="3648.2258" Y="325.2177" Z="3805.061"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.35249877" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Bakathuk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="3692.7983" Y="-1976.9064" Z="3405.8018"/>
+          </Target>
+          <Target>
+            <SFVector3 X="3707.2676" Y="-1977.0396" Z="3408.9495"/>
+          </Target>
+          <Target>
+            <SFVector3 X="3687.128" Y="-1977.0099" Z="3425.625"/>
+          </Target>
+          <Target>
+            <SFVector3 X="3668.8704" Y="-1977.3077" Z="3416.34"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="588"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-8116.16" Y="225.91283" Z="101.208374"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-1.1853752E-9" Y="-1.653185" Z="-7.7502116E-10"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Portal Forest Gate"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Kaerdan"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-7589.4146" Y="-2007.9962" Z="391.02182"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-7586.8184" Y="-2007.8873" Z="401.46118"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-7573.844" Y="-2007.8694" Z="400.26562"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-7577.842" Y="-2007.7898" Z="389.46143"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="493"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-6766.3486" Y="344.62946" Z="3643.519"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.6449997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Larethain"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-6605.379" Y="-2051.6182" Z="3426.9224"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6635.457" Y="-2051.6257" Z="3441.3726"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-6616.7563" Y="-2051.7007" Z="3445.2314"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="7031"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="3658.272" Y="-1977.4047" Z="3776.0142"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-2.5150063" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Bakathuk"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="3635.1912" Y="345.8598" Z="3807.0974"/>
+          </Target>
+          <Target>
+            <SFVector3 X="3658.3926" Y="345.99146" Z="3792.6277"/>
+          </Target>
+          <Target>
+            <SFVector3 X="3660.0564" Y="326.58005" Z="3792.6956"/>
+          </Target>
+          <Target>
+            <SFVector3 X="3662.0928" Y="327.21674" Z="3817.4136"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="7851"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectPortal>
+        <Position>
+          <SFVector3 X="-10781.938" Y="-2005.9559" Z="675.79376"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.12499948" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_portal planar"/>
+        </SFResourceName>
+        <DisplayName>
+          <SFString Value="Myntharn"/>
+        </DisplayName>
+        <KeyResource>
+          <SFString Value=""/>
+        </KeyResource>
+        <NeedsKey>
+          <SFBool Value="FALSE"/>
+        </NeedsKey>
+        <Targets>
+          <Target>
+            <SFVector3 X="-10654.782" Y="136.49039" Z="612.60254"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10668.627" Y="135.43172" Z="631.4374"/>
+          </Target>
+          <Target>
+            <SFVector3 X="-10687.391" Y="136.14397" Z="605.0571"/>
+          </Target>
+        </Targets>
+      </SFLevelObjectPortal>
+    </LevelObjectList>
+  </Level>
+</SFLevelInfoFile>

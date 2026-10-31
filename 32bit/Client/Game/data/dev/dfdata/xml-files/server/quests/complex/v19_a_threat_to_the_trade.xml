@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2163</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2170</ID>
+  <Name>A Threat to the Trade</Name>
+  <QuestStartText>Welcome to Heart of Eanna, one of the largest and busiest ports in all of Mercia. Exotic goods from all corners of Agon arrive here, and in return, Mercian products are shipped out to every foreign market.&#13;
+&#13;
+Recently, hordes of goblins began pouring out of the mountains to the north, and through the strength of their numbers, they have severely disrupted the transport of goods to and from Heart of Eanna. Needless to say, the local merchant houses are eager to see this threat to their livelihood removed. &#13;
+&#13;
+The closest greenskins are a band of Goblin Scouts who are raiding along the road north to Silverley. Larger concentrations of goblins are found in the mountain range east of town, which is most easily entered through passes which lie to the southeast and northeast.&#13;
+&#13;
+Kill four goblins then return to me for a reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>v19_a_threat_to_the_trade.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFComplexQuest>

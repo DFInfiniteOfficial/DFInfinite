@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Bigork Blacktongue</QuestEndNpcName>
+  <QuestFinishedText>You have made contact with Bigork Blacktongue.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Bigork Blacktongue at the Dragonbound headquarters.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Bigork Blacktongue</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>6238.563</x>
+        <y>217.8409</y>
+        <z>4498.4556</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2153</ID>
+  <Name>go to dragonbound</Name>
+  <QuestStartText>You have accepted a quest from Amhard Blackfists. Report to Bigork Blacktongue at the Dragonbound headquarters.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>And you are? Yes, you will do just fine. I am Bigork Blacktoungue and you are now in the domain of the Dragonbound. </QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Bigork Blacktongue at the Dragonbound headquarters.</ShortDescription>
+  <Filename>w13_go_to_dragonbound.xml</Filename>
+  <TileLocation>w13</TileLocation>
+</SFSimpleQuest>

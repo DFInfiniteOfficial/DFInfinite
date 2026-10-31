@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2760</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2761</ID>
+  <Name>The humans will learn</Name>
+  <QuestStartText>Welcome. You have reached Shoal, the alfar capital city located in the heart of Nagast. It is from here within the borders of Nagast, that under the guidance of Melek, we the superior alfar will begin our quest to concur all of Agon, and eliminate anybody that dares to stand in our way! &#13;
+&#13;
+Agon is a vast world, and many other races dwell upon it. Among the many races, non have been found worthy to form any kind of alliance with. All of them pathetic, all of the weak, and all must be crushed! We are at constant war with, the Humans of Mercia to the northest of Nagast, the Mirdain of Mirendil to the northwest of Nagast, the Orks of Morak far to the northeast, the Mahirim of the Tribelands far to the northwest, and the Dwarves of Dvergheim for to the north. &#13;
+&#13;
+#PlayerName#, if you are to survive upon Agon, you must be ready to do battle with these foolish enemies of ours. You must learn to strike out, without any fear at those who wish to stand in our way, and not sit within the safety of city walls living out a pathetic weak life, or even worse, a life full of fear.&#13;
+&#13;
+Your task will be to seek out and kill at least three humans. It may sound as a small number, but as we all do our part, the humans will eventually see, and understand that their time is almost over, and that the alfar are on their way to eliminate all! &#13;
+&#13;
+Go now, and slay three humans.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Human player characters.</ShortDescription>
+  <Filename>n23_the_humans_will_learn.xml</Filename>
+  <TileLocation>n23</TileLocation>
+</SFComplexQuest>

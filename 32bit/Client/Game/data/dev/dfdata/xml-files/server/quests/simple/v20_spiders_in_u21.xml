@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Iain Deepwode</QuestEndNpcName>
+  <QuestFinishedText>You now have in your possession one arachnid venom sack. Deliver it to Iain Deepwode  in Hildershall.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>25</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Arachnid Venom Sac</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Maren Winterspar. Harvest an arachnid venom sack from the ghost spiders in the {$u21} and deliver it to Iain Deepwode  in Hildershall.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Iain Deepwode</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4614.642</x>
+        <y>284.41718</y>
+        <z>-4818.8315</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Spiders</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>4258.9673</x>
+        <y>237.30359</y>
+        <z>-4440.5996</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Spiders</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>4291.5596</x>
+        <y>231.867</y>
+        <z>-4962.594</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>2392</ID>
+  <Name>spiders in {$u21}</Name>
+  <QuestStartText>You have accepted a quest from Maren Winterspar. Harvest an arachnid venom sack from the ghost spiders in the {$u21} and deliver it to Iain Deepwode  in Hildershall.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>So, Maren Winterspar put you up to the task to harvest the arachnid venom sack. Did she tell you that the harvesting of the arachnid venom sack was part of a bet she had lost? I imagine not. It doesn't matter. Here is a reward for your efforts.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Maren Winterspar. Harvest an arachnid venom sack from the ghost spiders in the {$u21} and deliver it to Iain Deepwode  in Hildershall.</ShortDescription>
+  <Filename>v20_spiders_in_u21.xml</Filename>
+  <TileLocation>v20</TileLocation>
+</SFSimpleQuest>

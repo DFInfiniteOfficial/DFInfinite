@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2154</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2150</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2155</ID>
+  <Name>Just like the old slaughter</Name>
+  <QuestStartText>Ten years ago, a military campaign was launched against all the troll tribes within Morak. Everywhere you looked, you would see slaughtered  trolls. What glorious days. The trolls are one of those races that would not submit to the almighty orks. They would just keep on fighting to the very last one. A quality I admire. It made the campaign so much more entertaining. Eventually, the campaign was known as the troll slaughter.&#13;
+ &#13;
+Now that we have discovered that the trolls are back, it is time for another troll slaughter. The trolls have been located to the east of here in an old ruin city, and also south of here across the river. If you feel like a bit of troll slaughtering would do you good, go kill at least six trolls. That should be fun.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six trolls.</ShortDescription>
+  <Filename>w14_just_like_the_old_slaughter.xml</Filename>
+  <TileLocation>w14</TileLocation>
+</SFComplexQuest>

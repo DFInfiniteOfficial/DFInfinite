@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Knights of Malregard</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2329</int>
+    <int>2330</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2323</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2331</ID>
+  <Name>The Searing Light of Auros</Name>
+  <QuestStartText>Malaut's shadow is spreading rapidly through Mercia, and only through vigilance and stern action can the dark tide be turned. According to government inquisitors, the entire village of Snowthorpe, which is located to the north of here in the {$s20} region, has been lured into Malaut's Twilight Kingdom. In their testimony, the inquisitors state that the villagers are indulging in wild orgies and murderous rituals, while openly worshiping Malaut.&#13;
+&#13;
+The people of Snowthorpe have strayed into the Twilight Kingdom, and such is the weight of Malaut's shadow, that there is no way back into the light. The moment these poor people allowed their community to slip into the Twilight Kingdom, they doomed themselves to eternal damnation. If the light of Auros is to shine once again on the village of Snowthorpe, all tainted inhabitants must be slain without mercy. &#13;
+&#13;
+I would like you to be our instrument of cleansing. Travel to Snowthorpe and once there, kill three Malaut Beguilers and three Human Highwaymen.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Malaut Beguilers and three Human Highwaymen.</ShortDescription>
+  <Filename>s21_the_searing_light_of_auros.xml</Filename>
+  <TileLocation>s21</TileLocation>
+</SFComplexQuest>

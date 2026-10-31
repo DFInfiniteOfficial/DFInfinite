@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Elders of Red Moon</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>739</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>740</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>741</ID>
+  <Name>The Troll Hunt</Name>
+  <QuestStartText>We, the Elders of Red Moon, seek to turn the Tribelands into a civilized and powerful nation. But we also have the responsibility to all Mahirim to maintain our reputation as the most fearsome hunters upon Agon.  And what better way than a hunt.  &#13;
+&#13;
+In the gorge right below there is a troll lair. Many Mahirim venture down into the gorge for what has now become known as the Troll Hunt. The Trolls Lords provided quite a challenge, and a good opportunity to sharpen our claws.&#13;
+&#13;
+You can partake in the Troll Hunt if you wish. All you must do, is kill three Troll Lords in less than half an hour. Succeed, and you will be rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Troll Lords in less than half an hour.</ShortDescription>
+  <Filename>h14_the_troll_hunt.xml</Filename>
+  <TileLocation>h14</TileLocation>
+</SFComplexQuest>

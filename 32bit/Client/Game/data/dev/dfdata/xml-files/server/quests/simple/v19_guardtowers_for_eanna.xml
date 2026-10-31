@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Jeremiah the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>You have located Jeremiah the Blacksmith.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Pickaxe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Wood Axe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Jeremiah the Blacksmith to see how you may help with the building of the guard towers along the trade routes.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Jeremiah the Blacksmith</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>5397.468</x>
+        <y>217.21927</y>
+        <z>-2619.5632</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2430</ID>
+  <Name>guardtowers for eanna</Name>
+  <QuestStartText>Report to Jeremiah the Blacksmith to see how you may help with the building of the guard towers along the trade routes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Welcome. I am Jeremiah the Blacksmith. We must do our best to safeguard Heart of Eanna's trade routes.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Jeremiah the Blacksmith to see how you may help with the building of the guard towers along the trade routes.</ShortDescription>
+  <Filename>v19_guardtowers_for_eanna.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFSimpleQuest>

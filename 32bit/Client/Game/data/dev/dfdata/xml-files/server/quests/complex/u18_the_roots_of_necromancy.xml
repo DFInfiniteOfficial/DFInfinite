@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2341</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2334</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2342</ID>
+  <Name>The Roots of Necromancy</Name>
+  <QuestStartText>As you know, a gentle river runs through {$u18}'s graveyard. Sacred to Auros, this stream is said to wash away any vestige of shadow-taint from the souls of those who are buried near it.&#13;
+&#13;
+In an act of the utmost profanity, agents of Malaut have tainted the river, turning it into a conduit of the foulest necromancy. Instead of soothing the dead in their sleep, the river's water now wakes them and fills their minds with confused rage.&#13;
+&#13;
+The source of the taint is a cursed tree which has been planted in the center of the river's source-spring. Dark shadow-sap flows from the trunk of this tree, tainting the entire flow of the river, and ultimately causing the outbreak of undeath in the graveyard.&#13;
+&#13;
+I want you to stop the shadow-tree from tainting the river, and therefor raising the dead. You can achieve this by casting a mana drain spell onto the shadow-tree, which will remove the foul tree's necromantic powers.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You are cast a mana drain spell on the foul shadow-tree in {$u18}.</ShortDescription>
+  <Filename>u18_the_roots_of_necromancy.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

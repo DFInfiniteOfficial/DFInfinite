@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>As you open the chest, the soft sounds emanating from it grow louder. Within you find the translucent, gracefully curving shape of the Amber Harp. Deliver Bigork Blacktongue in Emberhall.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_x11 chest for amber harp</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search the ruins of {$x11} for the Amber Harp.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Sunken Nithron Ruins</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>8038.8003</x>
+        <y>224.6749</y>
+        <z>5841.981</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2297</ID>
+  <Name>amber harp in ital laurgul</Name>
+  <QuestStartText>You have accepted a mission from Slayor Strongork, the Dragonbound representative in {$x11}. Search the ruins of {$x11} for the Amber Harp. If you find it, take it to Bigork Blacktongue in Emberhall.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search the ruins of {$x11} for the Amber Harp.</ShortDescription>
+  <Filename>x11_amber_harp_in_ital_laurgul.xml</Filename>
+  <TileLocation>x11</TileLocation>
+</SFSimpleQuest>

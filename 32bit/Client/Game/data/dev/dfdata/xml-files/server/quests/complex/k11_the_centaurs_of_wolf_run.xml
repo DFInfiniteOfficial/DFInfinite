@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2990</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2991</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2992</ID>
+  <Name>The Centaurs of Wolf Run</Name>
+  <QuestStartText>The vast Tribelands are home to many creatures, be it from the centaurs and the bears of the forests, to our racial enemies the gnolls, and even the Cult of the Moonbeast. But one thing all these inhabitance of the Tribelands have in common, is their fear and respect of the rulers of the Tribelands, us the mahirim.&#13;
+&#13;
+The clan of centaurs that live in Wolf Run, seem lately to be overcome by some madness. They have grown wild and full of rage, a behavior far beyond anything I have ever seen. &#13;
+&#13;
+Until we discover the source of the centaurs madness, we need to stop their wild rampage. We cannot allow then to simply raid and destroy the local communities. &#13;
+&#13;
+I want you to kill six of these wild centaurs. You will find them in Wolf Run to the northeast of here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six centuars.</ShortDescription>
+  <Filename>k11_the_centaurs_of_wolf_run.xml</Filename>
+  <TileLocation>k11</TileLocation>
+</SFComplexQuest>

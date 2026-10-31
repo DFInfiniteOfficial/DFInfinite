@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Elders of Red Moon</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>749</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3005</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3006</ID>
+  <Name>Summoned by Red Moon</Name>
+  <QuestStartText>Tivasta the Councillor of Red Moon, has asked to see you. I believe your successes in locating and recovering the lost half of the sacred stone tablet, has made quite an impression in Red Moon. &#13;
+&#13;
+I understand that Red Moon is very close to locating the resting place of a very important figure in mahirim's history, and I believe with your help they will eventually find it. &#13;
+&#13;
+Do not let such an opportunity go to waste. It is an honor to be summoned by Red Moon to assist in such a operation.&#13;
+&#13;
+Go now, and report to Tivasta the Councillor.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report of Tivasta the Councillor.</ShortDescription>
+  <Filename>h14_summoned_by_red_moon.xml</Filename>
+  <TileLocation>h14</TileLocation>
+</SFComplexQuest>

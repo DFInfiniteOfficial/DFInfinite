@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Hardzkul Warmaster</QuestEndNpcName>
+  <QuestFinishedText>A hateful hissing sound escapes from the throat of the dying Sadayel. You have now killed three Guardians and three Shamans and may claim the reward promised by Hardzkul Warmaster.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Minotaur Halberd</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Armor Bone Arms</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>100</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Sadayel Shaman</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+    <SFResourceAndQuantity>
+      <ResourceName>r_sadayel guardian</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill three Sadayel Guardians and three Sadayel Shamans.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hardzkul Warmaster</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>6071.4634</x>
+        <y>225.85197</y>
+        <z>2028.2322</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Sadayel</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>5828.1973</x>
+        <y>233.91473</y>
+        <z>1764.8445</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Sadayel</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>5850.359</x>
+        <y>235.81812</y>
+        <z>1720.2008</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2276</ID>
+  <Name>sadayel in {$v15}</Name>
+  <QuestStartText>You have accepted a mission from Hardzkul Warmaster. Kill three Sadayel Guardians and three Sadayel Shamans. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. Here is the reward I promised. </QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Sadayel Guardians and three Sadayel Shamans.</ShortDescription>
+  <Filename>v15_sadayel_in_v15.xml</Filename>
+  <TileLocation>v15</TileLocation>
+</SFSimpleQuest>

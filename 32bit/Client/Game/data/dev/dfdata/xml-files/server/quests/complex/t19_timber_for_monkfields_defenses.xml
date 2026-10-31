@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2403</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>50</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>51</ID>
+  <Name>Timber for {$t19}'s Defenses</Name>
+  <QuestStartText>Monkfield is facing one of the largest goblin hordes ever assembled. If we are to withstand the onslaught, we need to repair and upgrade the city walls. In order to perform this work, we need large quantities of building materials, such as wood.&#13;
+&#13;
+To acquire wood, you must cut down trees using a tool called a Wood Axe. If you don't already own such a tool, you may buy one from Eanna the Merchant.&#13;
+&#13;
+Only larger trees are suitable for woodcutting. When you're facing such a tree while holding a Wood Axe, you will be informed if the tree is suitable for harvesting. When you have determined that the tree is suitable for harvesting, you may begin the procedure of extracting wood using your woodaxe.&#13;
+&#13;
+I want you to bring me five units of wood.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of timber.
+</ShortDescription>
+  <Filename>t19_timber_for_monkfields_defenses.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

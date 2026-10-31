@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2057</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2053</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2059</ID>
+  <Name>Dead Miners</Name>
+  <QuestStartText>Many years ago, there existed a small mining community situated at the center of the crater northeast of here. At some point, a mysterious illness broke out, eventually killing everybody. &#13;
+&#13;
+Now very little remains of this once prosperous mining community, and a small graveyard has been built next to the settlement, where the local residents now rest in peace. Or should I say, did rest in peace. &#13;
+&#13;
+Recently, for some unknown reason, the residents have risen from their graves as zombies, and walk once more among their old dwellings. This is most unnatural, and it is our duty to put these miserable souls back to rest.&#13;
+&#13;
+You can help by venturing down into the old settlement, and killing at least six of these tormented souls.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six zombies.</ShortDescription>
+  <Filename>i19_dead_miners.xml</Filename>
+  <TileLocation>i19</TileLocation>
+</SFComplexQuest>

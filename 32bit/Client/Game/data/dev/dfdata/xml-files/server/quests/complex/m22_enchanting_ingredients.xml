@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2069</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2065</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2071</ID>
+  <Name>Enchanting Ingredients</Name>
+  <QuestStartText>I am sure by now, that you have heard of the art of enchantment, the creating of magical items. Magical items are made using various ingredients that can be extracted from the bodies of slain monsters. This means that even the annoying hivekin, can provide specific enchanting ingredients to be used in the enchanting of items such as weapons.&#13;
+&#13;
+I want you to harvest six hivekin claws. The closest hivekin group can be found to the south of here. It is a group of hivekin foragers. You will need a skinner to extract the claws from these pests. Six claws will do.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Extract six claws from the hivekin.</ShortDescription>
+  <Filename>m22_enchanting_ingredients.xml</Filename>
+  <TileLocation>m22</TileLocation>
+</SFComplexQuest>

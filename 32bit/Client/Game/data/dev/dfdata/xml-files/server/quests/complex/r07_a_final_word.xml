@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Five Beards Trading Company</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2243</int>
+    <int>2244</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2210</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2245</ID>
+  <Name>A final word</Name>
+  <QuestStartText>#PlayerName# , you have been of tremendous help. Thanks to your efforts, we have successfully dealt with the raiders along the trade route in Waneride Forge, fought the Ciel Fey and Centaurs in Whitebough forest, and found the Occluded Mirror, the legendary book which is an  invaluable source of information about the past and about Nithron culture. I have already send a report off to the Five Beards Trading Company about all that we have accomplished here. I believe Garn Runeshield would like to have a word with you. Go report to him at the headquarters of the Five Beards Trading Company.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Garn Runeshield at the headquarters of the Five Beards Trading Company.</ShortDescription>
+  <Filename>r07_a_final_word.xml</Filename>
+  <TileLocation>r07</TileLocation>
+</SFComplexQuest>

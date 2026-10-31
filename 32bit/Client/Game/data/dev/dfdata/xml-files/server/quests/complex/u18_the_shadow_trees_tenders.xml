@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2341</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2335</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2343</ID>
+  <Name>The Shadow Tree's Tenders</Name>
+  <QuestStartText>A group of Dire Zombies recently infiltrated this region, establishing a camp near the source of the river which runs through {$u18} graveyard. Here, they planted and nourished a shadow-tree which now taints the river with necromantic sparks which cause the dead of the graveyard to rise.&#13;
+&#13;
+If this region is to return to tranquil normality, these dark gardeners must be removed. Be warned, though, that they are much more formidable opponents than regular zombies, and that they prefer long range spells to close combat.&#13;
+&#13;
+Kill four Dire Zombies.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Dire Zombies.</ShortDescription>
+  <Filename>u18_the_shadow_trees_tenders.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

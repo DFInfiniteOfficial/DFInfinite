@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2443</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2168</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2175</ID>
+  <Name>Tooth Extraction Time</Name>
+  <QuestStartText>Enchantment is the art of imbuing items with magical properties, such as supernatural sharpness or a fiery aura. There are dozens of different enchantment recipes, each of which requires four different ingredients taken from the bodies of slain monsters. &#13;
+&#13;
+The trade routes into Heart of Eanna are currently under siege by marauding goblin bands. The only good aspect of this situation, is that goblins contain parts that may be used to make low powered versions of certain enchantments. &#13;
+&#13;
+To extract the teeth from slain goblins, equip your skinning knife and use it on their corpses. Should you lack a skinner, you may buy one from any general store, including Isabel the Merchant's here in Heart of Eanna. If you are a novice skinner, you should be able to successfully extract intact teeth from around half of the fallen goblins. &#13;
+&#13;
+The nearest goblins are a group of scouts who are raiding along the road to the north. Larger groups in the mountains to the east are best reached by first traveling north, then turning east along the edge of the mountain range. &#13;
+&#13;
+I would like you to harvest four goblin teeth from these threats to our trade and future.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest four goblin teeth.</ShortDescription>
+  <Filename>v19_tooth_extraction_time.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFComplexQuest>

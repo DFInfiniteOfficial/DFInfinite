@@ -1,0 +1,32 @@
+# [arena 2026-10-23, Source/notes/arena_server_vps.md] The ARENA server ("Darkfall Infinite Arena", The Black Ring) next to the
+# main server on the same VPS: its own root /opt/dfi-arena (own data copy, database, accounts, secrets), every port +1000
+# (game 22000, http 22080, https 22443, node links 32xxx on 127.0.0.1), small heaps. The AI host stays (1 GB): it loads no
+# navmesh and no spawnpoint in the arena-only zone, but the stall NPCs need it (without it a stall opens with 0 rows).
+# Install: sudo bash /opt/dfi-arena/arena/install_arena.sh (copies this unit). Use: systemctl start|stop|restart dfi-arena;
+# sudo -u dfi env DFI_ROOT=/opt/dfi-arena DFI_PORT_OFFSET=1000 DFI_CLASSES_PRE=/opt/dfi-arena/Source/server_host/classes_arena /opt/dfi-arena/linux/stack.sh status
+[Unit]
+Description=Darkfall Infinite ARENA server stack (dbgate, stats, GL, gld, AI, webgate, clanweb, Frontend; ports +1000)
+After=network-online.target dfi.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+User=dfi
+Group=dfi
+WorkingDirectory=/opt/dfi-arena
+Environment=DFI_ROOT=/opt/dfi-arena DFI_PORT_OFFSET=1000
+Environment=DFI_CLASSES_PRE=/opt/dfi-arena/Source/server_host/classes_arena
+Environment=DFI_GL_OPTS=-Ddfhost.arena=true,-Ddfhost.arena.file=/opt/dfi-arena/data/arena_mode.properties,-Ddfhost.recall=false,-Ddfhost.questTargets=false,-Ddfhost.houses=false
+# [audit 3 L1-13 / L1-23] heaps + GC flags are in /opt/dfi-arena/linux/stack.env ONLY (a unit Environment= would beat it). Install
+# order: stack.env first (arena/vps/stack.env, merged with linux/stack_env_merge.sh), then this unit.
+ExecStart=/bin/bash /opt/dfi-arena/linux/stack.sh start
+# [audit 3 L1-24] "-": a missed READY marker must not fail the unit (cgroup kill without save-all; watchdog skips a failed unit)
+ExecStartPost=-/bin/bash /opt/dfi-arena/linux/stack.sh check 600
+ExecStop=/bin/bash /opt/dfi-arena/linux/stack.sh stop
+TimeoutStartSec=900
+TimeoutStopSec=420
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>true</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2662</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2663</ID>
+  <Name>Cranwyn Bay's Lizard Hunt</Name>
+  <QuestStartText>The lizardmen that have moved into Cranwyn Bay, are becoming too dangerous for the local communities. Therefor we have issued a lizard hunt.&#13;
+&#13;
+Anybody who can kill at least ten lizardmen within an hour will be well rewarded. But, there is more to the Cranwyn Bay's Lizard Hunt. Any kills beyond the ten lizardmen within the hour, will also result in a higher reward.&#13;
+&#13;
+Well, what do you think? Do you have what I takes to kill more than ten lizardmen within an hour? And how many can you kill? &#13;
+&#13;
+The duration of the hunt is one hour. No participants will be able to collect their reward before the end of the time limit.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many lizardmen as you can in less that an hour.</ShortDescription>
+  <Filename>w19_cranwyn_bays_lizard_hunt.xml</Filename>
+  <TileLocation>w19</TileLocation>
+</SFComplexQuest>

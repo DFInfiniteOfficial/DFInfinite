@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Iron Orks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2261</int>
+    <int>2262</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2253</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2264</ID>
+  <Name>Return of the Dawnlords</Name>
+  <QuestStartText>Long before the rise of the orks, the world was ruled by a race of golden-skinned giants called the Nithron. Few in number but godlike in longevity and power, the Nithron assembled vast armies of  mortals and fought each other in endless wars for territory, for honor, or just for the thrill of battle.&#13;
+&#13;
+After a centuries-long reign, the Nithron appear to have vanished almost overnight, leaving behind seemingly immaculate strongholds and cities. A few months ago, these long-abandoned ruins began to stir. Strange guardian creatures manifested from thin air, while books and artifacts began appearing from thin air in dust-covered throne rooms and treasure vaults.&#13;
+&#13;
+Our first move should be to gauge the strength of the these strange new guardian creatures, in case there is an army of them waiting to manifest, with or without their long-absent masters.&#13;
+&#13;
+Travel to the nearest large Nithron ruin, which lies in the province of {$t13}. Once there, kill three of the Snake Revenants who patrol the perimeter of the Nithron ruin, and three Oathbound, who guard the city itself. When you are done, return to me with an assessment of their strength. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Snake Revenants and three Oathbound.</ShortDescription>
+  <Filename>t12_return_of_the_dawnlords.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFComplexQuest>

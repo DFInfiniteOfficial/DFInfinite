@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You have successfully located the shrine, and retrieved the artifact. It is a dwarven rune stone. As you hold it in your hands, you feel the raw power of the unkown god trying to sway you to it cause, with images of power and glory. Return the rune stone to Dekazu Fearweaver.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_o25 shrine for rune</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Dekazu Fearweaver. Go and retrieve the artifact from the city of the undead dwarves.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Undead Dwarven City</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-1470.9547</x>
+        <y>248.9635</y>
+        <z>-8773.938</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>820</ID>
+  <Name>rune stone in {$o25}</Name>
+  <QuestStartText>You have accepted a quest from Dekazu Fearweaver. Go and retrieve the artifact from the city of the undead dwarves.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Dekazu Fearweaver. Go and retrieve the artifact from the city of the undead dwarves.</ShortDescription>
+  <Filename>p25_rune_stone_in_saenal.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFSimpleQuest>

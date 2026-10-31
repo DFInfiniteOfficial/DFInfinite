@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSpawnPoint>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Guid>
+    <SFGUID NodeID="3" ObjectGuid="3000" ObjectSpaceGuid="2012"/>
+  </Guid>
+  <SpawnPointName>
+    <SFString Value="v19_spawns_04"/>
+  </SpawnPointName>
+  <Type>
+    <SFString Value="STANDARD"/>
+  </Type>
+  <Radius>
+    <SFFloat Value="100.0"/>
+  </Radius>
+  <ResourceSpawnList>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_goblin scout"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="39"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_goblin fighter"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="61"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+  </ResourceSpawnList>
+  <SpawnPointMOBSNumber>
+    <SpawnPointMOBSNumberMin>
+      <SFInteger Value="5"/>
+    </SpawnPointMOBSNumberMin>
+    <SpawnPointMOBSNumberMax>
+      <SFInteger Value="5"/>
+    </SpawnPointMOBSNumberMax>
+  </SpawnPointMOBSNumber>
+  <RespawnIndividualDelay>
+    <SpawnPointRespawnIndividualDelayMin>
+      <SFFloat Value="1.0"/>
+    </SpawnPointRespawnIndividualDelayMin>
+    <SpawnPointRespawnIndividualDelayMax>
+      <SFFloat Value="2.0"/>
+    </SpawnPointRespawnIndividualDelayMax>
+  </RespawnIndividualDelay>
+  <SpawnPointRevengeMemory>
+    <SFDouble Value="0.1"/>
+  </SpawnPointRevengeMemory>
+  <SFNavMesh>
+    <SpawnPointNavMeshName>
+      <SFString Value="nm_v19_spawns_04"/>
+    </SpawnPointNavMeshName>
+    <SpawnPointNavMeshType>
+      <SFString Value="NORMAL"/>
+    </SpawnPointNavMeshType>
+  </SFNavMesh>
+  <SpawnPointTimeDriven>
+    <SFString Value="MORNING DAY EVENING NIGHT"/>
+  </SpawnPointTimeDriven>
+</SFSpawnPoint>

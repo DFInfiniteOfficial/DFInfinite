@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You have successfully located the Horn of the Five. Return to Skathi Shieldmaiden.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_q08 chest horn of five</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Skathi Shieldmaiden. Retrieve the Horn of the Five from the kobold camp. To complete the quest, you must search for the chest that contains the Horn of the Five.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Kobold Camp</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>704.37366</x>
+        <y>220.15073</y>
+        <z>8354.407</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2111</ID>
+  <Name>search for the horn of the five</Name>
+  <QuestStartText>You have accepted a quest from Skathi Shieldmaiden. Retrieve the Horn of the Five from the kobold camp. To complete the quest, you must search for the chest that contains the Horn of the Five.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Skathi Shieldmaiden. Retrieve the Horn of the Five from the kobold camp. To complete the quest, you must search for the chest that contains the Horn of the Five.</ShortDescription>
+  <Filename>q08_search_for_the_horn_of_the_five.xml</Filename>
+  <TileLocation>q08</TileLocation>
+</SFSimpleQuest>

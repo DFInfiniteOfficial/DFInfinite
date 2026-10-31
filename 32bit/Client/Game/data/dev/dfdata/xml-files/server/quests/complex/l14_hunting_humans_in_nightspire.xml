@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>617</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>618</ID>
+  <Name>Hunting Humans in {$l14}</Name>
+  <QuestStartText>The mountain you see in front of you is {$l14},  headquarter's of the Wolfmasks. The Wolfmasks are an order of elite warriors who serve as enforcers for the Elders of {$j12}. Our primary duty is to deal directly with any trouble within the Tribelands.&#13;
+&#13;
+It seems a small group of humans have somehow entered the Tribelands, and taken refuge among the ruins located northwest of here. We do not know the reason these human are here, nor do we care. When a Mahirim is found for any reason in human territory, that Mahirim is hunted down without a second thought. The humans believe that they are superior and more civilized than the Mahirim. How mistaken they are. These are the Tribelands, and humans are not safe here. &#13;
+&#13;
+I want you to hunt them down like the humans they are. Enter the ruins and kill two Human Men-At-Arms and two Human Guildmasters.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Human Men-At-Arms and two Human Guildmasters.</ShortDescription>
+  <Filename>l14_hunting_humans_in_nightspire.xml</Filename>
+  <TileLocation>l14</TileLocation>
+</SFComplexQuest>

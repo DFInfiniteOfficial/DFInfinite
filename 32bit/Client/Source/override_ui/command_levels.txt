@@ -1,0 +1,54 @@
+# Command permission overrides: the MINIMUM tier per game command (owner-adjustable). One line per command: <command> = Support | GM | Admin
+# Tiers (account access level): Support = 1, GM = 15, Admin = 16; Player = 0 is never granted a command here (a listed command is never lowered to Player).
+# A command that is NOT listed keeps the game's own level (stock: most staff commands are TRAINEE..LEAD = 2..10, i.e. GM tier and above in practice; ADMIN ones stay Admin).
+# Read by the New UI client (hwv: which commands are registered/accepted at your level) and by the server (the game logic's own command gates).
+# Edit, then: client = copy next to the game executable (or -Ddfhost.commandLevels=path); server = /opt/dfi/data/command_levels.txt (-Ddfhost.commandLevels), restart the gl group.
+# To regenerate the built-in default after editing this master copy: bash Source/tools/gen_command_levels.sh
+
+# --- Support: teleports (to players / places), lookups (players, items, clans, cities), revive
+gm_teleport_to_player = Support
+gm_teleport_to_position = Support
+gm_teleport_to_coord = Support
+gm_teleport_to_tile = Support
+gm_teleport_to_city = Support
+gm_quick_teleport_to_player = Support
+gm_quick_teleport_to_position = Support
+gm_quick_teleport_to_coord = Support
+gm_quick_teleport_to_tile = Support
+gm_quick_teleport_to_city = Support
+gm_jump = Support
+gm_list_players = Support
+gm_player_bindstone = Support
+gm_player_item_list = Support
+gm_inventory_query_player = Support
+gm_inventory_list_player = Support
+gm_inventory_query_clan = Support
+gm_inventory_list_clan = Support
+gm_clan_info = Support
+gm_clan_members = Support
+gm_clan_relations = Support
+gm_clan_holdings = Support
+gm_clancity_owner = Support
+gm_clancity_history = Support
+gm_clancity_bindstone = Support
+gm_seafortress_info = Support
+action_revive = Support
+
+# --- GM: the commands the game keeps ADMIN-only that GM work needs (spawning, skills, vitals, killing a target, area message)
+spawn_monster = GM
+spawn_monsters = GM
+spawn_wildlife = GM
+gm_godmode = GM
+gm_invisibility = GM
+spawn_resource = GM
+spawn_resource_mesh = GM
+spawn_corpse = GM
+skill_add_all = GM
+skill_set_level_for_all = GM
+attribute_set_vitalstats = GM
+attribute_set_vitalstats_max = GM
+ai_die = GM
+gm_area_message = GM
+
+# --- Admin: bans (the game has them at EXPERIENCED); access changes, config_*, shutdown are ADMIN already
+gm_ban = Admin

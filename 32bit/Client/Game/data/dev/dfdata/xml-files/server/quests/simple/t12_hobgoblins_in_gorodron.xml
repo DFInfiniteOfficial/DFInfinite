@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Krushar Breakskull</QuestEndNpcName>
+  <QuestFinishedText>With a low groan, another hobgoblin falls. You have now killed seven hobgoblins. Return to Krushar Breakskull and claim your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Orkish Greatsword</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Armor Bone Pants</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Potion Health Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>180</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Hobgoblin Regulars</ResourceName>
+      <Amount>7</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill seven hobgoblins, and return back to us with your assessment of their strength.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Krushar Breakskull</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>3960.4807</x>
+        <y>0.0</y>
+        <z>4584.4517</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hobgoblins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>3648.2332</x>
+        <y>289.4575</y>
+        <z>5500.609</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hobgoblins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>3691.6987</x>
+        <y>285.43463</y>
+        <z>5705.4814</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Hobgoblins</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>3416.694</x>
+        <y>441.9118</y>
+        <z>5946.704</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2258</ID>
+  <Name>hobgoblins in gorodron</Name>
+  <QuestStartText>You have accepted a mission from Krushar Breakskull. Enter the hobgoblin camp, kill seven hobgoblins and return to  Krushar Breakskull with your assessment of their strength.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. I will send a report off the Flaming Skull authorities, about the growning hobgoblin army. #PlayerName# . The Iron Orks, are pleased with all that you have accomplished here. You have been of great help, and it has been an honor to have met you. Accept this reward, for all you have done.  Go now, and show Agon, the same strength and power you have shown us here.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill seven hobgoblins, and return back to us with your assessment of their strength. </ShortDescription>
+  <Filename>t12_hobgoblins_in_gorodron.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFSimpleQuest>

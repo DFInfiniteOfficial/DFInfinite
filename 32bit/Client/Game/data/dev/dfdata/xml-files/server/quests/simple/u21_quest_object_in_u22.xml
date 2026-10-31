@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>As your fingers touch the crown, it starts to shine softly with a reddish light. As you lift the artifact from the chest, a sharp, insistent woman's whisper echoes through your mind. For a brief moment, the reality in front of you is replaced by a vision of countless mangled bodies on a battlefield which stretches on forever.
+
+Now that you have the Diadem in your possession, you should return to {$u21} and present it to Iain Deepwode.
+</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_U22 Chest</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search for the Diadem of Dawn in a troll camp which lies in {$u22}.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Trolls hollow</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>4813.3896</x>
+        <y>216.88222</y>
+        <z>-5314.205</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2350</ID>
+  <Name>quest object in {$u22}</Name>
+  <QuestStartText>You have accepted a quest from Iain Deepwode. Search for the Diadem of Dawn in a troll camp which lies in {$u22}.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Diadem of Dawn in a troll camp which lies in {$u22}.</ShortDescription>
+  <Filename>u21_quest_object_in_u22.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>634</int>
+    <int>632</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>635</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>636</ID>
+  <Name>An End to the Cult</Name>
+  <QuestStartText>The threat of the Moon-Beast grows. Reports from all across the Tribelands have arrived about increased Cultist activities. We can not allow the worshipers of the Moon-Beast to simply obliterate everything the Elders and the Mahirim have achieved. &#13;
+&#13;
+Word has arrived that our scouts have located what seems to be a Cultists base. We have been ordered to move against the Cult's base and put an end to their plans! Prepare yourself for the thrill of a bloody battle. This is what every Wolfmask lives for! They will come to see who's claws cut the deepest. Nobody is to survive this attack. Nobody! You are to kill five Moonbeast Cultists, two Moonbeast Berserkers and one Moonbeast Ravager. &#13;
+&#13;
+The Cultists base is located to the southwest of here. Only when you are done slaughtering them, and the ground has turned red with their blood, return to headquarters and report to Mardem-kai. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Moonbeast Cultists, two Moonbeast Berserkers and one Moonbeast Ravager.</ShortDescription>
+  <Filename>j14_an_end_to_the_cult.xml</Filename>
+  <TileLocation>j14</TileLocation>
+</SFComplexQuest>

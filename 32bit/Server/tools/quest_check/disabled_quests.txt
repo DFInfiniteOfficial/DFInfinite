@@ -1,0 +1,13 @@
+# Developer test complex quests taken out of questindex.xml by fix_quest_chains.py (2026-10-22).
+# The GL's SFQuestValidationSystem removed all nine at every start anyway; they are offered only by the test vendors
+# next to the world origin (test_vendor_1..6, gamelogic_test_vendor1). Their sub quests (used by no real quest) go too.
+# file                                        # why the game rejects it
+s24_xx_test_complex_create_object.xml         # no FactionAvatar
+test_quests_all_over_the_place.xml            # TileLocation "test" is not a tile
+test_quest_tile_kill_quests.xml               # TileLocation "Test_Quest_Tile" is not a tile
+test_quest_tile_mixed_1.xml                   # TileLocation "Test_Quest_Tile" is not a tile
+test_quest_tile_mixed_2.xml                   # TileLocation "Test_Quest_Tile" is not a tile
+test_quest_tile_mixed_3.xml                   # TileLocation "Test_Quest_Tile" is not a tile
+test_quest_tile_only_use_skill.xml            # TileLocation "Test_Quest_Tile" is not a tile
+test_quest_tile_only_kill_quest.xml           # TileLocation "Test_Quest_Tile" is not a tile
+t19_secont_highscore_test.xml                 # no FactionAvatar ("Secont Highscore Test")

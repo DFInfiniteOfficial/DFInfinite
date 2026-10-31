@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2748</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2749</ID>
+  <Name>The battle hungry Orks</Name>
+  <QuestStartText>Welcome. You have reached Ymir's Tear, the dwarven capital city located in the heart of Dvergheim. It is here within the borders of Dvergheim that we dwarves under the guidence of Ymir, have lived for thousands of years, and intent to live here for thousands more to come.&#13;
+&#13;
+Agon is a vast world, and we are but one of the many races that dwell upon it. Among the many races, there are the those that we have come to call our allies. Allies such as the Mirdain of Miredil and the Humans of Mercia. But there are also those, which unfortunately for them, we name as our enemies. Races such as the Orks of Morak to the southest of Dvergheim, the Mahirim of the Tribelands to the southwest of Dvergheim, and the dark sinister Alfar of Nagast far to the south. It is with these enemies that we and our allies are at constants war at, my friend.&#13;
+&#13;
+#PlayerName#, if you are to survive upon Agon, you must be ready to do battle with these blood-thirsty enemies. You must learn to strike out, without any remorse of fear at those who wish to harm us, and not sit within the safety of city walls living a life of ignorance, or even worse, a life full of fear.&#13;
+&#13;
+First, I will ask of you to strike against the orks of Morak to the southeast of Dvergheim. The orks, a race that live for the thrill of battle, are convinced that through pure brute strength they will eventually concur all of Agon, while enslaving all the other races, including us dwarves. &#13;
+&#13;
+One thing the orks are not aware of, is that we dwarves are a stubborn race. We might be a nice and good, but when our cities, our people and our way of life are threatened, we will fight back, and fight back hard!&#13;
+&#13;
+Your task will be to find and kill at least three orks. It may sound as a small number, but if all do our part, we will eventually weaken the orks, and send a clear message to them, to stay out of our lands!&#13;
+&#13;
+Go now, and slay three orks.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Ork player characters.</ShortDescription>
+  <Filename>p09_the_battle_hungry_orks.xml</Filename>
+  <TileLocation>p09</TileLocation>
+</SFComplexQuest>

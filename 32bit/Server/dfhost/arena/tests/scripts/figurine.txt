@@ -1,0 +1,23 @@
+# [figurine placement 2026-10-24, notes/figurine_placement.md] A (GM, for /equip) uses figurines the way the client does
+# (s_Use Item with View_Data: eye point + camera yaw/pitch). The mount must land at the aim point (GL log "[deploy] ... OK
+# mount ..."), a ship aimed at land is refused with the figurine kept. The staging arena has no water (x27 only), so
+# "ship in water" is covered by the DeployProbe self test on the full-world data (notes).
+login A arenatest1 last
+wait 12
+A equip r_Figurine Bluetail Runner:1;r_Figurine Warship_04:1
+A equip r_Figurine Ship_01:1
+A has r_Figurine Bluetail Runner 1
+note mount, looking 20 deg down (ground ~6 m ahead)
+A aimuse 0 20 r_Figurine Bluetail Runner
+A count 86 1
+note mount, looking at the horizon (clamped to 18 m)
+A equip r_Figurine Bluetail Runner:1
+A aimuse 90 -5 r_Figurine Bluetail Runner
+A count 86 2
+note ships on land: refused, figurine kept
+A aimuse 0 10 r_Figurine Warship_04
+A expect Ships can only be launched in water - aim at the water.
+A has r_Figurine Warship_04 1
+A aimuse 180 -5 r_Figurine Ship_01
+A expect Ships can only be launched in water - aim at the water.
+A has r_Figurine Ship_01 1

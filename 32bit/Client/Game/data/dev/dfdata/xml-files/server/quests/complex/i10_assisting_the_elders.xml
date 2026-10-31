@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>808</int>
+    <int>2401</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>802</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>810</ID>
+  <Name>Assisting the Elders</Name>
+  <QuestStartText>The Elders of Red Moon have asked us to assist them in a campaign against the Cult of the Moonbeast. We have received information about a moonbeast village situated to the east of here. &#13;
+&#13;
+The Cult of the Moonbeast, is a group of traditionalist mahirim who disapprove at all civilizing efforts by the Elders of Red Moon to modernize the mahirim race. They fear that progress will make the mahirim race weak. Total nonsense I say. It is they who are small and weak!&#13;
+&#13;
+The Elders are preparing to take out the Cultist village. Information from agents shows that it is being used as a recruiting center for new members. We are to prepare the grounds for the main attack by weakening them. You are to go to the cultist village and kill five Moonbreast Cultists and two Moonbeast Berserkers. That should be enough.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Moonbreast Cultists and two Moonbeast Berserkers.</ShortDescription>
+  <Filename>i10_assisting_the_elders.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

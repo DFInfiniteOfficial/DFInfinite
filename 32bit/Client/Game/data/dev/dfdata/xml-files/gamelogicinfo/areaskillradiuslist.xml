@@ -1,0 +1,23 @@
+<XML>
+	<VersionInformation Incremental="0" Major="0" Minor="1" />
+	<SFRadiusGroup>
+		<SFSkillName>
+			<SFString Value="s_Archery"/>
+		</SFSkillName>
+		<SFRadius Index="0">
+			<SFFloat Value="0.0"/>
+		</SFRadius>
+		<SFRadius Index="1">
+			<SFFloat Value="0.0"/>
+		</SFRadius>
+		<SFRadius Index="2">
+			<SFFloat Value="0.0"/>
+		</SFRadius>
+		<SFRadius Index="3">
+			<SFFloat Value="0.0"/>
+		</SFRadius>
+		<SFRadius Index="4">
+			<SFFloat Value="0.0"/>
+		</SFRadius>
+	</SFRadiusGroup>
+</XML>

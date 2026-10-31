@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>630</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>633</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>634</ID>
+  <Name>Moonbeast Ravager</Name>
+  <QuestStartText>When the influence of the sacred moon Theia is at its strongest, the Cult of the Moon-Beast run and hunt with their god, losing themselves in a savage hunt of death and destruction. The violent nature of this savage hunt comes at a cost to the cultists themselves. Each time a cultist immerses himself in the presence of the Moon-Beast, he is influenced by the savage energy which emanates from the ancient deity. Eventually, the cultist loses all sophistication, becoming a creature of pure predatory instinct and rage. The Cultist becomes a Ravager.&#13;
+&#13;
+A Ravager has been sited south form here, near one of the cultists village. Killing the Ravager will definitely weaken the resolve of the cultists, and instill doubts amongst them about the power of their god.  Kill the Moon-Beast Ravager. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill the Moonbeast Ravager.</ShortDescription>
+  <Filename>k14_moonbeast_ravager.xml</Filename>
+  <TileLocation>k14</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>731</int>
+    <int>733</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>734</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>735</ID>
+  <Name>The Pulsing Shard</Name>
+  <QuestStartText>Our scouts have at last located the source of the magical fluctuations, with the help of the crystal ring. The source is an ancient artifact, a shard, which somehow has found it's way into Beastman hands. &#13;
+&#13;
+The shard is hidden somewhere within the beastman village, located northeast from here. It is imperative that we find this shard and bring it to the Serene Spire. Here we will analyze it, study it and then confine its power. And if that is not possible, we will destroy it. The shard is too dangerous to be left in the hands of the Beastmen.&#13;
+&#13;
+The Serene Spire will ask of your help once more. Kill eight beastmen. Weaken their numbers enough, that our agents may move in and retrieve the shard.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill eight beastmen.</ShortDescription>
+  <Filename>h16_the_pulsing_shard.xml</Filename>
+  <TileLocation>h16</TileLocation>
+</SFComplexQuest>

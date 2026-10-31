@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Larwain Crystaldew</QuestEndNpcName>
+  <QuestFinishedText>You have made contact with Larwain Crystaldew.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Elvallie the councillor. Report to Larwain Crystaldew.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Larwain Crystaldew</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-8074.7144</x>
+        <y>258.10522</y>
+        <z>-2917.1228</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2051</ID>
+  <Name>bandit orks in valahir</Name>
+  <QuestStartText>You have accepted a quest from Elvallie the councillor. Report to Larwain Crystaldew.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Welcome. I am Larwain Crystaldew. I have been assigned here to gather information on these ork visitor.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Elvallie the councillor. Report to Larwain Crystaldew.</ShortDescription>
+  <Filename>h19_bandit_orks_in_valahir.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFSimpleQuest>

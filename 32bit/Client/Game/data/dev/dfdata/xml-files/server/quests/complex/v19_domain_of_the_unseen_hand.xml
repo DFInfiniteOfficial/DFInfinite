@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2175</int>
+    <int>2176</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2388</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2393</ID>
+  <Name>Domain of the Unseen Hand</Name>
+  <QuestStartText>To the south of here lies the village of {$v20}, a thoroughly depraved and dirty den of vice, crime and human degradation. For decades, the only real authority in Caldcote has been that of the Unseen Hand, a despicable yet powerful thieves guild, which rules the region from the shadows, pulling the strings of local government officials who are little more than puppets.&#13;
+&#13;
+On grounds of ineptitude and corruption, the king recently relieved the old Earl of Caldcote of his lands and duties, while simultaneously declaring a state of emergency in the village and the region surrounding it. In response, the Unseen Hand instigated a full-scale rebellion in Caldcote, killing several officials and driving out the local army garrison, which was both hopelessly outnumbered and woefully unprepared.&#13;
+&#13;
+The king has now called for Mercian adventurers to move against the Unseen Hand, promising generous rewards to those who join his campaign against the rebel bandits. &#13;
+&#13;
+If you wish to participate, report for duty with Maren Winterspar, who is coordinating the first forays into Unseen Hand territory. You will find her to the south of here in the {$v20} region.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Seek out Maren Winterspar.</ShortDescription>
+  <Filename>v19_domain_of_the_unseen_hand.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFComplexQuest>

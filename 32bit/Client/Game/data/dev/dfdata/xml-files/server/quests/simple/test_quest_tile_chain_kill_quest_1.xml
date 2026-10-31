@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Test Vendor 6 : Xaxaxxaxaxaxaxxaxaxa.Don't even thing to come back to get something more from me.I will just ignore you...&#13;
+</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Living Creatures</ResourceName>
+      <Amount>2</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Kill 2 living creatures</QuestDiaryText>
+  <Type>KILL_QUEST</Type>
+  <ID>597</ID>
+  <Name>Chain Kill Quest 1</Name>
+  <QuestStartText>Come go to find these 2 more.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Test Vendor 6 : After a second thought it doesn't seem so fair to don't give you anything.Go And Kill 2 more and i will give you some gold pieces.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill 2 living creatures</ShortDescription>
+  <Filename>test_quest_tile_chain_kill_quest_1.xml</Filename>
+  <TileLocation>Test_Quest_Tile</TileLocation>
+</SFSimpleQuest>

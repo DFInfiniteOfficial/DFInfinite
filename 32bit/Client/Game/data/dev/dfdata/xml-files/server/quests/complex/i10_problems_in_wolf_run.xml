@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2401</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2989</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2990</ID>
+  <Name>Problems in Wolf Run</Name>
+  <QuestStartText>Something has greatly disturbed and angered the centaurs in the region of Wolf Run. &#13;
+&#13;
+Aurmon the Brave, who is one of ours, is situated nearby in Anyth. He has been closely following these disturbing events, involving the centaurs. According to his latest report, the centaurs are become all the more aggressive, even going as far as to attacking several of our communities. Behavior like this we will not tolerate. The centaurs cannot be allowed to roam around like this, spreading terror among our communities. If they are to live here within the tribelands, they must come to respect and fear the mahirim.&#13;
+&#13;
+Go now, and report to Aurmon the Brave. Aurmon will inform you of what is needed to be done.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Aurmon the Brave.</ShortDescription>
+  <Filename>i10_problems_in_wolf_run.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

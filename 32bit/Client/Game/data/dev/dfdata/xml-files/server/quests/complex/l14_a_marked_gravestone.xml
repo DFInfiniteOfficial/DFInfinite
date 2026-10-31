@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>618</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3001</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3002</ID>
+  <Name>A Marked Gravestone</Name>
+  <QuestStartText>It seems that the humans that you dealt with earlier, were not just hiding here within the Tribelands. &#13;
+&#13;
+After interrogating one of their guildmasters, we have learned that these humans were collaborating together with a group of traitor mahirim. This is most disturbing, and a report has already been sent to the authorities at Red Moon. &#13;
+&#13;
+What it is exactly this traitorous mahirim group wish to archive, is not yet known, while we do suspect it has something to do with the Elders of Red Moon.&#13;
+&#13;
+While our agents are out hunting down any other humans that may be hiding within the Tribelands, we discovered how the traitor mahirm group and the humans would communicate. A marked gravestone near the ruined chapel in Wolfdale would be used as a point to leave messages. It is this gravestone I want you to discover and destroy. You must use physical force to be able to erase the marking off the gravestone. &#13;
+&#13;
+We will show them that nobody can work behind the Wolfmasks without being discovered. Find and destroy the gravestone used by the traitor mahirim group.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find and destroy the gravestone used by the traitor mahirim group.</ShortDescription>
+  <Filename>l14_a_marked_gravestone.xml</Filename>
+  <TileLocation>l14</TileLocation>
+</SFComplexQuest>

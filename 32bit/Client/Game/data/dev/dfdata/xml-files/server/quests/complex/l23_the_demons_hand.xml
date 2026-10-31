@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2935</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2938</int>
+    <int>2939</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2940</ID>
+  <Name>The Demon's Hand</Name>
+  <QuestStartText>The artifact known as the Demon's Hand, is something the Radiant Circle has long wanted to get its hands on. Its researchers believe that many powerful items could be crafted and even enchanted by the powers of the Demon Hand.&#13;
+&#13;
+To the north of here you will find the Velmuna region, home to many windlords. It is there, where centuries ago, supreme general Velmuna severed the Demon Lord's hand in a bloody battle, before the Demon Lord fled the region. Although supreme general Velmuna was killed in that battle, the campaign is considered victorious, since the Demon Lord was removed from the region. And to honor supreme general Velmuna, her name was later on given to the entire region.&#13;
+&#13;
+If the Radiant Circle is correct, the Demon Hand they are searching for should be hidden somewhere within the windlord village. You will find the windlords village to the north of here, underneath the acid lake, among the acid waterfalls.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the legendary Demon Hand.</ShortDescription>
+  <Filename>l23_the_demons_hand.xml</Filename>
+  <TileLocation>l23</TileLocation>
+</SFComplexQuest>

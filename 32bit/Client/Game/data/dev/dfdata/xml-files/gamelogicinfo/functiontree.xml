@@ -1,0 +1,815 @@
+<SFListItems>
+    <VersionInformation Incremental="0" Major="0" Minor="3" />
+    <SFListItem>
+        <SFName>
+            <SFString Value="Empty Function" />
+        </SFName>
+        <SFValue>
+            <SFInteger Value="0" />
+        </SFValue>
+        <SFChildOrder>
+            <SFInteger Value="0" />
+        </SFChildOrder>
+        <SFDescription>
+            <SFString Value="Description of Empty Function" />
+        </SFDescription>
+        <SFListItem>
+            <SFName>
+                <SFString Value="f_CombatFunction" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="15" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="4" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value="Description of f_CombatFunction" />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Apply Boolean Modifier" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="156" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Gank Creature" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="106" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Perform Advanced Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="126" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Perform Leech Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="140" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="4" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Perform Marking Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="157" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="5" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Perform Reflect Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="139" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="6" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Perform Resting Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="143" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="7" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Perform Simple Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="127" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="8" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Revive Creature" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="105" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="9" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start Area Infinite Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="151" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="10" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start Area Timed Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="152" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="11" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start AreaDurationEffect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="82" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="12" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Start AreaEffect" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start AreaInstantEffect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="109" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="13" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start FlameThrower Effect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="137" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="14" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start LineInstantEffect" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="130" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="15" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Trigger GuardTower" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="138" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="16" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="f_CraftingFunction" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="11" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="3" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value="Description of f_CraftingFunction" />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Craft Object" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="12" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Craft Object" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Enchant Object" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="13" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Enchant Object" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Skin Object" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="132" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="f_InventoryFunction" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="1" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="1" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value="Description of f_InventoryFunction" />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Remove InventoryItem" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="3" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Remove InventoryItem" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Sheathe InventoryItem" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="6" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="5" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Sheathe InventoryItem" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Unsheathe InventoryItem" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="7" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="6" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Unsheathe InventoryItem" />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="f_ManipulateFunction" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="8" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="2" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value="Description of f_ManipulateFunction" />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Consume Drink" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="136" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Consume Food" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="141" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Read Manual" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="154" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Summon Object" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="114" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="4" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Use Item" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="115" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="5" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Use Object" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="9" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="6" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Use Object" />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="f_Resource Functions" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="18" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="5" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value="Description of f_Resource Functions" />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Change Visual Feature" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="123" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Create Construct" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="128" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Create Corpse" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="129" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Create Equipment" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="110" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="4" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Create Resource" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="142" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="5" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Create Skill" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="134" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="6" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Spawn Ammunition" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="21" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="7" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Spawn Ammunition" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Spawn Resource" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="19" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="8" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Spawn Resource" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Spawn Resource Mesh" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="144" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="9" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Spawn Weapon" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="20" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="10" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value="Description of f_Spawn Weapon" />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start Area Pickup Spawner" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="125" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="11" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Unspawn Object" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="135" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="12" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="f_Session Functions" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="116" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="6" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start Monster Session" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="117" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start Player Session" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="118" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Start Wildlife Session" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="155" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="f_System Functions" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="145" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="7" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Recall of Player" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="146" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Set GodMode of Player" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="150" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Set Player Access Level" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="148" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Summon Player" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="153" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="4" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Teleport to Player" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="147" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="5" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Teleport to Position" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="149" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="6" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="f_Play Monster" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="1001" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="7" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+    </SFListItem>
+</SFListItems>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2740</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2741</ID>
+  <Name>Predators from the North</Name>
+  <QuestStartText>I welcome you to Charybdis, the mirdain capital city here in the heart of Mirendil. It is here within the vast Miredil forest of southwest Agon, that we mirdain have lived for thousands of years our peaceful lives.&#13;
+&#13;
+Agon is a vast world, and many other races dwell upon it too. Among those races, there are the those that we have come to call our allies. Allies such as the Humans of Mercia and the Dwarves of Dvergheim. But there are also those races, which unfortunately we name as our enemies. Races such as the Mahirim of the Tribelands to the north of Mirendil, the Alfar of Nagast to the southeast of Mirendil, and the filthy Orks of Morak far to the northeast. It is with these enemies that we and our allies are at constants war with, my friend.&#13;
+&#13;
+#PlayerName#, if you are to survive upon Agon, you must be ready to do battle with these blood-thirsty enemies. You must learn to strike out without any remorse or fear at those who wish to harm us, and not just sit within these cities walls living a life of ignorance, or even worse, full of fear.&#13;
+&#13;
+First, I will ask of you to strike out at the mahirim of the Tribelands to the north of Mirendil. This primitive race of wolf-like predators, have only recently earned the right to call themselves a civilized race, but their actions are anything but civilized. &#13;
+&#13;
+The mahirim are growing bolder day by day, and our scouts are reporting that the mahirim raids inside our borders have lately increased.&#13;
+&#13;
+Your task will be to find and kill at least three of them. It may sound as a small number, but if all mirdain do their part, we will eventually drive the mahirim out of our lands.&#13;
+&#13;
+Go now, and slay three mahirim.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Mahirim player characters.</ShortDescription>
+  <Filename>h18_predators_from_the_north.xml</Filename>
+  <TileLocation>h18</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>670</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2934</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2935</ID>
+  <Name>The Demon Hand Legend</Name>
+  <QuestStartText>Over three centuries ago, the northwestern regions of Nagast were ruled by a powerful Demon Lord. It was there, in the Velmuna region that Melek sent one of his finest generals to battle the demon lord. &#13;
+&#13;
+The general together with her finest warriors fought the Demon Lord for five days in one of the bloodiest battles in Nagast's history. In the end, the general was defeated in that battle, but not before managing to sever the demon's left hand. The Demon Lord badly injured, fled the region never to be seen again. &#13;
+&#13;
+Recently, one of our patrols came into possession of a demon hand. The patrol claims that they found the demon hand in the possession of a group of windlords, while investigating the Velmuna region. Unfortunately, the patrol lost the demon hand, once the windlords noticed the item missing from their village. Based on the patrol's report, the demon hand they came across matches that of the ancient descriptions.&#13;
+&#13;
+The Radiant Circle believes, if this is in fact the legendary demon hand, that it can be used to create powerful magical items which will hold within them some of the demon's power. The Radiant Circle wishes to retrieve this demon hand, and to analyze it.&#13;
+&#13;
+#PlayerName#, I want you to travel north to the Zirdnal region, and report to Arinlit Icethrone. Deliver this letter to Arinlit Icethrone. Arinlit will inform you of what exactly needs to be done</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Arinlit Icethrone.</ShortDescription>
+  <Filename>l24_the_demon_hand_legend.xml</Filename>
+  <TileLocation>l24</TileLocation>
+</SFComplexQuest>

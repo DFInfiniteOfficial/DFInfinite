@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2605</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2606</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2607</ID>
+  <Name>Magic in Hunter's Moon</Name>
+  <QuestStartText>The reports that have just arrived from our scouts, indicate that our swift and coordinated attack against the goblin hordes seems to have weaken the their numbers considerably within our hunting grounds. Still, the goblins are many, and it won't be long before more greenskins start pouring out of their filthy holes, and go back to destroying our lands and our way of life. We will need the strength of our spellcasters if we are to defeat the greenskins once and for all.&#13;
+&#13;
+Celene the Arcanist is doing her part to in this battle against the goblin hordes. At the moment Celene is gathering up specific ingredients, materials or regents if you wish to call them, that are used in the art of spellcasting. Without these ingredients, it will be impossible for our spellcasters to help us in our eradicate the goblin pests.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Celene the Arcanist.</ShortDescription>
+  <Filename>k12_magic_in_hunters_moon.xml</Filename>
+  <TileLocation>k12</TileLocation>
+</SFComplexQuest>

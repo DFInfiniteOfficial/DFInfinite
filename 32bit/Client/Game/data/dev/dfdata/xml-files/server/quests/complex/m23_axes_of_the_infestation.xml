@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>493</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>494</ID>
+  <Name>Axes of the Infestation</Name>
+  <QuestStartText>Goblins have settled in a giant hollow which borders our village to the east. These greenskin are now breeding extremely swiftly, and we must curtail their growth before they become too numerous to handle.  &#13;
+&#13;
+In combat, the local goblins tend to use stone axes which they make themselves using stone from the quarry. While far too primitive to be used by alfar warriors or craftsmen, these tools are more than good enough for the slaves that toil on our behalf.  &#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed. Then while targeting the remains, use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+Return to me with four goblin axes. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes.</ShortDescription>
+  <Filename>m23_axes_of_the_infestation.xml</Filename>
+  <TileLocation>m23</TileLocation>
+</SFComplexQuest>

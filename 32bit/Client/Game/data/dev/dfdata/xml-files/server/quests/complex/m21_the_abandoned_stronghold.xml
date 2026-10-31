@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>768</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2952</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2953</ID>
+  <Name>The Abandoned Stronghold</Name>
+  <QuestStartText>A decade ago, the Harn Mandean had launched an attack against the severii stronghold beyond the borders of Nagast, to the northeast of here in the Sallesh region. The campaign was quick and successful. The stronghold was taken, and all the severii destroyed. Now a decade later, our agents have discovered that the city is occupied once more, not by severii, but serpentines. &#13;
+&#13;
+Serpentines are creatures that faithfully serve powerful dragons by either guarding their master's lair, serving as scouts, or searching for a possible new lair and resources. Knowing that Cyriacus himself is a skeleton Dragon God, we cannot overlook the possibility that Cyriacus may have recruited to his cause a powerful new ally. A Dragon! &#13;
+&#13;
+The Harn Mandean wants you to search the old abandon severii stronghold and its environment for any clues that might show a possible connection to Cyriacus, or any other power that is commanding these serpentines. Upon discovering something that might offer any insight, use the action button to investigate more closely.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search the severii stronghold for clues.</ShortDescription>
+  <Filename>m21_the_abandoned_stronghold.xml</Filename>
+  <TileLocation>m21</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>724</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>727</int>
+    <int>728</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>729</ID>
+  <Name>An Ambitious Researcher</Name>
+  <QuestStartText>One of our researchers had come up with an idea, on how to locate the source of the recent magical fluctuations. He had constructed a ring, the Ring of Crystals, made from the same material as the crystal formations. The idea was, that by wearing the ring, the bearer would locate the source of the magical fluctuations. It was a good plan, but not without it's flaws.&#13;
+&#13;
+The ring did lead our researcher to a magical source, but not the right one. Instead, he ended up in the Lulliathel region, southwest of here. Once there, the ring lead our curious researcher to an old keep, that happened to by occupied by a group of undead dwarves. The researcher managed to escape the furious undead dwarves, but not before loosing three of his fingers and the Ring of Crystals. &#13;
+&#13;
+I would ask of you to go to this keep, kill the four of the undead dwarves and find the ring if possible. We would like to enhance the power of the ring and have our scouts use it more carefully.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Undead Dwarves and find the Ring of Crystals.</ShortDescription>
+  <Filename>f18_an_ambitious_researcher.xml</Filename>
+  <TileLocation>f18</TileLocation>
+</SFComplexQuest>

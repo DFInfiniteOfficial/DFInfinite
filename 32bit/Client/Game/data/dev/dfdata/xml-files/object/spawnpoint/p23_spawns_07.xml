@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSpawnPoint>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Guid>
+    <SFGUID NodeID="3" ObjectGuid="10001" ObjectSpaceGuid="2013"/>
+  </Guid>
+  <SpawnPointName>
+    <SFString Value="p23_spawns_07"/>
+  </SpawnPointName>
+  <Type>
+    <SFString Value="STANDARD"/>
+  </Type>
+  <Radius>
+    <SFFloat Value="100.0"/>
+  </Radius>
+  <ResourceSpawnList>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_kobold raider"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="50"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_kobold shaman"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="30"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_kobold scrapper"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="30"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+  </ResourceSpawnList>
+  <SpawnPointMOBSNumber>
+    <SpawnPointMOBSNumberMin>
+      <SFInteger Value="4"/>
+    </SpawnPointMOBSNumberMin>
+    <SpawnPointMOBSNumberMax>
+      <SFInteger Value="4"/>
+    </SpawnPointMOBSNumberMax>
+  </SpawnPointMOBSNumber>
+  <RespawnIndividualDelay>
+    <SpawnPointRespawnIndividualDelayMin>
+      <SFFloat Value="2.0"/>
+    </SpawnPointRespawnIndividualDelayMin>
+    <SpawnPointRespawnIndividualDelayMax>
+      <SFFloat Value="4.0"/>
+    </SpawnPointRespawnIndividualDelayMax>
+  </RespawnIndividualDelay>
+  <SpawnPointRevengeMemory>
+    <SFDouble Value="0.1"/>
+  </SpawnPointRevengeMemory>
+  <SFNavMesh>
+    <SpawnPointNavMeshName>
+      <SFString Value="nm_p23_spawns_07"/>
+    </SpawnPointNavMeshName>
+    <SpawnPointNavMeshType>
+      <SFString Value="NORMAL"/>
+    </SpawnPointNavMeshType>
+  </SFNavMesh>
+  <SpawnPointTimeDriven>
+    <SFString Value="MORNING DAY EVENING NIGHT"/>
+  </SpawnPointTimeDriven>
+</SFSpawnPoint>

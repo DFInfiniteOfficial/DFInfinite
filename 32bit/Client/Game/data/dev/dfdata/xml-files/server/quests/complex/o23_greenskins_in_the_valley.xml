@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>519</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>520</ID>
+  <Name>Greenskins in the Valley</Name>
+  <QuestStartText>Welcome to {$o23}, a village built halfway inside the Cave of Birth, the sacred place where Melek's will turned lowly mirdain into the noble ancestors of the alfar race. Approximately half of Akathos stands inside the legendary cave, while the remainder lies among the crags of a wild and rocky surface terrain.&#13;
+&#13;
+The valleys and gorges surrounding Akathos have recently become home to a minor infestation of goblins. While this is too trifling a matter to involve the Harn Mandean or the army, clearing out the goblins might be a fitting task for beginning adventurers. &#13;
+&#13;
+Most of the goblins live in the craggy valleys to the east of here. Seek out their pathetic little camps and kill four of their number.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>o23_greenskins_in_the_valley.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFComplexQuest>

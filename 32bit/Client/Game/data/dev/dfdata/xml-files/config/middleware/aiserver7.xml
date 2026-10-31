@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<XML>
+  <BasePath Value="/opt/darkfall/data"/>
+  <HardShutdown Enabled="false"/>
+  <NodeID Value="406"/>
+  <GameID Value="1"/>
+  <WorldID Value="1"/>
+  <MaxFPS Value="50"/>
+  <FPSReportInterval Value="30"/>
+  <FileManager ArchiveName="/opt/darkfall/data/dfdata" EnablePreload="false" LoadData="false" LookupMode="NativeOnly" ReportNameFixups="false"/>
+  <TimeSync Value="true"/>
+  <ProxyDebug Level="None"/>
+  <ProxyAsserts Value="true"/>
+  <Log>
+    <LogAbsoluteTime Value="true"/>
+    <LogRelativeTime Value="true"/>
+    <LogTick Value="true"/>
+    <LogTickStartTime Value="true"/>
+	  <Logger Type="UDP" IP="192.168.1.21" Port="11406"/>
+<!--    <Logger Type="STDOUT"/> -->
+  </Log>
+  <Module Name="ConnectionManager">
+    <RequiredNodes File="/opt/darkfall/data/dfdata/xml-files/config/middleware/serverlayout.xml"/>
+  </Module>
+  <Module Name="ServerBroadcaster">
+    <BindAddress Value="0.0.0.0:10001"/>
+    <SendAddress Value="192.168.3.255:10001"/>
+  </Module>
+  <Module Name="AIServer">
+    <OutputTarget Value="Logger"/>
+  </Module>
+  <Module Name="Java">
+    <JavaVM>
+      <VMOption Value="-Djava.class.path=/opt/darkfall/dfserver.jar:/opt/darkfall/commons-collections-3.1.jar:/opt/darkfall/xstream-1.2.2.jar"/>
+      <VMOption Value="-Xmx128m"/>
+      <VMOption Value="-Xms32m"/>
+      <VMOption Value="-XX:MaxNewSize=24m"/>
+      <VMOption Value="-XX:NewSize=24m"/>
+      <xVMOption Value="-Xcheck:jni"/>
+      <VMOption Value="-enableassertions"/>
+      <VMOption Value="-Xdebug"/>
+      <VMOption Value="-Xrunjdwp:transport=dt_socket,address=9004,server=y,suspend=n"/>
+    </JavaVM>
+    <JavaToNativeStub ClassName="spenefett/util/jni/SFJNStub"/>
+    <NativeToJavaStub ClassName="spenefett/executioncontrol/SFExecutionStub"/>
+    <JavaConfigurationFile Value="xml-files/config/configuration_server_cluster_ai7.xml"/>
+  </Module>
+</XML>

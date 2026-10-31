@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Elena the Mage</QuestEndNpcName>
+  <QuestFinishedText>You have reached Elena the Mage.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Elena the Mage.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Elena the Mage</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>4678.984</x>
+        <y>283.9031</y>
+        <z>-4820.6304</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2969</ID>
+  <Name>report to elena 1</Name>
+  <QuestStartText>Iain Deepwode has asked you to report to Elena the Mage.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Welcome. I am Elena the Mage, and you must be #PlayerName#, the one that found the Dragontorc. I say, I am impressed.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Elena the Mage.</ShortDescription>
+  <Filename>u21_report_to_elena_1.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFSimpleQuest>

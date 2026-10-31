@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Wyl the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>Our undercover agent informs us that Gildean Osgate is holed up somewhere inside the sewer hideout. Since Osgate belongs to the Unseen Hand's cabal of leaders, killing him would be a serious blow to their organization. &#13;
+&#13;
+I expect that you'll find Osgate somewhere within the deepest recesses of the Hand's hideout. He is probably in an office of some sort, and he is probably protected by a both traps and bodyguards. &#13;
+&#13;
+We believe that Gildean Osgate is in charge of the Unseen Hand's slavery operation, and given his important role, he might well have important documents in his possession. While your main objective is to kill Osgate, you will be paid a bonus for any useful documents that you find upon his person.&#13;
+&#13;
+When searching his body, you might also want to check if he's carrying a Level 2 Dungeon Key Piece. There are four such pieces to be found, and though they change hands frequently, they are generally carried by the leaders of the four most powerful monster factions in the sewer. You need all four keys to access level 2 of the dungeon. &#13;
+</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Figurine Garmir</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Goblin Fighter</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill the monsters.</QuestDiaryText>
+  <Type>KILL_QUEST</Type>
+  <ID>19</ID>
+  <Name>Test Kill Quest</Name>
+  <QuestStartText>You have accepted the quest. #ElfNegative# </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Test Kill Quest Sub Quest Finished Text</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill the monsters.</ShortDescription>
+  <Filename>test_kill_quest.xml</Filename>
+  <TileLocation>u12</TileLocation>
+</SFSimpleQuest>

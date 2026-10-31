@@ -1,0 +1,231 @@
+    <Level>
+    <Guid>
+      <SFInteger Value="955" />
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7727.488" Y="238.900" Z="-10747.009" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7727.488" Y="238.900" Z="-10756.991" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7632.512" Y="238.900" Z="-10747.009" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7632.512" Y="238.900" Z="-10756.991" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7748.718" Y="225.030" Z="-10745.282" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7735.282" Y="225.030" Z="-10745.282" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7735.282" Y="225.030" Z="-10758.718" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7748.718" Y="225.030" Z="-10758.718" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7624.718" Y="225.030" Z="-10745.282" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7611.282" Y="225.030" Z="-10745.282" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7611.282" Y="225.030" Z="-10758.718" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7624.718" Y="225.030" Z="-10758.718" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7688.500" Y="233.030" Z="-10700.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7671.500" Y="233.030" Z="-10700.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7688.500" Y="233.030" Z="-10803.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7671.500" Y="233.030" Z="-10803.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7662.500" Y="253.030" Z="-10699.200" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7662.500" Y="253.030" Z="-10664.200" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7697.500" Y="253.030" Z="-10699.200" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7697.500" Y="253.030" Z="-10664.200" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7602.500" Y="253.030" Z="-10829.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7602.500" Y="253.030" Z="-10794.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7637.500" Y="253.030" Z="-10829.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7637.500" Y="253.030" Z="-10794.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7722.500" Y="253.030" Z="-10829.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7722.500" Y="253.030" Z="-10794.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7757.500" Y="253.030" Z="-10829.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+      <SFLevelObjectSpecialEffect>
+        <SFEffectType>
+          <SFString Value="se_fire01" />
+        </SFEffectType>
+        <TargetPosition>
+          <SFVector3 X="7757.500" Y="253.030" Z="-10794.500" />
+        </TargetPosition>
+      </SFLevelObjectSpecialEffect>
+    </LevelObjectList>
+  </Level>

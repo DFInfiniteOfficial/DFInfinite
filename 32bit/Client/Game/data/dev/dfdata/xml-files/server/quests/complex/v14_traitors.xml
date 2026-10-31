@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>233</int>
+    <int>235</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2139</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2144</ID>
+  <Name>Traitors</Name>
+  <QuestStartText>Now that you have dealt with the pathetic goblins, and have proven your worth to us, there is another problem you might help with. Goblin slaves rebelling is one thing, but orks turning against their own kind is another. &#13;
+&#13;
+These bandit orks, these traitors that could not handle the greatness of the ork empire, are now attacking our caravans along the trade route between Metal Heart and the headquarters of the Defenders of the Swamp. If this is some kind of way to make up for their weakness or to prove something, they are simple pathetic. &#13;
+&#13;
+These traitors, are an insult to the orks, our allies, and above all to the King. The Defenders of the Swamp have demanded we put an end to these bandit orks, and their activities.&#13;
+&#13;
+You will go to the {$u14} region and report to Ugruk Elfstabber. He is currently looking into this problem. Go now and report to Ugruk Elfstabber.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Ugruk Elfstabber in the {$u14} region.</ShortDescription>
+  <Filename>v14_traitors.xml</Filename>
+  <TileLocation>v14</TileLocation>
+</SFComplexQuest>

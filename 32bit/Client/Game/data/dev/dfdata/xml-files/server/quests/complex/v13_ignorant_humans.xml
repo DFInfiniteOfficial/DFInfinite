@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2756</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2757</ID>
+  <Name>Ignorant Humans</Name>
+  <QuestStartText>Welcome. You have reached Flaming Skull, the ork capital city located in the heart of Morak. It is from here within the borders of Morak, that we orks will begin our march across the whole of Agon, to concur all. &#13;
+&#13;
+Agon is a vast world, and many other races dwell upon it. Among those races, there are those that have seen the growing power of the orks, and have wisely accepted to form an alliance with us. It is the Mahirim of the Tribelands who have seen and understand the power that our nation wields, and wisely enough have allied themselves with us.&#13;
+&#13;
+But there are also those races, which foolishly have become our enemies. Races such as the Humans of Mercia to the south of Morak, the Dwarves of Dvergheim to the northwest of Morak, and the Mirdain of Mirendil far to the southwest. It is with these enemies that we and our allies are at constants war with, my friend.&#13;
+&#13;
+#PlayerName#, if you are to survive upon Agon, you must be ready to do battle with these foolish enemies of ours. You must learn to strike out, without any fear at those who wish to stand in our way, and not sit within the safety of city walls living out a pathetic weak life, or even worse, a life full of fear.&#13;
+&#13;
+First, you will strike against the humans of Mercia to the south of Morak. The humans, the pathetic weak race they are, continue foolishly to not accept the growing power of our race. Can they not understand that they are doomed? Is it because of the blinding light of their pathetic sun god? Hahahaha! Whatever the reason, it is time for them to learn the hard way!&#13;
+&#13;
+Your task will be to seek out and kill at least three humans. It may sound as a small number, but as we all do our part, the humans will eventually see, and understand that their time is almost over, and that the orks are on their way to concur all! &#13;
+&#13;
+Go now, and slay three humans.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Human player characters.</ShortDescription>
+  <Filename>v13_ignorant_humans.xml</Filename>
+  <TileLocation>v13</TileLocation>
+</SFComplexQuest>

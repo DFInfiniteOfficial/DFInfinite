@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>791</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>782</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>792</ID>
+  <Name>Strange Creatures</Name>
+  <QuestStartText>Strange birdlike creatures called Akathars have appeared north of here.  Although no reports have arrived of the creatures creating any problems with the locals of the surrounding areas, the Emerald Throne is not very pleased with their presence within Mirendil. The lands the Akathars have moved into, belong to one of the Elflords. As you understand, this is unacceptable. 
+
+The creatures must immediately be driven off these lands, before more of them arrive and start creating real problems. The Emerald Throne would ask of you to deal with these creatures immediately. If you accept to assist the Emerald Throne, please go rid the lands of these creatures. Killing five Akathars should be enough to drive them away.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Akathars.</ShortDescription>
+  <Filename>f20_strange_creatures.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

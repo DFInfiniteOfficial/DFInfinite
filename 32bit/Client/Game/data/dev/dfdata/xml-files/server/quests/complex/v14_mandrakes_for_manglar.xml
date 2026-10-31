@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2465</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>230</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>231</ID>
+  <Name>Mandrakes for Manglar</Name>
+  <QuestStartText>All spells need ingredients which are used up when you cast them. New ingredients must then be bought or collected as byproducts of harvesting processes such as skinning, mining and woodcutting. I have run out of an ingredient called mandrake, which is found every now and then by people engaged in herb gathering, and I'm willing to give you a reward if you help me resupply. &#13;
+&#13;
+To gather herbs you need to hold a tool called a sickle. If you don't own one already, you can buy a sickle from Gulgon the Merchant here in Metal Heart.  Once you're holding a sickle, look for a bush of any kind. If your chosen bush contains herbs, an icon will appear near your crosshair target, informing you that the bush is suitable for harvesting. Once you have determined that a bush is suitable for harvesting, you may begin the procedure of extracting herbs using your sickle. If your attempt is successful, a random herb or byproduct will appear in your backpack. Repeat this process until the bush has produced at least five mandrakes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five mandrakes.
+</ShortDescription>
+  <Filename>v14_mandrakes_for_manglar.xml</Filename>
+  <TileLocation>v14</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SFInteractionInventory>
+    <VersionInformation Incremental="0" Major="0" Minor="3"/>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Deathsinger"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Angra Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Assassins Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Composite Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Doublestring Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Warbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Farbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Feeble Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Flatbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gravesong"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Hunting Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Longbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Preyfinder"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Composite Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Seeker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Strongbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Shortbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Silverbranch"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spider Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spiked Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Stalker Bow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sunbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Warbow"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Mage Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Blackbolt"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Bonestaff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cobrastaff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Corpsecall"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Cursecaller"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Darkheart"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Darkscepter"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Deer Stick"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Draunadan"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Longstaff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Lightstealer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Tribal Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Mage Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Wizard Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Crystal Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Spellstaff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Boomstick"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Orkish Magic Staff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Rod of Origins"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sarracenia"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Snakesight"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Staff of Legend"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Traitors Glory"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Trollstaff"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Tyrantsmight"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Aegis"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alderward"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Alfar Buckler"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Angra Ward"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Arachnia"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Aspis"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Darkguard"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dawnward"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Defender"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Earthrune"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Frostshroud"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Guardian"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Heater"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Inlaid protector"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Inlaid shield"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Iron Enforcer"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Masquerade"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mercian Heater"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Guardian"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Mirdain Protector"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Moonshade"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Neithguard"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Scarabios"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Seeker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Shredder"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Sideward"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Small Wooden Buckler"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spiders Web"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spiked Scutum"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Star of Eanna"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Thorned Buckler"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Thorned Protector"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Visage"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Wooden Buckler"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Arrow_01"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Arrow_02"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+</SFInteractionInventory>

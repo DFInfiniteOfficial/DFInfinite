@@ -1,0 +1,73 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <UseProxyForMessages>
+        <xSFBool Value="true" />
+        <SFBool Value="false" />
+    </UseProxyForMessages>
+    <ContinueOnProxyError>
+        <xSFBool Value="true" />
+        <SFBool Value="false" />
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </UseEditorSocket>
+    <EnableRegeneration>
+        <SFBool Value="true" />
+    </EnableRegeneration>
+    <WriteCharacterToFile>
+        <SFBool Value="true"/>
+    </WriteCharacterToFile>
+    <FindTestWorldObject>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </FindTestWorldObject>
+
+    <!-- ##  testcharacter or skilltester  ## -->
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 3666, 5015]" />
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 3666, 5046]" />
+    </TestWorldObjectGUID>
+
+    <FailureSkillName>
+        <notSFString Value="s_Mana Missile" />
+        <SFString Value="NULL" />
+    </FailureSkillName>
+    <SuccessSkillName>
+        <SFString Value="s_Archery" />
+        <notSFString Value="s_Swordplay" />
+        <notSFString Value="s_Lightning Bolt" />
+    </SuccessSkillName>
+
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="gltester" />
+        </SFUserName>
+
+<!-- ####  WEAPONS AND AMMO  #### -->
+<!-- 
+        <SFResourceName>
+            <SFString Value="r_Weapons" />
+        </SFResourceName>
+-->
+        <SFResourceName>
+            <SFString Value="r_Swords" />
+        </SFResourceName>
+        
+<!-- ####  ARMOR AND CLOTHING  #### -->
+
+        <SFResourceName>
+            <SFString Value="r_Armor Leather" />
+        </SFResourceName>
+<!--
+        <SFResourceName>
+            <SFString Value="r_Armor Bone" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Armor Full Plate" />
+        </SFResourceName>
+-->
+    </SFUserEquipment>
+</XML>

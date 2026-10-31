@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2346</int>
+    <int>2347</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2658</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2659</ID>
+  <Name>Marauders of the Sacred River</Name>
+  <QuestStartText>The Eanna river runs through the heart of Mercia, providing a vital link between the capital of Sanguine and the inland farming communities which sustain it. Lately, however, river barges on the Eanna have suffered a number of attacks by a race of riverine predators known as matayin. As a result, the flow of agricultural produce into Sanguine has nearly dried out, and we are faced with the threat of starvation if the situation isn't dealt with quickly.&#13;
+&#13;
+We have determined that the matayin tribe inhabit the very spring from which the Eanna flows, which is a subterranean lake in the region of Eastern Brockmore. I want you to go there and deal with the monsters who are threatening the survival of the Mercian capital. &#13;
+&#13;
+Kill three Matayin.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Matayin.</ShortDescription>
+  <Filename>u18_marauders_of_the_sacred_river.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

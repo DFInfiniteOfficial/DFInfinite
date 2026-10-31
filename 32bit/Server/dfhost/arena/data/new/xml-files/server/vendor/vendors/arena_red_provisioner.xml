@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFInteractionTemplate>
+  <VersionInformation Incremental="0" Major="0" Minor="3"/>
+  <SFInteraction>
+    <InteractionResourceFile>
+      <SFString Value="r_NPC Human Big Male"/>
+    </InteractionResourceFile>
+    <InteractionName>
+      <SFString Value="Red Provisioner"/>
+    </InteractionName>
+    <NPCTypeName>
+      <SFString Value="NPC Fighter Guild 01"/>
+    </NPCTypeName>
+    <InteractionSellAdjustValue>
+      <SFFloat Value="0.0"/>
+    </InteractionSellAdjustValue>
+    <InteractionBuyAdjustValue>
+      <SFFloat Value="0.0"/>
+    </InteractionBuyAdjustValue>
+    <VendorBehaviorList/>
+    <InteractionBuySellInventoryList>
+      <InteractionBuySellInventoryFile>
+        <SFString Value="inv_arena_provisioner.xml"/>
+      </InteractionBuySellInventoryFile>
+    </InteractionBuySellInventoryList>
+    <TrainingList/>
+    <InteractionQuestList/>
+    <InteractionType>
+      <SFInteger Value="2"/>
+    </InteractionType>
+  </SFInteraction>
+</SFInteractionTemplate>

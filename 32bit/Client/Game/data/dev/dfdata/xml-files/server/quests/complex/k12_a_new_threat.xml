@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>472</int>
+    <int>474</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2011</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2016</ID>
+  <Name>A New Threat</Name>
+  <QuestStartText>With your help, we have successfully halted the goblin threat. It will be a while before the goblins become a problem again. There are reports of another threat brewing further to the south of here. The region of {$k13}, has become infested by a hivekin clan. The hivekin are a race of foragers, whose instincts and appetites lead them to invade territories that contain large amounts of edible material. We must stop them before they destroy the lands.&#13;
+If you want to help fight the Hivekin infestation, report to Isinda-Dai. You will find her in the {$k13} region to the south of here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Isinda-Dai in the {$k13} region.</ShortDescription>
+  <Filename>k12_a_new_threat.xml</Filename>
+  <TileLocation>k12</TileLocation>
+</SFComplexQuest>

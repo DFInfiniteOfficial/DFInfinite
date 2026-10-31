@@ -1,0 +1,4 @@
+# [housing 2026-10-23] static player-house plots of the 1048 data (Source/notes/housing_impl.md "Map marker data").
+# Format = one entry of the server's [houses] line: <kind> <x> <z> <name>; kind is always plot here (ownership is live
+# data: use the server feed). Source: xml-files/server/playervillage/*.xml listed in zones/playervillages.xml.
+plot 2266.4 -4962.3 Cottage plot, Chilbourne

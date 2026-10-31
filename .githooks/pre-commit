@@ -1,0 +1,4 @@
+#!/bin/sh
+# runs dfi_check on the staged content; bypass once with: git commit --no-verify
+py=python; command -v python >/dev/null 2>&1 || py=python3
+exec "$py" "$(git rev-parse --show-toplevel)/dfi_check.py" --staged --quiet-ok

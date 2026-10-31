@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Knights of Malregard</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2317</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2325</ID>
+  <Name>The Raging Host</Name>
+  <QuestStartText>The forest-clad region of {$t21} is in open revolt against Mercian rule. Incited by traitorous druids called Dark Arannog, the local sylvan creatures have mobilized against us, and the entire Wychwode now seems to sway and moan with a thirst for Mercian blood. &#13;
+&#13;
+The northern parts of the Wychwode is the domain of the Gallhorns, a particularly bloodthirsty herd of centaurs. Fiercely xenophobic, the Gallhorns have long attacked any outsider who strayed into their territory. They have, however, tended to be quite reclusive, and in the past they rarely strayed beyond the confines of the Wychwode. &#13;
+&#13;
+Spurred by the Dark Arannog, the Gallhorns have now taken to raiding Mercian communities that lie along the edge of the forest. The result is a trail of dead farmers and razed villages, as well as a stream of refugees fleeing towards {$u21} and {$u20}.  &#13;
+&#13;
+We must put an end to the Gallhorn herd's ravages. Kill four centaurs.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four centaurs.</ShortDescription>
+  <Filename>s21_the_raging_host.xml</Filename>
+  <TileLocation>s21</TileLocation>
+</SFComplexQuest>

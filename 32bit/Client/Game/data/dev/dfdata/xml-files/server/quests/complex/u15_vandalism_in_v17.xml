@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2290</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2280</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2291</ID>
+  <Name>Vandalism in {$v17}</Name>
+  <QuestStartText>Just southwest of the human border village of {$v17} stands a small keep, and outside this keep stands a statue of some weedy human knight or other. For unknown reasons, the local humans consider this statue important, and they will go to great lengths to defend it. This should provide motivation enough for orks to make every effort to defile this statue, preferably in as crude and insulting a manner as possible. &#13;
+&#13;
+Fight or sneak your way to {$v17}. Once there, use your weapon to disfigure the statue with some coarse and degrading insult. Once this is done, you should retreat before Trinwood's defenders have time to react. Do not stray too close to Trinwood itself, since this town is defended by a very dangerous guardtower. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Disfigure a human statue in {$v17}. </ShortDescription>
+  <Filename>u15_vandalism_in_v17.xml</Filename>
+  <TileLocation>u15</TileLocation>
+</SFComplexQuest>

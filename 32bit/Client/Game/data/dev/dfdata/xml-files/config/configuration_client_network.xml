@@ -1,0 +1,34 @@
+<!-- Minimal network client configuration (no quest loading) -->
+<SFConfiguration>
+    <ResolutionWidth>
+        <SFInteger Value="1280" />
+    </ResolutionWidth>
+    <ResolutionHeight>
+        <SFInteger Value="720" />
+    </ResolutionHeight>
+    <UseGUI>
+        <SFBool Value="TRUE" />
+    </UseGUI>
+
+    <!-- Network mode -->
+    <Standalone>
+        <SFBool Value="FALSE" />
+    </Standalone>
+
+    <!-- Minimal settings - no quest/achievement loading -->
+    <CreateClientObjects>
+        <SFBool Value="TRUE" />
+    </CreateClientObjects>
+
+    <UseDynamicLoading>
+        <SFBool Value="false"/>
+    </UseDynamicLoading>
+
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false" />
+    </CreateAIObjectSpaceManager>
+
+    <WorldBuilderMode>
+        <SFBool Value="FALSE" />
+    </WorldBuilderMode>
+</SFConfiguration>

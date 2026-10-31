@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>true</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2720</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2721</ID>
+  <Name>Eredras Sarlid Hunt</Name>
+  <QuestStartText>Groups of Sarlid have been seen roaming the lands to the north of here. Known for their lunatic ferocity, it is imperative to drive these strange humanoids out of Eredras before they become a threat to nearby communities. Therefor we have issued the Eredras Sarlid Hunt.&#13;
+&#13;
+Anybody who can kill at least ten Sarlid within an hour will be well rewarded. But, that's not all. Every Sarlid killed beyond the ten required for the hunt, will result in a higher reward.&#13;
+&#13;
+Well, what do you think? Do you have what I takes to kill more than ten Sarlid within an hour? And how many can you kill? &#13;
+&#13;
+The duration of the hunt is one hour. No participants will be able to collect their reward before the end of the time limit.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many sarlid as you can in less that an hour.</ShortDescription>
+  <Filename>j18_eredras_sarlid_hunt.xml</Filename>
+  <TileLocation>j18</TileLocation>
+</SFComplexQuest>

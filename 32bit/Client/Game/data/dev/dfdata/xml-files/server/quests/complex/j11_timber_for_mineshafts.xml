@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2587</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>481</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>482</ID>
+  <Name>Timber for Mineshafts</Name>
+  <QuestStartText>The mines of Leenglow consume vast quantities of timber, which is used to support the shafts and make them safe for workers. In recent weeks, goblin attacks have disrupted our logging operations, and now we are running short of timber.&#13;
+&#13;
+If you want to help us with this situation, you need to bring a tool called a Wood Axe to the trees around town. If you don't already own such a tool, you may buy one from Levasta-ine the merchant.&#13;
+&#13;
+Only larger trees are suitable for woodcutting. When you're facing such a tree while holding a Wood Axe, you will be informed if the tree is suitable for harvesting. When you have determined that the tree is suitable for harvesting, you may begin the procedure of extracting wood using your Wood Axe.&#13;
+&#13;
+I want you to bring me five units of timber. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of timber.</ShortDescription>
+  <Filename>j11_timber_for_mineshafts.xml</Filename>
+  <TileLocation>j11</TileLocation>
+</SFComplexQuest>

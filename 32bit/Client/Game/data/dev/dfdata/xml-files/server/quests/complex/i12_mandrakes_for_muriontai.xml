@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2579</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>455</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>456</ID>
+  <Name>Mandrakes for Murion-Tai</Name>
+  <QuestStartText>In order to cast spells you need to spend ingredients, which are found as byproducts of certain harvesting processes. Right now I personally am short of an ingredient called mandrake, which is found every now and then by people who gather herbs. Since I'm busy at the moment, I'm looking for someone who can help me resupply.&#13;
+&#13;
+In order to gather herbs, you need to use a tool called a sickle. If you don't own one already, you may buy a sickle from Omarandyr the Merchant. &#13;
+&#13;
+Once you're holding a sickle, look for a bush of any kind. If your chosen bush contains herbs, an icon will appear near your crosshair target, informing you that the bush is suitable for harvesting. Once you have determined that a bush is suitable for harvesting, you may begin the procedure of extracting herbs using your sickle. If your attempt is successful, a random herb or byproduct will appear in your backpack. &#13;
+&#13;
+Repeat this process until the bush has produced at least five mandrakes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five mandrake herbs. </ShortDescription>
+  <Filename>i12_mandrakes_for_muriontai.xml</Filename>
+  <TileLocation>i12</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dragonbound</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2309</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2297</int>
+    <int>2298</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2311</ID>
+  <Name>The Amber Harp</Name>
+  <QuestStartText>Our primary task here in {$x11} is to find ancient treasures that may be added to the ever-increasing hoard on which the Fire Dragon sleeps. According to Grand Messenger Arxanthos, who interprets the dreams and desires of the slumbering goddess, the thing she most craves here in Itak-Laurgul is an enchanted harp made entirely from amber. According to the legends, the Nithron used this magical instrument to recruit sea monsters such as matayin and irtych into their armies.&#13;
+&#13;
+Though its strings haven't been plucked for centuries, soft sounds still emanate from the Amber Harp, and a large group of matayin are still kept in thrall by it. To obtain the harp, you must fight or sneak your way past these guardians, who will defend the enchanted instrument with their lives. If I were you, &#13;
+&#13;
+I would search for the Amber Harp in the sunken sunken sections of the Nithron ruins. (FIX)&#13;
+&#13;
+Should you find the harp, please make haste to Emberhall and give it to Bigork Blacktongue.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search the ruins of {$x11} for the Amber Harp.</ShortDescription>
+  <Filename>x11_the_amber_harp.xml</Filename>
+  <TileLocation>x11</TileLocation>
+</SFComplexQuest>

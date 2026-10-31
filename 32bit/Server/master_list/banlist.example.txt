@@ -1,0 +1,7 @@
+# Darkfall Infinite master list - ABUSE LIST (operator only). Copy to banlist.txt next to master.json.
+# The list is an OPEN DIRECTORY: any server may list itself, nothing is curated or approved. This file is ONLY for addresses
+# that flood or attack the list service itself. Re-read automatically when the file changes.
+# One entry per line, '#' starts a comment:
+#   203.0.113.7                     an IPv4 address
+#   203.0.113.0/24                  a range
+# (host names and certificate fingerprints are ignored since 2026-10-23)

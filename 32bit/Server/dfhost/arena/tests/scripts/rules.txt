@@ -1,0 +1,44 @@
+# VPS arena: spells without reagents / bow without arrows only inside the match (FFA, 3 players)
+login A arenatest1
+login B arenatest2
+login D arenatest3
+wait 8
+A use 7669 250 -10696
+B use 7669 250 -10696
+D use 7669 250 -10696
+A expect joined the Free-for-All
+A gm
+B gm
+A equip r_Alfar Staff
+A wield r_Alfar Staff
+B equip r_Shortbow
+B wield r_Shortbow
+A cast s_Fireball D
+A expect 681: Fireball
+A say !arena start ffa
+B say !ready
+D say !ready
+wait 14
+A at ring
+B at ring
+D at ring
+A cast s_Fireball D
+A expectno 681: Fireball
+B skill s_Unsheathe Object
+B cast s_Archery D
+B expectno 681: Archery
+D health
+A cast s_Fireball D
+B cast s_Archery D
+D health
+D suicide
+wait 4
+D release
+wait 20
+D at lobby
+D expect is out of the match
+B suicide
+wait 4
+A expect wins
+wait 10
+A at lobby

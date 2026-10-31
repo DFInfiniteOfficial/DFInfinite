@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Five Beards Trading Company</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2235</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2213</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2238</ID>
+  <Name>Harvesting the Cursed</Name>
+  <QuestStartText>A village to the west of here has has fallen into the worship of Sahul, a god of the dark and secret places at the center of the world. Sahul is a cruel god, who physically transforms his flock into twisted, sub-dwarven creatures called svartdvergir.&#13;
+&#13;
+Some such rituals of transformation take place near the village of Blacktrove, in a crystal cave deep underground. According to eyewitness reports, initiates drink liquid from the shrine's dark pool. Upon drinking Sahul's liquid taint, these fallen dwarves become svartdvergir, cursed creatures whose only release lies in death. When they are slain, the taint of Sahul may be extracted from their bodies and destroyed. &#13;
+&#13;
+I want you to remove two units of Sahul's Darktaint from svartdvergir.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Remove two units of Sahul's Darktaint from svartdvergir.</ShortDescription>
+  <Filename>q07_harvesting_the_cursed.xml</Filename>
+  <TileLocation>q07</TileLocation>
+</SFComplexQuest>

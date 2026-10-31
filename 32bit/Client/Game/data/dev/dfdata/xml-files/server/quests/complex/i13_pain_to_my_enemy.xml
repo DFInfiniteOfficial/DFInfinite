@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2007</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2398</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2399</ID>
+  <Name>Pain to my Enemy</Name>
+  <QuestStartText>The Circle of Neith is a group of Mahirim spellcasters, who take special interest in magical item and ancient artifacts. They are always interest in acquiring strange materials, that are used for enchanting items. Such materials can be harvested from the bodies of slain monsters. Now that the ever hated Gnolls have reappeared, what better opportunity than this to harvest a bit of their lifeforce. &#13;
+&#13;
+I want you to slay enough Gnoll to harvest four units of feral lifeforce. You should use your skinner to archive this.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Isenda the Clever. Harvest four units of feral lifeforce from the Gnolls.</ShortDescription>
+  <Filename>i13_pain_to_my_enemy.xml</Filename>
+  <TileLocation>i13</TileLocation>
+</SFComplexQuest>

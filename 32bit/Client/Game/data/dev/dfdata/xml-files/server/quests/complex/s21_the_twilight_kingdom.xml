@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Knights of Malregard</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2326</int>
+    <int>2327</int>
+    <int>2328</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2322</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2330</ID>
+  <Name>The Twilight Kingdom</Name>
+  <QuestStartText>The vast majority of Mercians live in the light of Auros. There are those, however, who have fallen for Malaut's lies, and who dwell in his shadow, wallowing in the sordid pleasures and hollow luxuries that he confers. Congregations of Malaut worshipers are referred to as shaded coteries, while Malaut's entire reach, flock and influence is referred to as his Twilight Kingdom. &#13;
+&#13;
+The inhabitants of a region called {$s21} recently fell under the sway of a Greater Below. These creatures are powerful and malevolent lieutenants in the armies of the Twilight Kingdom, capable of spreading Malaut's shadow among mortals.&#13;
+&#13;
+The shadow spun by a Greater Below is very potent, and it can corrupt monsters and animals as well as humans and other civilized beings. Once a creature has been infected with such a shadow, nothing can stop it from slowly consuming the poor wretch, who then becomes a sick slave of pleasure and excess. Death is the only escape and salvation for such a creature.&#13;
+&#13;
+Kill five Malaut Acolytes and two Human Highwaymen, all of whom have fallen into the shadow of the Twilight Kingdom. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Malaut Acolytes and two Human Highwaymen.</ShortDescription>
+  <Filename>s21_the_twilight_kingdom.xml</Filename>
+  <TileLocation>s21</TileLocation>
+</SFComplexQuest>

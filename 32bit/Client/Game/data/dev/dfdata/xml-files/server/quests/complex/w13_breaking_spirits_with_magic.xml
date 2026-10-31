@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2485</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>248</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>249</ID>
+  <Name>Breaking Spirits With Magic</Name>
+  <QuestStartText>Some of the toughest survivors of the recent goblin mutiny are hiding out in the ruins of Old Flayed Elf, a port which was destroyed in a volcanic eruption two decades ago. &#13;
+&#13;
+These goblins are slightly less scrawny and slightly more valuable than the others, and members of the local Merchant's Gang would like to scare them back into slavery. Since many goblins are afraid of magic, they have proposed that we break their spirit by casting twenty Mana Missile spells on them. &#13;
+&#13;
+To cast Mana Missile, or any other spell, you need to hold a magestaff. If you don't own one of those already, you can buy one from any arcanist shop, such as Azog's. Once you own a staff, you may equip it by dragging it from your inventory and onto your character's paperdoll. &#13;
+&#13;
+While wielding your magestaff, from your Spells options select Lesser Magic. Finally choose Mana Missile to ready this specific spell for use. You may now unleash Mana Missile repeatedly.  &#13;
+&#13;
+I want you to cast twenty Mana Missiles against the Goblins.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Cast twenty Mana Missiles against the Goblins to complete it.</ShortDescription>
+  <Filename>w13_breaking_spirits_with_magic.xml</Filename>
+  <TileLocation>w13</TileLocation>
+</SFComplexQuest>

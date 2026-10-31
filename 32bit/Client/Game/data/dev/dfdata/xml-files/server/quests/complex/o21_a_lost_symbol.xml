@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>761</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>762</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>764</ID>
+  <Name>A Lost Symbol</Name>
+  <QuestStartText>We have received orders to assist the Temple of the God King. One of the Temple's priest had fallen in their latest raid into the Severii fortress located in the {$o21} region. Though the Temple did manage to retrieve the body of their fallen priest, they did not find his amulet. The amulet is of great importance. It is a holy symbol of Melek worn by all priests of Melek, and should not remain in the possession of the Severii.&#13;
+&#13;
+I am running low on men at the moment. We have been spread out due to the Severii attacks throughout these parts. You will have to take on this mission alone. It is imperative that you fine this amulet. The Severii fortress city is located in the mountains to the east of here. You are to enter the city and search for the amulet. Once in the city, I suggest that you search for a chest or a crate. Use the action button to investigate more closely. Return to me with the Holy Symbol of Melek, and you will be well rewarded.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the Holy Symbol of Melek.</ShortDescription>
+  <Filename>o21_a_lost_symbol.xml</Filename>
+  <TileLocation>o21</TileLocation>
+</SFComplexQuest>

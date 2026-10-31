@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2114</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2109</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2115</ID>
+  <Name>Skeletons within the mines</Name>
+  <QuestStartText>The dwarven mines of Otredale were once the pride of northern Dvergheim. Fine armors and weapons would be crafted from the superior metals that would be extracted from the legendary mines, and many master blacksmiths throughout northern Dvergheim would have their hands fulls with orders. Now, these once great mines are only a mere shadow of their glorious past.&#13;
+&#13;
+The mines to the north of here are overrun by skeletons, while the mines to the east are home to a clan of filthy koblods. An operation has began, to clean out the mines. You may help by destroying six skeletons in the mines to the north of here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Destroy six skeletons.</ShortDescription>
+  <Filename>q08_skeletons_within_the_mines.xml</Filename>
+  <TileLocation>q08</TileLocation>
+</SFComplexQuest>

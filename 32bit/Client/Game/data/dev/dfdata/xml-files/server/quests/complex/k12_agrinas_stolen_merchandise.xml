@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2789</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2790</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2791</ID>
+  <Name>Agrina's Stolen Merchandise</Name>
+  <QuestStartText>It seems that those little pesky greenskins are responsible for the delay of our caravans, and the arrival of specific materials I have ordered. One of those materials is leather, that can be used in the creation of numerous items.&#13;
+&#13;
+From what I have been told, many of those annoying goblins have been seen carrying some of those leather pieces I have been expecting. All I can say is that I want those pieces of leather delivered here to me as soon as possible.&#13;
+&#13;
+You could help me by hunting down a few of those pesky greenskins and looting off them four pieces of leather. In return, I will later on teach you some basic cooking skills and also provide you with right tools needed. &#13;
+&#13;
+So #PlayerName#, will you help by bringing back to me four pieces of leather from those stinking goblins?</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four pieces of leather from the goblins.</ShortDescription>
+  <Filename>k12_agrinas_stolen_merchandise.xml</Filename>
+  <TileLocation>k12</TileLocation>
+</SFComplexQuest>

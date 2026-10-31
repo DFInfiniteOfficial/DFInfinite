@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Knights of Malregard</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2326</int>
+    <int>2327</int>
+    <int>2328</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2321</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2329</ID>
+  <Name>The Weaver of Shadow</Name>
+  <QuestStartText>Like all right-thinking Mercians, the Knights of Malregard believe that justice and order emanate from Auros, a purely benevolent god who shines light into an otherwise dark and chaotic world.  &#13;
+&#13;
+According to our beliefs, Auros is locked in a constantly shifting struggle with Malaut, a powerful deity who breathes greed, chaos and lies into the world. Malaut's baneful influence on Agon is known as his shadow.&#13;
+&#13;
+A powerful agent of Malaut recently crawled up from the nether regions and established himself in a cave system in the region of {$s21}. Even as we speak, he is working his insidious influence on the inhabitants of that region, twisting their minds and luring them into Malaut's shadow with promises of wealth and debauchery. &#13;
+&#13;
+We must kill this shade-spawned creature, called a Greater Below, before it corrupts more innocent people. &#13;
+&#13;
+The cavern system is located to the southeast of here. Once you reach the small mountain range, search for one of the entrances that leads into the large cavern underneath the mountain. The Greater Below's lair lies somewhere within. &#13;
+&#13;
+Kill one Greater Below. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill one Greater Below.</ShortDescription>
+  <Filename>s21_the_weaver_of_shadow.xml</Filename>
+  <TileLocation>s21</TileLocation>
+</SFComplexQuest>

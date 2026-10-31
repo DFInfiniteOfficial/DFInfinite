@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>622</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2999</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3000</ID>
+  <Name>The Cursed of Fang Lake</Name>
+  <QuestStartText>To the southeast of the Wolfmask Headquarters lies Fang Lake. It is from the water of Fang Lake that we acquire most of the fresh water we need.&#13;
+&#13;
+On the shores of Fang Lake exists, or should I say existed a small human fishing village. Recently the village of Fang Lake came under some unholy curse, and now its inhabitants have turned into cursed, undead half rotten souls known as the bonecrew. Now these bonecrew wander aimlessly haunting the village, while tainting the waters of Fang Lake.&#13;
+&#13;
+I want you to go to Fang Lake and destroy four of these bonecrew. Once you have completed this task, return to me with your assessment of the situation.&#13;
+&#13;
+Kill four Bonecrew that taint the waters of Fang Lake.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Bonecrew.</ShortDescription>
+  <Filename>l14_the_cursed_of_fang_lake.xml</Filename>
+  <TileLocation>l14</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>620</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>623</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>624</ID>
+  <Name>The Growing Cult</Name>
+  <QuestStartText>A group called the Cult of the Moon-Beast, has been dangerously gaining support amongst traditionalist mahirim, throughout and beyond the Tribelands. This group worships an old and sinister deity called the Moon-Beast.  His Cult seeks to emulate the ferocity of this primal god-beast, and they see the civilizing efforts of the Elders of {$j12} as a dangerous experiment which is slowly turning the mahirm soft and weak.&#13;
+&#13;
+Our scouts have located one of the Cult's villages to the west of here. We must gain more information about the Cult and the village. Go now, and kill two Moonbeast Cultists and two Moonbeast Berserkers.  When you are done, return to me with an assessment of their strength.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Moonbeast Cultists and two Moonbeast Berserkers.</ShortDescription>
+  <Filename>k14_the_growing_cult.xml</Filename>
+  <TileLocation>k14</TileLocation>
+</SFComplexQuest>

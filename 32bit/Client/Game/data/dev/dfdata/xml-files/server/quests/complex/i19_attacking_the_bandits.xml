@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2057</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2052</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2058</ID>
+  <Name>Attacking the bandits</Name>
+  <QuestStartText>It is very strange and worrying indeed, that orks have appeared with Mirendil. We believe that these orks are planning to move into the area and establish a stronghold, somewhere that they can use as a base for future raids against our caravans and settlements. 
+
+The enormous ancient crater that lies here in the {$i19} region, is a perfect location for what these orks are looking for. So far I have discovered that they are positioned at two locations. One group on this side of the crater, northwest of us, and one other group on the opposite side from us. 
+
+We must quickly attack them, before they really become a threat and strengthen their hold in the area. You can help by killing at least six of these orks. When you are done, report back to me with your assessment of the strength.
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six ork bandits.</ShortDescription>
+  <Filename>i19_attacking_the_bandits.xml</Filename>
+  <TileLocation>i19</TileLocation>
+</SFComplexQuest>

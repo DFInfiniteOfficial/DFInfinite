@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Nathar Blackorb</QuestEndNpcName>
+  <QuestFinishedText>The powerful Minotaur crumbles to the ground. You have now killed two Minataur Brutes. Return to the Temple of the God King and report to Nathar Blackorb.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>9</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Minotaur Brute</ResourceName>
+      <Amount>2</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill two Minotaur Brutes.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nathar Blackorb</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>-821.33356</x>
+        <y>0.0</y>
+        <z>-7550.1826</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Minataur Brutes</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>70.0</x>
+        <y>0.0</y>
+        <z>-6592.0</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>694</ID>
+  <Name>the final test</Name>
+  <QuestStartText>You have accepted a quest from Nathar Blackorb. Kill two Minotaur Brutes. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>You have managed to return victorious. Magnificent. You are willing to go to any lengths to prove your superiority. Yes. Boast now, and saver this moment. You have earned it! Here is a well earned reward for you accomplishment. Go now, and show Agon what it truly means to be Alfar!</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Minotaur Brutes. </ShortDescription>
+  <Filename>q23_the_final_test.xml</Filename>
+  <TileLocation>q23</TileLocation>
+</SFSimpleQuest>

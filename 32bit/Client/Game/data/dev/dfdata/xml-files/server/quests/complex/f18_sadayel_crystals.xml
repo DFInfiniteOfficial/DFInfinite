@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>720</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>721</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>722</ID>
+  <Name>Sadayel Crystals</Name>
+  <QuestStartText>Strange magical occurrences have been reported throughout Mirendil. Spellcasters and researchers, have been reporting about  fluctuations in magic, be it spells or magical items. When magic becomes unsteady and unpredictable, it becomes dangerous. &#13;
+&#13;
+The center of these magical incidents seems to be {$f18} Lake, which is located southwest of here. Along the eastern shores of the lake, stand huge crystal formations. The origins of these crystals are unknown to us. What we do know is that these crystal formations have always emitted  small amounts of magical energy. A small group of researchers is ready to leave for {$f18} Lake and study the crystals. There is only one small problem. The Sadayel.&#13;
+&#13;
+The Sadayel are a  primitive race of lizard folk. Through primitive, they are known to be exceptionally good spellcasters. Over the years, the Sadayel have been drawn towards the magic of the crystals, and eventually have established villages along the shores of the lake. They have come to see the crystals as a gift from their god, and therefore will attack anybody who goes near them.&#13;
+&#13;
+The Serene Spire would ask of your help. Go to the Sadayel villages and kill five Sadayel. That should be enough to draw their attention and keep them away from the Crystals.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Sadayel.</ShortDescription>
+  <Filename>f18_sadayel_crystals.xml</Filename>
+  <TileLocation>f18</TileLocation>
+</SFComplexQuest>

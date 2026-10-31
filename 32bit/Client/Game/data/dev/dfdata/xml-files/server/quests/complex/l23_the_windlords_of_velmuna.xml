@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2935</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2936</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2937</ID>
+  <Name>The Windlords of Velmuna</Name>
+  <QuestStartText>So, the Radiant Circle is searching for the legendary Demon Hand. So, it was one of our patrols that had found a demon hand, who's description matches that of the one in the ancient texts. It was found in the Velmuna region, near the village of the windlords. Unfortunately from what I am reading here, the item was lost, after the patrol lost two of its members when under attack by the windlords.  &#13;
+&#13;
+I believe it is time for a little revenge? Time to deliver pain to those windlords.&#13;
+&#13;
+Go to the Velmuna region, and just underneath the acid lake you will find the windlord village. I want you to harvest from the windlords three Wind Shadowcrests. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three Wind Shadowcrests.</ShortDescription>
+  <Filename>l23_the_windlords_of_velmuna.xml</Filename>
+  <TileLocation>l23</TileLocation>
+</SFComplexQuest>

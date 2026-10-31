@@ -1,0 +1,22 @@
+# [arena loadouts 2026-10-24] save what you carry, list, equip, catalog (A acknowledges the channel)
+login A arenatest1 last
+wait 10
+A say !mode hello 1
+A say !mode join red
+wait 3
+A buy Red Armourer|r_Full Set Plate Armour
+wait 3
+A say !mode loadout save 1 Plate test
+A expect Loadout 1 'Plate test' saved
+A expect [mode] loadout 1 Plate test|
+A expect [mode] loadoutitems 1 1/1
+A say !mode loadout equip 1
+wait 4
+A expect Equipped 'Plate test'
+A has r_Armor Plate Torso 1
+A say !mode catalog
+A expect [mode] catalog 1/
+A use @redloadout
+A expect [mode] open loadouts red
+A say !mode loadout delete 1
+A expect Loadout 1 deleted

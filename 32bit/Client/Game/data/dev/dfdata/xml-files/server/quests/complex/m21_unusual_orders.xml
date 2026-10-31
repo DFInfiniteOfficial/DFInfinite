@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>768</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>771</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>772</ID>
+  <Name>Unusual Orders</Name>
+  <QuestStartText>A unusual order has arrived from {$n23}. It would seem that the Radiant Circle is in need of Troll Blood. They are developing some new powerful disease, and we are to assist them.&#13;
+&#13;
+The Radiant Circle is a group of robe wearing Mages who specialize in creating magical items and spells. While I am one who favors pure physical combat to spellcasting and book reading, the idea of creating a powerful disease, one that will be used against our beloved neighbors, does seem rather interesting.&#13;
+&#13;
+Trolls have been sighted to the northeast of here. How fortunate. Three units of Troll Blood should be enough. Let us be done with this minor task quickly. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest three units to Troll Blood.</ShortDescription>
+  <Filename>m21_unusual_orders.xml</Filename>
+  <TileLocation>m21</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2363</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2355</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2365</ID>
+  <Name>Snakes in the Forest</Name>
+  <QuestStartText>The hobgoblins which recently invaded {$w18} are in the process of clearing that region of rival monster populations. A band of beaten and bloodied lizardmen recently wandered into this region from the north, seeking a new place to live after being violently displaced by the hobgoblins. &#13;
+&#13;
+Slow-witted but malevolent and quite aggressive, these lizardmen are - in turn - chasing away the herbalists who would normally be searching this bountiful sylvan region for various kinds of rare herbs. These herbs are primarily used in the production of potions, and the alchemists of {$v19} are currently experiencing a shortage of several essential ingredients. &#13;
+&#13;
+I want you to help alleviate the situation by killing six lizardmen, preferably in the forests to the north of here. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six lizardmen.</ShortDescription>
+  <Filename>w19_snakes_in_the_forest.xml</Filename>
+  <TileLocation>w19</TileLocation>
+</SFComplexQuest>

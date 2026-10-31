@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2220</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2183</int>
+    <int>2184</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2221</ID>
+  <Name>Rise of the Defiler</Name>
+  <QuestStartText>A strange pyramidal structure has risen from the depths of a nearby lake, which was simultaneously transformed into a fetid swamp. Corruption now seeps slowly outward from the structure, turning nature into wasteland and peaceful animals into malevolent beasts. &#13;
+&#13;
+The Voice of Ymir wants you to investigate this strange and unsettling phenomenon. Search the pyramid and its environs for any clues to the structure's provenance, then return to me with a report of your findings.&#13;
+&#13;
+Upon discovering something that might offer insight into the pyramid's nature, use the action button to investigate the object more closely.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for clues to the nature and heritage of a strange pyramid.</ShortDescription>
+  <Filename>n09_rise_of_the_defiler.xml</Filename>
+  <TileLocation>n09</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Molangar the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>You have located Molangar the Blacksmith.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Pickaxe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Wood Axe</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Arkelia the Councillor has asked you to report to Molangar the Blacksmith.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Molangar the Blacksmith</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-6698.732</x>
+        <y>228.27364</y>
+        <z>5592.6904</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2586</ID>
+  <Name>helping molangar</Name>
+  <QuestStartText>Arkelia the Councillor has asked you to report to Molangar the Blacksmith.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>I am Molangar the Blacksmith. If you are here to assist me, you are most welcomed.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Arkelia the Councillor has asked you to report to Molangar the Blacksmith.</ShortDescription>
+  <Filename>j11_helping_molangar.xml</Filename>
+  <TileLocation>j11</TileLocation>
+</SFSimpleQuest>

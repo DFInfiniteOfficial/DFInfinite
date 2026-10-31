@@ -1,0 +1,12 @@
+login A arenatest1 last
+wait 8
+A say !arena exempt on
+A walk 7680 222.6 -10760
+wait 3
+A say !arena pve spawn Skeleton
+wait 20
+A say !arena pve scan
+A expect PvE:
+A say !arena pve clear
+wait 3
+A say !arena exempt off

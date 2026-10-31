@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Shadow Salient</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>830</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2967</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2968</ID>
+  <Name>Gray Ork Hideout</Name>
+  <QuestStartText>For several days now, our scouts have been skillfully following and observing from the shadows a group of gray orks. For a while, it remained a mystery to us where these gray orks had come from, but most importantly, where they go. Meaning, where their lair or hideout could be.&#13;
+&#13;
+Two days ago, our scouts successfully located the gray orks hideout. There is a portal in Saenal that leads to a hidden complex cave system underground. Unfortunately, this portal is within the city of the undead dwarves.&#13;
+&#13;
+As you may understand, the Shadow Masters of the Shadow Salient have shown a great interest in this hidden complex cave system. Now the Shadow Masters demand that we enter the dungeon and assess the strength of the gray orks. Once we have enough information, a well planned attack will be launch into the gray orks dungeon. The goal, to route them out if not completely obliterate them, and to take over the dungeon complex for the Shadow Salient's use.&#13;
+&#13;
+#PlayerName#, I want you to enter the dungeon, assess the strength of these gray orks, and return with information of the dungeon's layout. Your first goal is to kill four gray orks. Your second goal is to manage to return here to us with your assessment. Once inside the dungeon, it is up to you to locate and kill the gray orks, but also to find your own way out.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three gray orks.</ShortDescription>
+  <Filename>p25_gray_ork_hideout.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFComplexQuest>

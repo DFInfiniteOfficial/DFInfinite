@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Order of The Axe</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2229</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2192</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2230</ID>
+  <Name>Valley of the Stormlords</Name>
+  <QuestStartText>A narrow valley to the northwest of here has been invaded by an ogre warband. The ogres have established several fortified camps, both on the valley floor and inside the mountains flanking it.&#13;
+&#13;
+A full-scale military expedition against the ogres is underway, but in the meantime, the Order of the Axe has been asked to weaken the ogres by killing as many of the invaders as possible.&#13;
+&#13;
+You can help us in this effort by killing six Ogres. Since the dwarven army will soon be ready to move against the Valley of the Stormlords, we need you to complete this mission before two hours have passed.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Ogres.</ShortDescription>
+  <Filename>p11_valley_of_the_stormlords.xml</Filename>
+  <TileLocation>p11</TileLocation>
+</SFComplexQuest>

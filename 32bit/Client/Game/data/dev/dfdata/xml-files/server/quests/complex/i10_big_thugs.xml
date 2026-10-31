@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>808</int>
+    <int>2401</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>801</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>809</ID>
+  <Name>Big Thugs</Name>
+  <QuestStartText>Reports have arrived of Ogres attacking our trade routes to the east of here in the Outer Ormhold region. Most of the Tribelands depend on us to sent out caravans full of stone and ore. It is our responsibility the keep the caravan routes open and safe. 
+
+The Ogre threat to our trade routes must be dealt with as soon as possible. We cannot allow these stupid thugs to terrorize the Tribelands. The Longclaw ask of you to put an end to the Ogre threat to the northern trade routes. Go to the Outer Ormhold region to the east of here, and kill four Ogre Bullies and two Ogre Bosses.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Ogre Bullies and two Ogre Bosses.</ShortDescription>
+  <Filename>i10_big_thugs.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

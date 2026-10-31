@@ -1,0 +1,36 @@
+# systemd unit for the Darkfall Infinite MASTER SERVER LIST (Source/master_list/master_list.py), port 21900/tcp.
+# Install (as root): see Source/master_list/README.md "Deploy on the VPS".
+# Use: systemctl start|stop|restart|status dfi-master ; journalctl -u dfi-master -f
+[Unit]
+Description=Darkfall Infinite master server list (HTTPS 21900)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dfi
+Group=dfi
+WorkingDirectory=/opt/dfi/master
+ExecStart=/usr/bin/python3 -I /opt/dfi/master/master_list.py --config /opt/dfi/master/master.json
+Restart=on-failure
+RestartSec=5
+# hardening: it only needs its own folder (state/ is written), the network and nothing else
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+ReadWritePaths=/opt/dfi/master/state
+MemoryMax=256M
+TasksMax=200
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

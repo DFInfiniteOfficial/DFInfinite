@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>640</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>641</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>642</ID>
+  <Name>Clearing the Site</Name>
+  <QuestStartText>Legends talk about many secrets left behind by the Nithron, a race of golden-skinned giants who once ruled Agon. The Nithron had build many cities across Agon, and one of them is located nearby. We believe that a scroll of great importance is located here, one that will help the Circle unlock knowledge of Agon's past. &#13;
+&#13;
+But it seems our presence here has created a problem. Revenants, ancient magical constructs, have appeared in the ancient Nithron city, and although their creators have long abandoned Agon, the revanant still guard the home of their masters. If we are to continue our search for this scroll, we must first dispose of these ancient guardians.&#13;
+&#13;
+Kill four Jackal Revenants located on the first plateau of the ancient Nithron city.  The plateau can be accessed via an elevator located on the east side of the plateau. This would be enough to get us started.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Jackal Revenants.</ShortDescription>
+  <Filename>h11_clearing_the_site.xml</Filename>
+  <TileLocation>h11</TileLocation>
+</SFComplexQuest>

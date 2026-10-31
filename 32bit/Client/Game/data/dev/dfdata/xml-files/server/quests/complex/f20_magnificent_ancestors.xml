@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>793</int>
+    <int>794</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>785</int>
+    <int>786</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>795</ID>
+  <Name>Magnificent Ancestors</Name>
+  <QuestStartText>As our scholars and researchers were searching through the nithron ruins, for hidden artifacts and secrets of the past, they discovered an old buried container. Inside it was a scroll. The interesting thing about this scroll is that although the writings upon it are in the nithron language, the scroll itself is not nithron. It is mirdain, dated back to when the mirdain people where under attack and almost annihilated by the alfar. It is dated back to the dark years of mirdain history. &#13;
+&#13;
+This scroll was hidden among the nithron ruins, in the hope that when the mirdain did recover from the alfar, they would find it. Now hundred of year later, we the Emerald Throne have found it. On the scroll, our brave ancestors speak of two very important artifacts. Artifacts that have recorded upon them the historical events that lead to Melek's rebellion, and thus to the rise of the hateful alfar. These artifacts are of greater importance. These artifact contain answers to what happened to the great mirdain people during the dark year.&#13;
+&#13;
+Northwest of here, there is a old abandoned tower that once belonged to a wizard. If we are correct, somewhere nearby should be a statue. That is where the one of the artifacts is hidden. The Emerald Throne would ask of your help, in recovering these important artifacts. When you locate the statue, use the action button to investigate more closely.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the artifact hidden within the statue.</ShortDescription>
+  <Filename>f20_magnificent_ancestors.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

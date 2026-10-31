@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dragonbound</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2314</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2303</int>
+    <int>2304</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2315</ID>
+  <Name>The Orb of Decay</Name>
+  <QuestStartText>The Fecund Leaf speaks of an artifact, sacred to Ul-Surgash, which slowly corrupts all nature around it, eventually turning it into swampland. When Nargash was sacked, its conquerors saw no trace of such an artifact, but recent changes to the terrain of this region might offer a clue to its whereabouts. Veterans who were present at the siege of Nargash claim that the terrain to the south of the village was dry woodland, while now it consists mostly of swamp. This might indicate that the people of Nargash buried their precious orb in this location rather than see it fall into the hands of their enemies.&#13;
+&#13;
+The swampland in question is currently inhabited by a tribe of trolls. I want you to search their swamp-clad territory for the Orb of Decay, which according to the Fecund Leaf is a deep emerald color. Should you find it, I want you to bring this artifact directly to Bigork Blacktongue in Emberhall.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Locate the Orb of Decay and bring it to Bigork Blacktongue in Emberhall.</ShortDescription>
+  <Filename>u12_the_orb_of_decay.xml</Filename>
+  <TileLocation>u12</TileLocation>
+</SFComplexQuest>

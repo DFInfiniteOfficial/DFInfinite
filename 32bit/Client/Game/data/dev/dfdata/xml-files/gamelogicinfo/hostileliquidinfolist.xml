@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+	<VersionInformation Major="0" Minor="1" Incremental="0" />
+	<HostileLiquid ResourceName="r_Acid" DamageMagnitude="-5.0" EffectName="Acid Damage" SpecialEffectName="se_crafting_success" />
+	<HostileLiquid ResourceName="r_Lava" DamageMagnitude="-5.0" EffectName="Fire Damage" SpecialEffectName="se_crafting_success" />
+
+	<!-- FIXME FOR TESTING -->
+	<xHostileLiquid ResourceName="r_Water" DamageMagnitude="-5.0" EffectName="Fire Damage" SpecialEffectName="se_crafting_success" />
+</XML>

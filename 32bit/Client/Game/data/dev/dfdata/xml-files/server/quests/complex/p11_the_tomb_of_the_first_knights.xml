@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Order of The Axe</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2187</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2226</ID>
+  <Name>The Tomb of the First Knights</Name>
+  <QuestStartText>Welcome to Stonevault, a fortress town which is the chief stronghold of the Order of the Axe, and a mighty bulwark against the enemies of the dwarven race. Since the days of the First Teaching, knights of the Axe have ridden forth from Stonevault to defend the peace and prosperity of Dvergheim. &#13;
+&#13;
+Directly underneath Stonevault lies the tomb in which the Order's founding knights were buried. Unfortunately, this sacred chamber has suffered some neglect during recent years, and perhaps as a result, its dust-covered graves have attracted a tribe of necromantic, flesh-eating ghouls. As a a side-effect of this invasion, the ancient guardians of the tomb have awoken, and these undead creatures now attack all who approach the chamber. &#13;
+&#13;
+We must show the first knights our respect by exterminating the ghoul infestation, and by sending their ancient guardians back to their well-earned sleep. Kill four Ghoul Fleshcrafters.&#13;
+&#13;
+The Tomb of the First Knight can be found by following a tunnel which leads off from the southwestern corner of Stonevault. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Ghoul Fleshcrafters.</ShortDescription>
+  <Filename>p11_the_tomb_of_the_first_knights.xml</Filename>
+  <TileLocation>p11</TileLocation>
+</SFComplexQuest>

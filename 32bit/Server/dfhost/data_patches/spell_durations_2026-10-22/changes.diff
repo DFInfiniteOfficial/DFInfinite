@@ -1,0 +1,57 @@
+--- "/c/DFStandalone0.31/Source/server_host/data_patches/spell_durations_2026-10-22/orig/s_unholy flames_area.xml"	2014-11-27 15:20:55.429947100 -0500
++++ "s_unholy flames_area.xml"	2026-10-22 21:52:45.818804100 -0400
+@@ -16,7 +16,7 @@
+         <SFString Value="Block_Nothing" />
+     </SFBlockingName>
+     <SFDurationSkillFunctionName>
+-        <SFString Value="sf_Spell Duration Linear" />
++        <SFString Value="sf_Duration Instant" />
+     </SFDurationSkillFunctionName>
+     <SFEffectDurationSkillFunctionName>
+         <SFString Value="sf_Duration Instant" />
+--- "/c/DFStandalone0.31/Source/server_host/data_patches/spell_durations_2026-10-22/orig/s_dragon cold breath_1.xml"	2014-11-27 15:20:51.693738000 -0500
++++ "s_dragon cold breath_1.xml"	2026-10-22 21:52:45.819803800 -0400
+@@ -13,7 +13,7 @@
+         <SFString Value="Block_Nothing" />
+     </SFBlockingName>
+     <SFDurationSkillFunctionName>
+-        <SFString Value="sf_Spell Duration Linear" />
++        <SFString Value="sf_Duration Instant" />
+     </SFDurationSkillFunctionName>
+     <SFEffectDurationSkillFunctionName>
+         <SFString Value="sf_Duration Instant" />
+--- "/c/DFStandalone0.31/Source/server_host/data_patches/spell_durations_2026-10-22/orig/s_wall of force_force.xml"	2014-11-27 15:20:55.631958300 -0500
++++ "s_wall of force_force.xml"	2026-10-22 21:52:45.828313300 -0400
+@@ -16,10 +16,10 @@
+         <SFString Value="Block_Nothing" />
+     </SFBlockingName>
+     <SFDurationSkillFunctionName>
+-        <SFString Value="sf_Duration Instant" />
++        <SFString Value="sf_Duration Substantial" />
+     </SFDurationSkillFunctionName>
+     <SFEffectDurationSkillFunctionName>
+-        <SFString Value="sf_Duration Instant" />
++        <SFString Value="sf_Duration Medium" />
+     </SFEffectDurationSkillFunctionName>
+     <SFEffectFunctionName>
+         <SFString Value="f_Perform Advanced Effect" />
+--- "/c/DFStandalone0.31/Source/server_host/data_patches/spell_durations_2026-10-22/orig/s_come hither_1.xml"	2014-11-27 15:20:51.480726900 -0500
++++ "s_come hither_1.xml"	2026-10-22 21:52:45.835885700 -0400
+@@ -16,7 +16,7 @@
+         <SFString Value="sf_Duration Instant" />
+     </SFDurationSkillFunctionName>
+     <SFEffectDurationSkillFunctionName>
+-        <SFString Value="sf_Spell Duration Standard" />
++        <SFString Value="sf_Duration Instant" />
+     </SFEffectDurationSkillFunctionName>
+     <SFEffectName>
+         <SFString Value="Arcane Damage" />
+@@ -25,7 +25,7 @@
+         <SFBool Value="FALSE" />
+     </SFEnableStopModification>
+     <SFForceName>
+-        <SFString Value="Force None" />
++        <SFString Value="Force Impact" />
+     </SFForceName>
+     <SFForceSkillFunctionName>
+         <SFString Value="sf_Force Large Negative" />

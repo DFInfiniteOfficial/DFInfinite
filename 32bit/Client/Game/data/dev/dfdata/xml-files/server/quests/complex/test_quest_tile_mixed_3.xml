@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_White Order</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>false</RestartIfFailed>
+  <RestartIfCancelled>false</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement/>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>598</int>
+    <int>601</int>
+    <int>603</int>
+    <int>607</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>614</ID>
+  <Name>Mixed 3</Name>
+  <QuestStartText>Lets Start</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Finished</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Contains&#13;
+1.Chain Kill Quest 2 (With Rewards)&#13;
+2.Create Quest 2 (With Time Limit)&#13;
+3.Delivery Quest 2 (Time Limit 30 Seconds)&#13;
+4.Talk Quest 2 (Time Limit 20 Seconds)</ShortDescription>
+  <Filename>test_quest_tile_mixed_3.xml</Filename>
+  <TileLocation>Test_Quest_Tile</TileLocation>
+</SFComplexQuest>

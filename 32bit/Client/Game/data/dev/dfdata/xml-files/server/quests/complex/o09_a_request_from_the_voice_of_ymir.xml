@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>352</int>
+    <int>350</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2098</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2103</ID>
+  <Name>A request from the Voice of Ymir</Name>
+  <QuestStartText>Thanks to your efforts, we now have the goblin situation under control here in Eirhjelm. The goblins will not be troubling our village or interfering with our caravans anymore. You have done well.&#13;
+&#13;
+A request has arrived from the Voice of Ymir, asking us to choose somebody we can trust, to assist them. The Voice of Ymir is quite disturbed, with the recent sighting of undead  in the {$o10} region to the south of here. Until their agents can discover to cause behind this unnatural event, they need able heroes like yourself to help detain the undead in the region. Dis Fatespinner is already located in the area, gathering information. Please report to her. She will inform you of what is needed to be done.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Dis Fatespinner.</ShortDescription>
+  <Filename>o09_a_request_from_the_voice_of_ymir.xml</Filename>
+  <TileLocation>o09</TileLocation>
+</SFComplexQuest>

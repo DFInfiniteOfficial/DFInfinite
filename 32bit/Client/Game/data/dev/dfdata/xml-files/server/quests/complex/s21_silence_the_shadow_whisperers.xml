@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Knights of Malregard</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2331</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2324</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2332</ID>
+  <Name>Silence the Shadow Whisperers</Name>
+  <QuestStartText>Given the size of Snowthorpe's shaded coterie, as well as its level of activity and organization, there is every reason to fear the subtle presence of one or several Below. &#13;
+&#13;
+These vile, insidious creatures are the nobles of the Twilight Empire. They command its armies of human slaves and worshipers, and work tirelessly to cover new communities with Malaut's shadow. &#13;
+&#13;
+The Below are tall and gaunt figures, who are presumed to have been human once, but whose appearance has been twisted beyond recognition by Malaut's influence. Though physically fragile, the Below are supremely intelligent, and they tend to be skillful wielders of magic.&#13;
+&#13;
+There are no Below in the village of Snowthorpe itself, and our inquisitors have so far been unable to extract relevant information from prisoners. All the inquisitors can say is that there are whispers of a hidden valley in the {$s20} region, to the west of the village.&#13;
+&#13;
+If you successfully locate the Below hideout, I want you to send four Below, but also three Malaut Beguilers, back into the shadows that spawned them.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Below and three Malaut Beguilers.</ShortDescription>
+  <Filename>s21_silence_the_shadow_whisperers.xml</Filename>
+  <TileLocation>s21</TileLocation>
+</SFComplexQuest>

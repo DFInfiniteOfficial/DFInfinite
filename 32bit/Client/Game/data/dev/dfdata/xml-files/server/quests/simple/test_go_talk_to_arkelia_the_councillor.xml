@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Arkelia the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You have located Arkelia the Councillor.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Go talk to Arkelia the Councillor</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Arkelia the Councillor</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-6690.19</x>
+        <y>0.0</y>
+        <z>5689.7217</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>585</ID>
+  <Name>Go talk to Arkelia the Councillor</Name>
+  <QuestStartText>You have accepted to go and talk to Arkelia. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Welcome to Leenglow. Thank Leen for arriving in time, your help is much neaded.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Go talk to Arkelia the Councillor</ShortDescription>
+  <Filename>test_go_talk_to_arkelia_the_councillor.xml</Filename>
+  <TileLocation>test</TileLocation>
+</SFSimpleQuest>

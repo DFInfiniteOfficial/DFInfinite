@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2944</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2947</int>
+    <int>2948</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2949</ID>
+  <Name>Not Worthy</Name>
+  <QuestStartText>Shoal wishes to completely humiliate these Melechar, stripping them of anything that connects them to the god king Melek. &#13;
+&#13;
+All Melechar communities are given a given a Holy Symbol of Melek to signify their loyalty to Melek, to the alfar and to Shoal. Shoal wishes to remove the Holy Symbol of Melek from the possession of these Melechar. &#13;
+&#13;
+I do not know in which of the three villages the holy Symbol is kept, but I do know it is in one of them. You are to search each village either for a chest or a crate. Use the action button to investigate more closely. &#13;
+&#13;
+When you have found the Holy Symbol of Melek and removed it from the Melechar, return with it to me, and you will be well rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Retrieve the Holy Symbol of Melek.</ShortDescription>
+  <Filename>p22_not_worthy.xml</Filename>
+  <TileLocation>p22</TileLocation>
+</SFComplexQuest>

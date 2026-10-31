@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2979</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2980</int>
+    <int>2981</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2982</ID>
+  <Name>Into the Twilight Kingdom</Name>
+  <QuestStartText>Welcome, I am  Allan the Councillor. You have managed to make quite a name for yourself #PlayerName#. If half of what the Knights of Malregard say about you in their reports is true, then you have definitely become an wanted enemy of the Twilight Kingdom. There should be a many worshipers of Malaut at the moment, that would give up their life for a chance to rip your heart out.&#13;
+&#13;
+Don't be upset now. Many of our brave agents would love to be in your place. Malaut and his minions have been a thorn in our side, one that the light of Auros demands to be moved.&#13;
+&#13;
+Our agents have managed to extract valuable information from the Malaut worshipers we had captured several days ago. We have learned of a portal in the {$s19} region, that leads in to a well hidden Malaut dungeon stronghold. We had known about the Malaut village that existed in the cliffs of the {$s19} region, but had never known about the portal. &#13;
+&#13;
+Inside this Malaut stronghold, there is a shrine dedicated to Malaut. The Shine is located in a large torture chamber. It is in this torture chamber, in this unholy shrine, that the unholy book of Malaut is kept.&#13;
+&#13;
+It is this unholy book of Malaut we want. With it we may have a better understanding of the teachings of Malaut and the ways of his Twilight Kingdom, and eventually a better understanding of how to destroy them.&#13;
+&#13;
+I must warn you, that we have no knowledge of the interior layout of the stronghold. So once have entered the dungeon, it is up to you find your way to the torture chamber, locate the shrine and steal the unholy book of Malaut. One thing we do know about the underground stronghold, is that you cannot exit the same way you enter. There is another portal somewhere inside that will lead you out.&#13;
+&#13;
+Now, to get to the portal in the {$s19} region, you will have to fight your way through the Malaut village. This is a dangerous mission, and some would call it a suicide mission. So, if you do find a few brave souls that wish to accompany you on this difficult mission, I suggest you take them along.&#13;
+&#13;
+Find the hidden Malaut stronghold, and steal the unholy book of Malaut.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Steal the unholy book of Malaut.</ShortDescription>
+  <Filename>u19_into_the_twilight_kingdom.xml</Filename>
+  <TileLocation>u19</TileLocation>
+</SFComplexQuest>

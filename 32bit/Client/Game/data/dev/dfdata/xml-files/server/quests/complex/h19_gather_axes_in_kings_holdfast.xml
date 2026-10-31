@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>568</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>569</ID>
+  <Name>Gather Axes in King's Holdfast</Name>
+  <QuestStartText>Goblin camps have been discovered to the southeast and to the north of here. Since these greenskins are proving to be something of a nuisance, we have decided to eradicate them with all possible expediency. &#13;
+&#13;
+Goblins are deeply stupid creatures, who have trouble crafting anything more advanced than a sharpened stick. For this reason, the traditional goblin axes are highly prized among the greenskins, only a few of whom are able to actually craft such tools on their own.&#13;
+&#13;
+For this reason, I want you to loot the axe from any goblin that you kill in the vicinity of King's Holdfast. Using this tactic, we will eventually reduce the number of armed defenders of the local goblin village until finally we can conquer and raze it without much mirdain bloodshed. &#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed, and then while targeting the remains use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+Please bring me four goblin axes. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes.</ShortDescription>
+  <Filename>h19_gather_axes_in_kings_holdfast.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFComplexQuest>

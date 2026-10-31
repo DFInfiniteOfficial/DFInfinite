@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Five Beards Trading Company</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2236</int>
+    <int>2237</int>
+    <int>2238</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2203</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2239</ID>
+  <Name>Can't Stop, Won't Stop</Name>
+  <QuestStartText>The dwarven work ethic is legendary, and sometimes not even death can convince a dwarven worker to down tools and rest at last. &#13;
+&#13;
+To the east of here lies an old dwarven village called Ymarfell which was abandoned when an iron mine became depleted. Unfortunately, some of the village's inhabitants still rise confusedly every morning from their grave-sleep, dragging their bodies off to continue the work they did in life.&#13;
+&#13;
+It is our duty to help these Undead Dwarves by freeing them from this endlessly repeated cycle. Put six Undead Dwarves to sleep by destroying their decaying husks.&#13;
+&#13;
+When your task is complete, report to Gardar Stonevally in Coldstone Harbor, which lies just across the water from Ymarfell. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Undead Dwarves.</ShortDescription>
+  <Filename>q07_cant_stop_wont_stop.xml</Filename>
+  <TileLocation>q07</TileLocation>
+</SFComplexQuest>

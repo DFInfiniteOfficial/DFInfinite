@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Shadow Salient</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>827</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>822</int>
+    <int>823</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>829</ID>
+  <Name>The Legendary Fire</Name>
+  <QuestStartText>Before the volcano wiped out the dwarven city, legends talk of a dwarven master blacksmith named Durganon, who was able to create weapons of superior quality. Durganon had in his possession an artifact left behind by the powerful Nithron. It is this artifact that gave Durganon and the dwarves the power and knowledge to be able to create weapons of superior quality.&#13;
+&#13;
+There is a cave complex within the volcano that leads to a chamber. It is called the Chamber of Fire. Inside it are many Fire Elementals that guard the chamber and it's treasure, the legendary artifact known as the Durganon's Flame. We must acquire this artifact, before the undead dwarves re-discover it.&#13;
+&#13;
+I want you to go find this chamber, and retrieve the legendary artifact. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Dekazu Fearweaver. Find the legendary artifact known as Durganon's Flame.</ShortDescription>
+  <Filename>p25_the_legendary_fire.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFComplexQuest>

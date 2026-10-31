@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>448</int>
+    <int>450</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2572</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2573</ID>
+  <Name>Fortifying Silverspear</Name>
+  <QuestStartText>The latest goblin infestation in the area has made it quite obvious that Silverspear needs to improve its defenses.  Although the goblin do not pose a major threat to our town, rather more a nuisance, an attack from a much stronger and organized enemy could prove to be disastrous for Silverspear. &#13;
+&#13;
+The Elders of Silverspear have decided that it is time to improve the walls that protect our town, but also to begin the construction of a series of guard towers along the road which connects Silverspear to the mahirim capital of {$j12}.&#13;
+&#13;
+Sa-Imdor the Blacksmith is in charge of both of these projects. Report to Sa-Imdor, and assist Silverspear in improving its defenses.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Sa-Imdor the Blacksmith.</ShortDescription>
+  <Filename>i12_fortifying_silverspear.xml</Filename>
+  <TileLocation>i12</TileLocation>
+</SFComplexQuest>

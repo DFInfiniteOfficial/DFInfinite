@@ -1,0 +1,35 @@
+diff -r "orig/s_eye rot.xml" "new/s_eye rot.xml"
+22c22
+<         <SFFloat Value="1.5" />
+---
+>         <SFFloat Value="2.0" />
+diff -r "orig/s_guiding wind.xml" "new/s_guiding wind.xml"
+22c22
+<         <SFFloat Value="1.2" />
+---
+>         <SFFloat Value="1.4" />
+diff -r "orig/s_heal mount.xml" "new/s_heal mount.xml"
+16c16
+<         <SFFloat Value="3.0" />
+---
+>         <SFFloat Value="10.0" />
+diff -r orig/s_impale.xml new/s_impale.xml
+22c22
+<         <SFFloat Value="1.2" />
+---
+>         <SFFloat Value="1.5" />
+diff -r orig/s_rend.xml new/s_rend.xml
+22c22
+<         <SFFloat Value="1.2" />
+---
+>         <SFFloat Value="2.0" />
+diff -r orig/s_unburden.xml new/s_unburden.xml
+22c22
+<         <SFFloat Value="1.2" />
+---
+>         <SFFloat Value="1.5" />
+diff -r "orig/s_unholy caress.xml" "new/s_unholy caress.xml"
+16c16
+<         <SFFloat Value="13.0" />
+---
+>         <SFFloat Value="10.0" />

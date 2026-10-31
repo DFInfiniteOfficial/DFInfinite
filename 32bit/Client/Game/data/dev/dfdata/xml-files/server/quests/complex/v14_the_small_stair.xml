@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>223</int>
+    <int>225</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2458</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2459</ID>
+  <Name>The Small Stair</Name>
+  <QuestStartText>In the heart of the orkish capital of {$v13} rises the Big Stair, a giant altar from which dozens of sacrifices are thrown every day. Since the death-thirst of the Fire Dragon is unquenchable, we now plan to increase our rate of sacrifice here in Metal Heart by building our own, slightly smaller version of the Big Stair. &#13;
+&#13;
+Strongar our local Blacksmith, is in charge of coordinating the construction of our own Big Stair, the Small Stair. From what I understand, the construction of the Small Stair is almost complete. &#13;
+&#13;
+I want you to report to Strongar, and assist him with the construction of the Small Stair.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Bosork. Report to Strongar the Blacksmith.</ShortDescription>
+  <Filename>v14_the_small_stair.xml</Filename>
+  <TileLocation>v14</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,72 @@
+
+<!-- Configfile for dev1 -->
+
+<SFConfiguration>
+<!-- Server Config is for the Gameloigic servers. Should get their data from the GLD -->
+    <WorldDataFile>
+        <xSFString Value="worlddata_server.xml" />
+        <xSFString Value="u19_worlddata.xml" />
+        <SFString Value="worlddata_empty.xml" />
+    </WorldDataFile>
+    <UseDynamicLoading>
+        <SFBool Value="true" />
+    </UseDynamicLoading>
+    <ActiveZone>
+        <xSFString Value="RickiTest" />
+        <SFString Value="empty" />
+    </ActiveZone>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_ai.xml" />
+    </WorldDataFileAI>
+    <UserName>
+        <SFString Value="testcharacter" />
+    </UserName>
+    <UseGUI>
+        <SFBool Value="false" />
+    </UseGUI>
+    <Standalone>
+        <SFBool Value="false" />
+    </Standalone>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="false" />
+    </UseSeveralObjectSpaceManagers>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false" />
+    </CreateAIObjectSpaceManager>
+    <WorldBuilderMode>
+        <SFBool Value="false" />
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false" />
+    </WriteCharacterToFile>
+    <CreateClientObjects>
+        <SFBool Value="false" />
+    </CreateClientObjects>
+    <Yield>
+        <SFBool Value="FALSE" />
+    </Yield>
+    <FindTestWorldObject>
+        <SFBool Value="FALSE" />
+    </FindTestWorldObject>
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 3666, 10015]" />
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 3666, 10046]" />
+    </TestWorldObjectGUID>
+    <StartInitManager>
+        <SFBool Value="FALSE" />
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false" />
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="false" />
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="TRUE" />
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="12.0" />
+    </EnvironmentConstantTimeValue>
+</SFConfiguration>

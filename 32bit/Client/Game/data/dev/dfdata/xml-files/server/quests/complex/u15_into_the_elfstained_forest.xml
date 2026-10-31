@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2281</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2270</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2282</ID>
+  <Name>Into the Elf-Stained Forest</Name>
+  <QuestStartText>Morak's western forests are home to a clan of Ciel Fey, fundamentalist elves who will go to any length to defend their precious trees. Perhaps because of this uncompromising attitude, the Ciel Fey of Morak have survived for centuries, despite several orkish extermination initiatives.&#13;
+&#13;
+Now, however, the luck of the long-ears is about to run out. Uzrok Deathfist, the current Big Head of {$v13}, has asked the mighty Defenders of the Swamp to deal with the Ciel Fey once and for all.&#13;
+&#13;
+If you want to help us in this noble endeavor, please report for duty with Sir Bonehard the Cruel, the Defenders knight who is in charge of the extermination campaign. Bonehard is currently based in Elfkill Keep, a small fortress which stands on the edge of the Ciel Fey forest.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Speak to Sir Bonehard the Cruel.</ShortDescription>
+  <Filename>u15_into_the_elfstained_forest.xml</Filename>
+  <TileLocation>u15</TileLocation>
+</SFComplexQuest>

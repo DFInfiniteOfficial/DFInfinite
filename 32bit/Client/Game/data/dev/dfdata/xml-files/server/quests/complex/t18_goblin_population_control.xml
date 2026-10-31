@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2374</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2370</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2375</ID>
+  <Name>Goblin Population Control</Name>
+  <QuestStartText>This place is an island in a sea of goblins which covers the rest of {$t18}. Fierce warrior-monks once inhabited this monastery, and decades later, the greenskins still keep a safe distance from its burned-out ruins.&#13;
+&#13;
+Lainstone is home to a deep-rooted goblin infestation which has proved impossible to eradicate completely. To make matters worse, this year is shaping up to be one of the worst goblin years in living memory, and countless greenskins are swarming in the swamps and wetlands of this blighted region.&#13;
+&#13;
+The White Order is currently organizing a large-scale military campaign, the goals of which are to decimate the goblin population, and to contain it within {$t18}. If you wish to participate, you could start by helping us clean out Lake Vergus, a goblin-infested cesspool which lies just east of here.&#13;
+&#13;
+Kill six Goblin Fighters and six Goblin Scouts.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Goblin Scouts and six Goblin Fighters.</ShortDescription>
+  <Filename>t18_goblin_population_control.xml</Filename>
+  <TileLocation>t18</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>209</int>
+    <int>211</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2444</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2445</ID>
+  <Name>Buildng a New Stair</Name>
+  <QuestStartText>Dozens of sacrifices are made every day in the ork capital, at a giant altar known as the Big Stair. It is through these sacrifices that we are able to please the Fire Dragon's hunger for death and blood.&#13;
+&#13;
+We have decided that it is time for Chopping Necks to build it's own version of the Big Stair, the Small Stair, therefor adding to the number of sacrifices made for the pleaser of the Fire Dragon.&#13;
+&#13;
+Bigthug our local Blacksmith, has been given the task to coordinate the building of our own Small Stair. I want you to report to Bigthug, and assist him with the building of the Small Stair. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Bigthug the Blacksmith.</ShortDescription>
+  <Filename>u13_buildng_a_new_stair.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

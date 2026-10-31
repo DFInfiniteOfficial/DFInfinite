@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>341</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>342</ID>
+  <Name>Gather Goblin Axes</Name>
+  <QuestStartText>Goblins are deeply stupid creatures, who have trouble engineering anything more advanced than a sharpened stick. Despite their rudimentary nature, the traditional goblin axes are highly prized among the greenskins, only a few of whom are able to repair one that is damaged, much less make a new one from scratch.&#13;
+&#13;
+For this reason, I want you to loot the axe from any goblin that you kill in the vicinity of Eirhjelm. Using this tactic, we will eventually limit the number of armed warriors that the invaders are able to put in the field.&#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed. Then while targeting the remains, use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+Please bring me four goblin axes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes.</ShortDescription>
+  <Filename>o09_gather_goblin_axes.xml</Filename>
+  <TileLocation>o09</TileLocation>
+</SFComplexQuest>

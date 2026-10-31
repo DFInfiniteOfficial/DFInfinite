@@ -1,0 +1,53 @@
+<SFConfiguration>
+    <WorldDataFile>
+        <SFString Value="worlddata_empty.xml"/>
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_ai_dev1.xml" />
+    </WorldDataFileAI>
+    <UseDynamicLoading>
+        <SFBool Value="true" />
+    </UseDynamicLoading>
+    <ActiveZone>
+    	<SFString Value="beta" />
+    </ActiveZone>
+    <UserName>
+        <SFString Value="testcharacter" />
+    </UserName>
+    <UseGUI>
+        <SFBool Value="false" />
+    </UseGUI>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="false" />
+    </UseSeveralObjectSpaceManagers>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false" />
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateClientObjectSpaceManager>
+    <WorldBuilderMode>
+        <SFBool Value="false" />
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false" />
+    </WriteCharacterToFile>
+    <Yield>
+        <SFBool Value="FALSE" />
+    </Yield>
+    <StartInitManager>
+        <SFBool Value="FALSE" />
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false" />
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="false" />
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="TRUE" />
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="12.0" />
+    </EnvironmentConstantTimeValue>
+</SFConfiguration>

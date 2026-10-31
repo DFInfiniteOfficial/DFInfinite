@@ -1,0 +1,90 @@
+<XML>
+	<VersionInformation Major="0" Minor="1" Incremental="0" />
+
+<!-- Basic skills -->
+	<Skill Name="s_Bindstone Recall" />
+	<Skill Name="s_Drink" />
+	<Skill Name="s_Eat" />
+	<Skill Name="s_Sheathe Object" />
+	<Skill Name="s_Unsheathe Object" />
+	<Skill Name="s_Rest" />
+	<Skill Name="s_Revive" />
+	<Skill Name="s_Stuck" />
+	<Skill Name="s_Teleport" />
+	<Skill Name="s_Unspawn Object" />
+	<Skill Name="s_Use Item" />
+	<Skill Name="s_Use Object" />
+
+<!-- External object skills -->
+	<Skill Name="s_Fire Cannon" />
+	<Skill Name="s_Mount Attack" />
+	<Skill Name="s_Mount Swim" />
+	<Skill Name="s_Riding" />
+	<Skill Name="s_Riding Jump" />
+	<Skill Name="s_Riding Run" />
+	<Skill Name="s_Riding Walk" />
+	<Skill Name="s_Sail" />
+	<Skill Name="s_Warhulk" />
+
+<!-- Movement skills -->
+	<Skill Name="s_Climb" />
+	<Skill Name="s_Crouch Walk" />
+	<Skill Name="s_Jump" />
+	<Skill Name="s_Run" />
+	<Skill Name="s_Sprint" />
+	<Skill Name="s_Swim" />
+	<Skill Name="s_Swimming" />
+	<Skill Name="s_Walk" />
+
+<!-- Melee skills -->
+	<Skill Name="s_Axes" />
+	<Skill Name="s_Clubs and Maces" />
+	<Skill Name="s_Greataxes" />
+	<Skill Name="s_Greatclubs" />
+	<Skill Name="s_Greatswords" />
+	<Skill Name="s_Knives" />
+	<Skill Name="s_Polearms" />
+	<Skill Name="s_Sithras" />
+	<Skill Name="s_Swords" />
+
+	<Skill Name="s_Gank" />
+
+<!-- Ranged skills -->
+	<Skill Name="s_Archery" />
+	<Skill Name="s_Throwing" />
+
+<!-- Combat skills -->
+	<Skill Name="s_Armor Proficiency" />
+	<Skill Name="s_Armored Archery" />
+	<Skill Name="s_Armored Casting" />
+	<Skill Name="s_Parry" />
+
+<!-- Crafting skills -->
+	<Skill Name="s_Cooking" />
+	<Skill Name="s_Repair" />
+	<Skill Name="s_Smelting" />
+	<Skill Name="s_Woodcutting" />
+
+<!-- Harvesting skills -->
+	<Skill Name="s_Fishing" />
+	<Skill Name="s_Herb Gathering" />
+	<Skill Name="s_Logging" />
+	<Skill Name="s_Mining" />
+	<Skill Name="s_Skinning" />
+
+<!-- General skills -->
+	<Skill Name="s_Constitution" />
+	<Skill Name="s_Defense" />
+	<Skill Name="s_Fortitude" />
+	<Skill Name="s_Reflex" />
+	<Skill Name="s_Rigor" />
+	<Skill Name="s_Willpower" />
+
+<!-- Magic school skills -->
+	<Skill Name="s_Lesser Magic" />
+
+<!-- Spells -->
+	<Skill Name="s_Heal Self" />
+	<Skill Name="s_Mana Missile" />
+
+</XML>

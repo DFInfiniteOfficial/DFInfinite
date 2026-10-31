@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3012</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3013</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3014</ID>
+  <Name>Dim Stormrunes for Celetia</Name>
+  <QuestStartText>A while back, we had received a list from Circle of Neith, regarding specific rare creatures. If we where ever to spot any of these creatures, a report was to be sent immediately to the Circle of Neith to inform them. And so it is with the Akathar sightings to the south of here in the Lake Orzma region.&#13;
+&#13;
+From what I understand, Celetia the White of the Circle of Neith would like to harvest Dim Stormrunes from the Akathars. It doesn't take much to understand that you will be the one that will have to locate this group of Akathar and harvest from them three Dim Stormrunes.&#13;
+&#13;
+Once you have harvested the three Dim Stormrunes, deliver them straight to Celetia the White at the Circle of Neith.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three Dim Stormrunes.</ShortDescription>
+  <Filename>h14_dim_stormrunes_for_celetia.xml</Filename>
+  <TileLocation>h14</TileLocation>
+</SFComplexQuest>

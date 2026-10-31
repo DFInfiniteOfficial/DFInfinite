@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3058</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3059</int>
+    <int>3060</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3061</ID>
+  <Name>The Amulet of Eiradan</Name>
+  <QuestStartText>Throughout the world of Agon, artifacts have begun to appear, seemingly from thin air, in the ruins left by a people called the Nithron, a race of giants who ruled Agon for centuries before disappearing tracelessly.&#13;
+&#13;
+The largest Nithron in western Dvergheim lies in the region of Skaranibben. According to the ancient chronicles, the Nithron warlord who once ruled these ruins possessed a powerful artifact called the amulet of Eiradan.  &#13;
+&#13;
+The Voice of Ymir wants you to search the ruins for this amulet, in the hope that it may have reappeared in the castle of its old owner. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for Eiradan's amulet.</ShortDescription>
+  <Filename>n09_the_amulet_of_eiradan.xml</Filename>
+  <TileLocation>n09</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Eanna the Merchant</QuestEndNpcName>
+  <QuestFinishedText>You have located Eanna the Merchant.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Eanna the Merchant.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Eanna the Merchant</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>3511.5469</x>
+        <y>226.5083</y>
+        <z>-2700.2297</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2820</ID>
+  <Name>report to eanna</Name>
+  <QuestStartText>Cearl the Councillor has asked you to report to Eanna the Merchant.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>The caravans are late again, and its because of those pesky goblins. Something must be done! Anyway, I am Eanna the Merchant, and I am glad you are here to help.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Eanna the Merchant.</ShortDescription>
+  <Filename>t19_report_to_eanna.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFSimpleQuest>

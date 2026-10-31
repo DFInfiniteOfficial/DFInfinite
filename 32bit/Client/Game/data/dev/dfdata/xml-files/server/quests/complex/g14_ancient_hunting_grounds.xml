@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Elders of Red Moon</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>748</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>750</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>751</ID>
+  <Name>Ancient Hunting Grounds</Name>
+  <QuestStartText>The lands west of here, known as {$g14} today, where once home to many Mahirim tribes. These lands where our ancestors hunting grounds. And although we have much advanced since those times, these grounds are still sacred to us. They are part of our history, they are where we come from, and above all, remind us how far we have come as a race. And all of this because of the visions and beliefs of just one gifted Mahirim. Amurran.&#13;
+&#13;
+Now many undead roam these lands. Skeleton and zombies who mindlessly walk the lands of our ancestors. No! This is an insult to our race, and an insult to the memory of our ancestors. If we are to progress and advance into a civilized nation, we must also learn to protect and preserve our heritage.&#13;
+&#13;
+We must send these undead back to the pits that spawned them. #PlayerName# , the Elders would ask of you to destroy two skeletons, two zombies and one Gravelord.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two skeletons, two zombies and one Gravelord.</ShortDescription>
+  <Filename>g14_ancient_hunting_grounds.xml</Filename>
+  <TileLocation>g14</TileLocation>
+</SFComplexQuest>

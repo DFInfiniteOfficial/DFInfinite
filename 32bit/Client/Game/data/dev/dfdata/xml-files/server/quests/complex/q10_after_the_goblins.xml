@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>364</int>
+    <int>366</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2119</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2124</ID>
+  <Name>After the goblins</Name>
+  <QuestStartText>Thanks to you, Valfather's Edge is open to trade once more. Our caravans are safely traveling along the road which connects Valfather's Edge to the dwarven capital of Ymir's Tear. #PlayerName#, you have done well. I thank you.&#13;
+&#13;
+But our problems don't seem to have completely ended. With the goblins out of the way, reports have arrived about a tribe of kobolds that is planning to continue from where the goblin had left off.&#13;
+&#13;
+Magnus Forkbeard has been assigned to the {$p10} region which is to the west of Valfather's edge, to look into this latest problem. I would ask of you if it is possible, to report to Magnus and assist him in any way possible. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Magnus Forkbeard.</ShortDescription>
+  <Filename>q10_after_the_goblins.xml</Filename>
+  <TileLocation>q10</TileLocation>
+</SFComplexQuest>

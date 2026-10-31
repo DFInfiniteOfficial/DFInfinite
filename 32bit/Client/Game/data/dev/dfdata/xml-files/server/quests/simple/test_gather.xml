@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Wyl the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>We have reason to believe that the Unseen Hand sewer hideout's main function is as a combined headquarter, prison and marketplace for a slavery operation. Details of this operation are sketchy, but we believe that they kidnap mostly homeless people from the streets of Sanguine, and sell them as slaves to various subterranean monster cultures, such as svartdvergir and gray orks. &#13;
+&#13;
+I want you to free any slaves that you find in the sewer hideout. Look for Unseen Hand prison guards, who are bound to have the keys you need. &#13;
+&#13;
+#AlfarPositive# </QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gem of Quick Casting</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gem Fire Aegis</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Bear Trophy</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Silver Plate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Stone</ResourceName>
+      <Amount>5</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Gather the resources.</QuestDiaryText>
+  <Type>GATHER_QUEST</Type>
+  <ID>17</ID>
+  <Name>Test Gather</Name>
+  <QuestStartText>I crave objects!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Test Gather SubQuest Finished Text</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather the resources.</ShortDescription>
+  <Filename>test_gather.xml</Filename>
+  <TileLocation/>
+</SFSimpleQuest>

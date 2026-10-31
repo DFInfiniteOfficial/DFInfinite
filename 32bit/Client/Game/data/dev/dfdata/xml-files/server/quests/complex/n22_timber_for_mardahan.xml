@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2545</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>511</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>512</ID>
+  <Name>Timber for Mardahan</Name>
+  <QuestStartText>We are planning to increase the number of watch towers along the roads which connect our village to the outside world. Before work can start on these structures, we need help with gathering the timber that is needed for their construction.&#13;
+&#13;
+To acquire timber, you must cut trees using a tool called a Wood Axe. If you don't already own such a tool, you may buy one from Kaelit the Merchant.&#13;
+&#13;
+Only larger trees are suitable for woodcutting. When you're facing such a tree while holding a Wood Axe, you will be informed if the tree is suitable for harvesting. When you have determined that the tree is suitable for harvesting, you may begin the procedure of extracting wood using your Wood Axe.&#13;
+&#13;
+I want you to bring me five units of timber.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of timber. </ShortDescription>
+  <Filename>n22_timber_for_mardahan.xml</Filename>
+  <TileLocation>n22</TileLocation>
+</SFComplexQuest>

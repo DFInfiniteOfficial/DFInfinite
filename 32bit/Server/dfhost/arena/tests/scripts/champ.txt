@@ -1,0 +1,78 @@
+# [arena v1.1 2026-10-24] Champion Spawn: vote, waves on the ring's navmesh (GM spawn path), phases by timer, the champion
+# (r_Devil), lose when nobody stands; then the modifiers (monsters + area spells) in a Team vs Team match. A, B = GM, C = player.
+login A arenatest1 last
+login B arenatest3 last
+wait 10
+A say !arena reset
+wait 4
+A say !mode hello 1
+B say !mode hello 1
+A say !arena set champ.enabled true
+A say !arena set champ.phase1.seconds 20
+A say !arena set champ.phase2.seconds 20
+A say !arena set champ.phase3.seconds 20
+A say !arena set match.bleedSeconds 120
+A expect [mode] type champ Champion Spawn
+A say !mode join red
+B say !mode join red
+wait 3
+A say !mode vote champ
+B say !mode vote champ
+A expect next=champ why=majority
+A say !mode ready on
+B say !mode ready on
+wait 3
+A expect Champion Spawn match (everyone is ready)
+wait 14
+A at ring
+B at ring
+A expect [mode] champ phase=1 phases=4
+wait 25
+A expect [mode] champ phase=2
+wait 22
+A expect [mode] champ phase=3
+wait 22
+A expect the champion has come
+wait 10
+A expect [mode] champ phase=4 phases=4 kills=0 target=0 boss=1
+note everyone goes down: the champion's army wins, the monsters are sent away
+A suicide
+B suicide
+wait 6
+A expect the champion's army wins
+wait 10
+A at red
+note Random monsters in a Team vs Team match (C on Blue)
+login C arenatest2 last
+wait 8
+C say !mode hello 1
+C say !mode join blue
+A say !arena set mod.monsters.enabled true
+A say !arena set mod.monsters.firstSeconds 5
+A say !arena set mod.spells.enabled true
+A say !arena set mod.spells.firstSeconds 8
+A expect [mode] mod monsters Random monsters
+A say !mode vote tvt
+B say !mode vote tvt
+C say !mode vote tvt
+A say !mode mod monsters on
+B say !mode mod monsters on
+C say !mode mod monsters on
+A say !mode mod spells on
+B say !mode mod spells on
+C say !mode mod spells on
+A say !mode ready on
+B say !mode ready on
+C say !mode ready on
+wait 3
+A expect Modifiers: monsters,spells
+wait 30
+A expect monster
+A expect [mode] warn
+A expect Meteor incoming
+A say !arena stop
+wait 4
+note put the config back
+restoreconfig
+A say !arena reload
+A expect Arena config re-read: ON

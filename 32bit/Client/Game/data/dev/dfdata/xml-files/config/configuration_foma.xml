@@ -1,0 +1,136 @@
+<!--  Standalone configuration for Lars Erik  -->
+<SFConfiguration>
+	<WorldDataFile>
+		<SFString Value="worlddata_standalone.xml"/>
+	</WorldDataFile>
+	<WorldDataFileAI>
+		<SFString Value="worlddata_eu1_ai.xml"/>
+	</WorldDataFileAI>
+	<UseSeveralObjectSpaceManagers>
+		<SFBool Value="true"/>
+	</UseSeveralObjectSpaceManagers>
+	<UseProxyForMessages>
+		<SFBool Value="false"/>
+	</UseProxyForMessages>
+	<UseEditorSocket>
+		<SFBool Value="false"/>
+	</UseEditorSocket>
+
+<!-- ################################ -->
+<!-- ##### Client and AI config ##### -->
+<!-- ################################ -->
+
+	<UserName>
+		<SFString Value="testcharacter"/>
+	</UserName>
+	<ChangeSkillDirectories>
+		<SFBool Value="false"/>
+	</ChangeSkillDirectories>
+	<CreateAIObjectSpaceManager>
+		<SFBool Value="true"/>
+	</CreateAIObjectSpaceManager>
+	<CreateClientObjectSpaceManager>
+		<SFBool Value="true"/>
+	</CreateClientObjectSpaceManager>
+	<SkipGhostObject>
+		<SFBool Value="true"/>
+	</SkipGhostObject>
+
+<!-- ################################ -->
+<!-- #####  Client only config  ##### -->
+<!-- ################################ -->
+<!--
+	<UserName>
+		<SFString Value="testcharacter"/>
+	</UserName>
+	<ChangeSkillDirectories>
+		<SFBool Value="false"/>
+	</ChangeSkillDirectories>
+	<CreateAIObjectSpaceManager>
+		<SFBool Value="false"/>
+	</CreateAIObjectSpaceManager>
+	<CreateClientObjectSpaceManager>
+		<SFBool Value="true"/>
+	</CreateClientObjectSpaceManager>
+	<SkipGhostObject>
+		<SFBool Value="false"/>
+	</SkipGhostObject>
+-->
+<!-- ################################ -->
+<!-- #####  Skilltester config  ##### -->
+<!-- ################################ -->
+<!--
+	<UserName>
+		<SFString Value="skilltester"/>
+	</UserName>
+	<CreateAIObjectSpaceManager>
+		<SFBool Value="false"/>
+	</CreateAIObjectSpaceManager>
+	<CreateClientObjectSpaceManager>
+		<SFBool Value="true"/>
+	</CreateClientObjectSpaceManager>
+	<SkipGhostObject>
+		<SFBool Value="false"/>
+	</SkipGhostObject>
+	<ChangeSkillDirectories>
+		<SFBool Value="true"/>
+	</ChangeSkillDirectories>
+-->
+
+	<UseDynamicLoading>
+		<SFBool Value="TRUE"/>
+	</UseDynamicLoading>
+	<ActiveZone>
+		<SFString Value="u19"/>
+
+	</ActiveZone>
+	<UseGUI>
+		<SFBool Value="true"/>
+	</UseGUI>
+	<WorldBuilderMode>
+		<SFBool Value="false"/>
+	</WorldBuilderMode>
+	<WriteCharacterToFile>
+		<SFBool Value="false"/>
+	</WriteCharacterToFile>
+	<GuiFullDebugSuppress>
+		<SFBool Value="false"/>
+	</GuiFullDebugSuppress>
+	<Yield>
+		<SFBool Value="false"/>
+ 	</Yield>
+	<StartInitManager>
+		<SFBool Value="FALSE" />
+	</StartInitManager>
+	<GuiDump2DRequests>
+	    <SFBool Value="false"/>
+	</GuiDump2DRequests>
+	<UseEnvironmentSystem>
+		<SFBool Value="TRUE"/>
+	</UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+		<SFBool Value="TRUE"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+		<SFDouble Value="9.0"/>
+    </EnvironmentConstantTimeValue>
+
+	<FindTestWorldObject>
+		<SFBool Value="false"/>
+	</FindTestWorldObject>
+	<TestPhysicalObjectGUID>
+		<SFString Value="[3, 3666, 5015]"/>
+	</TestPhysicalObjectGUID>
+	<TestWorldObjectGUID>
+		<SFString Value="[3, 3666, 5046]"/>
+	</TestWorldObjectGUID>
+	<FailureSkillName>
+		<SFString Value="NULL"/>
+	</FailureSkillName>
+	<SuccessSkillName>
+		<SFString Value="s_Archery"/>
+	</SuccessSkillName>
+	<GamelogicConfigFileName>
+		<SFString Value="gamelogic_configuration_foma.xml" />
+	</GamelogicConfigFileName>
+</SFConfiguration>

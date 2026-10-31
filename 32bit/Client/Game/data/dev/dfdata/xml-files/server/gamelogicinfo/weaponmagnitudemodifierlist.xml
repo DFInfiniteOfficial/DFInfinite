@@ -1,0 +1,248 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_Tyrantsmight" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_Fire Magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_Water Magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+    </SFWeaponMagnitudeModifier>
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_sarracenia" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_Earth Magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_Air Magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+    </SFWeaponMagnitudeModifier>
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_cursecaller" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_Witchcraft_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_spell chanting_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+    </SFWeaponMagnitudeModifier>
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_rod of origins" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_spell chanting_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_witchcraft_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>     
+    </SFWeaponMagnitudeModifier>
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_staff of legend" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_arcane magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_necromancy_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+    </SFWeaponMagnitudeModifier>
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_draunadan" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_air magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_earth magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+    </SFWeaponMagnitudeModifier>    
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_snakesight" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_water magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_Fire Magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+    </SFWeaponMagnitudeModifier>
+    <SFWeaponMagnitudeModifier>
+        <SFResourceName>
+            <SFString Value="r_bonestaff" />
+        </SFResourceName>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_necromancy_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="0.41" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+        <SFMagnitudeModifier>
+            <SFSkillName>
+                <SFString Value="s_arcane magic_spells" />
+            </SFSkillName>
+            <SFModifierValue>
+                <SFFloat Value="-0.13" />
+            </SFModifierValue>
+        </SFMagnitudeModifier>
+    </SFWeaponMagnitudeModifier>
+    <SFWeaponMagnitudeModifier>
+	   <SFResourceName>
+		   <SFString Value="r_dawnstaff" />
+	   </SFResourceName>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_greater magic_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.13" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_air magic_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.27" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_earth magic_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.27" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_fire magic_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.27" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_water magic_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.27" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_witchcraft_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.27" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_spell chanting_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.27" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_necromancy_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.4" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	   <SFMagnitudeModifier>
+		   <SFSkillName>
+			   <SFString Value="s_arcane magic_spells" />
+		   </SFSkillName>
+		   <SFModifierValue>
+			   <SFFloat Value="-0.4" />
+		   </SFModifierValue>
+	   </SFMagnitudeModifier>
+	</SFWeaponMagnitudeModifier>  
+</XML>

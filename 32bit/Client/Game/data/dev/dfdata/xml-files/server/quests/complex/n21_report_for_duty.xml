@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>755</int>
+    <int>757</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>758</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>759</ID>
+  <Name>Report for Duty</Name>
+  <QuestStartText>The Harn Mandean has officers placed throughout Nagast. Each of these officers has been assigned to a specific task, be it in charge of a patrol route, spying on an enemy city or interrogating enemies for information.&#13;
+&#13;
+Lashur Wraithglider, one of our officer's, has been monitoring two enemy cities. Both of these cities belong to the Severii, undead servants of the skeleton Dragon God Cyriacus. In his last report, Lashur mentioned about a suspicious increase in movement amongst the Severii cities in the Ishtra territories. You are to go and report to him. Lushar is located east of here in the {$n21} region.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Lushar Wraithglider.</ShortDescription>
+  <Filename>n21_report_for_duty.xml</Filename>
+  <TileLocation>n21</TileLocation>
+</SFComplexQuest>

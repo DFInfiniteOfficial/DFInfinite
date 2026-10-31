@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Radiant Circle</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>661</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>662</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>663</ID>
+  <Name>The Necromancer's Book</Name>
+  <QuestStartText>Many years ago there lived a powerful mage called Kalruk, who was a master of necromancy. Isolated in his tower, he would research, experiment and discover new spells involving the dark magic of necromancy. Over the years, his knowledge and understanding of the art of necromancy grew, and with it grew his fame and power. This attracted others who desired to learn from the powerful necromancer,  but also gained the attention of the skeletal Dragon God Cyriacus, an enemy of Melek. &#13;
+&#13;
+Cyriacus promised Kalruk power and knowledge, if he would abandon Melek and lawfully serve him.  Kalruk agreed, and turned away from Melek to serve his new god. While serving Cyriacus, it is said that the necromancer Kalruk had completed writing a book containing his life's work into necromancy. The Radiant Circle wishes to acquire this book and use all this knowledge as Melek desires. &#13;
+&#13;
+Naelah Ghostshard, one of the Radiant Circle, has traveled to an ancient citadel southeast of here, to locate Melek's book. Go find Naelah, and assist her in the search for Kalruk's book.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Talk to Nealah Ghostshard.</ShortDescription>
+  <Filename>m24_the_necromancers_book.xml</Filename>
+  <TileLocation>m24</TileLocation>
+</SFComplexQuest>

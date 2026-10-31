@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2957</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2958</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2959</ID>
+  <Name>The Element of Fire</Name>
+  <QuestStartText>I am positive that the writings you copied from the tombstone from the severii stronghold, are of an ancient demonic language which hasn't been spoken for many centuries. Yes, I do believe I will be able to decipher the writings from the tombstone, but I will need some time. &#13;
+&#13;
+To be able to read this ancient language, I will have to cast a powerful spell that will allow me to read and speak this long forgotten language. But to cast the spell, specific ingredients are needed. Most of the ingredients need are found here within Shoal except for one, elemental cinder. I need at least three units of elemental cinder, if I am to unlock the speak this ancient language.&#13;
+&#13;
+To the south of there in the volcanic region of Kir Janu, one can find many lesser fire elementals. It is from these creature that one can harvest elemental cinder. I will start deciphering the text on the plaque. Your task will be to go and bring me three elemental cinders.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three Elemental Cinders.</ShortDescription>
+  <Filename>n23_the_element_of_fire.xml</Filename>
+  <TileLocation>n23</TileLocation>
+</SFComplexQuest>

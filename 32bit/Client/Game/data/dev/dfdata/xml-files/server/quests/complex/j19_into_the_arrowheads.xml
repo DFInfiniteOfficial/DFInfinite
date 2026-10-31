@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>696</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>697</ID>
+  <Name>Into the Arrowheads</Name>
+  <QuestStartText>Welcome traveler, I am Eredethil Swiftarrow. You have reached Krisathel, home of the Arrowheads. I am impressed that you have made it all the way out here. The Arrowheads are always on the lookout for resourceful and skilled individuals, much like yourself. &#13;
+&#13;
+For centuries, the Arrowheads have patrolled these forests and the surrounding lands, keeping them safe from unwanted intruders and local troublemakers. Anybody who considers that they may be of help to the Arrowheads, is most welcomed. But first, they must pass successfully our little trial. &#13;
+&#13;
+Just beyond our forest to the southeast, there is a circular rock formation, where skeletons keep rising time after time. If you would like to prove your worth to the Arrowheads, then go and destroy four skeletons in less than an hour. When you have finished with them, return here, so we may see how good you are.  &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Destroy four skeletons in less than an hour.</ShortDescription>
+  <Filename>j19_into_the_arrowheads.xml</Filename>
+  <TileLocation>j19</TileLocation>
+</SFComplexQuest>

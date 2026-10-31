@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2970</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2971</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2972</ID>
+  <Name>Heralds of Reconquest</Name>
+  <QuestStartText>The Nithron were godlike beings who possessed abilities and magic far beyond anything seen today. Among their achievements was the creation of a magical race called the Oathbound, who were blindly loyal to the Nithron, and who served as their bodyguards and elite warriors.&#13;
+&#13;
+Missing from Agon for centuries, Oathbound guardians have suddenly begun to reappear in Nithron ruins, frequently in the vicinity of  important artifacts, major buildings, or other reappearing aspects of Nithron culture. &#13;
+&#13;
+We need to evaluate the threat posed by these returning servants. To the east of here, in the {$x20} region, there is a plateau with Nithron ruins upon it. It is there, among those ruins, that many have reported seeing these Oathbound guardians. Seek out, fight, and destroy at least five of them, and then return to me with your evaluation of their capabilities and limitations.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Oathbound.</ShortDescription>
+  <Filename>u21_heralds_of_reconquest.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFComplexQuest>

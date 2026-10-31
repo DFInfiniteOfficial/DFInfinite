@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>true</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2706</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2707</ID>
+  <Name>Eyr Sarthain Gnoll Hunt</Name>
+  <QuestStartText>A campaign to drive the gnolls out of the tribelands has already began. It is known as the Gnoll Hunt. &#13;
+&#13;
+Anybody who can kill at least ten gnolls within an hour will be well rewarded. But that is not all. For every gnoll killed beyond the ten required for the hunt, a little more will be added to the reward.&#13;
+&#13;
+Do you have what I takes to kill ten or more gnolls in less than an hour? And how many can you kill? &#13;
+&#13;
+The duration of the hunt is one hour. No participants will be able to collect their reward before the end of the time limit.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many trolls as you can in less that an hour.</ShortDescription>
+  <Filename>i13_eyr_sarthain_gnoll_hunt.xml</Filename>
+  <TileLocation>i13</TileLocation>
+</SFComplexQuest>

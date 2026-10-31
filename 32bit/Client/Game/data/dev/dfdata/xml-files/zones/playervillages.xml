@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- added 2026-10-20 by dfhost.dbgate setup: the game data had no village list; empty list = no player villages (see Source/notes/dbgate_impl.md) -->
+<SFPlayerVillageList>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <!-- [housing 2026-10-23] Source/tools/housing/make_housing_data.py, Source/notes/housing_impl.md -->
+  <PlayerVillage Filename="chilbourne.xml"/>
+  <PlayerVillage Filename="shoal_homesteads.xml"/>
+  <PlayerVillage Filename="bel-melek_homesteads.xml"/>
+  <PlayerVillage Filename="northern_sorgom_homesteads.xml"/>
+  <PlayerVillage Filename="ondmark_homesteads.xml"/>
+  <PlayerVillage Filename="ringfain_homesteads.xml"/>
+  <PlayerVillage Filename="deep_yishku_homesteads.xml"/>
+  <PlayerVillage Filename="nightspire_homesteads.xml"/>
+  <PlayerVillage Filename="amurranyr_homesteads.xml"/>
+  <PlayerVillage Filename="fire_run_homesteads.xml"/>
+  <PlayerVillage Filename="niasha_homesteads.xml"/>
+  <PlayerVillage Filename="southwestern_ringfain_homesteads.xml"/>
+  <PlayerVillage Filename="iriendir_homesteads.xml"/>
+  <PlayerVillage Filename="sorgom_homesteads.xml"/>
+  <PlayerVillage Filename="thorsland_homesteads.xml"/>
+  <PlayerVillage Filename="ymirs_tear_homesteads.xml"/>
+  <PlayerVillage Filename="dun_amsharra_homesteads.xml"/>
+  <PlayerVillage Filename="krisathel_homesteads.xml"/>
+  <PlayerVillage Filename="western_valahir_homesteads.xml"/>
+  <PlayerVillage Filename="eastern_idawoll_homesteads.xml"/>
+  <PlayerVillage Filename="sanguine_homesteads.xml"/>
+  <PlayerVillage Filename="heart_of_eanna_homesteads.xml"/>
+  <PlayerVillage Filename="monkfield_homesteads.xml"/>
+  <PlayerVillage Filename="northern_valahir_homesteads.xml"/>
+  <PlayerVillage Filename="charybdis_homesteads.xml"/>
+  <PlayerVillage Filename="southern_iriendir_homesteads.xml"/>
+  <PlayerVillage Filename="maghnir_homesteads.xml"/>
+  <PlayerVillage Filename="inner_ormhold_homesteads.xml"/>
+  <PlayerVillage Filename="copperdale_homesteads.xml"/>
+  <PlayerVillage Filename="dragrenoth_homesteads.xml"/>
+  <PlayerVillage Filename="naergur_homesteads.xml"/>
+  <PlayerVillage Filename="southern_whiteclaw_homesteads.xml"/>
+  <PlayerVillage Filename="red_moon_homesteads.xml"/>
+  <PlayerVillage Filename="hildershall_homesteads.xml"/>
+  <PlayerVillage Filename="northern_sarthain_homesteads.xml"/>
+  <PlayerVillage Filename="moonclaw_homesteads.xml"/>
+  <PlayerVillage Filename="dulguna_homesteads.xml"/>
+  <PlayerVillage Filename="imathir_homesteads.xml"/>
+  <PlayerVillage Filename="lesser_faukul_homesteads.xml"/>
+  <PlayerVillage Filename="western_spiderfang_homesteads.xml"/>
+  <PlayerVillage Filename="east_sandbrook_homesteads.xml"/>
+</SFPlayerVillageList>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2287</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2278</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2289</ID>
+  <Name>Their Memory Destroyed</Name>
+  <QuestStartText>The waterfall to the west of here issues from the entrance to the Shrine of Memory, a site which was once sacred to the ancient and effeminate Thaelicians. Big Head Uzrok Deathfist has asked us to destroy this shrine, thereby removing one of the last  remnants of  a deservedly vanquished people. &#13;
+&#13;
+Make your way to the statue which constitutes the centerpiece of the shrine, and destroy it using physical force. Perhaps due to some lingering protective magic, the statue seems to be immune to the effects of all spells.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Destroy the Thaelician shrine in {$v15}.</ShortDescription>
+  <Filename>v15_their_memory_destroyed.xml</Filename>
+  <TileLocation>v15</TileLocation>
+</SFComplexQuest>

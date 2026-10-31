@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2283</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2272</int>
+    <int>2273</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2284</ID>
+  <Name>A Very Special Twig</Name>
+  <QuestStartText>The Ciel Fey village here in {$t15} is very old, perhaps even older than the first orkish settlements in the region. It is rumored that the original elven settlers brought with them a bough from the Tree of All Seeds in {$h18}, and the presence of such a powerful artifact would help to explain the village's surprising defensive strength.&#13;
+&#13;
+Search the Ciel Fey village for the Sacred Bough. It should look pretty much like any other twig, but it is rumored to hold great magical power. I suggest you look for some kind of container, maybe a crate or a chest.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Sacred Bough.</ShortDescription>
+  <Filename>t15_a_very_special_twig.xml</Filename>
+  <TileLocation>t15</TileLocation>
+</SFComplexQuest>

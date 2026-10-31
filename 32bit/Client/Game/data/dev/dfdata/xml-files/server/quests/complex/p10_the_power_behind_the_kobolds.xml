@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2125</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2121</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2126</ID>
+  <Name>The power behind the kobolds</Name>
+  <QuestStartText>A report has arrived from the Order of the Axe. There seems to be more to the kobolds than we thought. The kobolds have gathered here because they have teamed up with a band of trolls. These trolls are the real problem. &#13;
+&#13;
+A little further to the north of here, there are three massive stone towers. Once, these structures where home to a clan of orks. The moment we discovered the orks hidden base within the stone towers, a campaign was launch against them. Now, only ruins remain of the orks base, and not one ork to speak about it. It is these same ruins now, that are being used by the trolls as a base for their attacks. &#13;
+&#13;
+So, it would seem that once more we shall do battle within the stone towers. I need of you to venture up into the stone towers, and assess the strength of the trolls. You will need to find the elevator which is located on the most west of the three towers to get up their first. Once there, i believe killing four trolls would give us a clear picture of their strength.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four trolls.</ShortDescription>
+  <Filename>p10_the_power_behind_the_kobolds.xml</Filename>
+  <TileLocation>p10</TileLocation>
+</SFComplexQuest>

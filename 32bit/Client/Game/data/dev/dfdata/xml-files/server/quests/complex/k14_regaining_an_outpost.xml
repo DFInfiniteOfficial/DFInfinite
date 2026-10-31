@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>630</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>631</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>632</ID>
+  <Name>Regaining an Outpost</Name>
+  <QuestStartText>Atop of a ridge to the south of here, lies the ruin site of {$k14}. The site is of strategical value to us, and many brave Wolfmasks have fallen defending the site. Recently Oathbound have appeared within the site. Why they have appeared I do not know, although I do suspect the Cult of the Moon-Beast and their foul magic to be behind this.&#13;
+&#13;
+Go to {$k14} and clear the site of the Oathbound. It is vital to get this site as soon as possible under our control again. It must not fall into the hands of the Cult of the Moon-Beast. But beware. The ridge is also home to the Windlords. The Windlords are a primitive race of birdmen, and will fiercely defend the ridge which they see as their home. &#13;
+&#13;
+Go to Neithstone Hall and kill two Oathbound and two Windlords.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Oathbound and two Windlords.</ShortDescription>
+  <Filename>k14_regaining_an_outpost.xml</Filename>
+  <TileLocation>k14</TileLocation>
+</SFComplexQuest>

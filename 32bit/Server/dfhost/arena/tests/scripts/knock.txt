@@ -1,0 +1,44 @@
+# [arena v1.1 2026-10-24] knockdown rules: a knockdown is not out (unless the last of his team), bleed-out after
+# match.bleedSeconds, the result's score line. A, C = GM; A + B Red, C Blue.
+login A arenatest1 last
+login B arenatest2 last
+login C arenatest3 last
+wait 10
+A say !arena reset
+wait 4
+A say !mode hello 1
+B say !mode hello 1
+C say !mode hello 1
+A say !arena set match.bleedSeconds 8
+A expect Config match.bleedSeconds = 8
+A say !mode join red
+B say !mode join red
+C say !mode join blue
+wait 3
+A say !mode vote tvt
+B say !mode vote tvt
+A say !mode ready on
+B say !mode ready on
+C say !mode ready on
+wait 15
+A at ring
+C at ring
+A expect [mode] state phase=fight
+note A goes down: not out (B still stands), then bleeds out after 8 s
+A suicide
+wait 2
+B expect is down
+B expectno is out of the match
+A expect bleed=
+wait 10
+B expect is out of the match (bled out)
+note C (the last of Blue) goes down: Blue is out, Red wins
+C suicide
+wait 4
+B expect Red team wins
+B expect [mode] score
+wait 10
+note put the config back
+restoreconfig
+A say !arena reload
+A expect Arena config re-read: ON

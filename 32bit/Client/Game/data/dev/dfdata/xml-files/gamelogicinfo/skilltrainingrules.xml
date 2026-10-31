@@ -1,0 +1,3213 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<list>
+  <TrainingRule>
+    <SkillTypeName>s_Weaponsmithing Mastery</SkillTypeName>
+    <TrainingCost>10000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Weaponsmithing</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Bowyer Mastery</SkillTypeName>
+    <TrainingCost>10000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Bowyer</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Frostbite</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Greatsword</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatswords</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Tornado</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Air Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana to Stamina</SkillTypeName>
+    <TrainingCost>150.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Heal Mount</SkillTypeName>
+    <TrainingCost>150.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Impetus</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Reflect Spell</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Armorsmithing</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Blizzard</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Greater Magic</SkillTypeName>
+    <TrainingCost>800.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Spell Chanting</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Gravity</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Virtuous Wrath</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Acid Arrow</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Greataxe</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greataxes</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Lightning Ward</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>45.0</SkillLevel>
+    </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Polearm</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Polearms</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Axe</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Axes</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Club</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Clubs and Maces</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Greataxe</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greataxes</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Greatclub</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatclubs</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Eye Rot</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Disintegrate</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Blast</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Air Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Beacon</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Holy Weakness</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Wall of Fire</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Acid Ward</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>45.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Slashing Weakness</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Tailoring</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Pungent Mist</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Herbalism</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Blessing</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Vampiric Touch</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Frailty</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Burden</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Impale</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Lesser Magic</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Arcane Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Confusion</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Stupidity</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Bowyer</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Sword</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Swords</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Spell Chanting</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Tarnish</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Flames of Vengeance</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Greater Magic</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Infernal Shield</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Health to Mana</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Eldritch Sphere</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Air Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Sacred Missile</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Insect Swarm</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Witchcraft</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Acid Shield</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Necromancy</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Smoke Signal</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Earth Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Inferno</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Acid Rain</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Arrow Shield</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Armorsmithing Mastery</SkillTypeName>
+    <TrainingCost>10000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Armorsmithing</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Begone</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Teleport Anchor</SkillTypeName>
+    <TrainingCost>5000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Meteor Strike</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Spell Immunity</SkillTypeName>
+    <TrainingCost>800.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Lightning Strike</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+    </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Weakening Blaze</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Greatsword</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatswords</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Fire Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Earth Magic</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Missile Fury</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_sithra</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Sithras</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Stoneskin</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Bless Other</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Come Hither</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Healing Chant</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Arcane Magic</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Magic Ward</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  
+<!-- What the fuck?!
+
+  <TrainingRule>
+    <SkillTypeName>s_Mining</SkillTypeName>
+    <TrainingCost>45.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>23.0</AttributeValue>
+      </AttribRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_Mining</SkillTypeName>
+        <SkillLevel>23.0</SkillLevel>
+      </SkillRequirement>
+      <CompositeRequirement>
+        <Requirements>
+          <SkillRequirement>
+            <SkillTypeName>s_Logging</SkillTypeName>
+            <SkillLevel>5.0</SkillLevel>
+          </SkillRequirement>
+          <SkillRequirement>
+            <SkillTypeName>s_Logging</SkillTypeName>
+            <SkillLevel>5.0</SkillLevel>
+          </SkillRequirement>
+        </Requirements>
+      </CompositeRequirement>
+    </Requirements>
+  </TrainingRule>
+  
+-->
+
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Axe</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Axes</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Holy Shield</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Dragonbreath</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Witchcraft</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Exploding Charge</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Max Mana Bonus</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Water Magic</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Shards</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Ice Storm</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Light</SkillTypeName>
+    <TrainingCost>50.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Lay on Hands</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Sacrifice</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Shipbuilding</SkillTypeName>
+    <TrainingCost>15000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Woodcutting</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Power Attack_Knife</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Knives</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Witches Brew</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Cursed Bolt</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Witchcraft</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Greatclub</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatclubs</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Hymn of Might</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Clear Thoughts</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mystic Ward</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Unholy Flames</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Fireball</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Warhulk Construction</SkillTypeName>
+    <TrainingCost>15000.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Lightning Weakness</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Exhaust</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Adept</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Arcane Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Brawn</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Hymn of Swiftness</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Stormblast</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Insight</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Magma Storm</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Necromancy</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Volcano</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Lend Mana</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Lesser Magic</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Fire Magic</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Weaponsmithing</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Alchemy</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>25.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Guiding Wind</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mystic Shield</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Ball Lightning</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Air Magic</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Toxic Rain</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Sithra</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Sithras</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Spell Chanting</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Leech</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Explosion</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Wall of Force</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Necromancy</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Slow</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Launch</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Max Stamina Bonus</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Earth Magic</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Gills</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Evil Eye</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Arcane Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Stamina to Health</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Construction</SkillTypeName>
+    <TrainingCost>5000.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Haste</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Witchcraft</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Blast</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Hymn of Intellect</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Palsy</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Rapid Shot</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Polearm</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Polearms</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Spell Chanting</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Cooking</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Venom</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Fire Shield</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Taming</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Spell Chanting</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Stamina Leech</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Rend</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Water Magic</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Unholy Caress</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Greater Magic</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Water Breathing</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Max Health Bonus</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Firebolt</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Death Fog</SkillTypeName>
+    <TrainingCost>800.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Fire Magic</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Hasten Spells</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Greater Magic</SkillTypeName>
+    <TrainingCost>800.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Icicle</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Fire Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Lesser Magic</SkillTypeName>
+    <TrainingCost>50.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Lightning Bolt</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Necromancy</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Water Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Drain</SkillTypeName>
+    <TrainingCost>150.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Desecration</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Spell Curse</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Magic Shield</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Flesh Curse</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Sword</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Swords</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mental Weakness</SkillTypeName>
+    <TrainingCost>800.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Bludgeoning Weakness</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Tongue Rot</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Delayed Shot</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Hymn of Skill</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Arcane Magic</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Ominous Drain</SkillTypeName>
+    <TrainingCost>600.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Unburden</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Heal Other</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>15.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Hymn of Vigor</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Spell Chanting</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Necromancy</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Club</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Clubs and Maces</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Earth Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Durable Spells_Air Magic</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Efficiency_Greater Magic</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Fire Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Cold Ward</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>30.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Sluggish</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Lesser Magic</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Infliction Ward</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Corrosive Blast</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Thunderstorm</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Levitation</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Lesser Magic</SkillTypeName>
+        <SkillLevel>750.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Undeath</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Fire Ward</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fire Magic</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Infliction Shield</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Telekinesis</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Holy Ward</SkillTypeName>
+    <TrainingCost>800.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Arcane Magic</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Pestilence</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Disease</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>20.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Earth Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Whirlwind Attack_Knife</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Knives</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Artillery Construction</SkillTypeName>
+    <TrainingCost>15000.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Arrow Ward</SkillTypeName>
+    <TrainingCost>450.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Earthquake</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Intensify_Water Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Agility</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Needles</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Jewelsmithing</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Cold Shield</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Shrapnel</SkillTypeName>
+    <TrainingCost>350.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>70.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Witchcraft</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Witchcraft</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Ironskin</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Earth Magic</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Piercing Weakness</SkillTypeName>
+    <TrainingCost>700.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>40.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Quicken Spells_Water Magic</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Lightning Shield</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Air Magic</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Enchantment</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Infernal Ward</SkillTypeName>
+    <TrainingCost>800.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Necromancy</SkillTypeName>
+        <SkillLevel>60.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Weakening Chill</SkillTypeName>
+    <TrainingCost>400.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Water Magic</SkillTypeName>
+        <SkillLevel>10.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Polearm</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Polearms</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Sithras</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Sithras</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Axe</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Axes</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Club</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Clubs and Maces</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Greataxe</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greataxes</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Greatclub</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatclubs</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Sword</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Swords</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_GreatSword</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatswords</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Seize_Knife</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Knives</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Polearm</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Polearms</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Sithras</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Sithras</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Axe</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Axes</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Club</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Clubs and Maces</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Greataxe</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greataxes</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Greatclub</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatclubs</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Sword</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Swords</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_GreatSword</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatswords</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knockback_Knife</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Knives</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Acrobatics</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Jump</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Pack Mule</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Strength</AttributeTypeName>
+        <AttributeValue>30.0</AttributeValue>
+      </AttribRequirement>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>30.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Tireless</SkillTypeName>
+    <TrainingCost>300.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Pack Mule</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Ignore Pain</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Rigor</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Toughness</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Health Max</AttributeTypeName>
+        <AttributeValue>250.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Esoteric</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Mana Max</AttributeTypeName>
+        <AttributeValue>250.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Perseverance</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Stamina Max</AttributeTypeName>
+        <AttributeValue>300.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Archmage</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>75.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mana Conservation</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Mana Efficiency_Greater Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Reagent Conservation</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>75.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Herb Gathering Mastery</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Herb Gathering</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Mining Mastery</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Mining</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Logging Mastery</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Logging</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Fishing Mastery</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Fishing</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Sword Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Swords</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Axe Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Axes</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Club Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Clubs and Maces</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Greatsword Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatswords</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Greataxe Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greataxes</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Greatclub Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greatclubs</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Polearm Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Polearms</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Knife Mastery</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Knives</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Veteran Archer</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Archery</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Spirited Archer</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Archery</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Veteran Mage</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Greater Magic</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Maintenance</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>30.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Survivalist</SkillTypeName>
+    <TrainingCost>200.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>30.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Muscular</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Health Max</AttributeTypeName>
+        <AttributeValue>350.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Clever</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>75.0</AttributeValue>
+      </AttribRequirement>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Sturdy</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>75.0</AttributeValue>
+      </AttribRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_Survivalist</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Nimble</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Reflex</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_Archery</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Fleet</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Stamina Max</AttributeTypeName>
+        <AttributeValue>350.0</AttributeValue>
+      </AttribRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_Sprint</SkillTypeName>
+        <SkillLevel>100.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Ingenious</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Alchemy</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_Enchantment</SkillTypeName>
+        <SkillLevel>90.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Trueforge Armor</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Trueforge Weapon</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Diving</SkillTypeName>
+    <TrainingCost>250.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Swimming</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Sharpshooter</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Archery</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Sithra Mastery</SkillTypeName>
+    <TrainingCost>2000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_Sithras</SkillTypeName>
+        <SkillLevel>75.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Siege Hammer</SkillTypeName>
+    <TrainingCost>100.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Endurance</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Quickness</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Fitness</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Focus</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_House Recall</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements />
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Read</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements />
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Alfar Cunning</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_Alfar</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Orkish Toughness</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_Orks</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_mahirim endurance</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_mahirim</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_mirdain insight</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_mirdain</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_dwarven durability</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>vitality</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_dwarves</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_human willpower</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Intelligence</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_humans</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_dwarven steelmaster</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_armorsmithing</SkillTypeName>
+        <SkillLevel>50.0</SkillLevel>
+      </SkillRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_dwarves</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_elfsight</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_archery</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_mirdain</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_mahirim huntspeed</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Quickness</AttributeTypeName>
+        <AttributeValue>30.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_mahirim</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_human ingenuity</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>wisdom</AttributeTypeName>
+        <AttributeValue>25.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_humans</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_alfar resilience</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>20.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_Alfar</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_orkish brutality</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_greataxes</SkillTypeName>
+        <SkillLevel>25.0</SkillLevel>
+      </SkillRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_orks</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_axe</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_axes</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_club</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_clubs and maces</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_sword</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_swords</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_knives</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_knives</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_polearm</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_polearms</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_greataxe</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_greataxes</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_greatclub</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_greatclubs</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling blow_greatsword</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_greatswords</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_disabling shot</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <SkillRequirement>
+        <SkillTypeName>s_archery</SkillTypeName>
+        <SkillLevel>80.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_spotter</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Dexterity</AttributeTypeName>
+        <AttributeValue>35.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_industry</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_bloodcraft</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_armorsmithing</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_shadecraft</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Wisdom</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+      <SkillRequirement>
+        <SkillTypeName>s_tailoring</SkillTypeName>
+        <SkillLevel>1.0</SkillLevel>
+      </SkillRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_rage</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Strength</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>40.0</AttributeValue>
+      </AttribRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_dwarven perseverance</SkillTypeName>
+    <TrainingCost>1000.0</TrainingCost>
+    <Requirements>
+      <AttribRequirement>
+        <AttributeTypeName>Vitality</AttributeTypeName>
+        <AttributeValue>50.0</AttributeValue>
+      </AttribRequirement>
+	  <ResourceRequirement>
+        <ResourceTypeName>r_Dwarves</ResourceTypeName>
+      </ResourceRequirement>
+    </Requirements>
+  </TrainingRule>
+  <TrainingRule>
+    <SkillTypeName>s_Digging</SkillTypeName>
+    <TrainingCost>500.0</TrainingCost>
+    <Requirements/>
+  </TrainingRule>
+</list>

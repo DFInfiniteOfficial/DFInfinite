@@ -1,0 +1,18 @@
+{
+  "bind": "0.0.0.0",
+  "port": 21900,
+  "cert": "secrets/master_cert.pem",
+  "key": "secrets/master_key.pem",
+  "state_file": "state/state.json",
+  "banlist": "banlist.txt",
+  "heartbeat_interval": 60,
+  "expire_after": 200,
+  "reverify_after": 600,
+  "verify_timeout": 5.0,
+  "allow_private": false,
+  "max_servers": 500,
+  "max_per_ip": 5,
+  "heartbeats_per_minute": 6,
+  "lists_per_minute": 60,
+  "max_connections": 64
+}

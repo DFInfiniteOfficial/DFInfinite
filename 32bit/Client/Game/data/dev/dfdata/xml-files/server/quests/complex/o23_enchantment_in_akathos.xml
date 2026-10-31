@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2571</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>529</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>530</ID>
+  <Name>Enchantment in {$o23}</Name>
+  <QuestStartText>Enchantment is the art of imbuing items with magical properties, such as supernatural sharpness or a fiery aura. There are dozens of different enchantment recipes, each of which requires four different ingredients taken from the bodies of slain monsters. &#13;
+&#13;
+As you know, the valleys to the east of here are crawling with goblins. The only good aspect of this situation, is that goblins contain parts, most especially the teeth, which may be used to make low powered versions of certain enchantments. &#13;
+&#13;
+To extract the teeth from slain goblins, equip your skinner and use it on their corpses. If don't already own a skinner, you may buy one from any general store, including Talduk the Merchant's shop, which lies in the subterranean part of {$o23}. Assuming that you are a novice skinner, you should be able to successfully remove intact teeth every other time you try. &#13;
+&#13;
+Please bring me four goblin teeth. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin teeth. </ShortDescription>
+  <Filename>o23_enchantment_in_akathos.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFComplexQuest>

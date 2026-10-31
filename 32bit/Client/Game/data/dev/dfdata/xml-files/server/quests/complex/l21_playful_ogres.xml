@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>756</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>757</ID>
+  <Name>Playful Ogres</Name>
+  <QuestStartText>Our patrols have been dealing with the increased amount of attacks within Nagast lately. Somehow, our beloved enemies seem to have grown a spine. I believe they call it courage. How wonderful for them. A pity it won't last. Human, Mirdain, Orc or whatever other pathetic race they may be, will all submit to the superiority of the Alfar. The Harn Mandean will have it no other way.&#13;
+&#13;
+To the west of here, in the {$l21} region, Ogres have been interrupting our patrols. Go  and dispose of these Ogres. Four should suffice. We cannot afford to have our patrols waste time playing with these overgrown morons. Go now, and report to me only when you have dealt with them.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Ogres in the {$l21} Region.</ShortDescription>
+  <Filename>l21_playful_ogres.xml</Filename>
+  <TileLocation>l21</TileLocation>
+</SFComplexQuest>

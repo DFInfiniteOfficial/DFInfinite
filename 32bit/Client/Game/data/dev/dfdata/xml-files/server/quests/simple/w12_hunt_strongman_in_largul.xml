@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>01:00:00</TimeLimit>
+  <QuestEndNpcName>Izvile the Fighter</QuestEndNpcName>
+  <QuestFinishedText>You have successfully completed the Laurgul Kobold Strongman Hunt Return to Izvile the Fighter and collect your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>125</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Kobold Strongman</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>10</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill as many kobold strongmen as you can in less that an hour.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Izvile the Fighter</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>6275.057</x>
+        <y>222.04861</y>
+        <z>4697.124</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>kobold strongmen</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>6477.542</x>
+        <y>224.249</y>
+        <z>5743.173</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>kobold strongmen</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>6303.593</x>
+        <y>221.932</y>
+        <z>5829.97</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2738</ID>
+  <Name>hunt strongman in largul</Name>
+  <QuestStartText>You have accepted to take part in the Laurgul Kobold Strongman Hunt. Kill as many kobold strongmen as you can in less that an hour. The more you kill, the higher the reward. At least ten kobold strongmen are required to complete Laurgul Kobold Strongman Hunt.
+(Warning: Countdown continues even after logging out).</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent. Here is your reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many kobold strongmen as you can in less that an hour.</ShortDescription>
+  <Filename>w12_hunt_strongman_in_largul.xml</Filename>
+  <TileLocation>w12</TileLocation>
+</SFSimpleQuest>

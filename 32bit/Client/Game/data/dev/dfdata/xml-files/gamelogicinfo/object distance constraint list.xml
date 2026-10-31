@@ -1,0 +1,12 @@
+<XML>
+	<VersionInformation Major="0" Minor="1" Incremental="0" />
+	<Constraint ResourceName="r_Mortar" RepairDistance="6" UsableDistance="6" />
+	<Constraint ResourceName="r_Bank" RepairDistance="6" UsableDistance="7" />
+	<Constraint ResourceName="r_Clan Bank" RepairDistance="6" UsableDistance="7" />
+	<Constraint ResourceName="r_Clan Wall Entrance Alfar" RepairDistance="30" UsableDistance="30" />
+	<Constraint ResourceName="r_Clan Wall Entrance Human" RepairDistance="30" UsableDistance="30" />
+	<Constraint ResourceName="r_Clan Wall Entrance Dwarf" RepairDistance="30" UsableDistance="30" />
+	<Constraint ResourceName="r_Clan Wall Entrance Ork" RepairDistance="30" UsableDistance="30" />
+	<Constraint ResourceName="r_Clan Wall Entrance Mahirim" RepairDistance="30" UsableDistance="30" />
+	<Constraint ResourceName="r_Clan Wall Entrance Mirdain" RepairDistance="30" UsableDistance="30" />
+</XML>

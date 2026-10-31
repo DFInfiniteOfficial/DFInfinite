@@ -1,0 +1,233 @@
+diff -r "orig/s_antitank spell.xml" "new/s_antitank spell.xml"
+16c16
+<         <SFFloat Value="0.0" />
+---
+>         <SFFloat Value="4.0" />
+126a127,158
+>     </SFSkillTimer>
+>     <SFSkillTimer>
+>         <SFSkillTimerName>
+>             <SFString Value="SkillTimer_Restart_Blocking" />
+>         </SFSkillTimerName>
+>         <SFNotifyOnTimeout>
+>             <SFBool Value="FALSE" />
+>         </SFNotifyOnTimeout>
+>         <SFTimerName>
+>             <SFString Value="Basic Timer" />
+>         </SFTimerName>
+>         <SFGeneralSkillFunction>
+>             <SFBool Value="TRUE" />
+>         </SFGeneralSkillFunction>
+>         <SFRepeatCount>
+>             <SFInteger Value="0" />
+>         </SFRepeatCount>
+>         <SFBlockingGroupName>
+>             <SFString Value="Block_Only_Self" />
+>         </SFBlockingGroupName>
+>         <SFSkillPartName>
+>             <SFString Value="SkillPart_Blocking_Restart" />
+>         </SFSkillPartName>
+>         <SFTimerLengthSkillFunctionName>
+>             <SFString Value="sf_Spell Restart Timer" />
+>         </SFTimerLengthSkillFunctionName>
+>         <SFBlockedSkillName>
+>             <SFString Value="s_Antitank Spell" />
+>         </SFBlockedSkillName>
+>         <SFBlockingGroupTimerSkillFunctionName>
+>             <SFString Value="sf_Spell Duration Standard" />
+>         </SFBlockingGroupTimerSkillFunctionName>
+diff -r orig/s_blizzard.xml new/s_blizzard.xml
+16c16
+<         <SFFloat Value="10.0" />
+---
+>         <SFFloat Value="2.0" />
+diff -r "orig/s_death fog.xml" "new/s_death fog.xml"
+16c16
+<         <SFFloat Value="30.0" />
+---
+>         <SFFloat Value="20.0" />
+diff -r orig/s_disintegrate.xml new/s_disintegrate.xml
+151c151
+<             <SFString Value="sf_Spell Restart Timer" />
+---
+>             <SFString Value="sf_Spell Timer Blocking" />
+diff -r orig/s_dragonbreath.xml new/s_dragonbreath.xml
+16c16
+<         <SFFloat Value="13.0" />
+---
+>         <SFFloat Value="10.0" />
+diff -r "orig/s_eldritch sphere.xml" "new/s_eldritch sphere.xml"
+16c16
+<         <SFFloat Value="0.0" />
+---
+>         <SFFloat Value="10.0" />
+126a127,158
+>     </SFSkillTimer>
+>     <SFSkillTimer>
+>         <SFSkillTimerName>
+>             <SFString Value="SkillTimer_Restart_Blocking" />
+>         </SFSkillTimerName>
+>         <SFNotifyOnTimeout>
+>             <SFBool Value="FALSE" />
+>         </SFNotifyOnTimeout>
+>         <SFTimerName>
+>             <SFString Value="Basic Timer" />
+>         </SFTimerName>
+>         <SFGeneralSkillFunction>
+>             <SFBool Value="TRUE" />
+>         </SFGeneralSkillFunction>
+>         <SFRepeatCount>
+>             <SFInteger Value="0" />
+>         </SFRepeatCount>
+>         <SFBlockingGroupName>
+>             <SFString Value="Block_Only_Self" />
+>         </SFBlockingGroupName>
+>         <SFSkillPartName>
+>             <SFString Value="SkillPart_Blocking_Restart" />
+>         </SFSkillPartName>
+>         <SFTimerLengthSkillFunctionName>
+>             <SFString Value="sf_Spell Restart Timer" />
+>         </SFTimerLengthSkillFunctionName>
+>         <SFBlockedSkillName>
+>             <SFString Value="s_Eldritch Sphere" />
+>         </SFBlockedSkillName>
+>         <SFBlockingGroupTimerSkillFunctionName>
+>             <SFString Value="sf_Spell Duration Standard" />
+>         </SFBlockingGroupTimerSkillFunctionName>
+diff -r "orig/s_eye rot.xml" "new/s_eye rot.xml"
+16c16
+<         <SFFloat Value="25.0" />
+---
+>         <SFFloat Value="60.0" />
+diff -r "orig/s_flames of vengeance.xml" "new/s_flames of vengeance.xml"
+16c16
+<         <SFFloat Value="30.0" />
+---
+>         <SFFloat Value="20.0" />
+diff -r orig/s_frostbite.xml new/s_frostbite.xml
+16c16
+<         <SFFloat Value="6.5" />
+---
+>         <SFFloat Value="5.0" />
+diff -r "orig/s_guiding wind.xml" "new/s_guiding wind.xml"
+16c16
+<         <SFFloat Value="2.0" />
+---
+>         <SFFloat Value="5.0" />
+diff -r "orig/s_ice storm.xml" "new/s_ice storm.xml"
+16c16
+<         <SFFloat Value="30.0" />
+---
+>         <SFFloat Value="20.0" />
+151c151
+<             <SFString Value="sf_Spell Restart Timer" />
+---
+>             <SFString Value="sf_Spell Timer Blocking" />
+diff -r orig/s_impale.xml new/s_impale.xml
+16c16
+<         <SFFloat Value="5.2" />
+---
+>         <SFFloat Value="5.0" />
+diff -r "orig/s_insect swarm.xml" "new/s_insect swarm.xml"
+16c16
+<         <SFFloat Value="12.0" />
+---
+>         <SFFloat Value="10.0" />
+diff -r "orig/s_lightning bolt.xml" "new/s_lightning bolt.xml"
+16c16
+<         <SFFloat Value="6.5" />
+---
+>         <SFFloat Value="5.0" />
+diff -r "orig/s_meteor strike.xml" "new/s_meteor strike.xml"
+16c16
+<         <SFFloat Value="40.0" />
+---
+>         <SFFloat Value="30.0" />
+151c151
+<             <SFString Value="sf_Spell Restart Timer" />
+---
+>             <SFString Value="sf_Spell Timer Blocking" />
+diff -r "orig/s_pungent mist.xml" "new/s_pungent mist.xml"
+16c16
+<         <SFFloat Value="15.0" />
+---
+>         <SFFloat Value="10.0" />
+diff -r orig/s_rend.xml new/s_rend.xml
+16c16
+<         <SFFloat Value="5.0" />
+---
+>         <SFFloat Value="15.0" />
+diff -r orig/s_shrapnel.xml new/s_shrapnel.xml
+16c16
+<         <SFFloat Value="15.0" />
+---
+>         <SFFloat Value="5.0" />
+diff -r orig/s_thunderstorm.xml new/s_thunderstorm.xml
+16c16
+<         <SFFloat Value="30.0" />
+---
+>         <SFFloat Value="20.0" />
+diff -r "orig/s_tongue rot.xml" "new/s_tongue rot.xml"
+130,161d129
+<             <SFString Value="SkillTimer_Restart_Blocking" />
+<         </SFSkillTimerName>
+<         <SFTimerName>
+<             <SFString Value="Basic Timer" />
+<         </SFTimerName>
+<         <SFGeneralSkillFunction>
+<             <SFBool Value="TRUE" />
+<         </SFGeneralSkillFunction>
+<         <SFRepeatCount>
+<             <SFInteger Value="0" />
+<         </SFRepeatCount>
+<         <SFNotifyOnTimeout>
+<             <SFBool Value="FALSE" />
+<         </SFNotifyOnTimeout>
+<         <SFBlockingGroupName>
+<             <SFString Value="Block_Only_Self" />
+<         </SFBlockingGroupName>
+<         <SFSkillPartName>
+<             <SFString Value="SkillPart_Blocking_Restart" />
+<         </SFSkillPartName>
+<         <SFTimerLengthSkillFunctionName>
+<             <SFString Value="sf_Spell Timer Blocking" />
+<         </SFTimerLengthSkillFunctionName>
+<         <SFBlockedSkillName>
+<             <SFString Value="s_Tongue Rot" />
+<         </SFBlockedSkillName>
+<         <SFBlockingGroupTimerSkillFunctionName>
+<             <SFString Value="sf_Spell Duration Standard" />
+<         </SFBlockingGroupTimerSkillFunctionName>
+<     </SFSkillTimer>
+<     <SFSkillTimer>
+<         <SFSkillTimerName>
+diff -r "orig/s_toxic rain.xml" "new/s_toxic rain.xml"
+151c151
+<             <SFString Value="sf_Spell Restart Timer" />
+---
+>             <SFString Value="sf_Spell Timer Blocking" />
+diff -r orig/s_unburden.xml new/s_unburden.xml
+16c16
+<         <SFFloat Value="30.0" />
+---
+>         <SFFloat Value="20.0" />
+diff -r orig/s_venom.xml new/s_venom.xml
+16c16
+<         <SFFloat Value="10.0" />
+---
+>         <SFFloat Value="15.0" />
+diff -r "orig/s_virtuous wrath.xml" "new/s_virtuous wrath.xml"
+151c151
+<             <SFString Value="sf_Spell Restart Timer" />
+---
+>             <SFString Value="sf_Spell Timer Blocking" />
+diff -r orig/s_volcano.xml new/s_volcano.xml
+16c16
+<         <SFFloat Value="40.0" />
+---
+>         <SFFloat Value="30.0" />
+diff -r "orig/s_witches brew.xml" "new/s_witches brew.xml"
+16c16
+<         <SFFloat Value="45.0" />
+---
+>         <SFFloat Value="15.0" />

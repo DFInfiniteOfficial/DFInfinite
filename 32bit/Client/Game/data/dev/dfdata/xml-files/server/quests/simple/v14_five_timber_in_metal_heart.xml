@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Strongar the Blacksmith</QuestEndNpcName>
+  <QuestFinishedText>You have accumulated five timber. Return to Strongar the Blacksmith in Metal Heart to claim a reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Sack Red</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Timber</ResourceName>
+      <Amount>5</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have agreed to gather five units of timber which will be used to keep the sacrifice pyres burning steadily in Metal Heart.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Strongar the Blacksmith</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>5935.12</x>
+        <y>0.0</y>
+        <z>2969.726</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>228</ID>
+  <Name>Five timber in Metal Heart</Name>
+  <QuestStartText>You have agreed to gather five units of timber which will be used to keep the sacrifice pyres burning steadily in Metal Heart.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Just in the nick of time. Here is the reward I promised you.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have agreed to gather five units of timber which will be used to keep the sacrifice pyres burning steadily in Metal Heart.</ShortDescription>
+  <Filename>v14_five_timber_in_metal_heart.xml</Filename>
+  <TileLocation>v14</TileLocation>
+</SFSimpleQuest>

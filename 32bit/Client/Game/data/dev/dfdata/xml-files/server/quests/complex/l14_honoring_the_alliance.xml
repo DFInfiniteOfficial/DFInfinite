@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Wolfmasks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>626</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3003</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3004</ID>
+  <Name>Honoring the Alliance</Name>
+  <QuestStartText>A message has arrived from Red Moon, asking the Wolfmasks to honor the alliance with the ork of Morak. It would seem that our allies the orks are having a few problems of their own, and have requested our help.&#13;
+&#13;
+There has been a sudden increase of attacks against our allies by gray orks, who are distance cousins to the surface orks, the orks of Morak. &#13;
+&#13;
+The gray orks live their lives mostly underground, in dungeon and caves, in an eternal life or death struggle with other subterranean cultures. Recently for some unknown reason, gray orks have started venturing to the surface throughout Agon, and for no reason are attacking all surface orks.&#13;
+&#13;
+Agents of Morak suspect a gray ork village near our borders in the {$m13} region. They have asked of us to locate this gray ork village, and assess the strength of these gray orks. &#13;
+&#13;
+#PlayerName#, you are to go to Dagnamyr, locate this gray ork village, and return here with an assessment of their strength. Killing two gray orks should be enough for you to evaluate their strength. Once you have completed this mission, return here with your assessment. Dagnamyr is to the northeast of here.&#13;
+&#13;
+Go to the gray ork village in Dagnamar and kill two gray orks.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two gray orks.</ShortDescription>
+  <Filename>l14_honoring_the_alliance.xml</Filename>
+  <TileLocation>l14</TileLocation>
+</SFComplexQuest>

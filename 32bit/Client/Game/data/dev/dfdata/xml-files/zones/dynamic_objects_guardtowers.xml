@@ -1,0 +1,3561 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFLevelInfoFile>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Level>
+    <Guid>
+      <SFInteger Value="685"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6449.586" Y="283.10205" Z="-2663.3562"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6717.219" Y="390.877" Z="-2580.586"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6476.8687" Y="383.4157" Z="-2682.9458"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.2799989" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6547.1797" Y="383.99124" Z="-2793.872"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6648.4883" Y="291.05243" Z="-2698.4487"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6701.5044" Y="390.99988" Z="-2702.5269"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="7.06419E-9" Y="-0.90749997" Z="2.6388167E-9"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="684"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8116.216" Y="257.32208" Z="-2937.4111"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="683"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8707.87" Y="250.53117" Z="-2706.8867"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.20999996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8549.788" Y="250.45663" Z="-2716.5896"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.27749977" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8590.916" Y="270.28976" Z="-2829.9346"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.22999993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8594.852" Y="251.04813" Z="-2614.9985"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8435.853" Y="226.5145" Z="-2779.723"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.20249994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8742.664" Y="249.66397" Z="-2851.5654"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="817"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2756.8687" Y="150.49829" Z="-6551.9116"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.28999996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2547.9626" Y="251.61415" Z="-6864.2134"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2559.7139" Y="155.45114" Z="-6738.83"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.33" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2152.563" Y="234.75935" Z="-6384.3633"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.3074999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2260.8296" Y="150.7709" Z="-6379.6914"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.67749995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2595.672" Y="150.79323" Z="-6658.453"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2413.726" Y="149.70953" Z="-6448.184"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2536.0347" Y="155.86818" Z="-6739.068"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.1874986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2498.6223" Y="217.77243" Z="-7020.6826"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.18499997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2600.252" Y="218.40434" Z="-7022.1357"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.23499972" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2640.0054" Y="149.9682" Z="-6497.648"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.505" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2543.8875" Y="150.44037" Z="-6368.001"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2648.3008" Y="154.54471" Z="-6277.531"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2539.7466" Y="150.22469" Z="-6513.329"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.092499964" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2465.0718" Y="152.02902" Z="-6616.8164"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="816"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3910.7874" Y="275.216" Z="-7025.992"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.21999998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4024.2017" Y="267.54797" Z="-6763.4688"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3750.5527" Y="282.19516" Z="-7050.0522"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4003.15" Y="309.42694" Z="-6469.3633"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.2724998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3870.8904" Y="289.92322" Z="-6763.111"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3986.0044" Y="293.13287" Z="-6635.2715"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.3450001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3789.1814" Y="269.28577" Z="-6934.699"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3959.7776" Y="269.3471" Z="-6914.685"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="818"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1448.0507" Y="268.82257" Z="-6505.319"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.29999992" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1338.8394" Y="241.82097" Z="-6478.7676"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1494.222" Y="261.3404" Z="-6345.704"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1319.9111" Y="238.63219" Z="-6350.7534"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.050000045" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1412.1488" Y="268.6427" Z="-6410.992"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.4049999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1215.9822" Y="246.927" Z="-6491.1655"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.15499997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1502"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="18.091904" Y="-1.1263885" Z="-3.6175842"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.6649995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="402"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1055.3911" Y="323.41473" Z="7141.2505"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.10749999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="403"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-365.32877" Y="228.66125" Z="6328.106"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.9725012" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="404"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="467.06537" Y="230.77058" Z="6599.4204"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.08249996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="322.83383" Y="234.40555" Z="6611.9165"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.14749992" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="180.84227" Y="228.36792" Z="6499.7393"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.012500019" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="359.19714" Y="229.83344" Z="6479.628"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.18999998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="511.85248" Y="231.10117" Z="6487.6865"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.28250012" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="696"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4450.117" Y="250.48108" Z="-2470.6702"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.56749994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4581.3223" Y="241.4228" Z="-2740.499"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.03249999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4463.648" Y="243.08025" Z="-2633.55"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.3800002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4316.4307" Y="246.49536" Z="-2537.4768"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.040000476" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4606.885" Y="241.40677" Z="-2575.0"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.042499978" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4746.59" Y="233.42613" Z="-2668.3484"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.38750005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="697"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5410.3354" Y="215.84995" Z="-2527.112"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5304.557" Y="216.09903" Z="-2613.4336"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.45749998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5290.7827" Y="215.85498" Z="-2770.481"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5452.8003" Y="217.56633" Z="-2691.0835"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.11499988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="396"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7782.0537" Y="302.36743" Z="6830.241"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.36499995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7727.43" Y="321.23108" Z="6923.0767"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.12250008" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7723.5566" Y="299.55682" Z="6726.4897"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.16999993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="695"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3482.5144" Y="238.74329" Z="-2584.1277"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.33999974" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3698.3499" Y="228.56839" Z="-2700.7383"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3614.0337" Y="226.34688" Z="-2578.1528"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.39249998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3541.4487" Y="225.34235" Z="-2741.3274"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.38750005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="815"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5055.8975" Y="226.87756" Z="-6331.6367"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.054999996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="568"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4787.232" Y="211.18744" Z="1461.6853"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4866.5625" Y="213.55229" Z="1315.2421"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.74749947" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="652"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7661.3335" Y="267.617" Z="-1249.2073"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.16499977" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8026.1396" Y="432.13724" Z="-1636.3387"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.7599999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7948.1206" Y="432.11157" Z="-1603.892"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.012499756" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7875.886" Y="300.90778" Z="-1495.6384"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7797.5356" Y="285.24194" Z="-1382.8691"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.41" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7900.1" Y="308.81342" Z="-1628.3698"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0525001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7781.832" Y="312.24988" Z="-1583.9989"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.22249998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7778.883" Y="284.47644" Z="-1258.5842"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.40249988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7996.432" Y="316.42035" Z="-1568.4309"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.3174997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7907.177" Y="288.4832" Z="-1324.1545"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.05250009" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7999.852" Y="347.40546" Z="-1478.8279"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2375" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8036.663" Y="295.1043" Z="-1305.6171"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.35500014" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="786"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1864.1444" Y="262.69516" Z="-5488.11"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="308"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="383.63187" Y="225.01587" Z="9359.041"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.20749994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="479.64954" Y="215.97235" Z="9430.856"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.38750005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="651"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8503.355" Y="298.52823" Z="-1488.9908"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.3799996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8946.718" Y="344.07007" Z="-1375.7249"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.42999968" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8685.067" Y="346.8346" Z="-1264.4811"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.087499954" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8965.829" Y="450.12958" Z="-1499.5126"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.4225002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8811.463" Y="342.28668" Z="-1493.1445"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.06500016" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8545.369" Y="217.0544" Z="-1784.4498"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.35999984" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8791.332" Y="443.66095" Z="-1305.515"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.18999955" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8794.162" Y="478.90558" Z="-1449.1504"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.21499991" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8761.41" Y="343.01123" Z="-1385.4994"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.07499983" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8899.742" Y="362.2685" Z="-1303.7572"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.032500014" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8488.89" Y="235.41049" Z="-1651.8116"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8667.2" Y="454.84943" Z="-1335.5839"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.28999972" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8951.344" Y="343.48083" Z="-1534.1926"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8554.906" Y="275.5804" Z="-1958.6389"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.22499985" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8671.965" Y="343.09418" Z="-1545.6852"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8723.561" Y="412.0553" Z="-1666.2418"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.507499" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8836.208" Y="344.18152" Z="-1613.0366"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8638.331" Y="348.26257" Z="-1430.2281"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.3149999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="785"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2713.9941" Y="234.75356" Z="-5512.4453"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2574999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2886.9275" Y="204.2984" Z="-5731.9116"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.05250003" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2799.3906" Y="203.66754" Z="-5694.4194"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.41749918" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2823.9854" Y="207.48184" Z="-5636.4106"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.37249988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2880.9565" Y="228.24516" Z="-5997.389"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.28749958" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2804.0154" Y="229.41333" Z="-6027.6055"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2729.4536" Y="218.46661" Z="-5576.5034"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2524998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="650"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9659.298" Y="217.34364" Z="-1351.1207"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.13249996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9913.709" Y="314.72592" Z="-1078.0946"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2774997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9610.272" Y="230.08475" Z="-1196.3947"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.11000001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9750.352" Y="215.84712" Z="-1452.4651"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.35249984" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9851.696" Y="220.31819" Z="-1320.0975"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.5849993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-10030.895" Y="232.75633" Z="-1363.5186"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.12749998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-10064.268" Y="233.54611" Z="-1221.1763"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.6524998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9925.434" Y="276.68832" Z="-1223.4326"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.13999984" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9891.638" Y="215.61954" Z="-1463.9589"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.07250001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9828.285" Y="217.68878" Z="-1090.5349"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.3275" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-10011.036" Y="217.20985" Z="-1096.9808"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.060000002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9755.277" Y="215.35208" Z="-1216.907"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="784"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3234.855" Y="227.16139" Z="-5337.548"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="527"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4214.1978" Y="232.4882" Z="2170.7227"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.50750005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4170.4043" Y="232.59706" Z="2252.857"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.2624999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="435"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-616.36975" Y="402.46878" Z="5397.001"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.14749971" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-518.95264" Y="400.403" Z="5358.423"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.052500017" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-467.9193" Y="404.9463" Z="5515.3384"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.42249966" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="523"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8778.896" Y="307.12024" Z="2682.8374"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="1508"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="126.06482" Y="-26.415146" Z="118.976166"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-125.05551" Y="-26.214325" Z="118.13069"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-130.3958" Y="-26.773361" Z="-118.40021"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="427"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-8304.451" Y="225.54964" Z="5458.7285"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.8399994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="664"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4897.3706" Y="224.21214" Z="-1366.9248"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.13250002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4919.9624" Y="225.27467" Z="-1495.6577"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.16999994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="429"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6988.946" Y="239.40863" Z="5451.289"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.24250019" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6844.695" Y="220.21896" Z="5470.601"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.3424995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6798.143" Y="224.40161" Z="5637.4766"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.5699998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6724.9863" Y="232.14793" Z="5381.862"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.017499978" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6954.988" Y="239.93335" Z="5613.348"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.34249955" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6696.8584" Y="226.15741" Z="5532.266"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6824.183" Y="241.64287" Z="5280.8267"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.50749964" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6694.5645" Y="227.23914" Z="5712.542"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.4225002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6945.519" Y="244.6624" Z="5361.936"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.16749999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="665"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5261.7783" Y="216.8501" Z="-1625.4146"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="430"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6090.6196" Y="229.31186" Z="5598.3804"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.34749997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="663"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3548.9558" Y="233.18266" Z="-1608.7596"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="537"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6049.557" Y="245.004" Z="2900.0386"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.29249957" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5826.1235" Y="242.57774" Z="2941.926"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5863.0376" Y="251.83443" Z="2837.813"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.53499997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5931.769" Y="242.58876" Z="2999.196"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.15750003" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="536"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4931.8926" Y="267.972" Z="2623.4895"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="538"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6311.274" Y="225.28217" Z="2364.0066"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.6225005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="883"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-859.7079" Y="220.11208" Z="-8919.454"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.16499983" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-958.4613" Y="233.56978" Z="-9009.52"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.32749996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-728.3748" Y="219.316" Z="-9078.688"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2149997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-702.6886" Y="220.26888" Z="-8976.361"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-877.7291" Y="218.58812" Z="-9144.605"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="340"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="462.51294" Y="218.566" Z="8527.432"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="474"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6274.246" Y="242.46834" Z="4933.756"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.01749998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6223.8145" Y="220.3633" Z="4551.4883"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6262.119" Y="219.81618" Z="4752.747"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.5224997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6298.1177" Y="212.61174" Z="4511.575"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="339"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-180.6723" Y="246.31494" Z="8494.2705"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0074999994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-317.44495" Y="237.6591" Z="8552.586"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.3850002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-371.95526" Y="235.93939" Z="8810.268"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.4599999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-437.2022" Y="237.86401" Z="8627.617"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.3850002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-192.56602" Y="236.81374" Z="8791.181"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.4025002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-200.59683" Y="238.7408" Z="8624.336"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.2949994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-295.96002" Y="236.16302" Z="8670.062"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.24750005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="472"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4727.709" Y="342.00302" Z="5035.8647"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="618"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9707.776" Y="251.57614" Z="-779.8617"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.11249999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9882.693" Y="478.39417" Z="-773.34644"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.075" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9974.358" Y="478.0893" Z="-645.53357"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.12999953" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9834.565" Y="478.36017" Z="-566.5504"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9759.979" Y="477.2063" Z="-692.3484"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="471"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3783.0105" Y="372.19165" Z="4552.844"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0050" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3942.4004" Y="308.1571" Z="4542.5605"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.6474992" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="3826.3848" Y="310.06686" Z="4435.011"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.27999994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="620"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7610.47" Y="234.01335" Z="-240.03091"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.36250004" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="462"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6009.225" Y="295.32654" Z="4502.6553"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.28749967" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6047.828" Y="259.90265" Z="4584.645"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.14999989" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5892.4" Y="360.46765" Z="4605.235"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.12499994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5793.285" Y="394.11432" Z="4622.8804"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.39250004" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5743.0967" Y="312.89682" Z="4711.479"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5798.286" Y="277.27344" Z="4623.099"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.3749999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5699.4155" Y="318.89404" Z="4532.41"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.024999976" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5633.3315" Y="366.0149" Z="4663.134"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.42750013" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5847.5024" Y="318.25732" Z="4483.9756"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5885.468" Y="312.86133" Z="4729.6455"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6007.861" Y="295.63287" Z="4715.9995"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="760"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4662.3916" Y="280.21906" Z="-4886.5874"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.024999976" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="461"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6625.8735" Y="236.18886" Z="4443.1396"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.2574999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6785.7173" Y="221.4551" Z="4784.376"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6474.966" Y="227.0322" Z="4484.842"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.7524993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6369.2695" Y="222.55965" Z="4921.942"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.5100001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6775.978" Y="236.92789" Z="4519.2773"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.22" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6525.8047" Y="226.09506" Z="4748.3667"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.17250003" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6605.026" Y="236.70726" Z="4593.5664"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.27749977" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6437.5996" Y="226.67569" Z="4635.288"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.38999987" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6912.44" Y="219.6185" Z="4841.454"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.48750004" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6685.291" Y="221.1963" Z="4755.8555"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.46499997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6534.9697" Y="218.6599" Z="4867.167"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.15250014" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6364.3687" Y="226.32108" Z="4814.879"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.11499989" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-6733.4907" Y="236.52586" Z="4632.2007"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.20500031" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="460"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7707.2256" Y="224.11932" Z="5084.959"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.09250014" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7455.8794" Y="244.98813" Z="4965.362"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.27249956" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7703.807" Y="219.88092" Z="5002.6465"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.004999998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7526.1807" Y="226.8304" Z="5068.4565"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.36999986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7565.8047" Y="245.20155" Z="4919.017"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.09499994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7389.728" Y="229.13094" Z="4854.4785"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.40499952" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7501.5337" Y="218.59897" Z="4798.1987"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.019999973" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7366.0522" Y="232.00423" Z="5020.858"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.08249996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="459"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-9030.432" Y="234.01225" Z="4373.975"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="752"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3562.9846" Y="309.59564" Z="-4624.009"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.1724986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3684.0889" Y="304.82495" Z="-4456.6064"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-3523.7197" Y="280.01642" Z="-4283.449"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="1.7050005" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="758"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="2406.8655" Y="227.60345" Z="-4272.1255"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.37499997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="2310.4214" Y="227.45914" Z="-4316.7065"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2325002" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="713"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-10421.8125" Y="246.94533" Z="-3766.1177"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-10578.375" Y="246.70293" Z="-3826.942"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.39749998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-10578.161" Y="239.68446" Z="-3708.4355"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.3225" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mirdain"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="851"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-817.2702" Y="439.81476" Z="-7558.2764"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-888.1041" Y="440.11298" Z="-7667.125"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-652.1009" Y="266.42624" Z="-7299.62"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="0.0" Z="-0.012500013"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-816.49445" Y="340.11682" Z="-7476.806"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.45500016" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="850"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1793.532" Y="227.89766" Z="-7686.958"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.12499986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="504"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4615.8" Y="339.24432" Z="3188.083"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.24250019" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4465.1113" Y="336.4179" Z="3139.601"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.21749988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4461.975" Y="340.24542" Z="3290.5508"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.0374994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4318.449" Y="319.32867" Z="3169.0322"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.24499995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="369"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2533.756" Y="442.01093" Z="7885.732"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.06999997" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2634.8816" Y="439.544" Z="7841.717"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.09499995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-2463.4707" Y="442.10413" Z="7862.515"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.18249993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="505"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5673.471" Y="250.99466" Z="3536.3406"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.40000036" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5694.283" Y="250.37483" Z="3713.7961"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.28499988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5578.966" Y="260.7102" Z="3704.607"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5483.3716" Y="321.102" Z="3300.4077"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.07749991" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5550.379" Y="260.9214" Z="3564.288"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.27" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5414.276" Y="282.63562" Z="3195.1128"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.069999956" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5611.4736" Y="269.50555" Z="3397.7258"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5790.659" Y="251.06172" Z="3621.438"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.112499975" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5668.851" Y="258.86975" Z="3857.7688"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.11" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5939.3022" Y="223.87027" Z="3664.616"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="506"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6751.675" Y="225.98154" Z="3333.5479"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.10750022" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6580.592" Y="223.03741" Z="3307.8423"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.16499989" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6768.8022" Y="216.51146" Z="3600.4958"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.47000006" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6687.9175" Y="214.5423" Z="3437.8376"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.36749965" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6472.481" Y="225.4921" Z="3244.037"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.022499995" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6529.179" Y="214.93472" Z="3393.4392"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.43249992" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="6836.8325" Y="216.47063" Z="3454.2021"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.3724998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Ork"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="371"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-399.2823" Y="393.90576" Z="7528.959"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.2149988" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-648.4487" Y="392.77655" Z="7677.7227"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-355.4352" Y="312.44604" Z="8066.7515"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.36999986" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-385.71283" Y="301.22668" Z="7871.0073"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.76749927" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-647.52356" Y="392.3235" Z="7538.0527"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-529.275" Y="341.9317" Z="7506.1187"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.29499972" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-494.31958" Y="341.95258" Z="7505.5557"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.05" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-553.95245" Y="349.17737" Z="7289.0166"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.13250001" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-479.37408" Y="348.04382" Z="7757.3013"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.117499836" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-371.9075" Y="349.49173" Z="7685.0654"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.5099999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-256.36624" Y="312.91962" Z="8107.715"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-534.40967" Y="408.41608" Z="7617.46"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.19999999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-592.74133" Y="333.95538" Z="7760.5684"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.054999996" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-489.99445" Y="348.147" Z="7371.3096"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.41250032" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="370"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1308.1799" Y="356.487" Z="7874.3906"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.42749992" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1075.8256" Y="337.89246" Z="7725.7397"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1218.6328" Y="352.17487" Z="7736.301"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.2575" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1404.7472" Y="357.42834" Z="7785.8945"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.08249994" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1159.5001" Y="352.71063" Z="7825.564"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.18749978" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-1398.6282" Y="371.60162" Z="7628.003"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.28999993" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Dwarf"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="728"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4873.779" Y="218.70651" Z="-3842.0623"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.1174998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4793.0967" Y="221.50665" Z="-3711.9246"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5018.686" Y="216.35951" Z="-3731.5066"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.0075000115" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="4892.3794" Y="225.1156" Z="-3680.1304"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.012500016" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="492"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-7208.2573" Y="279.2914" Z="3571.8381"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="729"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="5252.9937" Y="221.24886" Z="-3248.559"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-1.3074985" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Human"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="494"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-5624.099" Y="335.60876" Z="3847.4749"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.4574999" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Mahirim"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+  <Level>
+    <Guid>
+      <SFInteger Value="847"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4351.5195" Y="216.92831" Z="-7925.9795"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4470.5645" Y="216.71765" Z="-8022.2085"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4476.414" Y="215.62474" Z="-7856.779"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="-0.0" Y="0.0" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+      <SFLevelObjectGuardTower>
+        <Position>
+          <SFVector3 X="-4368.978" Y="213.66788" Z="-7782.2026"/>
+        </Position>
+        <Rotation>
+          <SFVector3 X="0.0" Y="-0.18999998" Z="0.0"/>
+        </Rotation>
+        <SFResourceName>
+          <SFString Value="r_Guard Tower Alfar"/>
+        </SFResourceName>
+      </SFLevelObjectGuardTower>
+    </LevelObjectList>
+  </Level>
+</SFLevelInfoFile>

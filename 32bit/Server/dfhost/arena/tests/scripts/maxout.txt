@@ -1,0 +1,13 @@
+# [arena max-out 2026-10-24] a fresh character (N, new, acknowledges the channel like the New UI) and an existing one (A, last,
+# never acknowledges = an older client) are maxed at their world entry; GL log: "[arena] max-out <name>: adding ..." and
+# "[arena] maxed <name>: N skills, M spells ...". N must get "rule quiet_skill_added on" BEFORE its "skill added" notifications.
+login N arenatest6
+wait 1
+N expect [mode] hello 1 arena
+N say !mode hello 1
+N expect [mode] rule quiet_skill_added on
+login A arenatest1 last
+wait 15
+A at lobby
+N at lobby
+N expect Welcome to The Black Ring

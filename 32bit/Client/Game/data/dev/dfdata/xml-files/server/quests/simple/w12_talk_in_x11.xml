@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Slayor Strongork</QuestEndNpcName>
+  <QuestFinishedText>You have located Slayor Strongork.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Talk to Slayor Strongork in {$x11}.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Slayor Strongork</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>7508.342</x>
+        <y>219.82483</y>
+        <z>5679.4146</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2295</ID>
+  <Name>talk in {$x11}</Name>
+  <QuestStartText>You have accepted yet another mission from Bigork Blacktongue, the Dragonbound agent in Emberhall. Talk to Slayor Strongork in {$x11}.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Welcome to {$x11}. Arxanthos is impatient for treasures which he saw in the Fire Dragon's most recent dream, and we must not keep the Grand Messenger waiting. Those who disappoint Arxanthos tend to end their days tumbling down the side of the Great Stairs in Emberhall.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Talk to Slayor Strongork in {$x11}.</ShortDescription>
+  <Filename>w12_talk_in_x11.xml</Filename>
+  <TileLocation>w12</TileLocation>
+</SFSimpleQuest>

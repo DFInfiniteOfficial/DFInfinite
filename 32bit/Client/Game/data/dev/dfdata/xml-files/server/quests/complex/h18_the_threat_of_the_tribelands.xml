@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2915</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2916</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2917</ID>
+  <Name>The Threat of the Tribelands</Name>
+  <QuestStartText>I welcome you to Charybdis, the mirdain capital city here in the heart of Mirendil. It is here within the vast Miredil forest of southwest Agon, that we mirdain have lived for thousands of years our peaceful lives. &#13;
+&#13;
+Together with the help of our good allies, such as the humans of Mercia and the dwarves of Dvergheim, we intend for all three races to continue to live in peace, while battling all those that wish to threaten our alliance and our way of life.&#13;
+&#13;
+#PlayerName#, you have been sent here to assist us deal with the growing threat of the Tribelands called the mahirim.&#13;
+&#13;
+The mahirim, a race of wolf-like predators, have only recently earned the right to call themselves a civilized race. The problem is that their actions are anything but civilized. The mahirim, the wild race the are, have chosen to ally themselves with the battle hungry orks of Morak. I am afraid that the path the mahirim have chosen, leave us and the alliance with very little options, one of them not being peace.&#13;
+&#13;
+The mahirim are growing bolder day by day, and our scouts have reported that the mahirim have increased their raids within our borders the last few weeks.&#13;
+&#13;
+Your task #PlayerName#, will be to strike out at the mahirim of the Tribelands to the north of Mirendil, and kill at least four of them. If all mirdain, human and dwarf do our part, we will surely quell the growing threat of the Tribelands.&#13;
+&#13;
+Go now, and slay four of these mahirim beasts!</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Mahirim player characters.</ShortDescription>
+  <Filename>h18_the_threat_of_the_tribelands.xml</Filename>
+  <TileLocation>h18</TileLocation>
+</SFComplexQuest>

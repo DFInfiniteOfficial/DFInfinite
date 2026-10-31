@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Worldbuilder config for navmesh generation (derived from configuration_standalone_agon.xml, 2026-10-20). DRAFT: validate on first run. -->
+<SFConfiguration>
+    <ResolutionWidth>
+        <SFInteger Value="1280"/>
+    </ResolutionWidth>
+    <ResolutionHeight>
+        <SFInteger Value="720"/>
+    </ResolutionHeight>
+    <EnableCharacterCreator>
+		<SFBool Value="false"/>
+    </EnableCharacterCreator>
+	
+	<LoadDynamicAIFromLevel>
+<SFBool Value="false"/>
+    </LoadDynamicAIFromLevel>
+
+    <WorldDataFile>
+        <SFString Value="worlddata_dflauncher.xml"/>
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_ai.xml"/>
+    </WorldDataFileAI>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="true"/>
+    </UseSeveralObjectSpaceManagers>
+    <UseProxyForMessages>
+        <aSFBool Value="true"/>
+        <SFBool Value="false"/>
+    </UseProxyForMessages>
+    <UseEditorSocket>
+        <SFBool Value="true"/>
+        <aSFBool Value="false"/>
+    </UseEditorSocket>
+    <!-- ################################ -->
+    <!-- #####  Client only config  ##### -->
+    <!-- ################################ -->
+    <UserName>
+        <SFString Value="aventurine"/>
+    </UserName>
+    <ChangeSkillDirectories>
+        <SFBool Value="false"/>
+    </ChangeSkillDirectories>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="true"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="true"/>
+    </CreateClientObjectSpaceManager>
+    <SkipGhostObject>
+        <SFBool Value="true"/>
+    </SkipGhostObject>
+    <UseDynamicLoading>
+        <SFBool Value="TRUE"/>
+        <aSFBool Value="FALSE"/>
+    </UseDynamicLoading>
+    <ActiveZone>
+        <SFString Value="full_agon"/>
+    </ActiveZone>
+    <UseGUI>
+        <SFBool Value="true"/>
+    </UseGUI>
+    <WorldBuilderMode>
+        <SFBool Value="true"/>
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <GuiFullDebugSuppress>
+        <SFBool Value="false"/>
+    </GuiFullDebugSuppress>
+    <Yield>
+        <SFBool Value="TRUE"/>
+    </Yield>
+    <StartInitManager>
+        <SFBool Value="FALSE"/>
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false"/>
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="true"/>
+    </UseEnvironmentSystem>
+  <EnvironmentDefaultConfig>
+    <SFString Value="human_test.xml"/>
+  </EnvironmentDefaultConfig>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="false"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="9.0"/>
+    </EnvironmentConstantTimeValue>
+<EnvironmentRealsSecondsInGametimeSeconds>
+    <SFInteger Value="8"/> <!-- 3 hours day -->
+  </EnvironmentRealsSecondsInGametimeSeconds>
+    <FindTestWorldObject>
+        <SFBool Value="false"/>
+        <aSFBool Value="true"/>
+    </FindTestWorldObject>
+    <FailureSkillName>
+        <notSFString Value="s_Mana Missile"/>
+        <SFString Value="NULL"/>
+    </FailureSkillName>
+    <SuccessSkillName>
+        <SFString Value="s_Use Item"/>
+        <notSFString Value="s_Swordplay"/>
+        <notSFString Value="s_Lightning Bolt"/>
+    </SuccessSkillName>
+    <GamelogicConfigFileName>
+        <SFString Value="gamelogic_configuration_av.xml"/>
+    </GamelogicConfigFileName>
+</SFConfiguration>

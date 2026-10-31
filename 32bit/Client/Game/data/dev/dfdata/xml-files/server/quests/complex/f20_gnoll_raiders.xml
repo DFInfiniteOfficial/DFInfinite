@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>781</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>791</ID>
+  <Name>Gnoll Raiders</Name>
+  <QuestStartText>Welcome to {$f20}, home of the Emerald Throne. I am Caradial Elmheart of the Emerald Throne and representative for the Elflords. The Elflords are a major power in Mirendil, and their history goes far back even before the founding of the mirdian capital {$h18}.  As you might understand, the Elflords play a major role in all decision making throughout Mirendil, from military campaigns against our enemies to the welfare of out citizens.&#13;
+&#13;
+Reports have arrived that a group of gnolls has been raiding our trade ships along the river Sirith. The gnolls are using the ruins along the banks of the river Sirith as a base for their raids. The river is an important trade route, and the Elflords wish to rid the lands of these savage creatures before they cause any further disruption. &#13;
+&#13;
+Should you accept to assist the Emerald Throne, go to the gnolls base and slay five of them. The Emerald Throne will reward you for your efforts.   &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five gnolls.</ShortDescription>
+  <Filename>f20_gnoll_raiders.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

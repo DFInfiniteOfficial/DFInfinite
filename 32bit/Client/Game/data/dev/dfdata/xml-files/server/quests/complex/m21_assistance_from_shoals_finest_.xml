@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2953</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2956</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2957</ID>
+  <Name>Assistance from Shoal's Finest </Name>
+  <QuestStartText>The writings upon the tombstone you copied earlier from the severii stronghold, are beyond anything the Harn Mandean has every come across before. It seems we are not able to decipher these ancient writings.&#13;
+&#13;
+Shoal must be informed about this find. It is imperative that we learn who or what is commanding these serpentines, and if they intend to move into the severii stronghold. &#13;
+&#13;
+Ninnah the Mage, is an expert in deciphering ancient texts. She is one if Shoal's finest. I want you to report to her, hand her the copy of the writings from the tombstone, and see if she is able to decipher this text. Go now, do not waste time.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Ninnah the Mage.</ShortDescription>
+  <Filename>m21_assistance_from_shoals_finest_.xml</Filename>
+  <TileLocation>m21</TileLocation>
+</SFComplexQuest>

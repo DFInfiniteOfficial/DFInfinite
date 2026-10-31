@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>644</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>645</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>646</ID>
+  <Name>Writings on a Wall</Name>
+  <QuestStartText>Writings on a wall, not a scroll, but writings on a wall! It was there, and nobody had ever seen it! The Circle presumed that this ancient lost text would be in the form of a scroll. Surely the red moon Neith, has chosen this moment to reveal this ancient knowledge to us. &#13;
+&#13;
+But there is one final piece of the ancient text missing. The writings talk of the Oathbound, horrid undead guardians who the Nithron left behind to guard their cities and sacred places. Four of these Oathbound where assigned to guard the last piece of the text, related to the whereabouts of the artifact the Circle seeks. Destroying them will reveal this information to us. &#13;
+&#13;
+The Oathbound are located on the second plateau of the Nithron City. Go and destroy the four Oathbound guardians.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Oathbound.</ShortDescription>
+  <Filename>h11_writings_on_a_wall.xml</Filename>
+  <TileLocation>h11</TileLocation>
+</SFComplexQuest>

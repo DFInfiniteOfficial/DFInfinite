@@ -1,0 +1,1054 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+<!-- ############################################## -->
+<!-- ############################################## -->
+<!-- ##########          SPELLS          ########## -->
+<!-- ############################################## -->
+<!-- ############################################## -->
+
+    <!-- ####    Air Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Air Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Air Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Air Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Air Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Air Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Air Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Arcane Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Arcane Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Arcane Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Arcane Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Arcane Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Arcane Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Arcane Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Earth Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Earth Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Earth Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Earth Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Earth Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Earth Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Earth Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Fire Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Fire Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Fire Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Fire Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Fire Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Fire Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Fire Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Greater Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Greater Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greater Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Greater Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Greater Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Greater Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Greater Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Lesser Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Lesser Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Lesser Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Lesser Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Lesser Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Lesser Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Lesser Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Necromancy Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Necromancy_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Necromancy" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Necromancy" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Necromancy" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Necromancy" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Necromancy" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Ritual Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Ritual Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Ritual Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Ritual Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Ritual Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Ritual Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Ritual Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Spell Chanting Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Spell Chanting_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Spell Chanting" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Spell Chanting" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Spell Chanting" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Spell Chanting" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Spell Chanting" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Water Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Water Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Water Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Water Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Water Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Water Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Water Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Wild Magic Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Wild Magic_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Wild Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Wild Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Wild Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Wild Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Wild Magic" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Witchcraft Spells    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Witchcraft_Spells" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MAGIC_SCHOOL_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Witchcraft" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DURABLE_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Durable Spells_Witchcraft" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="INTENSIFY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Intensify_Witchcraft" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MANA_EFFICIENCY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mana Efficiency_Witchcraft" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="QUICKEN_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Quicken Spells_Witchcraft" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+<!-- ############################################### -->
+<!-- ############################################### -->
+<!-- ##########       WEAPON SKILLS       ########## -->
+<!-- ############################################### -->
+<!-- ############################################### -->
+
+    <!-- ####    Archery Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Archery Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Archery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Archery Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Axe Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Axe Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Axes" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Axe Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Axe Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Club and Mace Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Club and Mace Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Clubs and Maces" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Club Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Club Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Greataxe Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Greataxe Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greataxes" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greataxe Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greataxe Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Greatclub Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Greatclub Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greatclubs" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greatclub Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greatclub Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Greatsword Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Greatsword Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greatswords" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greatsword Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Greatsword Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Knife Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Knife Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Knives" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Knife Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Knife Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Natural Melee Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Natural Melee" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Natural Special Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+	<!-- ####    Natural Ranged Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Natural Ranged Bow" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Polearm Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Polearm Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Polearms" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Polearm Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Polearm Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Siege Weapon Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Siege Weapon Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Siege Hammer" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+	    <!-- ####    Sithras Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Sithra Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Sithras" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Sithra Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Sword Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Sword Skills" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Swords" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Sword Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="SPECIAL_ATTACKS_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Sword Attacks" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <!-- ####    Thrown Skills    #### -->
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Thrown Weapons" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Throwing" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+<!-- ############################################## -->
+<!-- ############################################## -->
+<!-- ##########     HARVESTING SKILLS    ########## -->
+<!-- ############################################## -->
+<!-- ############################################## -->
+
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Fishing" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Fishing" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Fishing Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Herb Gathering" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Herb Gathering" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Herb Gathering Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Logging" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Logging" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Logging Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Mining" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mining" />
+            </SFSkillName>
+        </SFSkillRelation>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="MASTERY_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Mining Mastery" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Repair" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Repair" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+
+    <SFSkillRelationSet>
+        <SFSkillName>
+            <SFString Value="s_Skinning" />
+        </SFSkillName>
+        <SFSkillRelation>
+            <SFRelationName>
+                <SFString Value="DEFAULT_WEAPON_SKILL" />
+            </SFRelationName>
+            <SFSkillName>
+                <SFString Value="s_Skinning" />
+            </SFSkillName>
+        </SFSkillRelation>
+    </SFSkillRelationSet>
+</XML>

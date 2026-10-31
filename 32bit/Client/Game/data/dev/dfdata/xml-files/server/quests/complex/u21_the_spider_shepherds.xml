@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2349</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2360</ID>
+  <Name>The Spider Shepherds</Name>
+  <QuestStartText>I represent the Sons of Riada, a group of powerful people who seek to hasten the inevitable ascendancy of Mercia and the human race. Unlike many other Mercians, we do not lean on religion's crutches, but seek power through knowledge and the mastery of magic.&#13;
+&#13;
+If you are interested in aiding our noble cause, you are in luck. It so happens that we're investigating a strange phenomenon in the region of {$u22}, south of here, where an ancient, thoroughly explored and mapped network of catacombs recently sprang to life. Empty and dust-buried for centuries, the catacomb's tunnels are now patrolled by strange, magical constructs, while long-looted chambers once again contain arcane treasures and votive offerings to forgotten deities. But before we can entrust you with such important tasks, there are some local problems we need to take care of.&#13;
+&#13;
+The valleys and forests around {$u21} were recently infiltrated by a group of sarlids, sinister humanoids who form unnatural, venom-fueled symbiotic relationships with spiders. The sarlids are currently gathering the local spiders in one great colony, while staging steadily more frequent food gathering raids against human farms and villages.&#13;
+&#13;
+Under sarlid leadership, the spiders have gone from dangerous predators to organized threat. We must stop them before their breeding programs bear poisonous fruit, and before their great colony becomes too large to handle. &#13;
+&#13;
+Without the guidance of their sarlid shepherds, the local spiders should revert to their natural behavior patterns. I want you to kill three Sarlid Guards and five of their pet Spiders in the forests west of {$u21} village.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Sarlid Guards and five Spiders.</ShortDescription>
+  <Filename>u21_the_spider_shepherds.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFComplexQuest>

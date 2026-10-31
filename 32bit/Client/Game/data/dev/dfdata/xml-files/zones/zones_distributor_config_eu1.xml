@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SFZoneConfig>
+    <VersionInformation Incremental="0" Major="0" Minor="1" />
+
+    <!-- Distance across a server border before an object is moved from the server. -->
+    <MigrationHysteresisRadius Value="10.0" />
+    
+    <!--
+        Extra distance added to the broad phase intersection tests against the on world scheme.
+        This is to not miss large objects piercing a engine server region. 
+    -->
+    <ExtraIntersectionRadius Value="300.0" />
+    
+    <!-- 
+        We set up a sensor  i the sensor sphere is leass than this distance from the
+        engine server boundary. This value must be large enough so that stuff that "poke through"
+        the border is seen. The value should be something like:
+            RadiusOfLargesObject + MigrationHysteresisRadius + SomethingExtraToBeSafe
+    -->
+    <SensorBorderRadius Value="200.0" />
+    
+    <!-- Hysteri on the sensor addition and removal from the sensor group. -->
+    <SensorBorderHysteresis Value="10.0" />
+    
+    <!-- These 3 values map directly to parameters in the positional report sensor used
+         by the distributor to get the position of object attached sensors. -->
+    <SensorObjAttachedPosRepPosLengthDelta Value="0.25" />
+    <SensorObjAttachedPosRepTimeDelta Value="0.2" />
+    <SensorObjAttachedPosRepWindowSize Value="10" />
+    
+    <!-- Time between checks of the sensors against the world scheme.  -->
+    <SensorWorldBoundaryCheckUpdateRate Value="0.2" />
+    
+    <!-- Time between processing the sensed object timeouts. -->
+    <SensorTimeOutCheckUpdateRate Value="0.1" />
+    
+    <!--
+        Time before we report an object as lost from a sensor. This is to avoid object being
+        reported as lost when objects are moved between engine servers.
+    -->
+    <SensorSensedObjectsTimeOut Value="1.0" />
+    
+    <!--
+    <WorldScheme Type="Grid" />
+    -->
+    <WorldScheme Type="ConvexTesselation">
+        <Plane BackNodeID="3" FrontNodeID="0" a="-0.191099" b="0.000000" c="0.981571" d="-9635.428711" />
+        <Plane BackNodeID="1" FrontNodeID="0" a="-0.976601" b="0.000000" c="0.215059" d="-6837.094238" />
+        <Plane BackNodeID="3" FrontNodeID="1" a="0.884208" b="0.000000" c="0.467094" d="345.183258" />
+        <Plane BackNodeID="4" FrontNodeID="1" a="-0.817072" b="0.000000" c="0.576536" d="-1260.602295" />
+        <Plane BackNodeID="3" FrontNodeID="5" a="-0.007897" b="0.000000" c="-0.999969" d="926.994629" />
+        <Plane BackNodeID="7" FrontNodeID="4" a="0.175287" b="0.000000" c="0.984517" d="-764.625366" />
+        <Plane BackNodeID="5" FrontNodeID="6" a="0.778357" b="0.000000" c="-0.627822" d="1274.288208" />
+        <Plane BackNodeID="6" FrontNodeID="7" a="0.910106" b="0.000000" c="0.414375" d="417.311371" />
+        <Plane BackNodeID="2" FrontNodeID="1" a="-0.982461" b="0.000000" c="-0.186467" d="6238.371582" />
+        <Plane BackNodeID="4" FrontNodeID="2" a="0.468500" b="0.000000" c="0.883464" d="-9978.355469" />
+        <Plane BackNodeID="8" FrontNodeID="5" a="0.000000" b="0.000000" c="1.000000" d="6693.699707" />
+        <Plane BackNodeID="8" FrontNodeID="6" a="0.940026" b="0.000000" c="0.341104" d="8897.538086" />
+        <Plane BackNodeID="9" FrontNodeID="6" a="-0.971211" b="0.000000" c="0.238222" d="3778.702881" />
+        <Plane BackNodeID="9" FrontNodeID="7" a="0.162207" b="0.000000" c="0.986757" d="5741.677734" />
+        <EditorData>
+            <Nodes Value="g_Nodes.clear(); g_Nodes.push_back(SFVector2(-1.000000, 0.404455)); g_Nodes.push_back(SFVector2(-0.308594, 0.539063)); g_Nodes.push_back(SFVector2(-0.207090, 1.000000)); g_Nodes.push_back(SFVector2(-1.000000, 1.000000)); g_Nodes.push_back(SFVector2(-0.053942, 0.057007)); g_Nodes.push_back(SFVector2(0.285448, 0.537994)); g_Nodes.push_back(SFVector2(0.197761, 1.000000)); g_Nodes.push_back(SFVector2(1.000000, 0.159068)); g_Nodes.push_back(SFVector2(1.000000, 1.000000)); g_Nodes.push_back(SFVector2(-1.000000, 0.064478)); g_Nodes.push_back(SFVector2(1.000000, -0.130641)); g_Nodes.push_back(SFVector2(-0.429461, -0.408551)); g_Nodes.push_back(SFVector2(-1.000000, -0.408551)); g_Nodes.push_back(SFVector2(-0.214844, -1.000000)); g_Nodes.push_back(SFVector2(-0.007813, -1.000000)); g_Nodes.push_back(SFVector2(0.144531, -0.378906)); g_Nodes.push_back(SFVector2(1.000000, -0.519531)); g_Nodes.push_back(SFVector2(-1.000000, -1.000000)); g_Nodes.push_back(SFVector2(1.000000, -1.000000));" />
+            <Areas Value="g_Areas.clear(); g_Areas.resize(10); g_Areas.at(0).insert(0); g_Areas.at(0).insert(1); g_Areas.at(0).insert(2); g_Areas.at(0).insert(3); g_Areas.at(1).insert(1); g_Areas.at(1).insert(2); g_Areas.at(1).insert(4); g_Areas.at(1).insert(5); g_Areas.at(1).insert(6); g_Areas.at(2).insert(5); g_Areas.at(2).insert(6); g_Areas.at(2).insert(7); g_Areas.at(2).insert(8); g_Areas.at(3).insert(0); g_Areas.at(3).insert(1); g_Areas.at(3).insert(4); g_Areas.at(3).insert(9); g_Areas.at(4).insert(4); g_Areas.at(4).insert(5); g_Areas.at(4).insert(7); g_Areas.at(4).insert(10); g_Areas.at(5).insert(4); g_Areas.at(5).insert(9); g_Areas.at(5).insert(11); g_Areas.at(5).insert(12); g_Areas.at(6).insert(4); g_Areas.at(6).insert(11); g_Areas.at(6).insert(13); g_Areas.at(6).insert(14); g_Areas.at(6).insert(15); g_Areas.at(7).insert(4); g_Areas.at(7).insert(10); g_Areas.at(7).insert(15); g_Areas.at(7).insert(16); g_Areas.at(8).insert(11); g_Areas.at(8).insert(12); g_Areas.at(8).insert(13); g_Areas.at(8).insert(17); g_Areas.at(9).insert(14); g_Areas.at(9).insert(15); g_Areas.at(9).insert(16); g_Areas.at(9).insert(18);" />
+            <Segments>
+                <Segment x0="-1.000000" y0="0.404455" x1="-0.308594" y1="0.539063" />
+                <Segment x0="-0.308594" y0="0.539063" x1="-0.207090" y1="1.000000" />
+                <Segment x0="-0.308594" y0="0.539063" x1="-0.053942" y1="0.057007" />
+                <Segment x0="-0.053942" y0="0.057007" x1="0.285448" y1="0.537994" />
+                <Segment x0="-0.053942" y0="0.057007" x1="-1.000000" y1="0.064478" />
+                <Segment x0="-0.053942" y0="0.057007" x1="1.000000" y1="-0.130641" />
+                <Segment x0="-0.053942" y0="0.057007" x1="-0.429461" y1="-0.408551" />
+                <Segment x0="-0.053942" y0="0.057007" x1="0.144531" y1="-0.378906" />
+                <Segment x0="0.285448" y0="0.537994" x1="0.197761" y1="1.000000" />
+                <Segment x0="0.285448" y0="0.537994" x1="1.000000" y1="0.159068" />
+                <Segment x0="-0.429461" y0="-0.408551" x1="-1.000000" y1="-0.408551" />
+                <Segment x0="-0.429461" y0="-0.408551" x1="-0.214844" y1="-1.000000" />
+                <Segment x0="-0.007813" y0="-1.000000" x1="0.144531" y1="-0.378906" />
+                <Segment x0="0.144531" y0="-0.378906" x1="1.000000" y1="-0.519531" />
+            </Segments>
+            <Centers>
+                <Center x0="-0.628921" y0="0.735879" />
+                <Center x0="-0.017283" y0="0.626813" />
+                <Center x0="0.620802" y0="0.674266" />
+                <Center x0="-0.590634" y0="0.266251" />
+                <Center x0="0.557876" y0="0.155857" />
+                <Center x0="-0.620851" y0="-0.173904" />
+                <Center x0="-0.112306" y0="-0.546090" />
+                <Center x0="0.522647" y0="-0.243018" />
+                <Center x0="-0.661076" y0="-0.704275" />
+                <Center x0="0.534180" y0="-0.724609" />
+            </Centers>
+        </EditorData>
+    </WorldScheme>
+    <ActiveZones>
+        <Zone Name="full_agon" />
+    </ActiveZones>
+</SFZoneConfig>

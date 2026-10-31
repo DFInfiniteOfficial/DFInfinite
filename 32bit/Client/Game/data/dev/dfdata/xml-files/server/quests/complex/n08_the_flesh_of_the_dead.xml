@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2216</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2199</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2218</ID>
+  <Name>The Flesh of the Dead</Name>
+  <QuestStartText>A small island to the north of here has become infested by undead pirates. Afters slaughtering the northman inhabitants, the half-decayed buccaneers started preying on merchant ships along Dvergheim's northern trade route. Needless to say, they must be dealt with as quickly as possible.&#13;
+&#13;
+The flesh on the bodies of these undead pirates, also known as the Bonecrew, has decayed into a substance called corpseflesh, which is used in various enchantments. &#13;
+&#13;
+If you decide to move against the Bonecrew, please take the time to gather two units of corpseflesh from their fallen bodies.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather two units of Coprseflesh.</ShortDescription>
+  <Filename>n08_the_flesh_of_the_dead.xml</Filename>
+  <TileLocation>n08</TileLocation>
+</SFComplexQuest>

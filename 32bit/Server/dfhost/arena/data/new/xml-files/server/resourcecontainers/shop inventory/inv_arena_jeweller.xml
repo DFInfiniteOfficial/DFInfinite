@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SFInteractionInventory>
+    <VersionInformation Incremental="0" Major="0" Minor="3"/>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Arcane Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Band"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Crystal Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gold Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Iron Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ornated Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Ruby Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Runic Band"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Serpent Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Signet Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Silver Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Simple Ring"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Beads"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Beast Charm"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Bone Amulet"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Choker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gemstone Carcanet"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gnoll Collar"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Goblin Choker"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Heart Locket"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Medallion"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Silver Necklace"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Spiked Collar"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Star Pendant"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Troll Amulet"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Wyrd Amulet"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Bone Earrings"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Crystal Earrings"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Diamond Earrings"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Gold Earrings"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Pearl Earrings"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Simple Earrings"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+    <SFItemRepresentation>
+        <SFResourceName>
+            <SFString Value="r_Small Earrings"/>
+        </SFResourceName>
+    </SFItemRepresentation>
+</SFInteractionInventory>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2753</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2754</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2755</ID>
+  <Name>Short Stubborn Neighbors</Name>
+  <QuestStartText>Now that you have confronted the weak mirdain, it is time for you to strike against the stubborn dwarves. &#13;
+&#13;
+The dwarves, although a short-statured race, that make up for what they lack in height with raw strength and endurance. But most importantly, from all the pathetic races on Agon that refuse to join the growing power of the mahirim, the dwarves are the most stubborn, proud and battle ready.&#13;
+&#13;
+These annoying short neighbors of ours from the northeast, seem to not enjoy the idea of a powerful mahirim nation. Our scouts have reported about spotting dwarven scouting parties entering the Tribelands and attacking many of our settlements and disrupting our trade routes. This is an outrage!&#13;
+&#13;
+#PlayerName#, I want you to seek out and kill three dwarves. Remember, the dwarves are a  hardy and stubborn race that also enjoy a good battle, so be well prepared to do some serious hunting.&#13;
+&#13;
+Go now, and kill three dwarves.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Dwarven player characters.</ShortDescription>
+  <Filename>j12_short_stubborn_neighbors.xml</Filename>
+  <TileLocation>j12</TileLocation>
+</SFComplexQuest>

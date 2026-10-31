@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Long Claw</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>799</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>807</ID>
+  <Name>Spiders of Doom</Name>
+  <QuestStartText>Welcome to Stone Hall, the chief stronghold of the Longclaw. The Longclaw are in charge of operating the mines here within the Stonehold mountains, but also responsible for keeping clear the northern Tribelands from unwanted enemies. &#13;
+&#13;
+We are preparing to start mining on a new site. But it seems we have stumbled upon a nest of doom spiders. If we are to continue mining, first we must clear the mine of the spider infestation. The site is located on the other side of this mountain, right behind the waterfall. You seem able enough to take on this task. Kill three Doom Spiders and then return to me for your reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Doom Spiders.</ShortDescription>
+  <Filename>i10_spiders_of_doom.xml</Filename>
+  <TileLocation>i10</TileLocation>
+</SFComplexQuest>

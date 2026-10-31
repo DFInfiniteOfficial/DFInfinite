@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>Yet another undead dwarf falls to the ground. Something seems to gleam on one of it's fingers. It is the Ring of Crystals. Return to Aelathil Silverleaf and claim your reward.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Undead Dwarves</ResourceName>
+      <Amount>4</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Kill four Undead Dwarves and find the Ring of Crystals.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Undead Dwarves</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>-11315.654</x>
+        <y>235.78671</y>
+        <z>-1140.5222</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>727</ID>
+  <Name>menacing matayins</Name>
+  <QuestStartText>You have accepted a quest from Aelathil Silverleaf. Kill four Undead Dwarves located in the old keep in the Lulliathel region, and find the Ring of Crystals if possible.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Undead Dwarves and find the Ring of Crystals.</ShortDescription>
+  <Filename>f18_menacing_matayins.xml</Filename>
+  <TileLocation>f18</TileLocation>
+</SFSimpleQuest>

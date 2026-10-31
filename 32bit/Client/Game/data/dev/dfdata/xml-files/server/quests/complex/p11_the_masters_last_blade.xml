@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Order of The Axe</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2226</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2189</int>
+    <int>2190</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2228</ID>
+  <Name>The Master's Last Blade</Name>
+  <QuestStartText>Until it was destroyed in a volcanic eruption, the nearby village of Veilron Hall was home to Ardin Blackpeak, one of the finest weaponsmiths in all of Dvergheim. According to the handful of people who survived the catastrophe, Blackpeak had worked for months on a single blade when the catastrophe struck and he was killed.&#13;
+&#13;
+I want you to search the ruins of Veilron Hall for Ardin Blackpeak's last blade. According to survivors, the mastersmith's home stood in the eastern part of town.  </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for Ardin Blackpeak's last blade.</ShortDescription>
+  <Filename>p11_the_masters_last_blade.xml</Filename>
+  <TileLocation>p11</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Isabel the Merchant</QuestEndNpcName>
+  <QuestFinishedText>You have successfully used the oven and cooked your meal. Report your success to Isabel the Merchant.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>20</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Smoked Salmon</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Fishing and Cooking.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Isabel the Merchant</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>5397.5645</x>
+        <y>217.08372</y>
+        <z>-2644.4365</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>CREATE_OBJECT_QUEST</Type>
+  <ID>2816</ID>
+  <Name>cooking in eanna</Name>
+  <QuestStartText>Isabel the Merchant has asked you to catch a salmon and then cook it, using the oven in Heart of Eanna. Once you have cooked the salmon, return to Agrina with the cooked salmon to collected your reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>I see you managed to catch a salmon and cook yourself a meal. Very well done. </QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Fishing and Cooking.</ShortDescription>
+  <Filename>v19_cooking_in_eanna.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFSimpleQuest>

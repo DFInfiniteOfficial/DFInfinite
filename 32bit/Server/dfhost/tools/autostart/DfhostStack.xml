@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<!-- Windows Task Scheduler definition: start the dfhost stack hidden at logon of the owner.
+     Register with tools\autostart\register_autostart.ps1 (which fills in the user); unregister with
+     schtasks /Delete /TN "Darkfall\dfhost stack" /F. Not registered by default: see docs\OPS_SECURITY.md section 5. -->
+<Task version="1.4" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo>
+    <Author>The owner</Author>
+    <Description>Darkfall 1.0 dfhost cluster: runs 32bit\Server\dfhost\stack.ps1 start (hidden) 90 s after logon. Every host is a hidden java.exe; logs in 32bit\Client\Game\data.</Description>
+    <URI>\Darkfall\dfhost stack</URI>
+  </RegistrationInfo>
+  <Triggers>
+    <LogonTrigger>
+      <Enabled>true</Enabled>
+      <Delay>PT90S</Delay>
+    </LogonTrigger>
+  </Triggers>
+  <Principals>
+    <Principal id="Author">
+      <!-- register_autostart.ps1 replaces USERID with the registering account (DOMAIN\user) and DFHOST_DIR with this workspace's 32bit\Server\dfhost -->
+      <UserId>USERID</UserId>
+      <LogonType>InteractiveToken</LogonType>
+      <RunLevel>LeastPrivilege</RunLevel>
+    </Principal>
+  </Principals>
+  <Settings>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
+    <AllowHardTerminate>false</AllowHardTerminate>
+    <StartWhenAvailable>true</StartWhenAvailable>
+    <RunOnlyIfNetworkAvailable>false</RunOnlyIfNetworkAvailable>
+    <IdleSettings>
+      <StopOnIdleEnd>false</StopOnIdleEnd>
+      <RestartOnIdle>false</RestartOnIdle>
+    </IdleSettings>
+    <AllowStartOnDemand>true</AllowStartOnDemand>
+    <Enabled>true</Enabled>
+    <Hidden>true</Hidden>
+    <RunOnlyIfIdle>false</RunOnlyIfIdle>
+    <WakeToRun>false</WakeToRun>
+    <ExecutionTimeLimit>PT0S</ExecutionTimeLimit>
+    <Priority>7</Priority>
+  </Settings>
+  <Actions Context="Author">
+    <Exec>
+      <Command>powershell.exe</Command>
+      <Arguments>-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "DFHOST_DIR\stack.ps1" start</Arguments>
+      <WorkingDirectory>DFHOST_DIR</WorkingDirectory>
+    </Exec>
+  </Actions>
+</Task>

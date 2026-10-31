@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<XML>
+  <BasePath Value="/opt/darkfall/data"/>
+  <HardShutdown Enabled="false"/>
+  <NodeID Value="1"/>
+  <GameID Value="1"/>
+  <WorldID Value="1"/>
+  <MaxFPS Value="50"/>
+  <FPSReportInterval Value="30"/>
+  <FileManager ArchiveName="/opt/darkfall/data/dfdata" EnablePreload="false" LoadData="false" LookupMode="NativeOnly" ReportNameFixups="false"/>
+  <TimeSync Value="true"/>
+  <ProxyDebug Level="None"/>
+  <ProxyAsserts Value="true"/>
+  <Log>
+    <LogAbsoluteTime Value="true"/>
+    <LogRelativeTime Value="true"/>
+    <LogTick Value="true"/>
+    <LogTickStartTime Value="true"/>
+	  <Logger Type="UDP" IP="192.168.1.21" Port="11001"/> 
+<!--    <Logger Type="STDOUT"/> -->
+  </Log>
+  <Module Name="ConnectionManager">
+    <ServerListener Address="0.0.0.0:10001"/>
+    <ClientListener Address="0.0.0.0:21000"/>
+    <ClientListener Address="0.0.0.0:20001"/>
+    <AdminListener Address="0.0.0.0:30001"/>
+    <RequiredNodes File="/opt/darkfall/data/dfdata/xml-files/config/middleware/serverlayout.xml"/>
+    <NodeIDRange Begin="1024" End="2048"/>
+    <ClientInitTimeout Value="120000"/>
+    <ClientInitPingInterval Value="200"/>
+    <ClientRunPingInterval Value="10000"/>
+  </Module>
+  <Module Name="ServerBroadcaster">
+    <BindAddress Value="0.0.0.0:10001"/>
+    <SendAddress Value="192.168.3.255:10001"/>
+  </Module>
+</XML>

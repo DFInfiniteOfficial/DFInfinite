@@ -1,0 +1,7683 @@
+{
+ "commands": [
+  {
+   "word": "msg",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to a specific player",
+   "params": [
+    {
+     "name": "firstname",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the first name of the player"
+    },
+    {
+     "name": "surname",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the surname of the player"
+    },
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to other players in the vicinity",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_gm",
+   "enum": null,
+   "level": "TRAINEE",
+   "desc": "echoes a message to all online GMs",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_mgm",
+   "enum": null,
+   "level": "MASTER",
+   "desc": "echoes a message to all online Master GMs",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_admin",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "echoes a message to all online Admins",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_clan",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to other players in the players clan",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_clan_officers",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to officers in the players clan",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_party",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to other players in the players party",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_global",
+   "enum": null,
+   "level": "EXPERIENCED",
+   "desc": "echoes a message to all other players",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_node",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "echoes a message to all other players on a specific server node",
+   "params": [
+    {
+     "name": "node",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": "the node id"
+    },
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "gm_help",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "sends a help request to all online GMs",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "a description of your issue"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "gm_report",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "sends an abuse or bug report to all online GMs",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "a description of the issue, including relevant player names and positions"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "ignore",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "adds a nick to your ignore list",
+   "params": [
+    {
+     "name": "nick",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the nick to ignore"
+    },
+    {
+     "name": "reason",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the reason for the ignore, not displayed to anyone but you"
+    },
+    {
+     "name": "type",
+     "type": "STRING",
+     "optional": true,
+     "desc": "comma-separated list of chat message types to ignore: public,private"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "unignore",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "removes a nick from your ignore list",
+   "params": [
+    {
+     "name": "nick",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the nick to unignore"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "ignorelist",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "displays your ignore list",
+   "params": [],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "annotation_add",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "adds an annotation at your current position",
+   "params": [
+    {
+     "name": "text",
+     "type": "STRING",
+     "optional": false,
+     "desc": "annotation comment"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "annotation_remove",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "removes an annotation",
+   "params": [
+    {
+     "name": "id",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": "annotation id"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "annotation_list",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "lists your annotations",
+   "params": [],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "team",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "performs a specified operation in the teammanager on the server",
+   "params": [
+    {
+     "name": "teamcommandtype",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the teamcommandtype to perform"
+    },
+    {
+     "name": "param_value1",
+     "type": "STRING",
+     "optional": true,
+     "desc": "either the affected playername or the teamname"
+    },
+    {
+     "name": "param_value2",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the affected teamname"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_race",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to all other members of your race",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_alliance",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to all other members of your racial alliance",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_clan_alliance",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to all the members of all clans where both your clan and the other clan considers each other allies.",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_trade",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a trade message to all other members of your racial alliance",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "tell",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to a specific player",
+   "params": [
+    {
+     "name": "firstname",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the first name of the player"
+    },
+    {
+     "name": "surname",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the surname of the player"
+    },
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "clan",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to other players in the players clan",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "officers",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to officers in the players clan",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "party",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to other players in the players party",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "race",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to all other members of your race",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "alliance",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to all other members of your racial alliance",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "calliance",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to all the members of all clans where both your clan and the other clan considers each other allies.",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "trade",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a trade message to all other members of your racial alliance",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "roll",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "performs a simple dice roll and displays the results",
+   "params": [
+    {
+     "name": "d_number",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the number of sides the rolled die should have, 'D-number' (Minimum: 2, Maximum: 100, Default: 6)"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "roll_clan",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "performs a dice roll and displays the results to all clan members",
+   "params": [
+    {
+     "name": "d_number",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the number of sides the rolled die should have, 'D-number' (Minimum: 2, Maximum: 100, Default: 6)"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "roll_party",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "performs a dice roll and displays the results to all party members",
+   "params": [
+    {
+     "name": "d_number",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the number of sides the rolled die should have, 'D-number' (Minimum: 2, Maximum: 100, Default: 6)"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "spamchat",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "chat spam",
+   "params": [
+    {
+     "name": "message",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "text"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "say_chaos",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "echoes a message to the reds chaos chat channel",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message to say"
+    }
+   ],
+   "proxy": "akg",
+   "proxyName": "SFChatProxyForServer",
+   "category": "Server"
+  },
+  {
+   "word": "ai_test",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command ai_test",
+   "params": [
+    {
+     "name": "param1",
+     "type": "STRING",
+     "optional": true,
+     "desc": "description of command ai_test, parameter param1"
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_die",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sends a death message to the monster.",
+   "params": [],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_move",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sends a movement request to the targeted bot.",
+   "params": [
+    {
+     "name": "mode",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Movement mode [walk, run]"
+    },
+    {
+     "name": "direction",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Movement direction [right, left, etc.]"
+    },
+    {
+     "name": "distance",
+     "type": "FLOAT",
+     "optional": true,
+     "desc": "Movement distance in meters"
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_rotate",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sends a rotate request to the targeted bot.",
+   "params": [
+    {
+     "name": "amount",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "Rotation amount in degrees."
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_global_config",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sets some ai system configuration.",
+   "params": [
+    {
+     "name": "type",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Configuration type to set"
+    },
+    {
+     "name": "value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "Value to assign to the specified configuration"
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_global_property",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sends a rotate request to the targeted bot.",
+   "params": [
+    {
+     "name": "type",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Configuration type to set"
+    },
+    {
+     "name": "value",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "Value to assign to the specified configuration"
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_config",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sets some ai system configuration.",
+   "params": [
+    {
+     "name": "type",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Configuration type to set"
+    },
+    {
+     "name": "value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "Value to assign to the specified configuration"
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_property",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sends a rotate request to the targeted bot.",
+   "params": [
+    {
+     "name": "type",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Configuration type to set"
+    },
+    {
+     "name": "value",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "Value to assign to the specified configuration"
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_befriend",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Sends a be-my-friend message to the monster.",
+   "params": [
+    {
+     "name": "friendly",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "Whether or not to be friendly."
+    }
+   ],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "ai_judas",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "The targeted monsters will not be loved by other monsters.",
+   "params": [],
+   "proxy": "ccd",
+   "proxyName": "SFChatProxyAI",
+   "category": "Debug"
+  },
+  {
+   "word": "anim_print_distancetimers",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "cio",
+   "proxyName": "SFChatProxyAnimations",
+   "category": "Other"
+  },
+  {
+   "word": "anim_modify_distancetimer",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "MeshSubString",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "SetName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "DeltaAdvancePrUnit",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "cio",
+   "proxyName": "SFChatProxyAnimations",
+   "category": "Other"
+  },
+  {
+   "word": "anim_modify_blending_primary",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Time",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "cio",
+   "proxyName": "SFChatProxyAnimations",
+   "category": "Other"
+  },
+  {
+   "word": "anim_modify_blending_other",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Time",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "cio",
+   "proxyName": "SFChatProxyAnimations",
+   "category": "Other"
+  },
+  {
+   "word": "anim_debug_show",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Show Debug",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "cio",
+   "proxyName": "SFChatProxyAnimations",
+   "category": "Other"
+  },
+  {
+   "word": "anim_disable_distancetimers",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Disable Distancetimers",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "cio",
+   "proxyName": "SFChatProxyAnimations",
+   "category": "Other"
+  },
+  {
+   "word": "specialeffect_client_start_main",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "SFX NAME",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "cio",
+   "proxyName": "SFChatProxyAnimations",
+   "category": "Other"
+  },
+  {
+   "word": "attribute_set",
+   "enum": "ATTRIBUTE_SET",
+   "level": "TRAINEE",
+   "desc": "sets the value of the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "attribute_value",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the value of the attribute"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_set_for_player",
+   "enum": "ATTRIBUTE_SET_FOR_PLAYER",
+   "level": "MASTER",
+   "desc": "sets the value of the specified attribute for a player",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "attribute_value",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the value of the attribute"
+    },
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "name of a player"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_add",
+   "enum": "ATTRIBUTE_ADD",
+   "level": "ADMIN",
+   "desc": "adds the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "attribute_value",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the value of the attribute"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_add_full_blocking",
+   "enum": "ATTRIBUTE_ADD_FULL_BLOCKING",
+   "level": "ADMIN",
+   "desc": "adds an attributeblockingmodifier with full blocking to the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_print_effective_value",
+   "enum": "ATTRIBUTE_PRINT_EFFECTIVE_VALUE",
+   "level": "ADMIN",
+   "desc": "prints the effective value of the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_print_value",
+   "enum": "ATTRIBUTE_PRINT_VALUE",
+   "level": "ADMIN",
+   "desc": "prints the value of the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_remove_full_blocking",
+   "enum": "ATTRIBUTE_REMOVE_FULL_BLOCKING",
+   "level": "ADMIN",
+   "desc": "removes the attributeblockingmodifier with full blocking from the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_set_max",
+   "enum": "ATTRIBUTE_SET_MAX",
+   "level": "ADMIN",
+   "desc": "sets the value of the specified attribute to its max value",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_set_min",
+   "enum": "ATTRIBUTE_SET_MIN",
+   "level": "ADMIN",
+   "desc": "sets the value of the specified attribute to its min value",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_set_vitalstats",
+   "enum": "ATTRIBUTE_SET_VITALSTATS",
+   "level": "ADMIN",
+   "desc": "sets the value of all the vitalstats attributes",
+   "params": [
+    {
+     "name": "attribute_value",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the common value of the vitalstats attributes"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "attribute_set_vitalstats_max",
+   "enum": "ATTRIBUTE_SET_VITALSTATS_MAX",
+   "level": "ADMIN",
+   "desc": "sets the value of all the vitalstats attributes to their max value",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "item_attribute_print_value",
+   "enum": "ITEM_ATTRIBUTE_PRINT_VALUE",
+   "level": "ADMIN",
+   "desc": "prints the value of the specified attribute for a specified item",
+   "params": [
+    {
+     "name": "item_guid",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the guid of the item"
+    },
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "item_attribute_set",
+   "enum": "ITEM_ATTRIBUTE_SET",
+   "level": "ADMIN",
+   "desc": "sets the value of the specified attribute for a specified item",
+   "params": [
+    {
+     "name": "item_guid",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the guid of the item"
+    },
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "attribute_value",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the value of the attribute"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "modifier_add_fixed",
+   "enum": "MODIFIER_ADD_FIXED",
+   "level": "ADMIN",
+   "desc": "adds a fixed modifier to the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "duration",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the duration of the modifier"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "modifier_add_fixed_and_permanent",
+   "enum": "MODIFIER_ADD_FIXED_AND_PERMANENT",
+   "level": "ADMIN",
+   "desc": "adds a fixed modifier to the specified attribute which is converted into a permanent modification on timeout",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "duration",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the duration of the modifier"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "modifier_add_tickable",
+   "enum": "MODIFIER_ADD_TICKABLE",
+   "level": "ADMIN",
+   "desc": "adds a tickable modifier to the specified attribute",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "duration",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the duration of the modifier"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "modifier_add_tickable_and_permanent",
+   "enum": "MODIFIER_ADD_TICKABLE_AND_PERMANENT",
+   "level": "ADMIN",
+   "desc": "adds a tickable modifier to the specified attribute which is converted into a permanent modification on timeout",
+   "params": [
+    {
+     "name": "attribute_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the attribute"
+    },
+    {
+     "name": "duration",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the duration of the modifier"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "cnr",
+   "proxyName": "SFChatProxyForAttribute",
+   "category": "Stats"
+  },
+  {
+   "word": "traderoute_system_create",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Create Trade Route System",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "cpc",
+   "proxyName": "SFChatProxyTradeRouteSystem",
+   "category": "Other"
+  },
+  {
+   "word": "char_enable_sprint_hack",
+   "enum": null,
+   "level": "TRAINEE",
+   "desc": "",
+   "params": [],
+   "proxy": "czl",
+   "proxyName": "SFChatProxyCharacter",
+   "category": "Other"
+  },
+  {
+   "word": "char_disable_sprint_hack",
+   "enum": null,
+   "level": "TRAINEE",
+   "desc": "",
+   "params": [],
+   "proxy": "czl",
+   "proxyName": "SFChatProxyCharacter",
+   "category": "Other"
+  },
+  {
+   "word": "subscription_dump_state",
+   "enum": "SUBSCRIPTION_DUMP_STATE",
+   "level": "ADMIN",
+   "desc": "dumps all subscription state to server logs",
+   "params": [],
+   "proxy": "dhh",
+   "proxyName": "SFChatProxyForSubscription",
+   "category": "Server"
+  },
+  {
+   "word": "subscription_print_ignored_update_propertyids",
+   "enum": "SUBSCRIPTION_PRINT_IGNORED_UPDATE_PROPERTYIDS",
+   "level": "ADMIN",
+   "desc": "prints the propertyname of all the ignored properties for all the subscriptions for a specified subscriber",
+   "params": [
+    {
+     "name": "subscriber_nodeid",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": "the nodeid of the subscriber"
+    }
+   ],
+   "proxy": "dhh",
+   "proxyName": "SFChatProxyForSubscription",
+   "category": "Server"
+  },
+  {
+   "word": "subscription_print_stateobject",
+   "enum": "SUBSCRIPTION_PRINT_STATEOBJECT",
+   "level": "ADMIN",
+   "desc": "prints the content of the stateobject for a specified object",
+   "params": [
+    {
+     "name": "object_guid",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the guid of the object"
+    }
+   ],
+   "proxy": "dhh",
+   "proxyName": "SFChatProxyForSubscription",
+   "category": "Server"
+  },
+  {
+   "word": "subscription_print_subscriber",
+   "enum": "SUBSCRIPTION_PRINT_SUBSCRIBER",
+   "level": "ADMIN",
+   "desc": "prints the content of a specified subscriber",
+   "params": [
+    {
+     "name": "subscriber_nodeid",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": "the nodeID of the subscriber"
+    }
+   ],
+   "proxy": "dhh",
+   "proxyName": "SFChatProxyForSubscription",
+   "category": "Server"
+  },
+  {
+   "word": "subscription_print_subscription",
+   "enum": "SUBSCRIPTION_PRINT_SUBSCRIPTION",
+   "level": "ADMIN",
+   "desc": "prints the content of a subscription object for a subscriber",
+   "params": [
+    {
+     "name": "object_guid",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the guid of the object"
+    },
+    {
+     "name": "subscriber_nodeid",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": "the nodeid of the subscriber"
+    }
+   ],
+   "proxy": "dhh",
+   "proxyName": "SFChatProxyForSubscription",
+   "category": "Server"
+  },
+  {
+   "word": "subscription_print_subscriptions_not_yet_created",
+   "enum": "SUBSCRIPTION_PRINT_SUBSCRIPTIONS_NOT_YET_CREATED",
+   "level": "ADMIN",
+   "desc": "prints the content of all the subscriptions for a subscriber where the state is not CREATED",
+   "params": [
+    {
+     "name": "subscriber_nodeid",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": "the nodeid of the subscriber"
+    }
+   ],
+   "proxy": "dhh",
+   "proxyName": "SFChatProxyForSubscription",
+   "category": "Server"
+  },
+  {
+   "word": "subscription_print_suppressed_update_propertyids",
+   "enum": "SUBSCRIPTION_PRINT_SUPPRESSED_UPDATE_PROPERTYIDS",
+   "level": "ADMIN",
+   "desc": "prints the propertyname of all the properties where its updates are being suppressed for all the stateobjects",
+   "params": [],
+   "proxy": "dhh",
+   "proxyName": "SFChatProxyForSubscription",
+   "category": "Server"
+  },
+  {
+   "word": "create_crafting_enchanting_ingredients",
+   "enum": "CREATE_CRAFTING_ENCHANTING_INGREDIENTS",
+   "level": "ADMIN",
+   "desc": "creates the crafting ingredients for a specified resource using a specified craftingenchanting skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the craftingenchanting skill to use"
+    },
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resource specifying the crafting recipe to use"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "create_crafting_ingredients",
+   "enum": "CREATE_CRAFTING_INGREDIENTS",
+   "level": "ADMIN",
+   "desc": "creates the crafting ingredients for a specified resource",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resource specifying the crafting recipe to use"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "create_teleport_rune_at_position",
+   "enum": "CREATE_TELEPORT_RUNE_AT_POSITION",
+   "level": "ADMIN",
+   "desc": "creates a teleport rune with a specified position",
+   "params": [
+    {
+     "name": "position",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the position to set in the teleport rune"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "create_teleport_rune_for_tile",
+   "enum": "CREATE_TELEPORT_RUNE_FOR_TILE",
+   "level": "ADMIN",
+   "desc": "creates a teleport rune with the predefined position for a specified tile",
+   "params": [
+    {
+     "name": "tile_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "name of the tile to use to get the position to set in the teleport rune"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "create_thaumaturgy_ingredients",
+   "enum": "CREATE_THAUMATURGY_INGREDIENTS",
+   "level": "ADMIN",
+   "desc": "creates the ingredients needed to test a specified thaumaturgy recipe",
+   "params": [
+    {
+     "name": "recipe_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the recipe to test"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip",
+   "enum": "EQUIP",
+   "level": "TRAINEE",
+   "desc": "creates a specified set of equipment for a player",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip_bank",
+   "enum": "EQUIP_BANK",
+   "level": "MASTER",
+   "desc": "creates a specified set of equipment for a bank",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip_bank_container",
+   "enum": "EQUIP_BANK_CONTAINER",
+   "level": "MASTER",
+   "desc": "creates a specified set of equipment put in a container for a bank",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip_clanvault",
+   "enum": "EQUIP_CLANVAULT",
+   "level": "ADMIN",
+   "desc": "creates a specified set of equipment for a clan",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip_clanvault_container",
+   "enum": "EQUIP_CLANVAULT_CONTAINER",
+   "level": "ADMIN",
+   "desc": "creates a specified set of equipment put in a container for a clan",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip_container",
+   "enum": "EQUIP_CONTAINER",
+   "level": "MASTER",
+   "desc": "creates a specified set of equipment put in a container for a player",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip_remote",
+   "enum": "EQUIP_REMOTE",
+   "level": "ADMIN",
+   "desc": "creates a specified set of equipment for a player where the equipment exists in a remote objectspace",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "equip_remote_container",
+   "enum": "EQUIP_REMOTE_CONTAINER",
+   "level": "ADMIN",
+   "desc": "creates a specified set of equipment put in a container for a player where the equipment exists in a remote objectspace",
+   "params": [
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the set of equipment to create"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "feature_add",
+   "enum": "FEATURE_ADD",
+   "level": "ADMIN",
+   "desc": "adds a specified feature to your player",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resourcename of the feature to add"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "feature_remove",
+   "enum": "FEATURE_REMOVE",
+   "level": "ADMIN",
+   "desc": "removes a specified feature from your player",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resourcename of the feature to remove"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "feature_set_haircolor",
+   "enum": "FEATURE_SET_HAIRCOLOR",
+   "level": "ADMIN",
+   "desc": "sets the haircolor of your player",
+   "params": [
+    {
+     "name": "hair_color",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the haircolor"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "feature_set_skincolor",
+   "enum": "FEATURE_SET_SKINCOLOR",
+   "level": "ADMIN",
+   "desc": "sets the skincolor of your player",
+   "params": [
+    {
+     "name": "skin_color",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the skincolor"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_backpack_clear",
+   "enum": "INVENTORY_BACKPACK_CLEAR",
+   "level": "LEAD",
+   "desc": "removes all the items from the backpack",
+   "params": [],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_clear",
+   "enum": "INVENTORY_CLEAR",
+   "level": "LEAD",
+   "desc": "removes all the items from the inventory",
+   "params": [],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_dump_client_content",
+   "enum": "INVENTORY_DUMP_CLIENT_CONTENT",
+   "level": "ADMIN",
+   "desc": "prints the content of the client inventory",
+   "params": [],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_dump_server_content",
+   "enum": "INVENTORY_DUMP_SERVER_CONTENT",
+   "level": "ADMIN",
+   "desc": "prints the content of the server inventory",
+   "params": [],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_print_max_weight",
+   "enum": "INVENTORY_PRINT_MAX_WEIGHT",
+   "level": "ADMIN",
+   "desc": "prints the max weight of an inventory",
+   "params": [],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_set_item_durability",
+   "enum": "INVENTORY_SET_ITEM_DURABILITY",
+   "level": "ADMIN",
+   "desc": "sets the durability of all items in the backpack that are descendants of the specified resource",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resource name that specifies the items to select"
+    },
+    {
+     "name": "durability",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the new durability of the items"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_set_max_weight",
+   "enum": "INVENTORY_SET_MAX_WEIGHT",
+   "level": "ADMIN",
+   "desc": "set the max weight of an inventory",
+   "params": [
+    {
+     "name": "max_weight",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the max weight of an inventory"
+    }
+   ],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "inventory_validate_client_items",
+   "enum": "INVENTORY_VALIDATE_CLIENT_ITEMS",
+   "level": "ADMIN",
+   "desc": "validates all the items in a client inventory",
+   "params": [],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "paperdoll_container_clear",
+   "enum": "PAPERDOLL_CONTAINER_CLEAR",
+   "level": "ADMIN",
+   "desc": "detaches all the items in the paperdoll container",
+   "params": [],
+   "proxy": "dra",
+   "proxyName": "SFChatProxyForInventory",
+   "category": "Items"
+  },
+  {
+   "word": "slotmachine_create",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "CreateSlotMachine",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "edz",
+   "proxyName": "SFChatProxySlotMachine",
+   "category": "Other"
+  },
+  {
+   "word": "list_emotes",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "",
+   "params": [],
+   "proxy": "eqy",
+   "proxyName": "SFChatProxyForEmotes",
+   "category": "Other"
+  },
+  {
+   "word": "shape_modify_sphere_shape_color",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "r",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "g",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "b",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "a",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "feh",
+   "proxyName": "SFChatProxyShapeObjects",
+   "category": "Other"
+  },
+  {
+   "word": "shape_modify_box_shape_color",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "r",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "g",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "b",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "a",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "feh",
+   "proxyName": "SFChatProxyShapeObjects",
+   "category": "Other"
+  },
+  {
+   "word": "shape_modify_3d_audio_shape_color",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "r",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "g",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "b",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "a",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "feh",
+   "proxyName": "SFChatProxyShapeObjects",
+   "category": "Other"
+  },
+  {
+   "word": "fortress_sea_create",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Create Sea Fortress",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fnk",
+   "proxyName": "SFChatProxyFortressSystem",
+   "category": "Other"
+  },
+  {
+   "word": "p_set_network_time_steps_delay",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_set_gravity",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamFloat",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_set_character_jump_height",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamFloat",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_print_contacts",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_print_stream_controllers",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_enable_simulation_spam",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamBool",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_enable_contact_spam",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamBool",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_enable_simulation",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamBool",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "p_set_max_non_contact_speed",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamFloat",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "fwx",
+   "proxyName": "SFChatProxyPhysics",
+   "category": "Other"
+  },
+  {
+   "word": "render_report_enable",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Enable",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gjm",
+   "proxyName": "SFChatProxyRenderReport",
+   "category": "Other"
+  },
+  {
+   "word": "level_report_enable",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Enable",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gjm",
+   "proxyName": "SFChatProxyRenderReport",
+   "category": "Other"
+  },
+  {
+   "word": "g_text",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_text",
+   "params": [
+    {
+     "name": "text",
+     "type": "STRING",
+     "optional": false,
+     "desc": "description of command g_text, parameter thetext"
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_sprite",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_sprite",
+   "params": [
+    {
+     "name": "texture",
+     "type": "STRING",
+     "optional": true,
+     "desc": "description of command g_sprite, parameter texture"
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_screenshot",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "take a screenshot",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_appplydevice",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_applydevice",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_togglewf",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "dont use this",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_veg_forceupdate",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "Forces a full vegetation update at current point",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_veg_applychanges",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Applies the vegetation variables that is set",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "crash_me",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_unload_effects",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "cam_play",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Plays a camera path defined in the filename given",
+   "params": [
+    {
+     "name": "filename",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Plays a camera path defined in the filename given"
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "a_city_load",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Load a city. (Admin command)",
+   "params": [
+    {
+     "name": "filename",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Load a city. (Admin command)"
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "sfx_reload",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_toggle_hands",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_ssao_regenerate_sphere",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_ssao_save_sphere",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_reload_shaders",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_shader_set_macro",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "MacroName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "MacroDefinition",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_shader_modify_macro",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "MacroName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "MacroDefinition",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_shader_delete_macro",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "MacroName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_shader_target_model",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Model",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_sm_farplane_percentage",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Percentage",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_sm_use_hardcoded_splits",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Bool",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_sm_splits",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "0",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "1",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "2",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "3",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_sm_deltas",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_sm_fadepercentstart",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Percentage",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_wireframe_on",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_wireframe_off",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "g_lod_override",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Level",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "gpu",
+   "proxyName": "SFChatProxyRenderingEngine",
+   "category": "Other"
+  },
+  {
+   "word": "bindstone_recall",
+   "enum": "BINDSTONE_RECALL",
+   "level": "PLAYER",
+   "desc": "teleports to the bindstone position",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "house_recall",
+   "enum": "HOUSE_RECALL",
+   "level": "PLAYER",
+   "desc": "teleports to the house position",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "stuck",
+   "enum": "STUCK",
+   "level": "PLAYER",
+   "desc": "makes the player unstuck",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "camera_toggle_unarmed_view",
+   "enum": "CAMERA_TOGGLE_UNARMED_VIEW",
+   "level": "EXPERIENCED",
+   "desc": "saves the current camera position and rotation",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_commit_suicide",
+   "enum": "ACTION_COMMIT_SUICIDE",
+   "level": "ADMIN",
+   "desc": "makes either your player or the targeted object commit suicide",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "action_create_pickup_spawner",
+   "enum": "ACTION_CREATE_PICKUP_SPAWNER",
+   "level": "ADMIN",
+   "desc": "creates a pickup spawner",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "action_dump_engine_data",
+   "enum": "ACTION_DUMP_ENGINE_DATA",
+   "level": "ADMIN",
+   "desc": "prints the content of the engine",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_dump_player_session_manager",
+   "enum": "ACTION_DUMP_PLAYER_SESSION_MANAGER",
+   "level": "ADMIN",
+   "desc": "prints the content of a playersessionmanager on the server",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_gank",
+   "enum": "ACTION_GANK",
+   "level": "ADMIN",
+   "desc": "ganks either your player or the targeted object",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "action_kill_external_object",
+   "enum": "ACTION_KILL_EXTERNAL_OBJECT",
+   "level": "ADMIN",
+   "desc": "kills either your mount or the targeted object's mount",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_perform_effect",
+   "enum": "ACTION_PERFORM_EFFECT",
+   "level": "ADMIN",
+   "desc": "performs a specified effect with a specified duration on either your player or the targeted object",
+   "params": [
+    {
+     "name": "effect_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the effect to perform"
+    },
+    {
+     "name": "duration",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the duration of the effect"
+    },
+    {
+     "name": "magnitude",
+     "type": "FLOAT",
+     "optional": true,
+     "desc": "the magnitude of the effect"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_perform_invulnerability_effect",
+   "enum": "ACTION_PERFORM_INVULNERABILITY_EFFECT",
+   "level": "ADMIN",
+   "desc": "makes either your player or the targeted object invulnerable for period of time",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_perform_slashing_damage",
+   "enum": "ACTION_PERFORM_SLASHING_DAMAGE",
+   "level": "ADMIN",
+   "desc": "performs a slashing effect on either your player or the targeted object",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_perform_slashing_effect",
+   "enum": "ACTION_PERFORM_SLASHING_EFFECT",
+   "level": "ADMIN",
+   "desc": "make either your player or the targeted object receive a slashing effect",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "action_revive",
+   "enum": "ACTION_REVIVE",
+   "level": "ADMIN",
+   "desc": "revives either your player or the targeted object",
+   "params": [
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "adm_make_game_master",
+   "enum": "ADM_MAKE_GAME_MASTER",
+   "level": "ADMIN",
+   "desc": "sets the access level of a specified player to game master",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player to change access level for"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "adm_set_player_access_level",
+   "enum": "ADM_SET_PLAYER_ACCESS_LEVEL",
+   "level": "ADMIN",
+   "desc": "sets the access level of a specified player to a specified level",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player to change access level for"
+    },
+    {
+     "name": "access_level_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name access level"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "camera_position_restore",
+   "enum": "CAMERA_POSITION_RESTORE",
+   "level": "ADMIN",
+   "desc": "sets the current camera position and rotation to the stored position and rotation",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "camera_position_save",
+   "enum": "CAMERA_POSITION_SAVE",
+   "level": "ADMIN",
+   "desc": "toggles whether or not unarmed weapon mode should use the first or third person camera view.",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "camera_speed_enable_progressive_update",
+   "enum": "CAMERA_SPEED_ENABLE_PROGRESSIVE_UPDATE",
+   "level": "TRAINEE",
+   "desc": "sets whether or not progressive update of the camera speed is enabled",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "camera_speed_set_fast",
+   "enum": "CAMERA_SPEED_SET_FAST",
+   "level": "TRAINEE",
+   "desc": "sets the new fast camera speed",
+   "params": [
+    {
+     "name": "fast_speed",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the new fast camera speed"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "camera_speed_set_max",
+   "enum": "CAMERA_SPEED_SET_MAX",
+   "level": "TRAINEE",
+   "desc": "sets the new maximum camera speed",
+   "params": [
+    {
+     "name": "max_speed",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the new maximum camera speed"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "camera_speed_set_normal",
+   "enum": "CAMERA_SPEED_SET_NORMAL",
+   "level": "TRAINEE",
+   "desc": "sets the new normal camera speed",
+   "params": [
+    {
+     "name": "normal_speed",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the new normal camera speed"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "camera_speed_set_slow",
+   "enum": "CAMERA_SPEED_SET_SLOW",
+   "level": "TRAINEE",
+   "desc": "sets the new slow camera speed",
+   "params": [
+    {
+     "name": "slow_speed",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the new slow camera speed"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "camera_speed_set_update_delta",
+   "enum": "CAMERA_SPEED_SET_UPDATE_DELTA",
+   "level": "TRAINEE",
+   "desc": "sets the new update delta value to use when either increasing or decreasing the camera speed",
+   "params": [
+    {
+     "name": "update_delta",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the new update delta"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "config_auto_parry",
+   "enum": "CONFIG_AUTO_PARRY",
+   "level": "ADMIN",
+   "desc": "sets whether or not to automatically parry all effects that can be parried",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_autostack_new_items",
+   "enum": "CONFIG_AUTOSTACK_NEW_ITEMS",
+   "level": "ADMIN",
+   "desc": "sets whether or not to autostack new items created by the equip chatcommands",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_do_decapitate",
+   "enum": "CONFIG_DO_DECAPITATE",
+   "level": "ADMIN",
+   "desc": "sets whether or not you will be decapitated the next time you are killed",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_do_headbash",
+   "enum": "CONFIG_DO_HEADBASH",
+   "level": "ADMIN",
+   "desc": "sets whether or not you will be headbashed the next time you are killed",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enable_admin_commands_in_standalone",
+   "enum": "CONFIG_ENABLE_ADMIN_COMMANDS_IN_STANDALONE",
+   "level": "ADMIN",
+   "desc": "sets whether or not admin commands can be used in standalone",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enable_any_regeneration",
+   "enum": "CONFIG_ENABLE_ANY_REGENERATION",
+   "level": "ADMIN",
+   "desc": "sets whether or not regeneration of any attribute is enabled for an object",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enable_global_regeneration",
+   "enum": "CONFIG_ENABLE_GLOBAL_REGENERATION",
+   "level": "ADMIN",
+   "desc": "sets whether or not global regeneration is enabled",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enable_health_regeneration",
+   "enum": "CONFIG_ENABLE_HEALTH_REGENERATION",
+   "level": "ADMIN",
+   "desc": "sets whether or not regeneration of health is enabled for an object",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    },
+    {
+     "name": "send_to_self",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "send message to myself or to targeted object"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enable_monsters_enter_gankmode",
+   "enum": "CONFIG_ENABLE_MONSTERS_ENTER_GANKMODE",
+   "level": "ADMIN",
+   "desc": "sets whether or not monsters can enter gankmode when they die",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enable_self_damage_affecting_alignment_suspicious",
+   "enum": "CONFIG_ENABLE_SELF_DAMAGE_AFFECTING_ALIGNMENT_SUSPICIOUS",
+   "level": "ADMIN",
+   "desc": "sets whether or not self damage will affect your alignment_suspicious",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enter_death",
+   "enum": "CONFIG_ENTER_DEATH",
+   "level": "ADMIN",
+   "desc": "sets whether or not you will always die and never enter gankmode when you are killed",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_enter_gankmode",
+   "enum": "CONFIG_ENTER_GANKMODE",
+   "level": "ADMIN",
+   "desc": "sets whether or not you will always enter gankmode when you are killed",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_override_charging_timers",
+   "enum": "CONFIG_OVERRIDE_CHARGING_TIMERS",
+   "level": "ADMIN",
+   "desc": "sets whether or not the performing timer for the enchantment skill should be overrided in order to reduce its length",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_override_enchantment_timer",
+   "enum": "CONFIG_OVERRIDE_ENCHANTMENT_TIMER",
+   "level": "ADMIN",
+   "desc": "sets whether or not the performing timer for the enchantment skill should be overrided in order to reduce its length",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_override_recall_timers",
+   "enum": "CONFIG_OVERRIDE_RECALL_TIMERS",
+   "level": "ADMIN",
+   "desc": "sets whether or not all recall timers for skills should be overrided in order to reduce their length",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_override_restart_blocking_timers",
+   "enum": "CONFIG_OVERRIDE_RESTART_BLOCKING_TIMERS",
+   "level": "ADMIN",
+   "desc": "sets whether or not all restart blocking timers for skills should be overrided in order to reduce their length",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_override_teleport_timers",
+   "enum": "CONFIG_OVERRIDE_TELEPORT_TIMERS",
+   "level": "ADMIN",
+   "desc": "sets whether or not the performing timers for the teleport skills should be overrided in order to reduce their length",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_perform_effect_convert_to_permanent_modification",
+   "enum": "CONFIG_PERFORM_EFFECT_CONVERT_TO_PERMANENT_MODIFICATION",
+   "level": "ADMIN",
+   "desc": "sets whether or not the value of modifiers created by the action_perform_effect chatcommand should be permanently added to the attribute when the modifiers are removed",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_perform_effect_tick_to_change_value",
+   "enum": "CONFIG_PERFORM_EFFECT_TICK_TO_CHANGE_VALUE",
+   "level": "ADMIN",
+   "desc": "sets whether or not to tick modifiers created by the action_perform_effect chatcommand",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_perform_effect_use_layer_stackable",
+   "enum": "CONFIG_PERFORM_EFFECT_USE_LAYER_STACKABLE",
+   "level": "ADMIN",
+   "desc": "sets whether to put modifiers created by the action_perform_effect chatcommand in layer_stackable or layer_magical_negative/layer_magical_positive",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_skip_invulnerability_after_spawning",
+   "enum": "CONFIG_SKIP_INVULNERABILITY_AFTER_SPAWNING",
+   "level": "ADMIN",
+   "desc": "sets whether or not we should skip making a player invulnerable after spawning",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_print_values",
+   "enum": "CONFIG_PRINT_VALUES",
+   "level": "ADMIN",
+   "desc": "prints the values of all the gamelogic config options",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_target_self",
+   "enum": "CONFIG_TARGET_SELF",
+   "level": "ADMIN",
+   "desc": "sets whether or not you will be the predefined target of skills",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_use_common_weapon_property_values",
+   "enum": "CONFIG_USE_COMMON_WEAPON_PROPERTY_VALUES",
+   "level": "ADMIN",
+   "desc": "sets whether or not common weapon property values should be used for all melee weapons",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_use_short_corpse_timer",
+   "enum": "CONFIG_USE_SHORT_CORPSE_TIMER",
+   "level": "ADMIN",
+   "desc": "sets whether or not a corpse should use the short and not the long timer",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_use_short_gankmode_timer",
+   "enum": "CONFIG_USE_SHORT_GANKMODE_TIMER",
+   "level": "ADMIN",
+   "desc": "sets whether or not a creature should use the short and not the long gankmode timer",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "config_visualize_target_harvesting",
+   "enum": "CONFIG_VISUALIZE_TARGET_HARVESTING",
+   "level": "ADMIN",
+   "desc": "sets whether or not target harvesting should be visualized",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Server"
+  },
+  {
+   "word": "change_global_loot_time_interval",
+   "enum": "CHANGE_GLOBAL_LOOT_TIME_INTERVAL",
+   "level": "ADMIN",
+   "desc": "sets the interval time for dropping phat l00t",
+   "params": [
+    {
+     "name": "interval",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the interval (in minutes) between drops. Set to -1 for defaults"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "gm_ban",
+   "enum": "GM_BAN",
+   "level": "EXPERIENCED",
+   "desc": "kicks and bans a specified player",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player to ban"
+    },
+    {
+     "name": "duration",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the duration of the ban, e.g. 10m / 3h / 7d / 2w"
+    },
+    {
+     "name": "message",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the message shown to the banned player"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_force_recall_of_player",
+   "enum": "GM_FORCE_RECALL_OF_PLAYER",
+   "level": "SHIFTLEAD",
+   "desc": "forces a recall of a specified player to the current position of the game master",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player to recall"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_godmode",
+   "enum": "GM_GODMODE",
+   "level": "TRAINEE",
+   "desc": "sets the godmode of either the game master or another specified player",
+   "params": [
+    {
+     "name": "godmode",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of godmode"
+    },
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the name of the player to change the godmode of"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_invisibility",
+   "enum": "GM_INVISIBILITY",
+   "level": "TRAINEE",
+   "desc": "sets the invisibility of the game master",
+   "params": [
+    {
+     "name": "invisible",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new invisibility state"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_trial_account",
+   "enum": "GM_TRIAL_ACCOUNT",
+   "level": "ADMIN",
+   "desc": "queries or sets the trial-account status of a specific player",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player to query or set the trial-account status of"
+    },
+    {
+     "name": "trial",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "the new trial account state to set"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_kick",
+   "enum": "GM_KICK",
+   "level": "NOOB",
+   "desc": "kicks a specified player",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player to kick"
+    },
+    {
+     "name": "message",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message shown to the kicked player"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_recall_of_player",
+   "enum": "GM_RECALL_OF_PLAYER",
+   "level": "NOOB",
+   "desc": "requests a recall of a specified player to the current position of the game master",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the player to recall"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_reset_camp_flag",
+   "enum": "GM_RESET_CAMP_FLAG",
+   "level": "LEAD",
+   "desc": "resets the camp flag for a player so that he respawns at his bindstone",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the player to kick"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_teleport_to_player",
+   "enum": "GM_TELEPORT_TO_PLAYER",
+   "level": "NOOB",
+   "desc": "teleports the game master to the current position of a specified player",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the player to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_teleport_to_position",
+   "enum": "GM_TELEPORT_TO_POSITION",
+   "level": "NOOB",
+   "desc": "teleports the game master to a specified position",
+   "params": [
+    {
+     "name": "position",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the position to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_teleport_to_coord",
+   "enum": "GM_TELEPORT_TO_COORD",
+   "level": "NOOB",
+   "desc": "teleports the game master to a specified coordinate",
+   "params": [
+    {
+     "name": "coordinate",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the coordinate to teleport to, format: 1'2W 3'4S"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_teleport_to_tile",
+   "enum": "GM_TELEPORT_TO_TILE",
+   "level": "NOOB",
+   "desc": "teleports the game master to a specified tile",
+   "params": [
+    {
+     "name": "tile_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the tile to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_teleport_to_city",
+   "enum": "GM_TELEPORT_TO_CITY",
+   "level": "NOOB",
+   "desc": "teleports the game master to a specified player city",
+   "params": [
+    {
+     "name": "city_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the city to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_quick_teleport_to_player",
+   "enum": "GM_QUICK_TELEPORT_TO_PLAYER",
+   "level": "EXPERIENCED",
+   "desc": "teleports the game master to the current position of a specified player",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the player to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_area_message",
+   "enum": "GM_AREA_MESSAGE",
+   "level": "ADMIN",
+   "desc": "Sends a system message to all players in an area",
+   "params": [
+    {
+     "name": "position",
+     "type": "STRING",
+     "optional": false,
+     "desc": "coordinates"
+    },
+    {
+     "name": "radius",
+     "type": "STRING",
+     "optional": false,
+     "desc": "sphere radius"
+    },
+    {
+     "name": "message",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "message"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_quick_teleport_to_position",
+   "enum": "GM_QUICK_TELEPORT_TO_POSITION",
+   "level": "EXPERIENCED",
+   "desc": "teleports the game master to a specified position",
+   "params": [
+    {
+     "name": "position",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the position to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_quick_teleport_to_coord",
+   "enum": "GM_QUICK_TELEPORT_TO_COORD",
+   "level": "EXPERIENCED",
+   "desc": "teleports the game master to a specified coordinate",
+   "params": [
+    {
+     "name": "coordinate",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the coordinate to teleport to, format: 1'2W 3'4S"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_quick_teleport_to_tile",
+   "enum": "GM_QUICK_TELEPORT_TO_TILE",
+   "level": "EXPERIENCED",
+   "desc": "teleports the game master to a specified tile",
+   "params": [
+    {
+     "name": "tile_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the tile to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_quick_teleport_to_city",
+   "enum": "GM_QUICK_TELEPORT_TO_CITY",
+   "level": "EXPERIENCED",
+   "desc": "teleports the game master to a specified player city",
+   "params": [
+    {
+     "name": "city_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the city to teleport to"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Teleport"
+  },
+  {
+   "word": "gm_jump",
+   "enum": "GM_JUMP",
+   "level": "EXPERIENCED",
+   "desc": "jumps the game master a specified distance in the looked at direction (Max 1000)",
+   "params": [
+    {
+     "name": "jump_distance",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the distance to jump the player (Max 1000)"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_monitor_enable",
+   "enum": "GM_MONITOR_ENABLE",
+   "level": "EXPERIENCED",
+   "desc": "enables anticheat monitoring of a player",
+   "params": [
+    {
+     "name": "monitor_types",
+     "type": "STRING",
+     "optional": false,
+     "desc": "comma-separated list of monitor types: all,cfunc,plog"
+    },
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the character to monitor"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_monitor_disable",
+   "enum": "GM_MONITOR_DISABLE",
+   "level": "EXPERIENCED",
+   "desc": "disables anticheat monitoring of a player",
+   "params": [
+    {
+     "name": "monitor_types",
+     "type": "STRING",
+     "optional": false,
+     "desc": "comma-separated list of monitor types: all,cfunc,plog"
+    },
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the character to stop monitoring"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_monitor_list",
+   "enum": "GM_MONITOR_LIST",
+   "level": "EXPERIENCED",
+   "desc": "list anticheat monitors",
+   "params": [
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": true,
+     "desc": "the name of the character to check for monitors"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_player_monitor",
+   "enum": "GM_PLAYER_MONITOR",
+   "level": "EXPERIENCED",
+   "desc": "toggle manual monitoring of a player",
+   "params": [
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the character to monitor"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_player_item_list",
+   "enum": "GM_PLAYER_ITEM_LIST",
+   "level": "LEAD",
+   "desc": "show all items belonging to a character",
+   "params": [
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the character"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_popup_tell",
+   "enum": "GM_POPUP_TELL",
+   "level": "TRAINEE",
+   "desc": "send a popup tell to a player",
+   "params": [
+    {
+     "name": "character_first_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the first name of the character"
+    },
+    {
+     "name": "character_last_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the last name of the character"
+    },
+    {
+     "name": "message",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the message"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_attach",
+   "enum": "GM_ATTACH",
+   "level": "EXPERIENCED",
+   "desc": "attach to a player",
+   "params": [
+    {
+     "name": "character_first_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the first name of the character"
+    },
+    {
+     "name": "character_last_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the last name of the character"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_player_change_name",
+   "enum": "GM_PLAYER_CHANGE_NAME",
+   "level": "MASTER",
+   "desc": "change the name of a player",
+   "params": [
+    {
+     "name": "character_first_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the first name of the character"
+    },
+    {
+     "name": "character_last_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the last name of the character"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_detach",
+   "enum": "GM_DETACH",
+   "level": "EXPERIENCED",
+   "desc": "detach from player",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clearitems",
+   "enum": "GM_CLEARITEMS",
+   "level": "MASTER",
+   "desc": "delete all items from a player",
+   "params": [
+    {
+     "name": "character_first_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the first name of the character"
+    },
+    {
+     "name": "character_last_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the last name of the character"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_set_newbie_protection",
+   "enum": "GM_SET_NEWBIE_PROTECTION",
+   "level": "MASTER",
+   "desc": "set the remaining newbie protection time for a character",
+   "params": [
+    {
+     "name": "time",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": "number of seconds"
+    },
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the character"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_enable_newbie_protection",
+   "enum": "GM_ENABLE_NEWBIE_PROTECTION",
+   "level": "MASTER",
+   "desc": "enable newbie protection for a character",
+   "params": [
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the character"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_disable_newbie_protection",
+   "enum": "GM_DISABLE_NEWBIE_PROTECTION",
+   "level": "MASTER",
+   "desc": "disable newbie protection for a character",
+   "params": [
+    {
+     "name": "character_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the character"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_list_players",
+   "enum": "GM_LIST_PLAYERS",
+   "level": "TRAINEE",
+   "desc": "list the 10 first player names containing a string",
+   "params": [
+    {
+     "name": "character_name_substring",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the string to search for"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_play_monster",
+   "enum": "GM_PLAY_MONSTER",
+   "level": "GAME_MASTER_01",
+   "desc": "lets the player control a specified monster",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resourcename of the monster"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_play_monster_no_more",
+   "enum": "GM_PLAY_MONSTER_NO_MORE",
+   "level": "GAME_MASTER_01",
+   "desc": "stops the playing of the current monster",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_notify_enable",
+   "enum": "GM_NOTIFY_ENABLE",
+   "level": "EXPERIENCED",
+   "desc": "enables notification of on/off-line status for an account/character",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the account/character to enable notification of on/off-line state changes for"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_notify_disable",
+   "enum": "GM_NOTIFY_DISABLE",
+   "level": "EXPERIENCED",
+   "desc": "enables notification of on/off-line status for an account/character",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the account/character to disable notification of on/off-line state changes for"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clan_info",
+   "enum": "GM_CLAN_INFO",
+   "level": "NOOB",
+   "desc": "retrieves an overview of a specific clan",
+   "params": [
+    {
+     "name": "clan_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the clan to recieve overview information about"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clan_members",
+   "enum": "GM_CLAN_MEMBERS",
+   "level": "NOOB",
+   "desc": "retrieves information about memebers of a specific clan",
+   "params": [
+    {
+     "name": "clan_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the clan to receive member information about"
+    },
+    {
+     "name": "list_size",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": "the maximum number of clan members to list (default: 10, max: 500)"
+    },
+    {
+     "name": "start_index",
+     "type": "FLOAT",
+     "optional": true,
+     "desc": "the one-based integral start index to begin listing members from"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clan_relations",
+   "enum": "GM_CLAN_RELATIONS",
+   "level": "NOOB",
+   "desc": "retrieves information about the relationships of a specific clan",
+   "params": [
+    {
+     "name": "clan_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the clan to receive relationship information about"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clan_holdings",
+   "enum": "GM_CLAN_HOLDINGS",
+   "level": "NOOB",
+   "desc": "retrieves information about the holdings of a specific clan",
+   "params": [
+    {
+     "name": "clan_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the clan to receive holdings information about"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clancity_owner",
+   "enum": "GM_CLANCITY_OWNER",
+   "level": "NOOB",
+   "desc": "displays the current owner of a specified clan city/cities",
+   "params": [
+    {
+     "name": "city_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name, or partial name, of the city to display the owner of (city name can be partial - to use a regex search pattern, start parameter with 'regex:', without the 's)"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clancity_history",
+   "enum": "GM_CLANCITY_HISTORY",
+   "level": "NOOB",
+   "desc": "displays a list of all ownership changes for a specified city",
+   "params": [
+    {
+     "name": "city_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the city to display the ownership history of"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clancity_bindstone",
+   "enum": "GM_CLANCITY_BINDSTONE",
+   "level": "NOOB",
+   "desc": "displays a list of all players currently bound to a clan city's bindstone",
+   "params": [
+    {
+     "name": "city_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the city to list the players that are currently bound to its bindstone"
+    },
+    {
+     "name": "list_size",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": "the maximum number of bound players to list (default: 10, max: 500)"
+    },
+    {
+     "name": "start_index",
+     "type": "FLOAT",
+     "optional": true,
+     "desc": "the one-based integral start index to begin listing bound players from"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_player_bindstone",
+   "enum": "GM_PLAYER_BINDSTONE",
+   "level": "NOOB",
+   "desc": "displays the name of the bindstone that a specified player is currently bound to",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of the player whose currently binded bindstone's name should be displayed"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_inventory_query_player",
+   "enum": "GM_INVENTORY_QUERY_PLAYER",
+   "level": "NOOB",
+   "desc": "determines if a specified resource is currently in a specified player's inventory",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player whose inventory should be searched for the resource item"
+    },
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the resource to search the players inventory for the presence of"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_inventory_list_player",
+   "enum": "GM_INVENTORY_LIST_PLAYER",
+   "level": "EXPERIENCED",
+   "desc": "lists the entire contents of a specified player's inventory",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the player whose inventory contents should be listed"
+    },
+    {
+     "name": "inventory_source",
+     "type": "STRING",
+     "optional": true,
+     "desc": "indicates which inventory source should be listed, either 'all', 'backpack', 'bank', 'clanvault', 'housevault' or 'housevendor' (default 'all')"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_inventory_query_clan",
+   "enum": "GM_INVENTORY_QUERY_CLAN",
+   "level": "NOOB",
+   "desc": "determines if a specified resource is currently in a specified clan's vault",
+   "params": [
+    {
+     "name": "clan_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the clan whose vault should be searched for the resource item"
+    },
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the resource to search the clan's vault for the presence of"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_inventory_list_clan",
+   "enum": "GM_INVENTORY_LIST_CLAN",
+   "level": "EXPERIENCED",
+   "desc": "lists the entire contents of a specified clan's vault",
+   "params": [
+    {
+     "name": "clan_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the clan whose vault contents should be listed"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "gm_seafortress_info",
+   "enum": "GM_SEAFORTRESS_INFO",
+   "level": "NOOB",
+   "desc": "lists the current clan owners and remaining invulnerability times of all sea-fortresses",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "set_camp",
+   "enum": "SET_CAMP",
+   "level": "ADMIN",
+   "desc": "sets camp for the player",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "set_player_name",
+   "enum": "SET_PLAYER_NAME",
+   "level": "ADMIN",
+   "desc": "sets the player's first and last name",
+   "params": [
+    {
+     "name": "first_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the new first name"
+    },
+    {
+     "name": "last_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the new last name"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Player"
+  },
+  {
+   "word": "spawn_corpse",
+   "enum": "SPAWN_CORPSE",
+   "level": "ADMIN",
+   "desc": "spawns a corpse for a specified creature",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resource to spawn a corpse for"
+    },
+    {
+     "name": "equipment_list",
+     "type": "STRING",
+     "optional": true,
+     "desc": "set of items to spawn in the corpse"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "spawn_monster",
+   "enum": "SPAWN_MONSTER",
+   "level": "ADMIN",
+   "desc": "spawns a specified monster",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the monster to spawn"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "spawn_monsters",
+   "enum": "SPAWN_MONSTERS",
+   "level": "ADMIN",
+   "desc": "spawns all monsters under the specified node in the resourcetree",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the monster to spawn"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "spawn_resource",
+   "enum": "SPAWN_RESOURCE",
+   "level": "ADMIN",
+   "desc": "spawns a specified resource",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resource to spawn"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "spawn_resource_mesh",
+   "enum": "SPAWN_RESOURCE_MESH",
+   "level": "ADMIN",
+   "desc": "spawns the meshobject for a specified resource",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the resource to spawn a meshobject for"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "spawn_wildlife",
+   "enum": "SPAWN_WILDLIFE",
+   "level": "ADMIN",
+   "desc": "spawns a specified wildlife",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the wildlife to spawn"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Spawn"
+  },
+  {
+   "word": "specialeffect_dump_all",
+   "enum": "SPECIALEFFECT_DUMP_ALL",
+   "level": "ADMIN",
+   "desc": "logs all active specialeffects",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "specialeffect_set_enable_creation",
+   "enum": "SPECIALEFFECT_SET_ENABLE_CREATION",
+   "level": "ADMIN",
+   "desc": "sets whether or not specialeffects should be started on a node",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "specialeffect_show_access_level_sfx_for_all",
+   "enum": "SPECIALEFFECT_SHOW_ACCESS_LEVEL_SFX_FOR_ALL",
+   "level": "ADMIN",
+   "desc": "sets whether or not to show the access level specialeffect for all players",
+   "params": [
+    {
+     "name": "boolean_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "specialeffect_start",
+   "enum": "SPECIALEFFECT_START",
+   "level": "ADMIN",
+   "desc": "starts a specified specialeffect",
+   "params": [
+    {
+     "name": "specialeffectname",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the specialeffect to start"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "specialeffect_start_main",
+   "enum": "SPECIALEFFECT_START_MAIN",
+   "level": "ADMIN",
+   "desc": "starts a specified main specialeffect",
+   "params": [
+    {
+     "name": "specialeffectname",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the specialeffect to start"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "specialeffect_toggle_access_level_sfx",
+   "enum": "SPECIALEFFECT_TOGGLE_ACCESS_LEVEL_SFX",
+   "level": "ADMIN",
+   "desc": "toggles the access level specialeffect",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "transaction_trigger_default_failure",
+   "enum": "TRANSACTION_TRIGGER_DEFAULT_FAILURE",
+   "level": "ADMIN",
+   "desc": "sets in what way transactions should be triggered to fail.",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "transaction_trigger_failure",
+   "enum": "TRANSACTION_TRIGGER_FAILURE",
+   "level": "ADMIN",
+   "desc": "sets whether or not to trigger transactions to fail",
+   "params": [
+    {
+     "name": "config_value",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the config option"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "xml_attribute_info_harvester",
+   "enum": "XML_ATTRIBUTE_INFO_HARVESTER",
+   "level": "ADMIN",
+   "desc": "starts the attributeinfoharvester tool",
+   "params": [
+    {
+     "name": "write_to_file",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": "specifies whether or not the harvested info should be written to a file"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "xml_reload_missile_info_list",
+   "enum": "XML_RELOAD_MISSILE_INFO_LIST",
+   "level": "ADMIN",
+   "desc": "reloads the missileinfolist.xml",
+   "params": [],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "xml_verify_resource",
+   "enum": "XML_VERIFY_RESOURCE",
+   "level": "ADMIN",
+   "desc": "verifies the resourcefiles of all descendants of a specified resource",
+   "params": [
+    {
+     "name": "resource_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "name of the resource to verify"
+    }
+   ],
+   "proxy": "hba",
+   "proxyName": "SFChatProxyForGamelogic",
+   "category": "Debug"
+  },
+  {
+   "word": "skill_add_to_player",
+   "enum": "SKILL_ADD_TO_PLAYER",
+   "level": "MASTER",
+   "desc": "adds the specified skill to a player",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    },
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of a character"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_set_level_for_player",
+   "enum": "SKILL_SET_LEVEL_FOR_PLAYER",
+   "level": "MASTER",
+   "desc": "sets the level of the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    },
+    {
+     "name": "skill_level",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the level of the skill"
+    },
+    {
+     "name": "player_name",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the name of a character"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_add",
+   "enum": "SKILL_ADD",
+   "level": "TRAINEE",
+   "desc": "adds the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    },
+    {
+     "name": "skill_level",
+     "type": "FLOAT",
+     "optional": true,
+     "desc": "the level of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_add_all",
+   "enum": "SKILL_ADD_ALL",
+   "level": "ADMIN",
+   "desc": "adds all the skills the player does not have",
+   "params": [
+    {
+     "name": "skill_level",
+     "type": "FLOAT",
+     "optional": true,
+     "desc": "the level of the skills"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_always_fail",
+   "enum": "SKILL_ALWAYS_FAIL",
+   "level": "ADMIN",
+   "desc": "configures the specified skill to always fail",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_always_fail_all",
+   "enum": "SKILL_ALWAYS_FAIL_ALL",
+   "level": "ADMIN",
+   "desc": "configures all the skills to always fail",
+   "params": [],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_always_succeed",
+   "enum": "SKILL_ALWAYS_SUCCEED",
+   "level": "ADMIN",
+   "desc": "configures the specified skill to always succeed",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_always_succeed_all",
+   "enum": "SKILL_ALWAYS_SUCCEED_ALL",
+   "level": "ADMIN",
+   "desc": "configures all the skills to always succeed",
+   "params": [],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_extension_add",
+   "enum": "SKILL_EXTENSION_ADD",
+   "level": "ADMIN",
+   "desc": "add the specified skillextension to the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    },
+    {
+     "name": "skill_extension_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skillextension"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_extension_print",
+   "enum": "SKILL_EXTENSION_PRINT",
+   "level": "ADMIN",
+   "desc": "prints all the skillextensions for the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_extension_print_available",
+   "enum": "SKILL_EXTENSION_PRINT_AVAILABLE",
+   "level": "ADMIN",
+   "desc": "prints all the available skillextensions for the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_extension_remove",
+   "enum": "SKILL_EXTENSION_REMOVE",
+   "level": "ADMIN",
+   "desc": "removes the specified skillextension from the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    },
+    {
+     "name": "skill_extension_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skillextension"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_print_level",
+   "enum": "SKILL_PRINT_LEVEL",
+   "level": "ADMIN",
+   "desc": "prints the level of the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_remove_cooldown_timers",
+   "enum": "SKILL_REMOVE_COOLDOWN_TIMERS",
+   "level": "ADMIN",
+   "desc": "removes all the cooldown timers created for the specified skill",
+   "params": [],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_remove_skill_check_rules",
+   "enum": "SKILL_REMOVE_SKILL_CHECK_RULES",
+   "level": "ADMIN",
+   "desc": "removes all the rules set making skills either fail or succeed",
+   "params": [],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_set_level",
+   "enum": "SKILL_SET_LEVEL",
+   "level": "TRAINEE",
+   "desc": "sets the level of the specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    },
+    {
+     "name": "skill_level",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the level of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_set_level_for_all",
+   "enum": "SKILL_SET_LEVEL_FOR_ALL",
+   "level": "ADMIN",
+   "desc": "sets the level of all the skills",
+   "params": [
+    {
+     "name": "skill_level",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the level of the skills"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_set_max_level",
+   "enum": "SKILL_SET_MAX_LEVEL",
+   "level": "ADMIN",
+   "desc": "sets the level of the specified skill to its max level",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_set_min_level",
+   "enum": "SKILL_SET_MIN_LEVEL",
+   "level": "ADMIN",
+   "desc": "sets the level of the specified skill to its min level",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the name of the skill"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_set_power_group_for_all",
+   "enum": "SKILL_SET_POWER_GROUP_FOR_ALL",
+   "level": "ADMIN",
+   "desc": "sets the power group and then indirectly the level for all the skills",
+   "params": [
+    {
+     "name": "power group",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": "the power group from which the new level is computed"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_set_synchronized_state_change_value",
+   "enum": "SKILL_SET_SYNCHRONIZED_STATE_CHANGE_VALUE",
+   "level": "ADMIN",
+   "desc": "sets the synchronized state change value for a specified skill",
+   "params": [
+    {
+     "name": "skill_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the skill to modify"
+    },
+    {
+     "name": "state_change_value",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "the new synchronized state change value"
+    }
+   ],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "skill_stop_all",
+   "enum": "SKILL_STOP_ALL",
+   "level": "ADMIN",
+   "desc": "stops all the skills currently running",
+   "params": [],
+   "proxy": "hlg",
+   "proxyName": "SFChatProxyForSkill",
+   "category": "Skills"
+  },
+  {
+   "word": "village_create",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "CreateVillage",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "hxw",
+   "proxyName": "SFChatProxyPlayerVillage",
+   "category": "Other"
+  },
+  {
+   "word": "help",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "get help on all commands or on a specific command",
+   "params": [
+    {
+     "name": "command",
+     "type": "STRING",
+     "optional": true,
+     "desc": "name of command to get help on"
+    }
+   ],
+   "proxy": "iwg",
+   "proxyName": "SFChatProxyChatInterpreter",
+   "category": "Debug"
+  },
+  {
+   "word": "exec",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "execute an external script",
+   "params": [
+    {
+     "name": "filename",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the filename of the script to execute"
+    }
+   ],
+   "proxy": "iwg",
+   "proxyName": "SFChatProxyChatInterpreter",
+   "category": "Debug"
+  },
+  {
+   "word": "clear",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "clear the chat log",
+   "params": [],
+   "proxy": "iwg",
+   "proxyName": "SFChatProxyChatInterpreter",
+   "category": "Debug"
+  },
+  {
+   "word": "quit",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "quit the game",
+   "params": [],
+   "proxy": "iwg",
+   "proxyName": "SFChatProxyChatInterpreter",
+   "category": "Debug"
+  },
+  {
+   "word": "log",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "add an entry to the log",
+   "params": [
+    {
+     "name": "text",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "the text to add to the log"
+    }
+   ],
+   "proxy": "iwg",
+   "proxyName": "SFChatProxyChatInterpreter",
+   "category": "Debug"
+  },
+  {
+   "word": "quest_list_active",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_text",
+   "params": [],
+   "proxy": "jdd",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "quest_list_solved",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_sprite",
+   "params": [],
+   "proxy": "jdd",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "quest_list_vendors",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_sprite",
+   "params": [],
+   "proxy": "jdd",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "quest_list_quest_on_vendor",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_sprite",
+   "params": [
+    {
+     "name": "VendorName",
+     "type": "STRING",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "jdd",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "quest_list_quest_details",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_sprite",
+   "params": [
+    {
+     "name": "QuestName",
+     "type": "STRING",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "jdd",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "quest_set_quest_reqs_check",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_sprite",
+   "params": [
+    {
+     "name": "CheckRequirements",
+     "type": "STRING",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "jdd",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "achievement_add",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "description of command g_sprite",
+   "params": [
+    {
+     "name": "ResourceType",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "jdd",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "clan_create",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Create Clan",
+   "params": [
+    {
+     "name": "CreateClan",
+     "type": "STRING",
+     "optional": false,
+     "desc": "ClanName"
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "clan_change_accesslevel",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Change AccessLevel",
+   "params": [
+    {
+     "name": "ChangeAccessLevel",
+     "type": "STRING",
+     "optional": false,
+     "desc": "AccessLevel"
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "clan_change_politics",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "PoliticsTypes",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "clan_diplomacy",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ClanName A",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "ClanName B",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "PoliticsTypes",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "clan_switch_clans",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ClanNumber",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "clan_toggle_display",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "",
+   "params": [],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clan_set_player_rank",
+   "enum": null,
+   "level": "MASTER",
+   "desc": "",
+   "params": [
+    {
+     "name": "Clanname",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "FirstName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "LastName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Rank",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clan_print_player_rank",
+   "enum": null,
+   "level": "NOOB",
+   "desc": "",
+   "params": [
+    {
+     "name": "Clanname",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "FirstName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "LastName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "gm_clan_print_supreme_generals",
+   "enum": null,
+   "level": "NOOB",
+   "desc": "",
+   "params": [
+    {
+     "name": "Clanname",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "jhl",
+   "proxyName": "SFChatCommandParameter",
+   "category": "Player"
+  },
+  {
+   "word": "gui_persist_save",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "save gui persistance information",
+   "params": [],
+   "proxy": "kgk",
+   "proxyName": "SFChatProxyForGui",
+   "category": "Debug"
+  },
+  {
+   "word": "gui_persist_load",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "load gui persistance information",
+   "params": [],
+   "proxy": "kgk",
+   "proxyName": "SFChatProxyForGui",
+   "category": "Debug"
+  },
+  {
+   "word": "gui_clear_chat_history",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "clear the history of typed chat commands",
+   "params": [],
+   "proxy": "kgk",
+   "proxyName": "SFChatProxyForGui",
+   "category": "Debug"
+  },
+  {
+   "word": "env_fog_end",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "FOG_END",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_fog_start",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "FOG_END",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_ambient_multiplier",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "FOG_END",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_sun",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_sun_rot",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_meteor_belt",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_wind_direction",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_wind_speed",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "DENSITY",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_rain",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "DENSITY",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_snow",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "DENSITY",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_stardome",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_cloud_color",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "r",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "g",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "b",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_atmosphere_color",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "r",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "g",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "b",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_cloud_cover",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "Foat Value",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_cloud_thickness",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "Foat Value",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_fog_color",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "r",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "g",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "b",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_fog_density",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "Foat Value",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_sun_color",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "r",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "g",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "b",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_moon_blue_rot",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_moon_red_rot",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_moon_ghost_rot",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Toggles sun rotation",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_load",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Plays a camera path defined in the filename given",
+   "params": [
+    {
+     "name": "filename",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Load an environment file."
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_config",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "Percentage",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_enable",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "toggle",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "env_set",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "filename",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Load an environment file."
+    }
+   ],
+   "proxy": "kjp",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "bind",
+   "enum": null,
+   "level": "PLAYER",
+   "desc": "bind a keystroke to an action",
+   "params": [
+    {
+     "name": "key",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the key to bind, e.g. \\\"f1\\\" or \\\"Alt+g\\\"."
+    },
+    {
+     "name": "command",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the command to bind the key to, or nothing to unbind the key."
+    }
+   ],
+   "proxy": "kla",
+   "proxyName": "SFChatProxyForInput",
+   "category": "Debug"
+  },
+  {
+   "word": "external_object_cam_pos_x",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Modify External CamPos X",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "X"
+    }
+   ],
+   "proxy": "knf",
+   "proxyName": "SFVector3",
+   "category": "Other"
+  },
+  {
+   "word": "external_object_cam_pos_y",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Modify External CamPos Y",
+   "params": [
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "Y"
+    }
+   ],
+   "proxy": "knf",
+   "proxyName": "SFVector3",
+   "category": "Other"
+  },
+  {
+   "word": "external_object_cam_pos_z",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Modify External CamPos Z",
+   "params": [
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "Z"
+    }
+   ],
+   "proxy": "knf",
+   "proxyName": "SFVector3",
+   "category": "Other"
+  },
+  {
+   "word": "external_object_cam_rot_x",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Modify External CamRot X",
+   "params": [
+    {
+     "name": "X",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "X"
+    }
+   ],
+   "proxy": "knf",
+   "proxyName": "SFVector3",
+   "category": "Other"
+  },
+  {
+   "word": "external_object_cam_rot_y",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Modify External CamRot Y",
+   "params": [
+    {
+     "name": "Y",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "Y"
+    }
+   ],
+   "proxy": "knf",
+   "proxyName": "SFVector3",
+   "category": "Other"
+  },
+  {
+   "word": "external_object_cam_rot_z",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Modify External CamRot Z",
+   "params": [
+    {
+     "name": "Z",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": "Z"
+    }
+   ],
+   "proxy": "knf",
+   "proxyName": "SFVector3",
+   "category": "Other"
+  },
+  {
+   "word": "external_object_print_campos_camrot",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Copy to clipboard external campos & camrot",
+   "params": [],
+   "proxy": "knf",
+   "proxyName": "SFVector3",
+   "category": "Other"
+  },
+  {
+   "word": "alignment_print",
+   "enum": "ALIGNMENT_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the value of a player's alignment",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the name of the player to print the alignment value of"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_set",
+   "enum": "ALIGNMENT_SET",
+   "level": "ADMIN",
+   "desc": "sets the value of a player's alignment",
+   "params": [
+    {
+     "name": "alignment_value",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": "the new value of the player's alignment"
+    },
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the name of the player to set the alignment value of"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_print",
+   "enum": "ALIGNMENT_SUSPICIOUS_PRINT",
+   "level": "ADMIN",
+   "desc": "prints a player's alignment_suspicious status",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the name of the player to print the alignment_suspicious status of"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_set",
+   "enum": "ALIGNMENT_SUSPICIOUS_SET",
+   "level": "ADMIN",
+   "desc": "sets a player's alignment_suspicious status",
+   "params": [
+    {
+     "name": "alignment_suspicious_status",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the player's alignment_suspicious status"
+    },
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the name of the player to set the alignment_suspicious status of"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_permanent_print",
+   "enum": "ALIGNMENT_SUSPICIOUS_PERMANENT_PRINT",
+   "level": "ADMIN",
+   "desc": "prints a player's alignment_suspicious_permanent status",
+   "params": [
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the name of the player to set the alignment_suspicious_permanent status of"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_permanent_set",
+   "enum": "ALIGNMENT_SUSPICIOUS_PERMANENT_SET",
+   "level": "ADMIN",
+   "desc": "sets a player's alignment_suspicious_permanent status",
+   "params": [
+    {
+     "name": "alignment_suspicious_permanent_status",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new value of the player's alignment_suspicious_permanent status"
+    },
+    {
+     "name": "player_name",
+     "type": "STRING",
+     "optional": true,
+     "desc": "the name of the player to set the alignment_suspicious_permanent status of"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_initial_timer_length_print",
+   "enum": "ALIGNMENT_SUSPICIOUS_INITIAL_TIMER_LENGTH_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value alignment_suspicious_initial_timer_length",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_initial_timer_length_set",
+   "enum": "ALIGNMENT_SUSPICIOUS_INITIAL_TIMER_LENGTH_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value alignment_suspicious_initial_timer_length",
+   "params": [
+    {
+     "name": "alignment_suspicious_initial_timer_length",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": "the new server-global value for alignment_suspicious_initial_timer_length"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_timer_length_print",
+   "enum": "ALIGNMENT_SUSPICIOUS_TIMER_LENGTH_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value alignment_suspicious_timer_length",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_timer_length_set",
+   "enum": "ALIGNMENT_SUSPICIOUS_TIMER_LENGTH_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value alignment_suspicious_timer_length",
+   "params": [
+    {
+     "name": "alignment_suspicious_timer_length",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": "the new server-global value for alignment_suspicious_timer_length"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_out_of_area_timer_length_print",
+   "enum": "ALIGNMENT_SUSPICIOUS_OUT_OF_AREA_TIMER_LENGTH_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value alignment_suspicious_out_of_area_timer_length",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_suspicious_out_of_area_timer_length_set",
+   "enum": "ALIGNMENT_SUSPICIOUS_OUT_OF_AREA_TIMER_LENGTH_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value alignment_suspicious_out_of_area_timer_length",
+   "params": [
+    {
+     "name": "alignment_suspicious_out_of_area_timer_length",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": "the new server-global value for alignment_suspicious_out_of_area_timer_length"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_damage_info_expiration_timer_length_print",
+   "enum": "ALIGNMENT_DAMAGE_INFO_EXPIRATION_TIMER_LENGTH_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value damage_info_expiration_timer_length",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_damage_info_expiration_timer_length_set",
+   "enum": "ALIGNMENT_DAMAGE_INFO_EXPIRATION_TIMER_LENGTH_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value damage_info_expiration_timer_length",
+   "params": [
+    {
+     "name": "damage_info_expiration_timer_length",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": "the new server-global value for damage_info_expiration_timer_length"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_in_lawless_area_grace_period_length_print",
+   "enum": "ALIGNMENT_IN_LAWLESS_AREA_GRACE_PERIOD_LENGTH_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value in_area_grace_period_timer_length",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_in_lawless_area_grace_period_length_set",
+   "enum": "ALIGNMENT_IN_LAWLESS_AREA_GRACE_PERIOD_LENGTH_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value in_area_grace_period_timer_length",
+   "params": [
+    {
+     "name": "in_area_grace_period_timer_length",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": "the new server-global value for in_area_grace_period_timer_length"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_action_to_response_delay_timer_length_print",
+   "enum": "ALIGNMENT_ACTION_TO_RESPONSE_DELAY_TIMER_LENGTH_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value action_to_response_delay_timer_length",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_action_to_response_delay_timer_length_set",
+   "enum": "ALIGNMENT_ACTION_TO_RESPONSE_DELAY_TIMER_LENGTH_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value action_to_response_delay_timer_length",
+   "params": [
+    {
+     "name": "action_to_response_delay_timer_length",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": "the new server-global value for action_to_response_delay_timer_length"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_maximum_damage_before_rogue_threshold_print",
+   "enum": "ALIGNMENT_MAXIMUM_DAMAGE_BEFORE_ROGUE_THRESHOLD_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value maximum_damage_before_rogue_threshold",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_maximum_damage_before_rogue_threshold_set",
+   "enum": "ALIGNMENT_MAXIMUM_DAMAGE_BEFORE_ROGUE_THRESHOLD_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value maximum_damage_before_rogue_threshold",
+   "params": [
+    {
+     "name": "maximum_damage_before_rogue_threshold",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": "the new server-global value for maximum_damage_before_rogue_threshold"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_game_master_rogue_exemption_print",
+   "enum": "ALIGNMENT_GAME_MASTER_ROGUE_EXEMPTION_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the server-global value game_master_rogue_exemption",
+   "params": [],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_game_master_rogue_exemption_set",
+   "enum": "ALIGNMENT_GAME_MASTER_ROGUE_EXEMPTION_SET",
+   "level": "ADMIN",
+   "desc": "sets the server-global value game_master_rogue_exemption",
+   "params": [
+    {
+     "name": "game_master_rogue_exemption_status",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the new server-global value for game_master_rogue_exemption"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_lawless_tile_state_print",
+   "enum": "ALIGNMENT_LAWLESS_TILE_STATE_PRINT",
+   "level": "ADMIN",
+   "desc": "prints the lawless state of a set of tiles",
+   "params": [
+    {
+     "name": "tiles",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the names of the tiles to print the lawless state of"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "alignment_lawless_tile_state_set",
+   "enum": "ALIGNMENT_LAWLESS_TILE_STATE_SET",
+   "level": "ADMIN",
+   "desc": "setst the lawless state of a set of tiles",
+   "params": [
+    {
+     "name": "tiles",
+     "type": "STRING",
+     "optional": false,
+     "desc": "the names of the tiles to set the lawless state of"
+    },
+    {
+     "name": "lawless_state",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": "the lawless state to set for the tiles"
+    }
+   ],
+   "proxy": "kq",
+   "proxyName": "SFChatProxyForAlignment",
+   "category": "Stats"
+  },
+  {
+   "word": "chat_configure_global",
+   "enum": "CHAT_CONFIGURE_GLOBAL",
+   "level": "PLAYER",
+   "desc": "Configure global chat options",
+   "params": [],
+   "proxy": "kzq",
+   "proxyName": "SFChatProxyForChatGui",
+   "category": "Debug"
+  },
+  {
+   "word": "chat_configure_window",
+   "enum": "CHAT_CONFIGURE_WINDOW",
+   "level": "PLAYER",
+   "desc": "Configure the current chat window",
+   "params": [],
+   "proxy": "kzq",
+   "proxyName": "SFChatProxyForChatGui",
+   "category": "Debug"
+  },
+  {
+   "word": "chat_configure_tab",
+   "enum": "CHAT_CONFIGURE_TAB",
+   "level": "PLAYER",
+   "desc": "Configure the current chat tab",
+   "params": [],
+   "proxy": "kzq",
+   "proxyName": "SFChatProxyForChatGui",
+   "category": "Debug"
+  },
+  {
+   "word": "chat_rename_window",
+   "enum": "CHAT_RENAME_WINDOW",
+   "level": "PLAYER",
+   "desc": "Rename the current chat window",
+   "params": [
+    {
+     "name": "title",
+     "type": "SINGLE_STRING",
+     "optional": false,
+     "desc": "New window title"
+    }
+   ],
+   "proxy": "kzq",
+   "proxyName": "SFChatProxyForChatGui",
+   "category": "Debug"
+  },
+  {
+   "word": "lso_create",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "LSOResourceName",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lfz",
+   "proxyName": "SFChatProxyForLocalStorageObject",
+   "category": "Other"
+  },
+  {
+   "word": "city_create",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "Create City",
+   "params": [
+    {
+     "name": "CreateCity",
+     "type": "STRING",
+     "optional": false,
+     "desc": "City XML Name"
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_upgrade",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ElementID",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "Target",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_view",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ElementID",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_end_manage",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_building_checks",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "boolean",
+     "type": "BOOLEAN",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_reset_destruction_timers",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_conquest_invulnerability_wait_time",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "double",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_conquest_total_time",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "double",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_conquest_all_times",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "double",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "city_conquest_recheck_time",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "double",
+     "type": "DOUBLE",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "lka",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "partycreate",
+   "enum": "PARTYCREATE",
+   "level": "PLAYER",
+   "desc": "create a new party",
+   "params": [],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "invite",
+   "enum": "INVITE",
+   "level": "PLAYER",
+   "desc": "invites a member specified by his psoguid to the party",
+   "params": [
+    {
+     "name": "first_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "first name of the player to invite"
+    },
+    {
+     "name": "last_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "last name of the player to invite"
+    }
+   ],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "party_invite_player_by_psoguid",
+   "enum": "PARTY_INVITE_PLAYER_BY_PSOGUID",
+   "level": "ADMIN",
+   "desc": "invites a member specified by his name to the party",
+   "params": [
+    {
+     "name": "target_player_psoguid",
+     "type": "STRING",
+     "optional": false,
+     "desc": "PSOGUID of the player to invite"
+    }
+   ],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "partyleave",
+   "enum": "PARTYLEAVE",
+   "level": "PLAYER",
+   "desc": "leaves the party",
+   "params": [],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "partyofferall",
+   "enum": "PARTYOFFERALL",
+   "level": "PLAYER",
+   "desc": "Offer all your quests to party members",
+   "params": [],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "partyoffer",
+   "enum": "PARTYOFFER",
+   "level": "PLAYER",
+   "desc": "Offer a quest to the party",
+   "params": [
+    {
+     "name": "quest_name",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Offered Quest Name"
+    }
+   ],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "waypointremove",
+   "enum": "WAYPOINTREMOVE",
+   "level": "PLAYER",
+   "desc": "removes the party waypoint",
+   "params": [],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "waypoint",
+   "enum": "WAYPOINT",
+   "level": "PLAYER",
+   "desc": "sets the party waypoint",
+   "params": [],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "party_toggle_display",
+   "enum": "PARTY_TOGGLE_DISPLAY",
+   "level": "PLAYER",
+   "desc": "toggle display of party symbols in the world.",
+   "params": [],
+   "proxy": "lod",
+   "proxyName": "SFChatProxyForParty",
+   "category": "Player"
+  },
+  {
+   "word": "sys_print_all_objects",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "NodeID",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    },
+    {
+     "name": "PhysicsTypeFilter",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_all_audio_objects",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_all_relations",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_all_sensors",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_all_aoi_sensors",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "NodeID",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    },
+    {
+     "name": "PrintSensedObjects",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_num_total_objects",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_statistics",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_engine_distributor",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_distributor_containments",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_distributor_relations",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_distributor_sensors",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_distributor_timers",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "sys_print_engine_server",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "NodeID",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "PosX",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "PosY",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    },
+    {
+     "name": "PosZ",
+     "type": "FLOAT",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_local",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_client_char_name",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamString",
+     "type": "STRING",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_client_id",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_engine_server",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_ai_client",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_enable",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamBool",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_pause",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamBool",
+     "type": "BOOLEAN",
+     "optional": true,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_report_mode",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_move_frame_cursor",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_move_zone_cursor",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [
+    {
+     "name": "ParamInteger",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": ""
+    }
+   ],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_select_current_zone",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "iprof_select_parent_zone",
+   "enum": null,
+   "level": "ADMIN",
+   "desc": "",
+   "params": [],
+   "proxy": "oa",
+   "proxyName": "SFPlayerAccessLevelType",
+   "category": "Other"
+  },
+  {
+   "word": "mw_setloglevel",
+   "enum": "SETLOGLEVEL",
+   "level": "ADMIN",
+   "desc": "sets the minimum log level to process entries for",
+   "params": [
+    {
+     "name": "level",
+     "type": "STRING",
+     "optional": false,
+     "desc": "a log level, numeric or d(ebug), v(erbose), i(nfo), n(otice), w(arning), e(rror)"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_setproxydebuglevel",
+   "enum": "SETPROXYDEBUGLEVEL",
+   "level": "ADMIN",
+   "desc": "sets the proxy debug level",
+   "params": [
+    {
+     "name": "level",
+     "type": "STRING",
+     "optional": false,
+     "desc": "a proxy debug level, none/field/class"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_setproxyasserts",
+   "enum": "SETPROXYASSERTS",
+   "level": "ADMIN",
+   "desc": "toggles proxy assert on error",
+   "params": [
+    {
+     "name": "enabled",
+     "type": "STRING",
+     "optional": false,
+     "desc": "whether to enable assertions on proxy errors"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_setloginrequirement",
+   "enum": "SETLOGINREQUIREMENT",
+   "level": "ADMIN",
+   "desc": "sets the required access level for game log in",
+   "params": [
+    {
+     "name": "level",
+     "type": "STRING",
+     "optional": false,
+     "desc": "player, gm, gm15 or admin"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_disconnectclients",
+   "enum": "DISCONNECTCLIENTS",
+   "level": "ADMIN",
+   "desc": "disconnects all non-admin clients",
+   "params": [
+    {
+     "name": "reason",
+     "type": "STRING",
+     "optional": false,
+     "desc": "reason for disconnect, shown to user"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_showopenfiles",
+   "enum": "SHOWOPENFILES",
+   "level": "ADMIN",
+   "desc": "Lists all open files to log",
+   "params": [],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_memorystats",
+   "enum": "MEMORYSTATS",
+   "level": "ADMIN",
+   "desc": "Write memory statistics to log",
+   "params": [],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_settimesource",
+   "enum": "SETTIMESOURCE",
+   "level": "ADMIN",
+   "desc": "Set time source",
+   "params": [
+    {
+     "name": "source",
+     "type": "STRING",
+     "optional": false,
+     "desc": "Time source name: mmtimer, perfcounter, systemtime, median"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_settimedriftrate",
+   "enum": "SETTIMEDRIFTRATE",
+   "level": "ADMIN",
+   "desc": "Set time drift rate",
+   "params": [
+    {
+     "name": "mspersec",
+     "type": "INTEGER",
+     "optional": false,
+     "desc": "Max ms per second to drift clock"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_setfilethreadprio",
+   "enum": "SETFILETHREADPRIO",
+   "level": "ADMIN",
+   "desc": "Set file loader thread priority",
+   "params": [
+    {
+     "name": "priority",
+     "type": "STRING",
+     "optional": false,
+     "desc": "idle, lowest, low, normal, high, highest, timecritical"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_setmainthreadprio",
+   "enum": "SETMAINTHREADPRIO",
+   "level": "ADMIN",
+   "desc": "Set main thread priority",
+   "params": [
+    {
+     "name": "priority",
+     "type": "STRING",
+     "optional": false,
+     "desc": "idle, lowest, low, normal, high, highest, timecritical"
+    }
+   ],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_startutils",
+   "enum": "STARTUTILS",
+   "level": "ADMIN",
+   "desc": "Start Utils",
+   "params": [],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  },
+  {
+   "word": "mw_stoputils",
+   "enum": "STOPUTILS",
+   "level": "ADMIN",
+   "desc": "Stop Utils",
+   "params": [],
+   "proxy": "qc",
+   "proxyName": "SFChatProxyForMiddleware",
+   "category": "Server"
+  }
+ ],
+ "perClass": {
+  "akg": 36,
+  "ccd": 10,
+  "cio": 7,
+  "cnr": 17,
+  "cpc": 1,
+  "czl": 2,
+  "dhh": 7,
+  "dra": 26,
+  "edz": 1,
+  "eqy": 1,
+  "feh": 3,
+  "fnk": 1,
+  "fwx": 9,
+  "gjm": 2,
+  "gpu": 28,
+  "hba": 123,
+  "hlg": 22,
+  "hxw": 1,
+  "iwg": 5,
+  "jdd": 7,
+  "jhl": 9,
+  "kgk": 3,
+  "kjp": 25,
+  "kla": 1,
+  "knf": 7,
+  "kq": 24,
+  "kzq": 4,
+  "lfz": 1,
+  "lka": 10,
+  "lod": 9,
+  "oa": 25,
+  "qc": 13
+ },
+ "resourceTree": {
+  "nodes": 3305,
+  "leaves": 2854,
+  "monsters": 311,
+  "goblin_scout_is_monster": true,
+  "top_level": [
+   "r_Clan City Categories",
+   "r_Delete when Possible",
+   "r_Fauna",
+   "r_Flora",
+   "r_Items",
+   "r_Map Markers",
+   "r_Props",
+   "r_Quest Factions",
+   "r_Structures",
+   "r_Titles"
+  ]
+ }
+}

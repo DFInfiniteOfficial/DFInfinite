@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>699</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>700</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>701</ID>
+  <Name>Hobgoblins are fortifying</Name>
+  <QuestStartText>A tribe of Hobgoblins have taken over the grassy mounds in the {$i20} region, southwest of here. They have been busy fortifying the area, and seem very keen in establishing a stronghold within the Mirendil.   &#13;
+&#13;
+The Hobgoblins have already begun launching raids against local communities. As you clearly understand, this is something that we cannot allow, and must rid the land of their presence as soon as possible. But before we blindly charge in headfirst, it is always wiser to prepare before an attack. &#13;
+&#13;
+The Arrowheads would like of you to go to the Hobgoblin village. Kill four of them and then return back to us with your assessment of their strength.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four hobgoblins.</ShortDescription>
+  <Filename>i20_hobgoblins_are_fortifying.xml</Filename>
+  <TileLocation>i20</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,50 @@
+# VPS arena: 3 fresh characters + 1 spectator; login lands on the lobby; team stones; free full set; TvT 2 v 1; seal; win
+login A arenatest1
+login B arenatest2
+login C arenatest3
+login P arenatest4
+wait 10
+A at lobby
+B at lobby
+C at lobby
+P at lobby
+A expect Welcome to The Black Ring
+A use 7667 250 -10668
+B use 7667 250 -10668
+C use 7693 250 -10668
+wait 4
+A at blue
+B at blue
+C at red
+A expect joined the Blue team
+A buy Blue Armourer|r_Full Set Plate Armour
+wait 2
+A has r_Armor Plate Torso 1
+A has r_Armor Plate Helmet 1
+A say !arena start tvt
+A expect set up a Team vs Team match
+B say !ready
+C use 7727 250 -10799
+wait 14
+A at ring
+B at ring
+C at ring
+A expect [arena] in
+P at lobby
+note seal: A walks out through the west gate, P walks into the ring
+A walk 7620 222.6 -10752
+P walk 7680 222.6 -10760
+wait 5
+A at ring
+P at lobby
+A expect The ring is sealed until
+note C (red, alone) goes down -> Blue wins
+C suicide
+wait 4
+A expect Blue team wins
+wait 10
+A at blue
+B at blue
+C expect [arena] out
+A say !arena status
+A expect Last result: Blue team wins

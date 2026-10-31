@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Yaleria-Sai the Able</QuestEndNpcName>
+  <QuestFinishedText>You have made contact with Yaleria-Sai.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Yaleria-Sai the Able at the Longclaw headquarters.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Yaleria-Sai the Able</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-7762.816</x>
+        <y>0.0</y>
+        <z>6909.2925</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2025</ID>
+  <Name>go to longclaw</Name>
+  <QuestStartText>You have accepted a quest from Aurmon the Brave. Report to Yaleria-Sai the Able at the Longclaw headquarters.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Yes? I see. A message from Aurmon the Brave. Thank you.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Yaleria-Sai the Able at the Longclaw headquarters.</ShortDescription>
+  <Filename>k11_go_to_longclaw.xml</Filename>
+  <TileLocation>k11</TileLocation>
+</SFSimpleQuest>

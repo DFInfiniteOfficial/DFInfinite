@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2970</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2973</int>
+    <int>2974</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2975</ID>
+  <Name>Chronicles of the Firstborn</Name>
+  <QuestStartText>Unlocking the secrets of Nithron artifacts is proving to be quite a challenge. There is quite simply too much we do not know about their history, language and customs, and as a result, our arcanists and enchanters are working and experimenting in partial darkness.&#13;
+&#13;
+In the Nithron age, one of the world's greatest libraries lay in the Mercian region of {$x20}. As you know, various aspects of Nithron are currently reappearing throughout Agon, and with some luck, this thoroughly strange phenomenon also encompasses the collections of the {$x20} library&#13;
+&#13;
+I want you to search the Nithron ruins of {$x20} for a volume called the Chronicles of the Firstborn. According to an old library index, this book was once housed in a building in the northeastern section of the complex, near a tall tower.&#13;
+&#13;
+To search through a shelf, simply walk up to it and use the action button.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the Chronicles of the Firstborn.</ShortDescription>
+  <Filename>u21_chronicles_of_the_firstborn.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFComplexQuest>

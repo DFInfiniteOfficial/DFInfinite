@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2125</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2122</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2127</ID>
+  <Name>Stealing some blood</Name>
+  <QuestStartText>Now that the Order of the Axe has informed us that the trolls are planning to start attacks on our trade routes, and to steal our precious goods, I believe that we could do a little stealing too. I would like of you to kill enough of these trolls, to gather, no no, to steal three units of troll blood. &#13;
+&#13;
+As you would know by now, the bodies of slain monsters can provide us with ingredients that can be used in the creation of magical items, such as weapons. So, by gathering this ingredient, this troll blood, the trolls will actually be contributing to our to the growth of our trade. &#13;
+&#13;
+The trolls are gathered in the ruins, up high in the stone towers. Which means they have nowhere to run to. All I ask is that you kill as many as you need to, to successfully extract from their bodies three units of troll blood. You will need a skinner to complete this task.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four three units of troll blood.</ShortDescription>
+  <Filename>p10_stealing_some_blood.xml</Filename>
+  <TileLocation>p10</TileLocation>
+</SFComplexQuest>

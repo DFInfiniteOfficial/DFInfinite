@@ -1,0 +1,106 @@
+<SFSkill>
+    <VersionInformation Incremental="0" Major="0" Minor="3" />
+    <SFSkillClassName>
+        <SFString Value="SFAreaModificationSkill" />
+    </SFSkillClassName>
+    <SFSkillName>
+        <SFString Value="s_Unholy Flames_area" />
+    </SFSkillName>
+    <SFAdvancementRate>
+        <SFFloat Value="0.0" />
+    </SFAdvancementRate>
+    <SFAttachToObject>
+        <SFBool Value="FALSE" />
+    </SFAttachToObject>
+    <SFBlockingName>
+        <SFString Value="Block_Nothing" />
+    </SFBlockingName>
+    <SFDurationSkillFunctionName>
+        <SFString Value="sf_Spell Duration Linear" />
+    </SFDurationSkillFunctionName>
+    <SFEffectDurationSkillFunctionName>
+        <SFString Value="sf_Duration Instant" />
+    </SFEffectDurationSkillFunctionName>
+    <SFEffectFunctionName>
+        <SFString Value="f_Perform Advanced Effect" />
+    </SFEffectFunctionName>
+    <SFEffectName>
+        <SFString Value="Unholy Damage" />
+    </SFEffectName>
+    <SFEnableStopModification>
+        <SFBool Value="FALSE" />
+    </SFEnableStopModification>
+    <SFForceName>
+        <SFString Value="Force None" />
+    </SFForceName>
+    <SFForceSkillFunctionName>
+        <SFString Value="sf_Force Small" />
+    </SFForceSkillFunctionName>
+    <SFFunctionName>
+        <SFString Value="f_Start AreaInstantEffect" />
+    </SFFunctionName>
+    <SFImportance>
+        <SFFloat Value="0.0" />
+    </SFImportance>
+    <SFMagnitudePortion>
+        <SFFloat Value="1.0" />
+    </SFMagnitudePortion>
+    <SFModifierLayerName>
+        <SFString Value="Layer Stackable" />
+    </SFModifierLayerName>
+    <SFRadiusName>
+        <SFString Value="Large" />
+    </SFRadiusName>
+    <SFReachableFromCenter>
+        <SFBool Value="TRUE" />
+    </SFReachableFromCenter>
+    <SFReportName>
+        <SFString Value="Report_Nothing" />
+    </SFReportName>
+    <SFSpecialEffectDuration>
+        <SFFloat Value="0.0" />
+    </SFSpecialEffectDuration>
+    <SFTargetGroupName>
+        <SFString Value="tg_Creatures" />
+    </SFTargetGroupName>
+    <SFModifierConfigType>
+        <SFConvertToPermanentModification>
+            <SFBool Value="TRUE" />
+        </SFConvertToPermanentModification>
+        <SFTickToChangeValue>
+            <SFBool Value="FALSE" />
+        </SFTickToChangeValue>
+    </SFModifierConfigType>
+    <SFSpecialEffectInfo>
+        <SFProvideSourceRotation>
+            <SFBool Value="FALSE" />
+        </SFProvideSourceRotation>
+        <SFProvidePower>
+            <SFBool Value="TRUE" />
+        </SFProvidePower>
+        <SFProvideDuration>
+            <SFBool Value="FALSE" />
+        </SFProvideDuration>
+        <SFProvideSourcePosition>
+            <SFBool Value="FALSE" />
+        </SFProvideSourcePosition>
+        <SFProvideSourceObjectGUID>
+            <SFBool Value="FALSE" />
+        </SFProvideSourceObjectGUID>
+        <SFVisibilityName>
+            <SFString Value="Visibility_Public" />
+        </SFVisibilityName>
+        <SFRelativeStartTime>
+            <SFDouble Value="0.0" />
+        </SFRelativeStartTime>
+        <SFSpecialEffectName>
+            <SFString Value="se_nm_unholy_flames_impact" />
+        </SFSpecialEffectName>
+        <SFTargetObjectName>
+            <SFString Value="TargetObject_Mesh_Position" />
+        </SFTargetObjectName>
+        <SFSkillPartName>
+            <SFString Value="SkillPart_Performing" />
+        </SFSkillPartName>
+    </SFSpecialEffectInfo>
+</SFSkill>

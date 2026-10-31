@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<XML>
+  <BasePath Value="/opt/darkfall/run/data"/>
+  <HardShutdown Value="false"/>
+  <NodeID Value="206"/>
+  <GameID Value="2"/>
+  <WorldID Value="1"/>
+  <MaxFPS Value="200"/>
+  <FPSReportInterval Value="30"/>
+  <FileManager ArchiveName="/opt/darkfall/run/data/dfdata" EnablePreload="false" LoadData="false" LookupMode="NativeOnly" ReportNameFixups="false"/>
+  <TimeSync Value="true"/>
+  <ProxyDebug Level="None"/>
+  <ProxyAsserts Value="true"/>
+  <Log>
+    <LogAbsoluteTime Value="true"/>
+    <LogRelativeTime Value="true"/>
+    <LogTick Value="true"/>
+    <LogTickStartTime Value="true"/>
+		<Logger Type="UDP" IP="172.16.8.6" Port="11206"/>
+     <!-- <Logger Type="STDOUT"/> -->
+<!--	  <Logger Type="SYSLOG" Ident="engine6">
+	    <Rule MinLevel="debug" MaxLevel="notice" Accept="false"/>
+	  </Logger> -->
+  </Log>
+  <Module Name="ConnectionManager">
+    <ServerListener Address="0.0.0.0:10206"/>
+    <RequiredNodes File="/opt/darkfall/run/data/dfdata/xml-files/config/cluster/serverlayout.xml"/>
+  </Module>
+  <Module Name="ServerBroadcaster">
+    <BindAddress Value="0.0.0.0:10001"/>
+    <SendAddress Value="172.16.255.255:10001"/>
+  </Module>
+  <Module Name="EngineServer">
+    <OutputTarget Value="Logger"/>
+  </Module>
+</XML>

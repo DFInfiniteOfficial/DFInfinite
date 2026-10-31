@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- dfhost AI GameLogic nodes (400, 401, ...; native app type 11, Java hip.bqy()), 2026-10-20 (notes/ai_node_impl.md).
+     Start point: configuration_server_dfhost.xml (the GL copy of the production configuration_server_eu1.xml).
+     Changes against it, following the production AI configs (configuration_server_eu1_aiN.xml) except where noted:
+       LoadDynamicAIFromLevel true  : spawnpoints come from xml-files/zones/dynamic_objects_spawnpoints.xml per level
+                                      (lob.a(due) -> lob.q(levelId), lob.java:218-239, 638-653). The production AI configs
+                                      use false + WorldDataFileAI=worlddata_eu1_aiN.xml -> monsterspawns_eu1_aiN.xml, which
+                                      does not exist in xml-files/objectspace/, so that path loads nothing here.
+       WorldDataFileAI ""           : unused with LoadDynamicAIFromLevel true (ipe.java:184-196); the element must exist
+                                      (fvk.java:63-67 throws "WorldDataFileAI Not found!" when it is missing).
+       ActiveZone full_agon         : 1194 levels (variant of configuration_server_dfhost_ai.xml; beta = 64 levels) (zones/zones.xml), containing all 16 tiles S18-V21 that have navmeshes.
+                                      full_agon (1194 levels) also works, see the note.
+       CreateClientObjectSpaceManager false, UserName testcharacter: as the production AI configs.
+       UseBoardManager false        : no WebGate 105 in this cluster (same as the other dfhost configs). -->
+<SFConfiguration>
+    <WorldDataFile>
+        <SFString Value="worlddata_empty.xml"/>
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value=""/>
+    </WorldDataFileAI>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="false"/>
+    </UseSeveralObjectSpaceManagers>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateClientObjectSpaceManager>
+    <UseDynamicLoading>
+        <SFBool Value="true"/>
+    </UseDynamicLoading>
+    <LoadDynamicAIFromLevel>
+        <SFBool Value="true"/>
+    </LoadDynamicAIFromLevel>
+    <ActiveZone>
+        <SFString Value="full_agon"/>
+    </ActiveZone>
+    <UserName>
+        <SFString Value="testcharacter"/>
+    </UserName>
+    <UseGUI>
+        <SFBool Value="false"/>
+    </UseGUI>
+    <EnablePositionDebug>
+        <SFBool Value="true"/>
+    </EnablePositionDebug>
+    <WorldBuilderMode>
+        <SFBool Value="false"/>
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <CreateClientObjects>
+        <SFBool Value="false"/>
+    </CreateClientObjects>
+    <Yield>
+        <SFBool Value="FALSE"/>
+    </Yield>
+    <StartInitManager>
+        <SFBool Value="FALSE"/>
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false"/>
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="false"/>
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="TRUE"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="12.0"/>
+    </EnvironmentConstantTimeValue>
+    <GamelogicConfigFileName>
+        <!-- 2026-10-21: dfhost copy of the eu1 gamelogic config with MonstersHardCap 600 (notes/spawning_and_gm_spawn.md) -->
+        <SFString Value="gamelogic_configuration_dfhost_ai.xml"/>
+    </GamelogicConfigFileName>
+    <SpawnFromBindstones>
+        <SFBool Value="false"/>
+    </SpawnFromBindstones>
+    <UseBoardManager>
+        <SFBool Value="false"/>
+    </UseBoardManager>
+    <BrowserUrlBase>
+        <SFString Value="http://app.eu1.darkfallonline.com/spenefett/fwd"/>
+    </BrowserUrlBase>
+    <BrowserUrlBoards>
+        <SFString Value="http://boards.eu1.darkfallonline.com/index.php?"/>
+    </BrowserUrlBoards>
+    <BrowserUrlClanBoards>
+        <SFString Value="http://board%.eu1.darkfallonline.com"/>
+    </BrowserUrlClanBoards>
+</SFConfiguration>

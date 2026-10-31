@@ -1,0 +1,422 @@
+<xml>
+  <!-- Manually edited, used for consistency checks. Should list all resources that are craftable -->
+  
+	<Resource Name="r_Accessories"/>
+	<Resource Name="r_Clothing"/>
+	<Resource Name="r_Armor Cloth"/>
+	<Resource Name="r_Armor Leather"/>
+	<Resource Name="r_Armor Studded"/>
+	<Resource Name="r_Armor Padded"/>
+	<Resource Name="r_Armor Chain"/>
+	<Resource Name="r_Armor Banded"/>
+	<Resource Name="r_Armor Scale"/>
+	<Resource Name="r_Armor Plate"/>
+	<Resource Name="r_Armor Full Plate"/>
+	<Resource Name="r_Armor Bone"/>
+	<Resource Name="r_Armor Dragon"/>
+	<Resource Name="r_Figurines"/>
+	<Resource Name="r_Potions"/>
+	<Resource Name="r_Arrows"/>
+	<Resource Name="r_Ingots"/>	
+	<Resource Name="r_Grenades"/>		
+	<Resource Name="r_Leather"/>
+	<Resource Name="r_Cloth"/>
+
+<!--
+************************************************
+                 SHIELDS
+************************************************
+-->
+
+	<Resource Name="r_Aegis"/>
+	<Resource Name="r_Alderward"/>
+	<Resource Name="r_Alfar Buckler"/>
+	<Resource Name="r_Alfar Large Shield"/>
+	<Resource Name="r_Angra Ward"/>
+	<Resource Name="r_Arachnia"/>
+	<Resource Name="r_Aspis"/>
+	<Resource Name="r_Blade Shield"/>
+	<Resource Name="r_Corner Shield"/>
+	<Resource Name="r_Cultist Shield"/>
+	<Resource Name="r_Darkguard"/>
+	<Resource Name="r_Dawnward"/>
+	<Resource Name="r_Dwarven Battle Shield"/>
+	<Resource Name="r_Dwarven Defender"/>
+	<Resource Name="r_Earthrune"/>
+	<Resource Name="r_Frostshroud"/>
+	<Resource Name="r_Guardian"/>
+	<Resource Name="r_Heater"/>
+	<Resource Name="r_Inlaid protector"/>
+	<Resource Name="r_Inlaid shield"/>
+	<Resource Name="r_Iron Enforcer"/>
+	<Resource Name="r_Large Shield"/>
+	<Resource Name="r_Mahirim Hunters Shield"/>
+	<Resource Name="r_Mahirim War Shield"/>
+	<Resource Name="r_Masquerade"/>
+	<Resource Name="r_Mercian Heater"/>
+	<Resource Name="r_Mercian Round Shield"/>
+	<Resource Name="r_Mirdain Guardian"/>
+	<Resource Name="r_Mirdain Protector"/>
+	<Resource Name="r_Moonshade"/>
+	<Resource Name="r_Neithguard"/>
+	<Resource Name="r_Orkish Large Shield"/>
+	<Resource Name="r_Orkish Round Shield"/>
+	<Resource Name="r_Reinforced Blade Shield"/>
+	<Resource Name="r_Round Shield"/>
+	<Resource Name="r_Sadayel Tribal Shield"/>
+	<Resource Name="r_Scarabios"/>
+	<Resource Name="r_Seeker"/>
+	<Resource Name="r_Sideward"/>
+	<Resource Name="r_Small Wooden Buckler"/>
+	<Resource Name="r_Spiders Web"/>
+	<Resource Name="r_Spiked Scutum"/>
+	<Resource Name="r_Stake Shield"/>
+	<Resource Name="r_Star of Eanna"/>
+	<Resource Name="r_Tall Shield"/>
+	<Resource Name="r_Thorned Buckler"/>
+	<Resource Name="r_Thorned Protector"/>
+	<Resource Name="r_Visage"/>
+	<Resource Name="r_Wooden Buckler"/>
+	<Resource Name="r_Wooden Kite Shield"/>
+	<Resource Name="r_Wooden Tower Shield"/>
+	
+<!--
+************************************************
+                                                    CONTAINERS
+************************************************
+-->
+
+	<Resource Name="r_containers"/>
+<!--
+************************************************
+                                                    FOOD
+************************************************
+-->
+	
+	<Resource Name="r_Meat Jerky"/>
+	<Resource Name="r_Carrot Soup"/>
+	<Resource Name="r_Apple Pie"/>
+	<Resource Name="r_Meat Stew"/>
+	<Resource Name="r_Smoked Bass"/>
+	<Resource Name="r_Cooked Cod"/>
+	<Resource Name="r_Cooked Trout"/>
+	<Resource Name="r_Smoked Salmon"/>
+	<Resource Name="r_Fried Lobster"/>
+	<Resource Name="r_Grilled Swordfish"/>
+	<Resource Name="r_Tasty Herring"/>
+	<Resource Name="r_Sausage"/>
+	<Resource Name="r_Lizard On Stick"/>
+
+<!--
+************************************************
+                                                    BOWS
+************************************************
+-->
+
+	<Resource Name="r_Shortbow"/>
+	<Resource Name="r_Longbow"/>
+	<Resource Name="r_Assassins Bow"/>
+	<Resource Name="r_Hunting Bow"/>
+	<Resource Name="r_Flatbow"/>
+	<Resource Name="r_Farbow"/>
+	<Resource Name="r_Warbow"/>
+	<Resource Name="r_Sunbow"/>
+	<Resource Name="r_Composite Bow"/>
+	<Resource Name="r_Feeble Bow"/>
+	<Resource Name="r_Gravesong"/>
+	<Resource Name="r_Silverbranch"/>
+	<Resource Name="r_Angra Bow"/>
+	<Resource Name="r_Spider Bow"/>
+	<Resource Name="r_Doublestring Bow"/>
+	<Resource Name="r_Stalker Bow"/>
+	<Resource Name="r_Spiked Bow"/>
+
+<!--
+************************************************
+                                            MAGESTAFFS
+************************************************
+-->
+
+	<Resource Name="r_Dwarven Staff"/>
+	<Resource Name="r_Mercian Wizard Staff"/>
+	<Resource Name="r_Mercian Mage Staff"/>
+	<Resource Name="r_Orkish Boomstick"/>
+	<Resource Name="r_Orkish Magic Staff"/>
+	<Resource Name="r_Mirdain Spellstaff"/>
+	<Resource Name="r_Mirdain Crystal Staff"/>
+	<Resource Name="r_Alfar Staff"/>
+	<Resource Name="r_Alfar Mage Staff"/>
+	<Resource Name="r_Mahirim Staff"/>
+	<Resource Name="r_Dwarven Longstaff"/>
+	<Resource Name="r_Mahirim Tribal Staff"/>
+	<Resource Name="r_Trollstaff"/>
+	<Resource Name="r_Blackbolt"/>
+	<Resource Name="r_Lightstealer"/>
+	<Resource Name="r_Traitors Glory"/>
+	<Resource Name="r_Snakesight"/>
+	<Resource Name="r_Deer Stick"/>
+	<Resource Name="r_Darkscepter"/>
+
+<!--
+************************************************
+                                                 AXES
+************************************************
+-->
+
+	<Resource Name="r_Goblin Axe"/>
+	<Resource Name="r_Handaxe"/>
+	<Resource Name="r_Default Axes"/>
+	<Resource Name="r_Locust"/>
+	<Resource Name="r_Ymirsbane"/>
+	<Resource Name="r_svartdvergir pickaxe"/>
+	<Resource Name="r_Revenant Axe"/>
+	<Resource Name="r_Moon Axe"/>
+	<Resource Name="r_Dwarven Equalizer"/>
+	<Resource Name="r_Orkish Troublemaker"/>
+	<Resource Name="r_Alfar Mutilator"/>
+	<Resource Name="r_Mirdain Handaxe"/>
+	<Resource Name="r_Hatchet"/>
+	<Resource Name="r_Mercian Handaxe"/>
+	<Resource Name="r_Anathema"/>
+
+<!--
+************************************************
+                                                 CLUBS
+************************************************
+-->
+
+	<Resource Name="r_Mercian Mace"/>
+	<Resource Name="r_Cudgel"/>
+	<Resource Name="r_Heavy Spiked Club"/>
+	<Resource Name="r_Large Spiked Club"/>
+	<Resource Name="r_Spiked Club"/>
+	<Resource Name="r_Orkish Clubber"/>
+	<Resource Name="r_Mirdain Mace"/>
+	<Resource Name="r_Gnoll Stomper"/>
+	<Resource Name="r_Mahirim Heavy Club"/>
+	<Resource Name="r_Dwarven War Mace"/>
+	<Resource Name="r_Alfar Mace"/>
+	<Resource Name="r_Heavy War Club"/>
+	<Resource Name="r_Rusty Mace"/>
+	<Resource Name="r_Mjolnir"/>
+	<Resource Name="r_Smacker"/>
+
+<!--
+************************************************
+                                                KNIVES
+************************************************
+-->
+
+	<Resource Name="r_Mercian Blade"/>
+	<Resource Name="r_Mercian Dagger"/>
+	<Resource Name="r_Mercian Dirk"/>
+	<Resource Name="r_Mercian Knife"/>
+	<Resource Name="r_Dwarven Gladius"/>
+	<Resource Name="r_Dwarven Dirk"/>
+	<Resource Name="r_Orkish Dirk"/>
+	<Resource Name="r_Orkish Blade"/>
+	<Resource Name="r_Mirdain Knife"/>
+	<Resource Name="r_Mirdain Stiletto"/>
+	<Resource Name="r_Orkish Stabber"/>
+	<Resource Name="r_Orkish Toothpick"/>
+	<Resource Name="r_Mirdain Dagger"/>
+	<Resource Name="r_Mahirim Dagger"/>
+	<Resource Name="r_Mahirim Knife"/>
+	<Resource Name="r_Alfar Widowmaker"/>
+	<Resource Name="r_Mahirim Hunting Dagger"/>
+	<Resource Name="r_Alfar Curved Dagger"/>
+	<Resource Name="r_Alfar Kriss"/>
+	<Resource Name="r_Mirdain Halfblade"/>
+	<Resource Name="r_Dagger"/>
+	<Resource Name="r_Hookblades"/>
+	<Resource Name="r_Default Knives Parent"/>
+	<Resource Name="r_Wormtusks"/>
+	<Resource Name="r_Shadowstealer"/>
+	<Resource Name="r_Fork Daggers"/>
+	<Resource Name="r_Stake Daggers"/>
+	<Resource Name="r_Dwarven Hunting Knives"/>
+	<Resource Name="r_Simple Dwarven Daggers"/>
+	<Resource Name="r_Mahirim Carvers"/>
+	<Resource Name="r_Revenant Dagger"/>
+
+	
+<!--
+************************************************
+                                               POLEARMS
+************************************************
+-->
+
+	<Resource Name="r_Minotaur Halberd"/>
+	<Resource Name="r_Mercian Halberd"/>
+	<Resource Name="r_Orkish Spiked Halberd"/>
+	<Resource Name="r_Mirdain Spetum"/>
+	<Resource Name="r_Mahirim Halberd"/>
+	<Resource Name="r_Alfar Poleaxe"/>
+	<Resource Name="r_Dwarven Halberd"/>
+	<Resource Name="r_Revenant Halberd"/>
+	<Resource Name="r_Sadayel Tribal Spear"/>
+	<Resource Name="r_Ilshard"/>
+	<Resource Name="r_Gnoll Spear"/>
+	<Resource Name="r_Cultist Glaive"/>
+	<Resource Name="r_Cultist Spear"/>
+	<Resource Name="r_Fauchard"/>
+	<Resource Name="r_Taelis"/>
+	<Resource Name="r_Veilcutter"/>
+	<Resource Name="r_Ripper"/>
+
+<!--
+************************************************
+                                               SWORDS
+************************************************
+-->
+
+	<Resource Name="r_Mercian Longsword"/>
+	<Resource Name="r_Whip Spike"/>
+	<Resource Name="r_Mercian Broadsword"/>
+	<Resource Name="r_Scimitar"/>
+	<Resource Name="r_Widesword"/>
+	<Resource Name="r_Shortsword"/>
+	<Resource Name="r_Rapier"/>
+	<Resource Name="r_Brutal Sword"/>
+	<Resource Name="r_Heavy Sword"/>
+	<Resource Name="r_Mirdain Longsword"/>
+	<Resource Name="r_Mirdain Scimitar"/>
+	<Resource Name="r_Orkish Bastard Sword"/>
+	<Resource Name="r_Orkish Triblade"/>
+	<Resource Name="r_Bastard Sword"/>
+	<Resource Name="r_Ghost Claw"/>
+	<Resource Name="r_Twisted Sword"/>
+	<Resource Name="r_Mahirim Sword"/>
+	<Resource Name="r_Mahirim Moonblade"/>
+	<Resource Name="r_Rusty Sword"/>
+	<Resource Name="r_Zombie Sword"/>
+	<Resource Name="r_Ironthorn"/>
+	<Resource Name="r_Shadowtongue"/>
+	<Resource Name="r_Ghostsong"/>
+	<Resource Name="r_Silverswain"/>
+	<Resource Name="r_Demons Ember"/>
+	<Resource Name="r_Lightblade"/>
+	<Resource Name="r_Frostbrand"/>
+	<Resource Name="r_Axeblade"/>
+	<Resource Name="r_Deepcurse"/>
+	<Resource Name="r_Vipertongue"/>
+	<Resource Name="r_Tarilis"/>
+	<Resource Name="r_Iceclaw"/>
+	<Resource Name="r_Omrog"/>
+	<Resource Name="r_Bloodleech"/>
+	<Resource Name="r_Beguilers Blade"/>
+	<Resource Name="r_Lightsplitter"/>
+	<Resource Name="r_Morneid"/>
+	<Resource Name="r_Angra Blade"/>
+	<Resource Name="r_Revenant Scimitar"/>
+	<Resource Name="r_Cross Blade"/>
+	<Resource Name="r_Slitblade"/>
+	<Resource Name="r_Sharktooth"/>
+	<Resource Name="r_Sawblade"/>
+	<Resource Name="r_Hookblade"/>
+	<Resource Name="r_Sadayel Blade"/>
+	<Resource Name="r_Sarlid Sword"/>
+	<Resource Name="r_Denier"/>
+	<Resource Name="r_Marilis"/>
+	<Resource Name="r_Troll Tooth"/>	
+
+<!--
+************************************************
+                                           GREATSWORDS
+************************************************
+-->
+
+	<Resource Name="r_Mercian Greatsword"/>
+	<Resource Name="r_Mercian Flamberge"/>
+	<Resource Name="r_Mirdain Claymore"/>
+	<Resource Name="r_Orkish Two-hander"/>
+	<Resource Name="r_Alfar Claymore"/>
+	<Resource Name="r_Dwarven Zweihander"/>
+	<Resource Name="r_Dwarven Greatsword"/>
+	<Resource Name="r_Orkish Greatsword"/>
+	<Resource Name="r_Mirdain Greatsword"/>
+	<Resource Name="r_Alfar Flamberge"/>
+	<Resource Name="r_Mahirim Greatsword"/>
+	<Resource Name="r_Mahirim Two-handed Sword"/>
+	<Resource Name="r_Lightbringer"/>
+	<Resource Name="r_Shadesword"/>
+	<Resource Name="r_Throatripper"/>
+	<Resource Name="r_Doubleblade"/>
+	<Resource Name="r_Claw Blade"/>
+	<Resource Name="r_Nodachi"/>
+	<Resource Name="r_Knightblade"/>
+	<Resource Name="r_Zombie Twohander"/>
+	<Resource Name="r_Boneblade"/>
+	<Resource Name="r_Dawnrazor"/>
+	<Resource Name="r_Frostfall"/>
+	<Resource Name="r_Deepblade"/>
+	<Resource Name="r_Leensword"/>
+	<Resource Name="r_Justicebringer"/>
+	<Resource Name="r_Hellraiser"/>
+	<Resource Name="r_Troll Clubber"/>
+
+<!--
+************************************************
+                                           GREATAXES
+************************************************
+-->
+
+	<Resource Name="r_Mercian Double-Bladed Axe"/>
+	<Resource Name="r_Minotaur Great Axe"/>
+	<Resource Name="r_Mercian Waraxe"/>
+	<Resource Name="r_Executioners Axe"/>
+	<Resource Name="r_Orkish Headsplitter"/>
+	<Resource Name="r_Doomaxe"/>
+	<Resource Name="r_Alfar Large Axe"/>
+	<Resource Name="r_Mirdain Crossaxe"/>
+	<Resource Name="r_Dwarven Battleaxe"/>
+	<Resource Name="r_Dwarven Greataxe"/>
+	<Resource Name="r_Orkish Waraxe"/>
+	<Resource Name="r_Revenant Double-Bladed Axe"/>
+	<Resource Name="r_Aldaruk"/>
+	<Resource Name="r_Alfar Bladeaxe"/>
+	<Resource Name="r_Mahirim Heavy Axe"/>
+	<Resource Name="r_Mirdain Waraxe"/>
+	<Resource Name="r_Goreaxe"/>
+	<Resource Name="r_Mahirim Twinaxe"/>
+	<Resource Name="r_Large Rusty Axe"/>
+	<Resource Name="r_Ravager"/>
+	<Resource Name="r_Hexbringer"/>
+	<Resource Name="r_Khothar"/>
+	<Resource Name="r_Hornclaw"/>
+	<Resource Name="r_Sicklehead"/>
+	<Resource Name="r_Talon Axe"/>
+	<Resource Name="r_Spirit Axe"/>
+	<Resource Name="r_Beastbrand"/>
+	<Resource Name="r_Decapitator"/>
+	<Resource Name="r_Aernaran"/>
+
+<!--
+************************************************
+                                           GREATAXES
+************************************************
+-->
+
+	<Resource Name="r_Great Maul"/>
+	<Resource Name="r_Dwarven Maul"/>
+	<Resource Name="r_Dwarven Greathammer"/>
+	<Resource Name="r_Orkish Warhammer"/>
+	<Resource Name="r_Warhammer"/>
+	<Resource Name="r_Ildhammer"/>
+	<Resource Name="r_Heavy Maul"/>
+	<Resource Name="r_Rams Head"/>
+	<Resource Name="r_Peoplecrusher"/>
+	<Resource Name="r_Legbreaker"/>
+	<Resource Name="r_Headcrusher"/>
+	<Resource Name="r_Slavemaster"/>
+	<Resource Name="r_Iron Warhammer"/>
+	<Resource Name="r_Wooden Warhammer"/>
+	<Resource Name="r_Decorated Ironhammer"/>
+	<Resource Name="r_Boulder"/>
+	<Resource Name="r_Rock Smasher"/>
+	<Resource Name="r_Anvil Warhammer"/>
+	<Resource Name="r_Skull Hammer"/>
+	<Resource Name="r_Skygazer"/>
+	<Resource Name="r_Feral Edge"/>
+	
+	</xml>

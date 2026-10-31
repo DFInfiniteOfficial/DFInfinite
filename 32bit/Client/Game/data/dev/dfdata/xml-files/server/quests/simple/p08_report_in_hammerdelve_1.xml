@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Arngard the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You have located Arngard the Councillor.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Arngard the Councillor, and deliver Tordar's message that very soon, the construction of the guardtowers along the trade routes will begin.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Arngard the Councillor</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-170.3026</x>
+        <y>245.56886</y>
+        <z>8517.057</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2502</ID>
+  <Name>report in hammerdelve 1</Name>
+  <QuestStartText>Report to Arngard the Councillor, and deliver Tordar's message that very soon, the construction of the guardtowers along the trade routes will begin.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Excellent news. The safekeeping of the trade routes is utmost importance. </QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Arngard the Councillor, and deliver Tordar's message that very soon, the construction of the guardtowers along the trade routes will begin.</ShortDescription>
+  <Filename>p08_report_in_hammerdelve_1.xml</Filename>
+  <TileLocation>p08</TileLocation>
+</SFSimpleQuest>

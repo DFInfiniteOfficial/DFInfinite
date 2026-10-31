@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2117</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2113</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2118</ID>
+  <Name>The Five Beards Trading Company</Name>
+  <QuestStartText>#PlayerName#, you have been most helpful. Not only have you helped with the cleaning of the mines, but also successfully retrieved the legendary Horn of the Five.&#13;
+&#13;
+Now that we have the Horn of the Five in our possession, it is time to deliver it to the Five Beards Trading Company. I would ask of you to deliver it. You will find the Five Beards Trading Company in the Ringfain region to the north of here.&#13;
+&#13;
+Well, do you accept?</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Deliver the Horn of the Five to Garn Runeshield at the Five Beards Trading Company's headquarters.</ShortDescription>
+  <Filename>q08_the_five_beards_trading_company.xml</Filename>
+  <TileLocation>q08</TileLocation>
+</SFComplexQuest>

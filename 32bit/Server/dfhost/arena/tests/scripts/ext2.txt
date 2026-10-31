@@ -1,0 +1,19 @@
+# [skill extensions window 2026-10-24] after ext1.txt: the picks survived the relog (Destroyer + Double Jump on melee, Jump Shot on
+# Ball Lightning, lockout on); a change with a weapon out is refused; clear everything again (lockout off).
+login A arenatest1 last
+wait 12
+A say !ext list
+A expect 1.6.5.1.3000.1
+A expect [ext] end 1
+A say !ext
+A expect Melee: [Destroyer] of Destroyer / Guardsman / Indestructible / Unfazed; [Double Jump]
+A say !ext clear melee
+A expect Melee: Destroyer removed
+A expect [ext] end 0
+A say !ext clear ball lightning
+A expect Ball Lightning: Jump Shot removed
+A equip r_Shortbow
+A wield r_Shortbow
+wait 2
+A say !ext set melee unfazed
+A expect Put your weapon away

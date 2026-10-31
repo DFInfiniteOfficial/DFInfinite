@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You discover a hidden compartment at the base of the statue. Inside it you find an orb. As you pick it up in your hands, hundreds of images of historical events from Mirendil's past flash before your eyes. This is truly a magnificent artifact.  Return the orb of history to the Emerald Throne and claim your reward.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_e19 statue for orb of history</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from the Emerald Throne. Search for the artifact hidden within the statue.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Wizards Tower</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-11407.083</x>
+        <y>264.25317</y>
+        <z>-2793.7148</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>785</ID>
+  <Name>use skill in {$e19}</Name>
+  <QuestStartText>You have accepted a quest from the Emerald Throne. Search for the artifact hidden within the statue.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from the Emerald Throne. Search for the artifact hidden within the statue.</ShortDescription>
+  <Filename>f20_use_skill_in_danathil.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFSimpleQuest>

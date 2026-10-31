@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2459</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>226</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>227</ID>
+  <Name>Stairway to Sacrifice</Name>
+  <QuestStartText>As the Dragonbound priests keep repeating, the Fire Dragon's awakening is imminent, and we must increase the rate of sacrifice to a fever pitch. Here in Metal Heart, we are planning a Small Stair, which is an altar on which we can offer sacrifice to the infernal goddess.&#13;
+&#13;
+The local goblin slaves are being worked very hard, but we still need more material for the Small Stair. If you have time, you could help us by collecting units of stone from boulders near the village.&#13;
+&#13;
+In order to gather stone, you need to hold a pickaxe. If you don't own such a tool already, you may buy one from Gulgon the Merchant.&#13;
+&#13;
+Stone can be taken from any boulder that is large enough. Pointing your crosshair towards it, you will be informed if the bolder is suitable for harvesting. Once you have determined that a boulder is suitable for harvesting, you may begin the procedure of extracting stone using your pickaxe. If you are a novice stonecutter, you should expect this procedure to be successful every other time. &#13;
+&#13;
+Please help us in our great project by donating five units of stone.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of stone.</ShortDescription>
+  <Filename>v14_stairway_to_sacrifice.xml</Filename>
+  <TileLocation>v14</TileLocation>
+</SFComplexQuest>

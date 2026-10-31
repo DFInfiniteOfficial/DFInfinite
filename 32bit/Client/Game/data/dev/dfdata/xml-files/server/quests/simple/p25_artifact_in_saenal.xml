@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You have successfully retrieved the artifact known as Durganon's Flame from the Chamber of Fire. Return to the Shadow Salient and deliver the artifact to Dekazu Fearweaver.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_o25 shrine for durganon</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Dekazu Fearweaver. Find the legendary artifact known as Durganon's Flame.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Chamber of Fire</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-1656.7013</x>
+        <y>283.01468</y>
+        <z>-8676.872</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>822</ID>
+  <Name>artifact in {$o25}</Name>
+  <QuestStartText>You have accepted a quest from Dekazu Fearweaver. Find the legendary artifact known as Durganon's Flame.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Dekazu Fearweaver. Find the legendary artifact known as Durganon's Flame.</ShortDescription>
+  <Filename>p25_artifact_in_saenal.xml</Filename>
+  <TileLocation>p25</TileLocation>
+</SFSimpleQuest>

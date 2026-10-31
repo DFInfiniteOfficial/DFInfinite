@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You have found the Rod of Bad Magic inside the unmarked dusty tomb. As you hold it, you feel an uneasy connection to the wizard Damanthel, as if his soul is trapped inside the staff. Return to Aelathil Silverleaf at the Serene Spire.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_j16 tomb bad magic rod</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Search for the Rod of Bad Magic.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Green Crystal Tower</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>-6668.8594</x>
+        <y>204.0781</y>
+        <z>587.2747</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>3035</ID>
+  <Name>find staff in {$j16}</Name>
+  <QuestStartText>You are to travel to the Crystal Green Tower and to search for the Rod of Bad Magic among its many tombs. Once you have found the rod, return to Aelathil Silverleaf at the Serene Spire.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Rod of Bad Magic.</ShortDescription>
+  <Filename>i17_find_staff_in_j16.xml</Filename>
+  <TileLocation>i17</TileLocation>
+</SFSimpleQuest>

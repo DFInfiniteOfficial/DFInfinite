@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>697</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>698</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>699</ID>
+  <Name>Ciel Fey Trouble</Name>
+  <QuestStartText>The Ciel Fey are close relatives of the Mirdain, and have lived in these forests as long as the Mirdain have. Over thousands of years, the two races have grown apart, mostly culturally and philosophically. The Ciel Fey remain trapped in the old ways, where their ancient culture forbids them contact with other races. Our relationship with them has never been on best terms, and there have been times when we have gone at each others throats. But enough with that. &#13;
+&#13;
+It seems that the Ciel Fey are stirring up trouble again. And while the Arrowheads have successfully dealt with similar problems in the past, this time there is something different. Something more sinister. Their attacks are more persistent and organized than usual.   &#13;
+&#13;
+Our scouts are out gathering information on anything that might indicate the true cause behind these latest attacks. But until our scouts return, I will need somebody to deal the Ciel Fey. I would ask of you to kill at least four of them. They are located south of here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Ciel Fey. </ShortDescription>
+  <Filename>j20_ciel_fey_trouble.xml</Filename>
+  <TileLocation>j20</TileLocation>
+</SFComplexQuest>

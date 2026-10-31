@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Nirgash the Councillor</QuestEndNpcName>
+  <QuestFinishedText>You have located Nirgash the Councillor.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Mardahan the Blacksmith has asked you to inform Nirgash the Councillor that the construction of the guard towers will begin very soon.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Nirgash the Councillor</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-2933.2627</x>
+        <y>229.62564</y>
+        <z>-6021.4497</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2546</ID>
+  <Name>report in deep yishku 1</Name>
+  <QuestStartText>Mardahan the Blacksmith has asked you to inform Nirgash the Councillor that the construction of the guard towers will begin very soon.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Yes, this is very good. The safeguarding if the trading routes is of utmost importance.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Mardahan the Blacksmith has asked you to inform Nirgash the Councillor that the construction of the guard towers will begin very soon.</ShortDescription>
+  <Filename>n22_report_in_deep_yishku_1.xml</Filename>
+  <TileLocation>n22</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You have successfully located the Noonday Moon. Deliver it to Sir Jeremiah Grace in Wolfhall in the {$s21} region.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_t20 chest for noonday</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from William the Councillor. Find the necklace called the Noonday Moon, and deliver it to Sir Jeremiah Grace in Wolfhall in the {$s21} region.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Queen's hoard</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>3311.3425</x>
+        <y>226.28816</y>
+        <z>-3875.7795</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2382</ID>
+  <Name>noonday moon in {$t20}</Name>
+  <QuestStartText>You have accepted a quest from William the Councillor. Find the necklace called the Noonday Moon, and deliver it to Sir Jeremiah Grace in Wolfhall in the {$s21} region.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from William the Councillor. Find the necklace called the Noonday Moon, and deliver it to Sir Jeremiah Grace in Wolfhall in the {$s21} region.</ShortDescription>
+  <Filename>u20_noonday_moon_in_t20.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,58 @@
+#!/bin/bash
+# dfiwatch-collect - runs as root from /etc/cron.d/dfiwatch every minute.
+# Writes a PUBLIC (world-readable) snapshot into /var/lib/dfiwatch for the read-only user dfiwatch.
+# It only READS the game install (stack.sh status, /proc, file listings, tails of deploy logs).
+# It never prints command lines (they carry the shared password), account data or secrets.
+set -u
+exec 9>/var/lib/dfiwatch/.lock; flock -n 9 || exit 0
+OUT=/var/lib/dfiwatch
+TMP=$(mktemp -d /var/lib/dfiwatch/.tmp.XXXXXX) || exit 1
+trap 'rm -rf "$TMP"' EXIT
+umask 022
+
+{
+  echo "ts=$(date +%s)"
+  echo "host_time=$(date '+%Y-%m-%d %H:%M:%S %z')"
+  echo "uptime_s=$(cut -d. -f1 /proc/uptime)"
+  echo "loadavg=$(cut -d' ' -f1-3 /proc/loadavg)"
+  awk '/MemTotal|MemAvailable|SwapTotal|SwapFree/ {printf "mem_%s=%s\n", tolower(substr($1,1,length($1)-1)), $2}' /proc/meminfo
+  df -P -B1 / | awk 'NR==2 {printf "disk_root_total=%s\ndisk_root_used=%s\ndisk_root_avail=%s\ndisk_root_pct_used=%s\n",$2,$3,$4,$5}'
+  for s in dfi dfi-master dfi-panel; do echo "svc_$s=$(systemctl is-active $s 2>&1 | head -1)"; done
+  # one line per game JVM: role pid start-epoch rss. Only the stackId flag is read from the command line.
+  now=$(date +%s)
+  for pid in $(pgrep -u dfi java 2>/dev/null); do
+    role=$(tr '\0' '\n' < /proc/$pid/cmdline 2>/dev/null | grep -m1 '^-Ddfhost.stackId=' | sed 's/.*://')
+    [ -n "$role" ] || continue
+    et=$(ps -o etimes= -p $pid 2>/dev/null | tr -d ' ')
+    rss=$(ps -o rss= -p $pid 2>/dev/null | tr -d ' ')
+    echo "proc_$role=pid:$pid start:$((now-${et:-0})) rss_kb:${rss:-0}"
+  done
+  grep -E '^(online|time|up|accounts)=' /opt/dfi/data/frontend_status.properties 2>/dev/null | sed 's/^/fe_/'
+  echo "--- stack.sh status (raw, lines cut to 240 chars, passwords redacted)"
+  runuser -u dfi -- /opt/dfi/linux/stack.sh status 2>&1 | sed -E 's/(-Ddfhost\.password=)[^ ]+/\1REDACTED/g' | cut -c1-240
+} > "$TMP/status.txt" 2>&1
+
+/usr/local/sbin/dfiwatch-mirror 2>> "$OUT/mirror.err"
+[ -f "$OUT/mirror.err" ] && tail -c 20000 "$OUT/mirror.err" > "$OUT/mirror.err.t" && mv "$OUT/mirror.err.t" "$OUT/mirror.err"
+
+# backups: names / sizes / mtimes only
+( cd /opt/dfi/Source/server_host/backups 2>/dev/null && stat -c '%n %s %Y' *.tar.gz 2>/dev/null ) > "$TMP/backups.txt"
+
+# deploy logs of the last 14 days (tail 400 lines, secrets redacted)
+mkdir -p "$TMP/deploys"
+for d in /opt/dfi/deployment_backups/*/; do
+  n=$(basename "$d")
+  for f in apply.log rollback.log deploy.log; do
+    if [ -f "$d$f" ] && [ -n "$(find "$d$f" -mtime -14 2>/dev/null)" ]; then
+      tail -n 400 "$d$f" | sed -E 's/(-Ddfhost\.password=)[^ ]+/\1REDACTED/g; s/((password|secret|token)[A-Za-z_]*[=:] *)[^ ]+/\1REDACTED/Ig' | cut -c1-600 > "$TMP/deploys/$n.$f"
+      touch -r "$d$f" "$TMP/deploys/$n.$f"
+    fi
+  done
+done
+
+chmod -R a+rX "$TMP"
+for f in status.txt backups.txt; do mv -f "$TMP/$f" "$OUT/$f"; done
+rm -rf "$OUT/deploys.new" "$OUT/deploys.old"
+mv "$TMP/deploys" "$OUT/deploys.new"
+[ -d "$OUT/deploys" ] && mv "$OUT/deploys" "$OUT/deploys.old"
+mv "$OUT/deploys.new" "$OUT/deploys"; rm -rf "$OUT/deploys.old"

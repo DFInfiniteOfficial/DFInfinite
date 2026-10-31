@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2529</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>363</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>364</ID>
+  <Name>A New Use for Goblins</Name>
+  <QuestStartText>Enchantment is the art of imbuing items with magical properties, such as supernatural sharpness or a fiery aura. There are dozens of different enchantment recipes, each of which requires four different ingredients taken from the bodies of slain monsters. &#13;
+&#13;
+The mountains and forests to the north of town are teeming with green skinned goblins, who are making quite a nuisance of themselves, raiding farms and merchant caravans. While exterminating these invaders is priority number one, we should also try to extract whatever benefits we can from the situation, such as goblin teeth, which are used in several common enchantment recipes. &#13;
+&#13;
+To extract the teeth from slain goblins, equip your skinner and use it on their corpses. If don't already own a skinner, you may buy one from any general store, including Agnor the Merchant's shop here in Valfather's Edge.  Assuming that you are a novice skinner, you should be able to successfully remove intact teeth every other time you try. &#13;
+&#13;
+I would like you to bring me four goblin teeth. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin teeth.</ShortDescription>
+  <Filename>q10_a_new_use_for_goblins.xml</Filename>
+  <TileLocation>q10</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>722</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>723</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>724</ID>
+  <Name>Innocent Prophets?</Name>
+  <QuestStartText>We have made a disturbing discovery concerning the enraged centaurs. It seems that they have been magically infected with madness. The evil nature of this madness is responsible for twisting the minds of the centaurs, while inflicting vast amounts of pain to their bodies. It is obvious that the centaurs are not responsible for their actions. They are just pawns, serving some darker sinister plan.&#13;
+&#13;
+We must quickly discover who or what is behind this. Such powerful and dark magic is a threat to all of Mirendil. For now, we can only suspect the Forest Prophets. Although friendly to the centaurs, the Forest Prophets have been known to conducting dark experiments on other creature in the past. It is time to pay a visit to the Forest Prophets, and discover what part they have played in these latest developments. The Forest Prophets are located northwest of here in the Mynthran region.&#13;
+&#13;
+The Serene Spire would ask of you to slay four Forest Prophets. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Forest Prophets.</ShortDescription>
+  <Filename>f16_innocent_prophets.xml</Filename>
+  <TileLocation>f16</TileLocation>
+</SFComplexQuest>

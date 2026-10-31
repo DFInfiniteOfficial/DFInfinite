@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>549</int>
+    <int>551</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2031</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2036</ID>
+  <Name>Unnatural Life</Name>
+  <QuestStartText>It seems we now have the goblin situation under control here in Leafhelm, thanks to you. Unfortunately we have received word of another threat growing to the south of here. In the {$g19} region, the natural beauty of the lands has been polluted by unnatural forces. Zombies and skeletons are now roaming the lands, infesting them with their unnatural life. This horrid event, must be dealt with immediately.&#13;
+&#13;
+Until we discover what twisted powers have brought these tormented souls back to Agon, we need to contain these undead as much as possible. If you wish to help us, please start by attacking the group of skeleton to the southeast of here. You may help by destroying six skeletons.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Silawen the councilor. Kill six skeletons.</ShortDescription>
+  <Filename>g18_unnatural_life.xml</Filename>
+  <TileLocation>g18</TileLocation>
+</SFComplexQuest>

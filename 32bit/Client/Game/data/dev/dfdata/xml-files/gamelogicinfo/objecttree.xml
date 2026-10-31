@@ -1,0 +1,465 @@
+<SFListItems>
+    <VersionInformation Incremental="0" Major="0" Minor="3" />
+    <SFListItem>
+        <SFName>
+            <SFString Value="SFPhysicalObject" />
+        </SFName>
+        <SFValue>
+            <SFInteger Value="0" />
+        </SFValue>
+        <SFChildOrder>
+            <SFInteger Value="0" />
+        </SFChildOrder>
+        <SFDescription>
+            <SFString Value=" " />
+        </SFDescription>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFBuilding" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="59" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="1" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFChaosStone" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="62" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="2" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFClanstone" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="60" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="3" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFControlPoint" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="67" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="4" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFCreatureObject" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="52" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="5" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFMonsterObject" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="53" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="SFAquaticMonster" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="64" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="1" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value=" " />
+                    </SFDescription>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="SFFlyingMonster" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="54" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="2" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value=" " />
+                    </SFDescription>
+                </SFListItem>
+                <SFListItem>
+                    <SFName>
+                        <SFString Value="SFGroundedMonster" />
+                    </SFName>
+                    <SFValue>
+                        <SFInteger Value="55" />
+                    </SFValue>
+                    <SFChildOrder>
+                        <SFInteger Value="3" />
+                    </SFChildOrder>
+                    <SFDescription>
+                        <SFString Value=" " />
+                    </SFDescription>
+                </SFListItem>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFPlayerObject" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="56" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFGenericPhysicalObject" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="72" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="16" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFGreaterStone" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="61" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="6" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFGuardTower" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="58" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="7" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFHouse" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="66" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="8" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFLocalStorageObject" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="73" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="17" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFOwnedPhysicalObject" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="40" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="9" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFBoat" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="44" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="0" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFGun" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="47" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFGunTank" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="48" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFMount" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="49" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="4" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFPortal" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="63" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="10" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFSiegeStone" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="75" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="19" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value="  " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFSlotMachine" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="74" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="18" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFStation" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="71" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="15" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFStorageObject" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="51" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="11" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFStorageObjectBank" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="69" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="1" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFStorageObjectClanBank" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="65" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="2" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+            <SFListItem>
+                <SFName>
+                    <SFString Value="SFStorageObjectCorpse" />
+                </SFName>
+                <SFValue>
+                    <SFInteger Value="57" />
+                </SFValue>
+                <SFChildOrder>
+                    <SFInteger Value="3" />
+                </SFChildOrder>
+                <SFDescription>
+                    <SFString Value=" " />
+                </SFDescription>
+            </SFListItem>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFTeleporter" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="68" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="12" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFTrackFlag" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="76" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="20" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFVendorObject" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="50" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="13" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+        <SFListItem>
+            <SFName>
+                <SFString Value="SFWildlifeObject" />
+            </SFName>
+            <SFValue>
+                <SFInteger Value="70" />
+            </SFValue>
+            <SFChildOrder>
+                <SFInteger Value="14" />
+            </SFChildOrder>
+            <SFDescription>
+                <SFString Value=" " />
+            </SFDescription>
+        </SFListItem>
+    </SFListItem>
+</SFListItems>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>As you open the chest, a fetid stench of rotting vegetation escapes from the chest. Inside, layer upon layer of mold envelops an emerald green orb. As you pick it up you notice that it feels wet to the touch. Now bring the orb to Bigork Blacktongue in Emberhall.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_U12 chest orb of decay</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Locate the Orb of Decay and bring it to Bigork Blacktongue in Emberhall.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Troll Lair</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>5045.617</x>
+        <y>346.56445</y>
+        <z>4232.239</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2303</ID>
+  <Name>orb of decay in {$u12}</Name>
+  <QuestStartText>You have accepted another mission from Stranglar Bloodaks. Locate the Orb of Decay and bring it to Bigork Blacktongue in Emberhall.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Locate the Orb of Decay and bring it to Bigork Blacktongue in Emberhall.</ShortDescription>
+  <Filename>u12_orb_of_decay_in_u12.xml</Filename>
+  <TileLocation>u12</TileLocation>
+</SFSimpleQuest>

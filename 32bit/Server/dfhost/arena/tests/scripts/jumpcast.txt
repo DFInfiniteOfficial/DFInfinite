@@ -1,0 +1,53 @@
+# [jump while casting 2026-10-24, combat_fluidity.md 11] A jumps (s_Jump start) while drawing a bow and while charging / after releasing spells.
+login A arenatest1 last
+login B arenatest2 last
+login C arenatest3 last
+wait 10
+A say !arena reset
+wait 4
+A say !mode hello 1
+B say !mode hello 1
+C say !mode hello 1
+A say !mode join red
+B say !mode join red
+C say !mode join blue
+wait 3
+A say !mode vote tvt
+B say !mode vote tvt
+A say !mode ready on
+B say !mode ready on
+C say !mode ready on
+wait 15
+A at ring
+C at ring
+A near C
+A equip r_Shortbow
+A wield r_Shortbow
+wait 2
+note BOW: jump 500 ms into the draw, release at full draw (1500 ms)
+C health
+A jumpshoot 500 1500 s_Archery C
+C health
+wait 2
+note BOW CHEAT: jump at 100 ms, release at 200 ms (the release must still be held until the server's draw is done)
+A jumpshoot 100 200 s_Archery C
+C health
+wait 2
+note BOW: jump 100 ms after the release
+A jumpshoot 1600 1500 s_Archery C
+C health
+wait 2
+A equip r_Alfar Staff
+A wield r_Alfar Staff
+wait 2
+note FIREBALL: jump 600 ms into the charge, release at 1600 ms
+A jumpshoot 600 1600 s_Fireball C
+C health
+wait 3
+note LIGHTNING BOLT (ray, no Allow_Jumping in the game data): jump 600 ms into the charge
+A jumpshoot 600 1600 s_Lightning Bolt C
+C health
+wait 3
+note FIREBALL: jump 100 ms after the release (spell still in its attack time)
+A jumpshoot 1700 1600 s_Fireball C
+C health

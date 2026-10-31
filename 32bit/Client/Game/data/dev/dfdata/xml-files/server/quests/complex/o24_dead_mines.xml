@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2093</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2089</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2094</ID>
+  <Name>Dead Mines</Name>
+  <QuestStartText>Years ago the Temple of the God King decided to build mining camps in the region. The reason was the enormous crystal structure that existed in the southern part of the region. Many believe that the crystal is the result of extremely powerful magic, from a long forgotten race that once walk the surface of Agon. &#13;
+&#13;
+The Temple of the God-King had organized and set up mining camps in the area, to begin the mining of this giant crystal. The goal was to create the highest quality armor and weapons Agon has ever seen, but also to unlock any magical properties the crystal might hold. Just about as the mining was about to begin, all the slaves that where assigned to work in the mines, died. Many believed this was the work of the skeleton Dragon God Cyriacus, who wanted to use the crystal for his own needs. Whatever the reason, our task now is to start clearing out the mines. You will begin by destroying six of the skeletons occupying the mines to the north.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six skeletons.</ShortDescription>
+  <Filename>o24_dead_mines.xml</Filename>
+  <TileLocation>o24</TileLocation>
+</SFComplexQuest>

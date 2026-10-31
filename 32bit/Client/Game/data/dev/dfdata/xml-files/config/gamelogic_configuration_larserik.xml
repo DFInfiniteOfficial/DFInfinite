@@ -1,0 +1,495 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <UseProxyForMessages>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </UseProxyForMessages>
+    <TryToConvertRequests>
+        <xSFBool Value="true" />
+        <SFBool Value="false" />
+    </TryToConvertRequests>
+    <ContinueOnProxyError>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </UseEditorSocket>
+	<WriteCharacterToFile>
+		<SFBool Value="false"/>
+	</WriteCharacterToFile>
+
+    <DoDecapitate>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </DoDecapitate>
+    <DoHeadbash>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </DoHeadbash>
+    <EnableGlobalRegeneration>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </EnableGlobalRegeneration>
+    <EnableIdle>
+         <SFBool Value="false"/>
+    </EnableIdle>
+    <EnableGlobalSpawning>
+         <SFBool Value="false"/>
+    </EnableGlobalSpawning>
+    <EnableBattleRoyal>
+         <SFBool Value="false"/>
+    </EnableBattleRoyal>
+    <EnableSelfDamageAffectingAlignmentSuspicious>
+    	<xSFBool Value="false" />
+        <SFBool Value="true" />
+    </EnableSelfDamageAffectingAlignmentSuspicious>
+	<EnableSpellIngredientConstraints>
+    	<xSFBool Value="false" />
+        <SFBool Value="true" />
+    </EnableSpellIngredientConstraints>
+    <EnterDeath>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </EnterDeath>
+    <EnterGankMode>
+        <xSFBool Value="false" />
+        <SFBool Value="true" />
+    </EnterGankMode>
+    <OverrideChargingTimers>
+		<xSFBool Value="false" />
+		<SFBool Value="true" />
+    </OverrideChargingTimers>
+    <OverrideEnchantmentTimer>
+		<SFBool Value="false" />
+		<xSFBool Value="true" />
+    </OverrideEnchantmentTimer>
+    <OverrideRestartBlockingTimers>
+		<SFBool Value="false" />
+		<xSFBool Value="true" />
+    </OverrideRestartBlockingTimers>
+    <SetupWorld>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </SetupWorld>
+    <ShowNaturalSkillsOnHotbar>
+        <xSFBool Value="false" />
+        <SFBool Value="true" />
+    </ShowNaturalSkillsOnHotbar>
+    <SkipCheckingConstraints>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </SkipCheckingConstraints>
+    <SkipConsumingAttributes>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </SkipConsumingAttributes>
+    <SkipConsumingResources>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </SkipConsumingResources>
+    <SkipInvulnerabilityAfterSpawning>
+        <xSFBool Value="false" />
+        <SFBool Value="true" />
+    </SkipInvulnerabilityAfterSpawning>
+    <TargetSelf>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </TargetSelf>
+    <UseShortCorpseTimer>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </UseShortCorpseTimer>
+    <UseShortGankModeTimer>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </UseShortGankModeTimer>
+
+	<AreaOfInterestRadius>
+		<SFFloat Value="300.0" />
+		<xSFFloat Value="10.0" />
+	</AreaOfInterestRadius>
+	<PlayerSkillLevel>
+		<xSFFloat Value="1.0" />
+		<xSFFloat Value="45.0" />
+		<SFFloat Value="100.0" />
+	</PlayerSkillLevel>
+
+    <FailureSkillName>
+        <xSFString Value="Skill" />
+        <xSFString Value="s_Mana Missile" />
+        <xSFString Value="s_Confusion" />
+        <SFString Value="NULL" />
+    </FailureSkillName>
+    <SuccessSkillName>
+    	<SFString Value="NULL" />
+        <xSFString Value="s_Archery" />
+        <xSFString Value="s_Swordplay" />
+        <xSFString Value="s_Lightning Bolt" />
+    </SuccessSkillName>
+
+<!-- ####################################### -->
+<!-- ####################################### -->
+<!--       EQUIPMENT FOR TESTCHARACTER       -->
+<!-- ####################################### -->
+<!-- ####################################### -->
+
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="testcharacter" />
+        </SFUserName>
+
+		<SFResourceName Attach="false">
+            <SFString Value="r_Shortsword" />
+
+            <xSFEnchantment RecipeName="er_Strength Bonus" MagnitudeMultiplier="23" />
+            <xSFEnchantment RecipeName="er_baneful humans" MagnitudeMultiplier="54" />
+        </SFResourceName>
+		<SFResourceName Attach="false">
+            <xSFString Value="r_Figurine Horse" />
+			<SFString Value="r_Figurine Stormhammer" />
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Mercian Wizard Staff" />
+        </SFResourceName>
+        <SFResourceName Quantity="550" >
+            <SFString Value="r_Gold" />
+        </SFResourceName>
+
+        <SFResourceName Attach="false">
+            <SFString Value="r_Shortbow" />
+        </SFResourceName>
+        <SFResourceName Attach="false" Quantity="100" >
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+
+		<SFResourceName Attach="false">
+			<SFString Value="r_Hexbringer" />
+			<xSFString Value="r_Darkguard" />
+			<xSFString Value="r_Pickaxe" />
+			<xSFString Value="r_Armor Full Plate Girdle" />
+		</SFResourceName>
+		<SFResourceName Quantity="1000">
+			<SFString Value="r_Ashes" />
+		</SFResourceName>
+		<SFResourceName Quantity="1000">
+			<SFString Value="r_Mandrake" />
+		</SFResourceName>
+
+		<xSFResourceName GroupNumber="0">
+			<SFString Value="r_Armor Banded" />
+		</xSFResourceName>
+		<SFResourceName GroupNumber="0">
+			<SFString Value="r_Armor Black Knight Boots" />
+		</SFResourceName>
+		<SFResourceName GroupNumber="0">
+			<SFString Value="r_Robe Simple_01" />
+		</SFResourceName>
+<!--
+		<SFResourceName Attach="true">
+            <SFString Value="r_Armor Chain Torso" />
+            <xSFEnchantment RecipeName="er_Strength Bonus" MagnitudeMultiplier="23" />
+            <xSFEnchantment RecipeName="er_baneful humans" MagnitudeMultiplier="54" />
+        </SFResourceName>
+-->
+<!--
+
+		<SFResourceName Attach="false">
+            <xSFString Value="r_Mercian Blade" />
+            <xSFString Value="r_Rapier" />
+            <SFString Value="r_Pickaxe" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName Quantity="25">
+			<SFString Value="r_Iron Ingot" />
+		</SFResourceName>
+        <SFResourceName Quantity="30">
+			<SFString Value="r_Wood" />
+		</SFResourceName>
+		<SFResourceName>
+			<SFString Value="r_Hammer" />
+		</SFResourceName>
+
+		<SFResourceName>
+			<SFString Value="r_Sickle" />
+		</SFResourceName>
+-->
+<!--
+        <SFResourceName Quantity="9" >
+			<SFString Value="r_Potion Health Major" />
+        </SFResourceName>
+        <SFResourceName Quantity="9" >
+			<SFString Value="r_Bread" />
+        </SFResourceName>
+        <SFResourceName>
+			<SFString Value="r_Potion Antidote" />
+        </SFResourceName>
+        <SFResourceName Quantity="5" >
+			<SFString Value="r_Veilron Chest Key" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName>
+			<SFString Value="r_Armor Black Knight Shoulders" />
+        </SFResourceName>
+
+		<SFResourceName Attach="false">
+			<SFString Value="r_Armor Full Plate Helmet" />
+		</SFResourceName>
+		<SFResourceName Attach="false">
+			<SFString Value="r_Armor Full Plate Torso" />
+		</SFResourceName>
+        <SFResourceName>
+			<SFString Value="r_Dwarven Defender" />
+		</SFResourceName>
+		<SFResourceName>
+			<SFString Value="r_Goblin Axe" />
+        </SFResourceName>
+-->
+<!--
+		<SFResourceName GroupNumber="1">
+            <SFString Value="r_Armor Full Plate" />
+        </SFResourceName>
+		<SFResourceName GroupNumber="2">
+            <SFString Value="r_Armor Leather" />
+        </SFResourceName>
+		<SFResourceName GroupNumber="3">
+			<SFString Value="r_Clothing" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName>
+            <SFString Value="r_Repair Tools" />
+        </SFResourceName>
+        <SFResourceName Quantity="20" >
+            <SFString Value="r_Repair Shard" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mortar and Pestle" />
+        </SFResourceName>
+        <SFResourceName Quantity="1" >
+            <SFString Value="r_Nidstein Chest Key" />
+        </SFResourceName>
+
+        <SFResourceName Quantity="10" >
+            <SFString Value="r_Runestone" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName>
+            <SFString Value="r_Fishing Pole" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Pickaxe" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Sickle" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Wood Axe" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName Quantity="1.0" GroupNumber="1" >
+            <SFString Value="r_Skinner" />
+        </SFResourceName>
+-->
+		<!-- Figurines -->
+<!--
+		<SFResourceName>
+            <SFString Value="r_Figurines" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName>
+            <SFString Value="r_Figurines Guns" />
+        </SFResourceName>
+-->
+<!--
+		<SFResourceName>
+            <SFString Value="r_Figurine Horse" />
+        </SFResourceName>
+
+		<SFResourceName>
+            <SFString Value="r_Figurine Sloop" />
+        </SFResourceName>
+-->
+<!-- GROUP OF WEAPONS -->
+
+		<!-- ARCHERY WEAPONS -->
+<!--
+        <SFResourceName GroupNumber="6" >
+            <SFString Value="r_Warbow" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" Quantity="100" >
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+-->
+		<!-- MELEE WEAPONS -->
+<!--
+        <SFResourceName GroupNumber="6" >
+            <SFString Value="r_Goblin Axe" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" >
+            <SFString Value="r_Spiked Club" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" >
+            <SFString Value="r_Mercian Waraxe" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" >
+		    <SFString Value="r_Great Maul" />
+        </SFResourceName>
+		<SFResourceName Attach="false" GroupNumber="6" >
+            <SFString Value="r_Mahirim Greatsword" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" >
+		    <SFString Value="r_Orkish Dirk" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" >
+		    <SFString Value="r_Gnoll Spear" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" Attach="false" >
+            <SFString Value="r_Mahirim Sword" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Lightning Sithra" />
+        </SFResourceName>
+-->
+		<!-- THROWABLE WEAPONS -->
+<!--
+        <SFResourceName GroupNumber="6" Attach="false" Quantity="100" >
+            <SFString Value="r_Grenade_01" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6" Attach="false" Quantity="100" >
+            <SFString Value="r_Throwing Stone" />
+        </SFResourceName>
+-->
+		<!-- DEFAULT AND NATURAL WEAPONS -->
+<!--
+        <SFResourceName GroupNumber="0" Attach="false" >
+            <SFString Value="r_Leafblade" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName  Attach="false" GroupNumber="6" >
+            <SFString Value="r_Natural Melee Small" />
+        </SFResourceName>
+        <SFResourceName  Attach="false">
+            <SFString Value="r_Natural Magic Staff" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName>
+            <SFString Value="r_Natural Ranged Bow" />
+        </SFResourceName>
+
+        <SFResourceName Quantity="50">
+            <SFString Value="r_Natural Ammo Arrow" />
+        </SFResourceName>
+        <SFResourceName Quantity="50">
+            <SFString Value="r_Natural Ammo Boulder" />
+        </SFResourceName>
+        <SFResourceName Quantity="50">
+            <SFString Value="r_Natural Ammo Fire" />
+        </SFResourceName>
+        <SFResourceName Quantity="50">
+            <SFString Value="r_Natural Ammo Poison" />
+        </SFResourceName>
+-->
+		<!-- ENCHANTMENT INGREDIENTS - TRANSMUTATION -->
+<!--
+        <SFResourceName Quantity="1" GroupNumber="5" >
+			<SFString Value="r_Dragon Heart" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="5" >
+			<SFString Value="r_Sadayel Eye" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="5" >
+			<SFString Value="r_Hivekin Claw" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="5" >
+			<SFString Value="r_Giant Bone" />
+		</SFResourceName>
+-->
+		<!-- ENCHANTMENT INGREDIENTS - ENCHANTMENT -->
+<!--
+        <SFResourceName Quantity="1" GroupNumber="6" >
+			<SFString Value="r_Dragon Heart" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="6" >
+			<SFString Value="r_Horn" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="6" >
+			<SFString Value="r_Blood" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="6" >
+			<SFString Value="r_Sparkstone" />
+		</SFResourceName>
+-->
+		<!-- ENCHANTMENT INGREDIENTS - ENCHANTMENT -->
+<!--
+        <SFResourceName Quantity="1" GroupNumber="6" >
+			<SFString Value="r_Dragon Heart" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="6" >
+			<SFString Value="r_Sadayel Eye" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="6" >
+			<SFString Value="r_Sadayel Eye" />
+		</SFResourceName>
+        <SFResourceName Quantity="5" GroupNumber="6" >
+			<SFString Value="r_Sadayel Eye" />
+		</SFResourceName>
+-->
+    </SFUserEquipment>
+
+	<xSFUserEquipment>
+        <SFUserName>
+            <SFString Value="testcharacter" />
+        </SFUserName>
+<!--
+		<SFResourceName Quantity="10" >
+            <SFString Value="r_Runestone" />
+        </SFResourceName>
+        <SFResourceName>
+			<SFString Value="r_Armor Plate Helmet" />
+        </SFResourceName>
+-->
+
+		<SFResourceName Attach="false">
+            <SFString Value="r_Shortsword" />
+        </SFResourceName>
+        <SFResourceName Quantity="500" >
+            <SFString Value="r_Gold" />
+        </SFResourceName>
+        <SFResourceName>
+            <xSFString Value="r_Figurine Stormhammer" />
+            <SFString Value="r_Figurine Vileforge" />
+        </SFResourceName>
+		<SFResourceName Attach="true">
+            <SFString Value="r_Mercian Wizard Staff" />
+        </SFResourceName>
+	</xSFUserEquipment>
+
+
+    <xxSFUserFeature>
+        <SFUserName>
+            <SFString Value="testcharacter" />
+        </SFUserName>
+        <SFResourceName>
+            <SFString Value="r_Hair_01" />
+        </SFResourceName>
+        <SFResourceName>
+			<SFString Value="r_Face_02" />
+        </SFResourceName>
+        <SFResourceName>
+			<SFString Value="r_Mustache_02" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Nose Accessory_02" />
+        </SFResourceName>
+	</xxSFUserFeature>
+
+</XML>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2449</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2450</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2451</ID>
+  <Name>War and Magic</Name>
+  <QuestStartText>We have received word from the orkish capital Flaming Skull, that a large military campaign against the Humans of Mercia, is been planned. Chopping Necks will partake in this campaign. While most of the militia forces are ready, the campaign will not begin until all the forces of Morak have reported ready for battle. This also includes the spellcasting abilities of the Mages.&#13;
+&#13;
+However strong our armies may be, it is always wise to go into battle, with a little magical support.&#13;
+&#13;
+Bloodzkul is in charge of organizing and preparing our mages. I want you to report to her, and assist her with his task.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Bloodzkul the Mage.</ShortDescription>
+  <Filename>u13_war_and_magic.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

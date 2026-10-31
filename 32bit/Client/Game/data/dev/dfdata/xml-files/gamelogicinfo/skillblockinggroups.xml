@@ -1,0 +1,191 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <SFBlockingGroup>
+        <SFGroupName>
+            <SFString Value="Block_AoESpells" />
+        </SFGroupName>
+		<SFSkillName>
+			<SFString Value="s_acid rain" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_death fog" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_flames of vengeance" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_ice storm" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_mana blast" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_thunderstorm" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_toxic rain" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_volcano" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_wall of fire" />
+		</SFSkillName>
+    </SFBlockingGroup>
+    <SFBlockingGroup>
+        <SFGroupName>
+            <SFString Value="Block_MeleePowers" />
+        </SFGroupName>
+		<SFSkillName>
+			<SFString Value="s_Rage" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_Dwarven Perseverance" />
+		</SFSkillName>
+	</SFBlockingGroup>
+	<SFBlockingGroup>
+        <SFGroupName>
+            <SFString Value="Block_PowerSpells" />
+        </SFGroupName>
+		<SFSkillName>
+			<SFString Value="s_blizzard" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_disintegrate" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_exploding charge" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_inferno" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_unholy flames" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_virtuous wrath" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_meteor strike" />
+		</SFSkillName>
+	</SFBlockingGroup>
+	<SFBlockingGroup>
+		<SFGroupName>
+			<SFString Value="Block_RaySpells" />
+		</SFGroupName>
+		<SFSkillName>
+			<SFString Value="s_unholy caress" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_pungent mist" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_dragonbreath" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_impale" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_frostbite" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_lightning bolt" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_insect swarm" />
+		</SFSkillName>
+	</SFBlockingGroup>
+    <SFBlockingGroup>
+        <SFGroupName>
+            <SFString Value="Block_Special_Movement" />
+        </SFGroupName>
+		<SFSkillName>
+            <SFString Value="s_Jump" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Movement Skills" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Axe" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Club" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Greataxe" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Greatclub" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Greatsword" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Knife" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Polearm" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Sithra" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Whirlwind Attack_Sword" />
+        </SFSkillName>
+	</SFBlockingGroup>
+    <SFBlockingGroup>
+        <SFGroupName>
+            <SFString Value="Block_Spells_For_SkillExtensions" />
+        </SFGroupName>
+		<SFSkillName>
+            <SFString Value="s_Air Magic_Spells" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Arcane Magic_Spells" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Earth Magic_Spells" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Fire Magic_Spells" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Necromancy_Spells" />
+        </SFSkillName>
+        <SFSkillName>
+            <SFString Value="s_Water Magic_Spells" />
+        </SFSkillName>
+    </SFBlockingGroup>
+    <SFBlockingGroup>
+        <SFGroupName>
+            <SFString Value="Block_Whirlwind" />
+        </SFGroupName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_axe" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_club" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_greataxe" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_greatclub" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_greatsword" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_knife" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_polearm" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_sithra" />
+		</SFSkillName>
+		<SFSkillName>
+			<SFString Value="s_whirlwind attack_sword" />
+		</SFSkillName>
+	</SFBlockingGroup>
+</XML>

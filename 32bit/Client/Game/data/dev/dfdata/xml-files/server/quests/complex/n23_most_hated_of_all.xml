@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2761</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2762</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2763</ID>
+  <Name>Most hated of all</Name>
+  <QuestStartText>Now that you have confronted the pathetic humans, it is time for you to strike against the worst of  our enemies. The mirdain. &#13;
+&#13;
+The mirdain are our most hated enemy. The are an insult and a disgrace to any alfar.&#13;
+&#13;
+Under the guidance of their twisted gods, who's names I won't even mention, the mirdain have be brainwashed into a paranoid weak race, that only live to stand in the way our Melek's quest, which is to concur and rule all of Agon.&#13;
+&#13;
+The mirdain, the pathetic weak race the are, continue foolishly to ignore the inevitable. That their time is over, and very soon they will all find death, at the end of an alfar blade!&#13;
+&#13;
+It is time for them to die!&#13;
+&#13;
+#PlayerName#, I want you to seek out and kill three mirdain. Use any means possible to inflict the largest amounts of pain you can upon them. &#13;
+&#13;
+Go now, and kill three mirdain.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Mirdain player characters.</ShortDescription>
+  <Filename>n23_most_hated_of_all.xml</Filename>
+  <TileLocation>n23</TileLocation>
+</SFComplexQuest>

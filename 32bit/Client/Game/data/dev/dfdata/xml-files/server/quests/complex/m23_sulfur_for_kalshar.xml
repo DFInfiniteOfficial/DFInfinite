@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>500</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2538</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2539</ID>
+  <Name>Sulfur for Kalshar</Name>
+  <QuestStartText>Our spellcasters have reported that we are in need of sulfur. Sulfur is also another ingredient used in the art of spellcasting.&#13;
+&#13;
+Sulfur can be extracted from any sizable boulder. Once you have determined that the boulder is suitable for harvesting, you may begin extracting sulfur using a pickaxe. If you don't own such a tool already, you may buy one from Arinthu the Merchant. &#13;
+&#13;
+Another way you might get your hands on sulfur, is to hunt down one of those goblin shamans. It is known that goblin shamans, being the spellcasters they are, sometimes carry sulfur with them.&#13;
+&#13;
+It is up to you to choose, how you will gather the five units of sulfur.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of sulfur.</ShortDescription>
+  <Filename>m23_sulfur_for_kalshar.xml</Filename>
+  <TileLocation>m23</TileLocation>
+</SFComplexQuest>

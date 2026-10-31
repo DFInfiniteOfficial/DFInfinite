@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>338</int>
+    <int>336</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2108</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2114</ID>
+  <Name>Frozen empty mines</Name>
+  <QuestStartText>The goblins have been driven back to the mountains, and back into the filthy holes that spawned them. Hammerdelve is grateful for all you have done. Now it is time to deal with other issues. There is always some other enemy to battle, or obstacle to overcome.&#13;
+&#13;
+Many years ago, to the east of here, the great dwarven mines of Otredale would echo throughout the lands. Long has it been since anybody has heard the sound of  pickaxes and hammers echoing throughout the mountains. Now the mines are deserted and home to skeletons and kobolds. &#13;
+&#13;
+The time has come to reclaim the mines back. Skathi Shieldmaiden is already in the area, assessing the situation. If you believe you may help us once more, report to Skathi Shieldmaiden. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Skathi Shieldmaiden. </ShortDescription>
+  <Filename>p08_frozen_empty_mines.xml</Filename>
+  <TileLocation>p08</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Stranglar Bloodaks</QuestEndNpcName>
+  <QuestFinishedText>You now have three units of troll blood in your possession. Deliver them to Stranglar Bloodaks.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Potion Health Moderate</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Troll Blood</ResourceName>
+      <Amount>3</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have accepted a quest from Uzrok the Councillor. Harvest three units of troll blood and deliver them to Stranglar Bloodaks. To complete the mission, you will need a skinner.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Stranglar Bloodaks</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>4722.8584</x>
+        <y>332.79346</y>
+        <z>5043.433</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Trolls</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>4501.458</x>
+        <y>339.409</y>
+        <z>4251.265</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Trolls</Caption>
+      <MarkerIconType>Target Gather</MarkerIconType>
+      <Position>
+        <x>4818.6733</x>
+        <y>344.92786</y>
+        <z>4302.0967</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>GATHER_QUEST</Type>
+  <ID>2129</ID>
+  <Name>more slaughter</Name>
+  <QuestStartText>You have accepted a quest from Uzrok the Councillor. Harvest three units of troll blood and deliver them to Stranglar Bloodaks. To complete the mission, you will need a skinner.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Yes? Ah, I see! Troll Blood. You have done well. Accept this reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have accepted a quest from Uzrok the Councillor. Harvest three units of troll blood and deliver them to Stranglar Bloodaks. To complete the mission, you will need a skinner.</ShortDescription>
+  <Filename>u13_more_slaughter.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFSimpleQuest>

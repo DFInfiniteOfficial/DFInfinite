@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Iron Orks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2261</int>
+    <int>2262</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2251</int>
+    <int>2252</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2263</ID>
+  <Name>Quest for the Endemoniad</Name>
+  <QuestStartText>The ruins of the Nithron civilization are found throughout Agon, cyclopean in scale and opulent in architecture and decoration. It has long been prophesied that the Nithron would one day return to Agon, and strange stirrings in long-abandoned ruins seem to indicate that their return might be at hand.&#13;
+&#13;
+In order to prepare for this eventuality, we need to learn more about the culture and history of this vanished race of giants. Supposedly, much of their world view was encoded in an epic poem called the Endemoniad, which today is known only through a few scattered fragments. Big Head Uzrok Deathfist has asked us to scour all the Nithron ruins in Morak for a more complete version of this legendary lost book. &#13;
+&#13;
+Directly to the south of here stand the ruins of {$t13}. I hereby give you the responsibility of searching this site thoroughly for any traces of the Endemoniad. Once you reach the ruins, I suggest your either search for a crate of a chest.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for a complete copy of a book called the Endemoniad.</ShortDescription>
+  <Filename>t12_quest_for_the_endemoniad.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFComplexQuest>

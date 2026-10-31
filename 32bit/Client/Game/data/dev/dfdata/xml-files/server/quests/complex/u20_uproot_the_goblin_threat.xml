@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>33</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2159</ID>
+  <Name>Uproot the Goblin Threat</Name>
+  <QuestStartText>Normally, Sandbrook is a peaceful place, where timber from the inland forests is sawed into lumber for the near-insatiable Mercian shipbuilding industry. &#13;
+&#13;
+Recently, however, the once scattered monster groups of the region have gained a new boldness, raiding farms and ambushing wayfarers. The most aggressive of these groups is a clan of goblins who have taken up residence in the ruin-strewn badlands to the north of town.&#13;
+&#13;
+I want you to decimate this goblin clan, thereby reducing the threat they pose to Sandbrook and other nearby communities. &#13;
+&#13;
+The goblins in question inhabit ruins to the northwest, and a band of Goblin Scouts have been spotted to the north, just outside town. &#13;
+&#13;
+Kill four goblins, then return to me for a reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four of the goblins.</ShortDescription>
+  <Filename>u20_uproot_the_goblin_threat.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFComplexQuest>

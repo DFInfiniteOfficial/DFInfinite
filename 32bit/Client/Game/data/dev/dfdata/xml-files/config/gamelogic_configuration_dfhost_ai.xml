@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<XML>
+    <VersionInformation Incremental="0" Major="0" Minor="1"/>
+    <UseProxyForMessages>
+        <SFBool Value="false"/>
+    </UseProxyForMessages>
+    <ContinueOnProxyError>
+        <SFBool Value="true"/>
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="false"/>
+    </UseEditorSocket>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <EnableGlobalRegeneration>
+        <SFBool Value="true"/>
+    </EnableGlobalRegeneration>
+    <EnableIdle>
+         <SFBool Value="false"/>
+    </EnableIdle>
+    <EnableGlobalSpawning>
+         <SFBool Value="false"/>
+    </EnableGlobalSpawning>
+    <EnableBattleRoyal>
+         <SFBool Value="false"/>
+    </EnableBattleRoyal>
+    <!-- dfhost 2026-10-21 (notes/spawning_and_gm_spawn.md): copy of gamelogic_configuration_server_eu1.xml for the dfhost AI
+         node(s). EnableGlobalSpawning stays false: spawnpoints spawn only with a player inside their spawn sensor
+         (eal.ayV, eal.java:843-909); -Ddfhost.forceSpawn=true on the AI node is the headless/GM override of the same switch.
+         MonstersHardCap (jbo.java:253 -> glo.hsr, default 120 world-wide, eal.java:198 glo.wx) is one counter per AI
+         node: production ran 68 AI nodes x 120. One dfhost AI node serving the whole of Agon gets 600: with ~2,000
+         spawnpoints x 1-6 slots the cap is what bounds the live monster count, and every live monster costs one GL
+         session objectspace plus ~25 navmesh/sensor requests per second on the AI host (ai_node_impl.md section 6:
+         38 monsters = ~1,000 hwl/s). Raise further only with the AI node's heap (10g today) and the GL tick time in view. -->
+    <MonstersHardCap>
+         <SFInteger Value="600"/>
+    </MonstersHardCap>
+	<!--
+    <EnterDeath>
+        <SFBool Value="true"/>
+    </EnterDeath>
+    <EnterGankMode>
+        <SFBool Value="true"/>
+    </EnterGankMode>
+	-->
+	<!-- Look in SFAreaOfInterest
+    <AreaOfInterestRadius>
+        <SFFloat Value="300.0"/>
+    </AreaOfInterestRadius>
+	-->
+	<!--
+    <PlayerSkillLevel>
+        <SFFloat Value="45.0"/>
+    </PlayerSkillLevel>
+	-->
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <!--            EQUIPMENT FOR ALL            -->
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="new_char"/>
+        </SFUserName>
+        <SFResourceName>
+            <SFString Value="r_Leafblade"/>
+        </SFResourceName>
+    </SFUserEquipment>
+    <SFUserEquipment>
+    <SFUserName>
+      <SFString Value="all"/>
+    </SFUserName>
+    <SFResourceName Attach="true">
+      <SFString Value="r_Dwarven Staff"/>
+    </SFResourceName>
+  </SFUserEquipment>
+</XML>

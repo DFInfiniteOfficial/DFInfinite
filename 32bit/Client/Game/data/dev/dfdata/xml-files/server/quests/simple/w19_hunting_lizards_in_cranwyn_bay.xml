@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>01:00:00</TimeLimit>
+  <QuestEndNpcName>Eva Rainbird</QuestEndNpcName>
+  <QuestFinishedText>You have successfully completed the Cranwyn Bay's Lizard Hunt. Return to Eva Rainbird to collect your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>65</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Lizardman</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>10</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Kill as many lizardmen as you can in less that an hour.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Eva Rainbird</Caption>
+      <MarkerIconType>Target Reward</MarkerIconType>
+      <Position>
+        <x>6186.4766</x>
+        <y>287.30835</y>
+        <z>-2710.4539</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Lizardmen</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>6348.842</x>
+        <y>268.886</y>
+        <z>-2277.628</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Lizardmen</Caption>
+      <MarkerIconType>Target Kill</MarkerIconType>
+      <Position>
+        <x>6606.0</x>
+        <y>252.141</y>
+        <z>-2530.0</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>KILL_QUEST</Type>
+  <ID>2662</ID>
+  <Name>hunting lizards in cranwyn bay</Name>
+  <QuestStartText>You have accepted to take part in Cranwyn Bay's Lizard Hunt. Kill as many lizardmen as you can in less that an hour. The more you kill, the higher the reward. Ten lizardmen at least are required to complete the Cranwyn Bay Lizard Hunt.
+(Warning: Countdown continues even after logging out).</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Well done. Here is your reward.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many lizardmen as you can in less that an hour.</ShortDescription>
+  <Filename>w19_hunting_lizards_in_cranwyn_bay.xml</Filename>
+  <TileLocation>w19</TileLocation>
+</SFSimpleQuest>

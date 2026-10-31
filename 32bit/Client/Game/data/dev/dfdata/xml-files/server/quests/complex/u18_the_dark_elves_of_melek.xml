@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2345</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2338</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2346</ID>
+  <Name>The Dark Elves of Melek</Name>
+  <QuestStartText>Most mirdain elves live in the Forest Republic, a sylvan empire which encompasses most of the sprawling and ancient Mirendil Forest. &#13;
+&#13;
+Though peaceful on the surface, the Republic is a place of ancient politics and layer upon layer of deception and intrigue. Those mirdain who find themselves on the losing end of power struggles sometimes choose to leave the forest, frequently in a hurry and with assassins in their wake. As a result of this steady trickle of emigration, communities of expatriate mirdain are found throughout Agon.&#13;
+&#13;
+Until recently, a Mirdain village called Thelaessa thrived in the Mercian region of {$w17}, which lies close to the orkish border. Recently, however, this village was attacked under cover of night by a group of melechar who killed many of the inhabitants and drove the rest off to a second refuge in the human village of Summershard.&#13;
+&#13;
+The Melechar are a race of evil surface elves who worship the alfar god-king Melek. They work constantly to further the nefarious, frequently insane goals of their master, and they are not a welcome presence within Mercia. We wish to drive the melechar out of Thelaessa, and to resettle the mirdain, who have served us well in the past as a buffer against Morak. &#13;
+&#13;
+Kill five Melechar in the village of Thelaessa. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Melechar.</ShortDescription>
+  <Filename>u18_the_dark_elves_of_melek.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

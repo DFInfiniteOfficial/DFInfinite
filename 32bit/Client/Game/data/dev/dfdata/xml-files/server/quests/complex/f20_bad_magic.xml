@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>791</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3015</int>
+    <int>3016</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3017</ID>
+  <Name>Bad Magic</Name>
+  <QuestStartText>Miredil's past is one full of many wars and mysteries. Others involving strange powerful races, others of battles between the ancient gods of Agon, but none as strange as the time of Bad Magic.&#13;
+&#13;
+Many wizards and sages of the time, describe the time of Bad Magic as a period of dangerous and uncontrollable magic. The effects of the time of Bad Magic were many, but none as strange as the creation of the Bad Magic areas. &#13;
+&#13;
+These areas of concentrated Bad Magic would transform the terrain into a completely new landscape, alien to the surrounding lands. Areas of snow and ice would appear where once temperate warm climates existed, wastelands and deserts where rich green forests once stood, acid pools of death where lakes full of crystal clean waters once were.&#13;
+&#13;
+One such Bad Magic Area is in the Inarith region. Most of the region has been transformed from its original green forest landscape into a small desert-like region. Now in the desert region of Inarith one can only find the many undead that walk upon its desert ground, and the ruin tower in the center of the region, once home to the great scholar Siritos.&#13;
+&#13;
+Siritos, one of the great scholars of the time, wished to understand the unnatural effects of these Bad Magic Areas. He traveled to Inarith to one of the Bad Magic Areas, and in the center of the newly-created desert he located the source of the Bad Magic. There, he built his tower where he would research deeper into mysterious powers of the Bad Magic.&#13;
+&#13;
+Recently one of our researchers came across a book referring to Siritos's work. It is said that Siritos magically hid his research of the Bad Magic phenomenon, inside one of the gravestones located near his tower. &#13;
+&#13;
+You are to travel to Inarith, go to the ruin towers of Siritos, and find the gravestone that magical holds Siritos's work. Once you have found the correct gravestone, use a Mana Missle Spell to retrieve the hidden item. When you have successfully completed this task, return with the item here to the Emerald Throne.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the lost work of the great scholar Siritos.</ShortDescription>
+  <Filename>f20_bad_magic.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

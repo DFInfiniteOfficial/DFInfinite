@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2048</int>
+    <int>2049</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2045</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2050</ID>
+  <Name>The Arrowheads</Name>
+  <QuestStartText>I need to send a message off the the Arrowhead headquarters. It is about the kobold infestation in the flooded mines in the {$i17} region. The Arrowhead had specifically asks us to look into this problem for them, and send them a report. &#13;
+&#13;
+#PlayerName#, you have been of tremendous help to us, and also successfully looked into the kobold problem for us. Therefor i see no reason why you should not be the one to deliver this letter to Eredethil Swiftarrow at the Arrowheads headquarters. Do you accept? If yes, you will find the Arrowhead headquarters to the southeast of here, in the {$j19} region.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Deliver a letter to Eredethil Swiftarrow at the Arrowheads headquarters.</ShortDescription>
+  <Filename>i18_the_arrowheads.xml</Filename>
+  <TileLocation>i18</TileLocation>
+</SFComplexQuest>

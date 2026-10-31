@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<XML>
+  <Node Type="Frontend" Count="4"/>
+  <Node Type="DBServer" Count="1"/>
+  <Node Type="GameLogicDistributor" Count="1"/>
+  <Node Type="StorageServer" Count="1"/>
+  <Node Type="WebGate" Count="1"/>
+  <Node Type="StatsServer" Count="1"/>
+  <Node Type="Engine" Count="10"/>
+  <Node Type="GameLogic" Count="18"/>
+  <Node Type="EngineDistributor" Count="1"/>
+  <Node Type="EngineDistributorSlave" Count="4"/>
+</XML>

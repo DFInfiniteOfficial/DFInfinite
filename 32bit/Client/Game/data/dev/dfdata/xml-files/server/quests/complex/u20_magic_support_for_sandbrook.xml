@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2421</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2422</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2423</ID>
+  <Name>Magic Support for Sandbrook</Name>
+  <QuestStartText>The heroic actions of brave warriors and the safety of our walls, are not the only means we have to fight the greenskin hordes that are threatening our town.&#13;
+&#13;
+Magic, in the right hands can be a powerful weapon, and in our situation can definitely be of major help in defeating the goblin hordes. &#13;
+&#13;
+Carrad our local mage, is doing his part in helping Sandbrook defeat the goblin hordes. At the moment Carrad is gathering up specific ingredients, materials or regents if you wish to call them, that are used in the art of spellcasting. &#13;
+&#13;
+Report to Carrad the Mage, to see how you may help him collect the ingredients our spellcasters need.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Carrad the Mage.</ShortDescription>
+  <Filename>u20_magic_support_for_sandbrook.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFComplexQuest>

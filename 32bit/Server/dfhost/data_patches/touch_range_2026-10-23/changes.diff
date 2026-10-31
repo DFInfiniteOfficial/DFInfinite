@@ -1,0 +1,25 @@
+diff -r "orig/s_bless other.xml" "new/s_bless other.xml"
+308c308
+<             <SFFloat Value="5.0" />
+---
+>             <SFFloat Value="15.0" />
+diff -r "orig/s_heal mount.xml" "new/s_heal mount.xml"
+311c311
+<             <SFFloat Value="5.0" />
+---
+>             <SFFloat Value="15.0" />
+diff -r "orig/s_lay on hands.xml" "new/s_lay on hands.xml"
+308c308
+<             <SFFloat Value="5.0" />
+---
+>             <SFFloat Value="15.0" />
+diff -r "orig/s_lend mana.xml" "new/s_lend mana.xml"
+308c308
+<             <SFFloat Value="5.0" />
+---
+>             <SFFloat Value="15.0" />
+diff -r "orig/s_unholy caress.xml" "new/s_unholy caress.xml"
+308c308
+<             <SFFloat Value="5.0" />
+---
+>             <SFFloat Value="15.0" />

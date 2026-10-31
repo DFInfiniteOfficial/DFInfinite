@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Eva Rainbird</QuestEndNpcName>
+  <QuestFinishedText>You have successfully located Eva Rainbird.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Potion Stamina Minor</ResourceName>
+      <Amount>1</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>15</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>You have agreed to seek out Eva Rainbird in {$w19}.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Eva Rainbird</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>6186.4766</x>
+        <y>287.30835</y>
+        <z>-2710.4539</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2353</ID>
+  <Name>seek out eva rainbird</Name>
+  <QuestStartText>You have agreed to seek out Eva Rainbird in {$w19}.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>From what you say, it sounds like the Sons of Riada may indeed have unearthed the Diadem of Dawn. Before I give you the Wainfold Tapestry, however, I'm afraid I must insist that you help us with an urgent local crisis. &#13;
+&#13;
+Recently many strange and dangerous creatures have wandered into {$w19} and have starting creating many problems with the local communities. If you deal with this situation, I will gladly give you the Wainfold Tapestry.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You have agreed to seek out Eva Rainbird in {$w19}.</ShortDescription>
+  <Filename>u21_seek_out_eva_rainbird.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFSimpleQuest>

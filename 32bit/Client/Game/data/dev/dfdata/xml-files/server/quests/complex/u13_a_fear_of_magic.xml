@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2457</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>220</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>221</ID>
+  <Name>A Fear of Magic</Name>
+  <QuestStartText>Many goblins grow up in communities that are ruled by cruel shamans, and as a consequence, they are afraid of all magic wielders. Sometimes one little spell is enough to send the toughest , relatively speaking of goblin warriors crying home to mother.&#13;
+&#13;
+Some slave owners here in Chopping Necks believe that the escaped goblins will return meekly to their pens if they are convinced of the hopelessness of their situation. I want you to help us achieve this by casting twenty Mana Missile spells on the fugitive Goblins.&#13;
+&#13;
+To cast Mana Missile, or any other spell, you need to hold a magestaff. If you don't own one of these items already, you can buy one from Dragonmastar the arcanist. Once you own a staff, it can be quipped by dragging it from your inventory and onto the paperdoll. &#13;
+&#13;
+While wielding your magestaff, from your Spells options select Lesser Magic. Finally choose Mana Missile to ready this specific spell for use. You may now unleash Mana Missile repeatedly.  &#13;
+&#13;
+I want you to cast twenty Mana Missiles against the Goblins.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Cast twenty Mana Missiles against the Goblins to complete it.</ShortDescription>
+  <Filename>u13_a_fear_of_magic.xml</Filename>
+  <TileLocation>u13</TileLocation>
+</SFComplexQuest>

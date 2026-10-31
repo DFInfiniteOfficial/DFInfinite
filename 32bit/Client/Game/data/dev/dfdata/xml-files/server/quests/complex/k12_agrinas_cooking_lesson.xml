@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2791</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2792</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2793</ID>
+  <Name>Agrina's Cooking Lesson</Name>
+  <QuestStartText>Agon is a beautiful but dangerous world, and very difficult to survive at times. Many times have brave mahirim like yourself needed a little extra help to regain health or stamina, when faced with many of the difficult life threatening situations they have come across.&#13;
+&#13;
+As I said earlier, I would teach you some basic skills. So, what about catching some fish and then cooking them? I suggest a salmon for this lesson. It might not sound that exiting, or promising as drinking a magical potion, but it is a good source of nourishment that will help you recover. Also, cooking is not that difficult, so why not learn it.&#13;
+&#13;
+Two things you will need is a fishing rod and cooking utensils such as pots and pans. If you don't have any of these, which I did give you earlier, you can always buy them from me.&#13;
+&#13;
+First, you will have to catch a salmon. When standing near water, equip yourself with the fishing rod. Then, slightly standing in the water, aim you crosshair in the water and begin fishing. If you don't succeed catching a fish the first time, just try again. There are many different kinds of fish you might catch.&#13;
+&#13;
+Once you have caught a salmon, next step will be to cook it. Return to Hunter's Moon, and search for the oven. It is located a little to the right of Celene the Arcanist. You will also recognize it from the banner with the loaf of bread and wheat on it. While unarmed, stand in front of the oven. Make sure you have with you in your backpack the salmon and your cooking utensils. Then while targeting the oven use the action button to begin. From the list of recipes that appear, select the one that corespondents to the fish you have caught. It will also be highlighted. If your cooking skills fail you just try again. So I recommend that you catch more than one fish just to avoid the running around. &#13;
+&#13;
+When you have successfully cooked you meal, return to me with the cooked salmon.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Fishing and Cooking.</ShortDescription>
+  <Filename>k12_agrinas_cooking_lesson.xml</Filename>
+  <TileLocation>k12</TileLocation>
+</SFComplexQuest>

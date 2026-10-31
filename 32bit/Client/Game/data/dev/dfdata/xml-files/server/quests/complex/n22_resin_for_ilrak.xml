@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>514</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2554</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2555</ID>
+  <Name>Resin for Ilrak</Name>
+  <QuestStartText>There is another spellcasting regent we are running low on, resin. Resin can be acquired from a tree, preferably a large tree. Once you have located a tree that is suitable for harvesting, you may then begin the process of extracting resin using a wood axe. If you don't already own such a tool, you may buy one from Kaelit the Merchant. &#13;
+&#13;
+Another way you can acquire resin, is to chase down and slay one of those annoying goblin shamans. Being the spellcasters they are, they sometimes do carry resin with them.&#13;
+&#13;
+It is up to you to choose, how you will gather the five units of resin.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five units of resin.</ShortDescription>
+  <Filename>n22_resin_for_ilrak.xml</Filename>
+  <TileLocation>n22</TileLocation>
+</SFComplexQuest>

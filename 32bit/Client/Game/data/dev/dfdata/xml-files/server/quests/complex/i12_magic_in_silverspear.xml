@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2577</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2578</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2579</ID>
+  <Name>Magic in Silverspear</Name>
+  <QuestStartText>The reports that have just arrived from our scouts, indicate that our swift and coordinated attack against the goblin hordes seems to have weaken the their numbers considerably. Still, the goblins are many, and it won't be long before more greenskins start pouring out of their filthy holes, to join what is left of their pathetic army. We will need the strength of our spellcasters if we are to defeat the greenskins, once and for all.&#13;
+&#13;
+Murion-tai the Arcanist is doing her part to help us defeat the goblin hordes. At the moment Murion-tai is gathering up specific ingredients, materials or regents if you wish to call them, that are used in the art of spellcasting. Without these ingredients, it will be impossible for our spellcasters to help us in our defeat the goblin hordes. &#13;
+&#13;
+I want you to report to Murion-tai the Arcanist, and help her collect the ingredients our spellcasters need.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Murion-tai the Arcanist.</ShortDescription>
+  <Filename>i12_magic_in_silverspear.xml</Filename>
+  <TileLocation>i12</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,27 @@
+# [arena rev 2 2026-10-24] post-deploy check on a live arena: no config change, no fight. Existing characters (last) land on
+# the Lobby, the channel (hello / ack / snapshot), the lobby stone window + old-client text, a team join, a free stall, the team
+# stone window, back to the lobby.
+login A arenatest1 last
+login P arenatest4 last
+wait 12
+A at lobby
+P at lobby
+A expect [mode] hello 1 arena
+P expect [mode] hello 1 arena
+A say !mode hello 1
+A expect [mode] map
+A expect [mode] state phase=idle
+P expectno [mode] state
+A use @lobbystone
+A expect [mode] open teampick
+P use @lobbystone
+P expect Choose a team: type !arena join
+A say !mode join red
+wait 3
+A at red
+A buy Red Armourer|r_Full Set Plate Armour
+A use @redstone
+A expect [mode] open teamstone red
+A say !mode leave
+wait 3
+A at lobby

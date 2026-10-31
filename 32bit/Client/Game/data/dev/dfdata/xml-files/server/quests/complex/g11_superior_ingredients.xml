@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>642</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>643</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>644</ID>
+  <Name>Superior Ingredients</Name>
+  <QuestStartText>While I continue my task of searching the ancient Nithron City for the scroll and other hidden secrets of the past, there is something I would ask of you. &#13;
+&#13;
+West of here on the {$g11}, Earth Elementals can be found. These entities of dirt and stone, are of some importance to the Circle. Quartz can be harvested from Earth Elementals. &#13;
+&#13;
+Quartz are one of the many ingredients used in the art of enchanting items and weapons, and the Circle of Neith is always interested in acquiring such, superior ingredients. I ask of  you to go to the Moonstone Coast, find an Earth Elemental and harvest a quartz.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest a quartz from the Earth Elemental.</ShortDescription>
+  <Filename>g11_superior_ingredients.xml</Filename>
+  <TileLocation>g11</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>3047</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3048</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3049</ID>
+  <Name>Between Mages</Name>
+  <QuestStartText>#PlayerName# I thank you for helping me gather all the materials I need. Now I can focus on my work, which is to create enchanted weapon and armors for the alliance. &#13;
+&#13;
+There is one more minor thing I may ask of you. Sylanae the Councillor did mention to me that you had worked for a while at Imathir with the Emerald Throne. If it is in your plans to return to the Emerald Throne, could you deliver a package I have here for Riathen the Mage. She is a very close and good friend of mine, and I had promised her that I would collect a few material she had asked for.&#13;
+&#13;
+Don't worry, its a small package, and I do not believe it will be a burden for you. So, are you returning any time soon to the Emerald Throne?</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Deliver Nairath's package to the Emerald Throne.</ShortDescription>
+  <Filename>h18_between_mages.xml</Filename>
+  <TileLocation>h18</TileLocation>
+</SFComplexQuest>

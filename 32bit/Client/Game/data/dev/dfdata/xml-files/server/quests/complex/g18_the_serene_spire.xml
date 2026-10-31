@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2038</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2035</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2040</ID>
+  <Name>The Serene Spire</Name>
+  <QuestStartText>The Serene Spire is an ancient circle of mages, which is said to have existed since before the Mirdain clans were united in a single nation. 
+
+I need for you to go to the Serene Spire, and deliver this letter I have written. It is a report about the zombies you had encountered earlier. The Serene Spire is very interested in hearing about all we have discovered about this recent undead outbreak. 
+
+The Serene Spire is located in town of Starlight, located to the north of here in the {$g17} region. Once there, deliver this letter to Aelathil Silverleaf.
+
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Aelathil Silverleaf of the Serene Spire.</ShortDescription>
+  <Filename>g18_the_serene_spire.xml</Filename>
+  <TileLocation>g18</TileLocation>
+</SFComplexQuest>

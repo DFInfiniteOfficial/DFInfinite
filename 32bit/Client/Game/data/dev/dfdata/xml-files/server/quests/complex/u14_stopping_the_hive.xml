@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2145</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2141</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2146</ID>
+  <Name>Stopping the Hive</Name>
+  <QuestStartText>Before we continue dealing with the bandits, a report has just arrived. Our scouts have spotted a group of Hivekin Foragers to the northwest of here.&#13;
+&#13;
+The hivekin are a pathetic race of rat-like creatures, who live to strip the land of anything vaguely edible, to please the unstoppable hunger of their queen. The hivekin queen is a horrid creature that resembles a bloated wrinkled bag of flesh, that lives only eat and give birth. So far, our agents have not spotted the Hivekin Queen among them. This means that this group of hivekin have been sent here to search for a suitable location to establish a new lair for their Queen. We must not allow this to happen. The last thing we need is the hivekin to establish a new lair here in Morak. We must act quickly. &#13;
+&#13;
+I want you to intercept this group of hivekin and kill at least six of them.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Hivekin Foragers.</ShortDescription>
+  <Filename>u14_stopping_the_hive.xml</Filename>
+  <TileLocation>u14</TileLocation>
+</SFComplexQuest>

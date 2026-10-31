@@ -1,0 +1,12 @@
+{
+  "vps": {"host": "", "user": "", "key": ""},
+  "interval_s": 60,
+  "data_dir": "../data",
+  "baseline_bytes": 150000,
+  "digest_time": "08:00",
+  "digest_to_discord": true,
+  "discord_min_severity": "urgent",
+  "keep_days": 30,
+  "llm": {"enabled": true, "url": "http://127.0.0.1:8765", "timeout_s": 240, "max_per_cycle": 3},
+  "thresholds": {}
+}

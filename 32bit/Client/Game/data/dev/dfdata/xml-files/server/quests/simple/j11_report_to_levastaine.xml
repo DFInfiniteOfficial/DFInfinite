@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName>Levasta-ine the Merchant</QuestEndNpcName>
+  <QuestFinishedText>You have located Levasta-ine the Merchant.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>5</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources/>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Report to Levasta-ine the Merchant.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Levasta-ine the Merchant</Caption>
+      <MarkerIconType>Target Talk</MarkerIconType>
+      <Position>
+        <x>-6843.6006</x>
+        <y>229.63937</y>
+        <z>5576.086</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>TALK_QUEST</Type>
+  <ID>2804</ID>
+  <Name>report to levastaine</Name>
+  <QuestStartText>Arkelia the Councillor has asked you to report to Levasta-ine the Merchant.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>The caravans are late again, and its because of those pesky goblins. Something must be done! Anyway, I am Levasta-ine the Merchant, and I am glad you are here to help.</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Levasta-ine the Merchant.</ShortDescription>
+  <Filename>j11_report_to_levastaine.xml</Filename>
+  <TileLocation>j11</TileLocation>
+</SFSimpleQuest>

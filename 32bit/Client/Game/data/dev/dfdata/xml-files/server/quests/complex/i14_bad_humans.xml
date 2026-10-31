@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Elders of Red Moon</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>737</int>
+    <int>738</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>739</ID>
+  <Name>Bad Humans</Name>
+  <QuestStartText>Welcome. I see you have found your way to {$h14}, home of the Elders of {$j12}. Four hundred years ago, the prophet-warrior Amurran united many of the heartland tribes under his rule. It was the prophet-king Amurran who founded the city of {$j12} and laid the foundations  for today's modern Mahirim society. We, the Elders of Red Moon,  follow the teachings of the prophet-king Amurran, and continue his work until today. But, there are also those among us who see the civilizing effort of the Elders as a threat. Mostly traditionalist Mahirim who cannot understand that a new age has arrived upon Agon, and that it is time for the Mahirim to change, adapt and move forward.&#13;
+&#13;
+A group called the Cult of the Moon-Beast, has been gaining support amongst these traditionalist Mahirim. The cultists believe that the civilizing efforts of the Elders will turn the Mahirim into a soft and weak race. But the truth is, that the backward future-fearing mentality of these cultist, and their denial to embrace progress will be their downfall. &#13;
+&#13;
+A report has arrived from the Wolfmasks, that members of the Cult of the Moon-Beast have been seen within the human settlements located to the east of here. The humans have always kept to their own, stayed within their settlements and never meddled in our affairs. This is why the Elders have allowed these humans to live in these lands until now. But these latest developments change everything. If the humans are now working with the Cultist, they must be put down at once. &#13;
+&#13;
+Go to the human settlements and kill four Human Guildmasters. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Human Guildmasters.</ShortDescription>
+  <Filename>i14_bad_humans.xml</Filename>
+  <TileLocation>i14</TileLocation>
+</SFComplexQuest>

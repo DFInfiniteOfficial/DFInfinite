@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>579</int>
+    <int>577</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2051</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2057</ID>
+  <Name>Ork Bandits</Name>
+  <QuestStartText>Now that the goblin threat has been dealt with, King's Holdfast may return to a more peaceful way of life, thanks to you and a few more brave adventures. Unfortunately, the same cannot be said for other neighboring regions within Mirendil. &#13;
+&#13;
+To the east of King's Holdfast, in the {$i19} region, bandit orks have appeared. We do not know yet if they are just bandits who plan to loot our caravans, or an ork scouting party gathering information.&#13;
+&#13;
+Larwain Crystaldew, has been sent to the region to investigate. If you wish to assist us once more, please report to Larwian Crystaldew.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Larwain Crystaldew.</ShortDescription>
+  <Filename>h19_ork_bandits.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFComplexQuest>

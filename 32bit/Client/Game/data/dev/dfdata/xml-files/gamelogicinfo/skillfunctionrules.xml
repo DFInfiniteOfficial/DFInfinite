@@ -1,0 +1,150 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Crafting Skill Check" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Harvesting Skill Check" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+
+	<SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Stamina Cost" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Timer Attack" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Melee Timer Recovery" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Skinning Skill Check" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Duration Standard" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Timer Charging" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Magnitude" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+	<SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Mana Cost" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell TimeStep Charging" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Spell Timer Casting" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+    <SFSkillFunctionRule>
+        <SFSkillName>
+            <SFString Value="Skill" />
+        </SFSkillName>
+        <SFSkillFunctionName>
+            <SFString Value="sf_Duration Substantial" />
+        </SFSkillFunctionName>
+        <SFShowDebug>
+            <SFBool Value="FALSE" />
+        </SFShowDebug>
+    </SFSkillFunctionRule>
+</XML>

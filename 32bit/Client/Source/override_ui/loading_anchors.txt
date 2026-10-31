@@ -1,0 +1,6 @@
+# Crop anchors of the loading pictures (Source/override_ui/loading_art/*.png). Optional; a picture not listed is centred.
+#   <png file name>  <ax>  <ay>      0..1 = which part of the picture stays on screen when the screen's shape crops it:
+#   ax 0 = keep the left edge, 1 = the right edge; ay 0 = keep the top, 1 = the bottom; 0.5 0.5 = centred.
+# The slow drift swings around the anchor (less near an edge). After editing run make_loading_art.py and restart the client.
+loading_01_moonlit_keep.png      0.50  0.10    # the crescent moon and the tower tops sit in the top 7 %
+loading_03_storm_sea_battle.png  0.50  0.15    # the mast tops of both ships

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>678</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>679</ID>
+  <Name>The Temple's Rookie Test</Name>
+  <QuestStartText>The mountain you see before you is Darkthrone, headquarters of the Temple of the God King.&#13;
+&#13;
+Thousand of years ago, the God King Melek arrived at Dun Mardukar, a large cave at the heart of the subterranean land known today as Nagast. There, the God King Melek patiently over many years, molded and prepared our ancestors into the most superior race Agon has ever seen. The Alfar.&#13;
+&#13;
+The superiority of the Alfar has caused all other races on Agon to envy, fear and despise us, where instead they could have just excepted the truth. They are all inferior. And we the Alfar, despise all of them for their stupidity and weakness. Pathetic, all of them.&#13;
+&#13;
+One of those pathetic races are the Severii, undead minions of the skeleton Dragon God Cyriacus. Situated nearby, is one of their cities. The only reason we allow them to exist here, is because we use their pathetic city as a training ground for new agents.&#13;
+&#13;
+If you wish to prove your worth to the Temple of the God King, go into the Severii city and kill five Severii in under one hour.  Well, do you have what it takes for such a simple task?</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Severii in less than an hour. </ShortDescription>
+  <Filename>p24_the_temples_rookie_test.xml</Filename>
+  <TileLocation>p24</TileLocation>
+</SFComplexQuest>

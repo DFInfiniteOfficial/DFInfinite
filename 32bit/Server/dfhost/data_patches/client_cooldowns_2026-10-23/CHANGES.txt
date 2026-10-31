@@ -1,0 +1,29 @@
+s_antitank spell.xml       SFBlockingTimerBase 0.0 -> 4.0; restart timer added (sf_Spell Restart Timer, Block_Only_Self, as the server)
+s_blizzard.xml             SFBlockingTimerBase 10.0 -> 2.0
+s_death fog.xml            SFBlockingTimerBase 30.0 -> 20.0
+s_disintegrate.xml         restart function sf_Spell Restart Timer -> sf_Spell Timer Blocking
+SKIPPED s_dragon cold breath.xml (monster-only skill (dragon breath; client DTB 0 too) - not cast by players): client 10.0/None, server 2.0/sf_Spell Timer Blocking
+s_dragonbreath.xml         SFBlockingTimerBase 13.0 -> 10.0
+s_eldritch sphere.xml      SFBlockingTimerBase 0.0 -> 10.0; restart timer added (sf_Spell Restart Timer, Block_Only_Self, as the server)
+s_eye rot.xml              SFBlockingTimerBase 25.0 -> 60.0
+s_flames of vengeance.xml  SFBlockingTimerBase 30.0 -> 20.0
+s_frostbite.xml            SFBlockingTimerBase 6.5 -> 5.0
+s_guiding wind.xml         SFBlockingTimerBase 2.0 -> 5.0
+SKIPPED s_heal mount.xml (5 m touch spell, the owner decides): client 3.0/sf_Spell Restart Timer, server 10.0/sf_Spell Restart Timer
+s_ice storm.xml            SFBlockingTimerBase 30.0 -> 20.0; restart function sf_Spell Restart Timer -> sf_Spell Timer Blocking
+s_impale.xml               SFBlockingTimerBase 5.2 -> 5.0
+s_insect swarm.xml         SFBlockingTimerBase 12.0 -> 10.0
+s_lightning bolt.xml       SFBlockingTimerBase 6.5 -> 5.0
+s_meteor strike.xml        SFBlockingTimerBase 40.0 -> 30.0; restart function sf_Spell Restart Timer -> sf_Spell Timer Blocking
+s_pungent mist.xml         SFBlockingTimerBase 15.0 -> 10.0
+s_rend.xml                 SFBlockingTimerBase 5.0 -> 15.0
+s_shrapnel.xml             SFBlockingTimerBase 15.0 -> 5.0
+s_thunderstorm.xml         SFBlockingTimerBase 30.0 -> 20.0
+s_tongue rot.xml           restart timer (sf_Spell Timer Blocking) removed - the server has none
+s_toxic rain.xml           restart function sf_Spell Restart Timer -> sf_Spell Timer Blocking
+s_unburden.xml             SFBlockingTimerBase 30.0 -> 20.0
+SKIPPED s_unholy caress.xml (5 m touch spell, the owner decides): client 13.0/sf_Spell Restart Timer, server 10.0/sf_Spell Restart Timer
+s_venom.xml                SFBlockingTimerBase 10.0 -> 15.0
+s_virtuous wrath.xml       restart function sf_Spell Restart Timer -> sf_Spell Timer Blocking
+s_volcano.xml              SFBlockingTimerBase 40.0 -> 30.0
+s_witches brew.xml         SFBlockingTimerBase 45.0 -> 15.0

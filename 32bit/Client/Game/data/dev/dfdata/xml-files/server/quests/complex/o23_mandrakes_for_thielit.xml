@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2565</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>527</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>528</ID>
+  <Name>Mandrakes for Thielit</Name>
+  <QuestStartText>This region produces a wealth of rare herbs that are used for brewing potions. Recently, however, invading goblins have driven off the herb gatherers and claimed the most fertile gathering grounds as their territory.&#13;
+&#13;
+As a consequence, I am currently running low on several key ingredients. If you are heading out into the wilderness, I implore you to keep an eye out for any mandrakes you see withering on the vine. &#13;
+&#13;
+I want you to harvest three mandrakes using a tool called a sickle, which is a prerequisite for herb gathering. If you don't own a sickle already, you may buy one from Talduk the Merchant's shop, which lies in the subterranean part of {$o23}&#13;
+&#13;
+Once you're wielding a sickle, look for a bush of any kind. If your chosen bush contains herbs, an icon will appear near your crosshair target, informing you that the bush is suitable for harvesting. Once you have determined that a bush is suitable for harvesting, you may begin the procedure of extracting herbs using your sickle. If your attempt is successful, a random herb or byproduct will appear in your backpack.&#13;
+&#13;
+Repeat this process until the bush has produced at least five mandrakes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather five mandrake herbs. </ShortDescription>
+  <Filename>o23_mandrakes_for_thielit.xml</Filename>
+  <TileLocation>o23</TileLocation>
+</SFComplexQuest>

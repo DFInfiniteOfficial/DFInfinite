@@ -1,0 +1,113 @@
+# [arena rev 2 2026-10-24] lobby bindstone -> team pick -> team stone -> vote -> ready -> match -> back; GM placement.
+# A = GM (accessLevel 16), A + B join Red, C joins Blue (window path, "!mode ..."), P stays in the lobby with an OLD client
+# C is GM too (suicide is a GM command in the test driver).
+# (never acknowledges the channel: readable chat text instead of windows).
+login A arenatest1 last
+login B arenatest2 last
+login C arenatest3 last
+login P arenatest4 last
+wait 12
+A say !arena reset
+wait 4
+A at lobby
+B at lobby
+C at lobby
+P at lobby
+A expect [mode] hello 1 arena
+P expect [mode] hello 1 arena
+note the snapshot comes only after the client's acknowledgement (an old client never acks and gets nothing more)
+A say !mode hello 1
+B say !mode hello 1
+C say !mode hello 1
+A expect [mode] team red
+A expect [mode] map
+A expect [mode] rule free_reagents off
+P expectno [mode] team
+note the lobby bindstone opens the team pick window (acknowledged clients) / readable text (old client)
+A use @lobbystone
+A expect [mode] open teampick
+P use @lobbystone
+P expect Choose a team: type !arena join
+P expectno [mode] open
+P expectno [mode] state
+A say !mode join red
+B say !mode join red
+C say !mode join blue
+wait 4
+A at red
+B at red
+C at blue
+P at lobby
+A expect [mode] roster red 1/1
+C expect [mode] me team=blue
+note 3 vendors per team platform, free gear (one shop per client here: the driver never closes a stall window, a second stall within reach opens empty)
+A buy Red Armourer|r_Full Set Plate Armour
+wait 2
+A has r_Armor Plate Torso 1
+C buy Blue Weaponsmith|r_Bastard Sword
+wait 3
+B buy Red Outfitter|r_Composite Bow
+note team stones
+A use @redstone
+A expect [mode] open teamstone red
+C use @bluestone
+C expect [mode] open teamstone blue
+note votes: A ffa, B tvt, C tvt; A + B ready (both red) -> TvT impossible -> Free-for-All with a wait
+A say !mode vote ffa
+B say !mode vote tvt
+C say !mode vote tvt
+A say !mode ready on
+B say !mode ready on
+wait 2
+A expect or in 60 s with the ready players
+A expect next=ffa why=
+note C readies (chat fallback): everyone ready -> Team vs Team by majority (2 v 1 votes)
+C say !ready
+wait 3
+A expect Team vs Team match (everyone is ready)
+wait 12
+A at ring
+B at ring
+C at ring
+A expect [mode] rule free_reagents on
+C expect [mode] rule free_ammo on
+P at lobby
+P expectno [mode] rule free_reagents on
+note seal: A walks out of the ring
+A walk 7620 222.6 -10752
+wait 5
+A at ring
+A expect The ring is sealed until
+note C (blue, alone) goes down -> Red wins
+C suicide
+wait 4
+A expect Red team wins
+wait 10
+A at red
+B at red
+A expect [mode] rule free_reagents off
+A expect [mode] state phase=idle
+A say !arena status
+A expect Last result: Red team wins
+note GM placement: a vendor + the red stone moved to where A stands, saved and live; layout; bounds
+A say !arena place redvendor3 180
+A expect Placed redvendor3
+A say !arena layout
+A expect platform red
+A say !arena bounds red a
+A walk 7595 236.6 -10770
+A say !arena bounds red b
+A expect OUTSIDE platform red
+wait 6
+A buy Red Outfitter|r_Composite Bow
+A say !arena reload
+A expect Arena config re-read: ON
+note a player cannot use staff commands
+B say !arena place redstone
+B expect unknown arena command
+note put the config back as it was (the GM steps above changed the server file) and apply it
+restoreconfig
+A say !arena reload
+A expect Arena config re-read: ON
+A say !arena layout
+A expect platform red: x

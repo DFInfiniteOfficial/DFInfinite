@@ -1,0 +1,64 @@
+
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+
+    <!-- Herbalism Harvest -->
+     <SFResourceHarvestingInfo ResourceName="r_Herb Spawn Standard" >
+    	<SFHarvestingItem ResourceName="r_Mandrake" Quantity="1" Probability="0.3" /> 
+    	<SFHarvestingItem ResourceName="r_Snakeweed" Quantity="1" Probability="0.175" />    	
+    	<SFHarvestingItem ResourceName="r_Archangelica" Quantity="1" Probability="0.175" />   
+    	<SFHarvestingItem ResourceName="r_Baneberry" Quantity="1" Probability="0.099" />     
+    	<SFHarvestingItem ResourceName="r_Hellbore" Quantity="1" Probability="0.0985" />  
+    	<SFHarvestingItem ResourceName="r_blueberries" Quantity="1" Probability="0.074" />  
+    	<SFHarvestingItem ResourceName="r_strawberries" Quantity="1" Probability="0.0735" />
+    	<SFHarvestingItem ResourceName="r_steedgrass" Quantity="1" Probability="0.005" /> 
+    </SFResourceHarvestingInfo>
+
+    <!-- Mining Harvest -->
+    <SFResourceHarvestingInfo ResourceName="r_Mining Spawn Rock" >
+    	<SFHarvestingItem ResourceName="r_Stone" Quantity="1" Probability="0.75" />   	
+    	<SFHarvestingItem ResourceName="r_Gem Amethyst" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Aventurine" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Crystal" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Diamond" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Emerald" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Garnet" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Ruby" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Sapphire" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Turquoise" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Sulfur" Quantity="1" Probability="0.241" />
+    </SFResourceHarvestingInfo> 
+
+    <SFResourceHarvestingInfo ResourceName="r_Mining Spawn Metal" >
+    	<SFHarvestingItem ResourceName="r_Iron Ore" Quantity="1" Probability="0.8" />
+    	<SFHarvestingItem ResourceName="r_Gem Amethyst" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Aventurine" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Crystal" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Diamond" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Emerald" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Garnet" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Ruby" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Sapphire" Quantity="1" Probability="0.001" />   		
+    	<SFHarvestingItem ResourceName="r_Gem Turquoise" Quantity="1" Probability="0.001" />  	
+    	<SFHarvestingItem ResourceName="r_Sulfur" Quantity="1" Probability="0.191" />
+    </SFResourceHarvestingInfo> 
+    
+    <!-- Woodcutting Harvest -->
+    <SFResourceHarvestingInfo ResourceName="r_Logging Spawn Tree" >
+    	<SFHarvestingItem ResourceName="r_Timber" Quantity="1" Probability="0.8" />
+    	<SFHarvestingItem ResourceName="r_Resin" Quantity="1" Probability="0.2" />
+    </SFResourceHarvestingInfo> 
+
+    <!-- Fishing  -->
+    <SFResourceHarvestingInfo ResourceName="r_Water" >
+    	<SFHarvestingItem ResourceName="r_Swordfish" Quantity="1" Probability="0.1" />
+    	<SFHarvestingItem ResourceName="r_Nacre" Quantity="1" Probability="0.3" />
+    	<SFHarvestingItem ResourceName="r_Cod" Quantity="1" Probability="0.1" />
+    	<SFHarvestingItem ResourceName="r_Bass" Quantity="1" Probability="0.1" />
+    	<SFHarvestingItem ResourceName="r_Herring" Quantity="1" Probability="0.15" />
+    	<SFHarvestingItem ResourceName="r_Lobster" Quantity="1" Probability="0.05" />
+    	<SFHarvestingItem ResourceName="r_Trout" Quantity="1" Probability="0.1" />
+    	<SFHarvestingItem ResourceName="r_Salmon" Quantity="1" Probability="0.1" />
+    </SFResourceHarvestingInfo>	
+
+</XML>

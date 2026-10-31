@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2647</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2648</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2649</ID>
+  <Name>Magic in Beladin's Rest</Name>
+  <QuestStartText>Until now, the people of Beladin's Rest have been relying on the town's defenses and heroes like yourself, to repel off the goblin hordes.&#13;
+&#13;
+But these are not the only means we have to protect ourselves from the unwanted monsters. Magic, in the right hands can be a powerful weapon, and can definitely be of help in defeating the goblin hordes at the moment.&#13;
+&#13;
+Gelwain our local Arcanist, is doing his part to help Beladin's Rest defeat the goblin hordes. Right now Gelwain is gathering specific ingredients, materials or regents if you wish to call them, that are used in the art of spellcasting. &#13;
+&#13;
+Report to Gelwain the Arcanist, to see how you may help him collect the ingredients, our spellcasters need.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Gelwain the Arcanist.</ShortDescription>
+  <Filename>i18_magic_in_beladins_rest.xml</Filename>
+  <TileLocation>i18</TileLocation>
+</SFComplexQuest>

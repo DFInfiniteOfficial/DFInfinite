@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>false</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>650</int>
+    <int>652</int>
+    <int>654</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>655</int>
+    <int>656</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>657</ID>
+  <Name>Knowledge of the Past</Name>
+  <QuestStartText>Our scholars and researchers have completed deciphering the ancient writing from the wall of the ancient Nithron City, and the location and name of the artifact we so desire is now known to us. The artifact is called the Moonstaff of Knowledge, and according to the ancient writings, he who possesses it will acquire a vast amount of knowledge of the ancient world now lost to us.&#13;
+&#13;
+The Moonstaff is located inside a statue on an island known as Velle's Peak. According to the ancient writings, smashing the statue will not reveal the Moonstaff. Magic will. You will have to strike the statue with a Mana Drain spell to recover the staff. The island is located to the west of here.&#13;
+&#13;
+The Circle of Neith would ask of you to search the island for this statue, retrieve the Moonstaff and return it to us. You will be well rewarded.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Find the Moonstaff.</ShortDescription>
+  <Filename>g12_knowledge_of_the_past.xml</Filename>
+  <TileLocation>g12</TileLocation>
+</SFComplexQuest>

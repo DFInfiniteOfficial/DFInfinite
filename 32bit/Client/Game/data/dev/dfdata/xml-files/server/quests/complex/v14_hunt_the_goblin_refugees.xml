@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>222</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>223</ID>
+  <Name>Hunt the Goblin Refugees</Name>
+  <QuestStartText>The goblins of this area tend to cower pathetically in their swamp villages, where they wait resignedly for us to come and grab some more of them for use as slaves. Recently, however, the swampy parts of the Metal Heart region have been taken over by a band of trolls, and the goblins have been displaced from their traditional breeding and bottom feeding grounds.&#13;
+&#13;
+As a result, groups of goblin refugees have arrived near Metal Heart village, where they are stealing livestock, obstructing traffic, and generally setting a bad example for the goblins we have in captivity.&#13;
+&#13;
+Normally, we would take the little rascals in as slaves, but since the Metal Heart pens are full at the moment, we have decided to solve the problem by massacring the goblins instead. It's a bit of a waste, of course, but it can't be helped.&#13;
+&#13;
+Kill four goblins, then return to me for a reward.  </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblin refugees in the vicinity of Metal Heart.</ShortDescription>
+  <Filename>v14_hunt_the_goblin_refugees.xml</Filename>
+  <TileLocation>v14</TileLocation>
+</SFComplexQuest>

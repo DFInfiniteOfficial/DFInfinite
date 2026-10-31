@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Circle of Neith</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>652</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3009</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3010</ID>
+  <Name>These Mysterious Guardians</Name>
+  <QuestStartText>To the east of the Circle of Neith, there is a lake with a small island in the center of it. Upon the island, there is a circle of stones. We have no information of this circle of stones in our ancient texts, but have always suspected that this site could be a ancient sacred site of a long gone forgotten race.&#13;
+&#13;
+The recent appearance of menhir custodians upon the island has verified what we had been suspecting all along. This circle of stones, and maybe the whole island, is an ancient sacred site. The menhir that have appeared on the island, have either come to guard this ancient site, or are just drawn to the residual traces of holy magic that remains in such a place.&#13;
+&#13;
+Whatever the reason, it is an rare opportunity to study these mysterious creatures. I want you to go to the ancient sacred site upon the island, and harvest from the menhir custodians one menhir heart. One will be enough for our researchers of to conduct many experiments, and learn as much as we can about these mysterious guardians.&#13;
+&#13;
+I understand this is a very dangerous task I am asking for, but there is no hurry. Only when you feel confident enough, should you take on this mission. Bring me a menhir heart, and you will be well rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest a menhir heart for the menhir custodian.</ShortDescription>
+  <Filename>h12_these_mysterious_guardians.xml</Filename>
+  <TileLocation>h12</TileLocation>
+</SFComplexQuest>

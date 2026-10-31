@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Iron Orks</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2267</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2258</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2268</ID>
+  <Name>A Growing Enemy</Name>
+  <QuestStartText>As the vanguard of Morak's army, the Iron Orks frequently deal with the foreign enemies of our nation. At this particular moment, we are preparing a campaign against a hobgoblin army which is slowly assembling to the north of here.&#13;
+&#13;
+Hobgoblins are a race of vagabond mercenaries whose sword-arms and loyalties belong to the highest bidder. Occasionally, however, large hobgoblin armies will unite, and when this happens, the hobgoblins pose a threat to all that stand in their way. &#13;
+&#13;
+To there north of here, in the {$t11} region, hobgoblins have been fortifying. Our agents have sent reports about a steady income of hobgoblin war parties arriving into the camp from beyond Morak, in the last few weeks. We still do not have enough information on who is behind this growing hobgoblin army, but we do know that the hobgoblin army is grown stronger by the day. &#13;
+&#13;
+We need to gather more information on the growing strength of the hobgoblins. This will be a dangerous mission. You are to go to the hobgoblin camp, kill seven hobgoblins, and return back to us with your assessment of their strength. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill seven hobgonlins.</ShortDescription>
+  <Filename>t12_a_growing_enemy.xml</Filename>
+  <TileLocation>t12</TileLocation>
+</SFComplexQuest>

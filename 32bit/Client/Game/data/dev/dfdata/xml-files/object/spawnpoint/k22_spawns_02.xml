@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSpawnPoint>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Guid>
+    <SFGUID NodeID="3" ObjectGuid="10001" ObjectSpaceGuid="7824212"/>
+  </Guid>
+  <SpawnPointName>
+    <SFString Value="k22_spawns_02"/>
+  </SpawnPointName>
+  <Type>
+    <SFString Value="GROWING"/>
+  </Type>
+  <Radius>
+    <SFFloat Value="100.0"/>
+  </Radius>
+  <ResourceSpawnList>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_hordegaunt"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="30"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_gnoll tribesman"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="40"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+    <ResourceSpawn>
+      <SFResourceName>
+        <SFString Value="r_vilegaunt"/>
+      </SFResourceName>
+      <SpawnPointResourceSpawnProbability>
+        <SFInteger Value="30"/>
+      </SpawnPointResourceSpawnProbability>
+    </ResourceSpawn>
+  </ResourceSpawnList>
+  <SpawnPointMOBSNumber>
+    <SpawnPointMOBSNumberMin>
+      <SFInteger Value="2"/>
+    </SpawnPointMOBSNumberMin>
+    <SpawnPointMOBSNumberMax>
+      <SFInteger Value="4"/>
+    </SpawnPointMOBSNumberMax>
+  </SpawnPointMOBSNumber>
+  <RespawnGlobalDelay>
+    <SpawnPointRespawnGlobalDelayMin>
+      <SFFloat Value="1.0"/>
+    </SpawnPointRespawnGlobalDelayMin>
+    <SpawnPointRespawnGlobalDelayMax>
+      <SFFloat Value="2.0"/>
+    </SpawnPointRespawnGlobalDelayMax>
+  </RespawnGlobalDelay>
+  <RespawnIndividualDelay>
+    <SpawnPointRespawnIndividualDelayMin>
+      <SFFloat Value="10.0"/>
+    </SpawnPointRespawnIndividualDelayMin>
+    <SpawnPointRespawnIndividualDelayMax>
+      <SFFloat Value="15.0"/>
+    </SpawnPointRespawnIndividualDelayMax>
+  </RespawnIndividualDelay>
+  <SpawnPointRevengeMemory>
+    <SFDouble Value="0.1"/>
+  </SpawnPointRevengeMemory>
+  <SFNavMesh>
+    <SpawnPointNavMeshName>
+      <SFString Value="nm_k22_spawns_02"/>
+    </SpawnPointNavMeshName>
+    <SpawnPointNavMeshType>
+      <SFString Value="NORMAL"/>
+    </SpawnPointNavMeshType>
+  </SFNavMesh>
+  <SpawnPointTimeDriven>
+    <SFString Value="MORNING DAY EVENING NIGHT"/>
+  </SpawnPointTimeDriven>
+</SFSpawnPoint>

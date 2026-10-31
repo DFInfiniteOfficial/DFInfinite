@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2287</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2277</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2288</ID>
+  <Name>The Shrine Guardians</Name>
+  <QuestStartText>By now you should be familiar with the local Sadayel village, as well as the lake that supports its pathetically ramshackle hovels. As you may have noticed, the lake is fed by a waterfall which issues from a cave opening halfway up a near-vertical mountain wall. This opening leads into the Shrine of Memory, the long-lost Thaelician temple with Big Head Uzrok wants us to destroy. &#13;
+&#13;
+Unfortunately, some very tough Sadayel Chieftains guard the entrance and the shrine itself. While our focus should be on destroying the shrine itself, we should also take the time to kill a few of these of these overprotective nuisances. &#13;
+&#13;
+Kill four Sadayel Chieftain</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Sadayel Chieftains.</ShortDescription>
+  <Filename>v15_the_shrine_guardians.xml</Filename>
+  <TileLocation>v15</TileLocation>
+</SFComplexQuest>

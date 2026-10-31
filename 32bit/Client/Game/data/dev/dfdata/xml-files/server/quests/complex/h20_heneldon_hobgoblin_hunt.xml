@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>true</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2714</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2715</ID>
+  <Name>Heneldon Hobgoblin Hunt</Name>
+  <QuestStartText>A tribe of Hobgoblin are using the grassy mounds in the Heneldon region to the east of here, as a base to launch raid against caravans and local communities. We must do our best to protect the local communities. Therefor we have issued the Heneldon Hobgoblin Hunt.&#13;
+&#13;
+Any brave adventurer who can kill at least seven hobgoblins within an hour will be well rewarded. But that is not all. For every hobgoblin killed beyond the seven required for the hunt within the hour, will result in a higher reward&#13;
+&#13;
+Well, what do you think? Do you have what I takes to kill more than seven hobgoblins within an hour? And how many can you kill? &#13;
+&#13;
+The duration of the hunt is one hour. No participants will be able to collect their reward before the end of the time limit.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many hobgoblins as you can in less that an hour.</ShortDescription>
+  <Filename>h20_heneldon_hobgoblin_hunt.xml</Filename>
+  <TileLocation>h20</TileLocation>
+</SFComplexQuest>

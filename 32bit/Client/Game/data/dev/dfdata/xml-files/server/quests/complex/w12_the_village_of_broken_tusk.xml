@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dragonbound</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2292</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2307</ID>
+  <Name>The Village of Broken Tusk</Name>
+  <QuestStartText>All hail the Fire Dragon, bringer of death, destruction and orkish supremacy. I am one of the Dragonbound, an order which serves the dragon-goddess by furthering her catastrophic agenda.  &#13;
+&#13;
+The Fire Dragon currently slumbers within the Great Stairs, a huge sacrificial altar which stands in the center of the orkish capital of {$v13}. When she awakes, the goddess will unleash the Great Burning, an apocalyptic rampage during which Agon's soil will be scorched and all non-orks will be either enslaved or annihilated.&#13;
+&#13;
+As the recent earthquakes and volcanic eruptions have indicated, the hour of the Fire Dragon's awakening draws nigh. In order to nourish and stir her at this critical juncture, we have doubled the rate of sentient sacrifice here in Emberhall. Day and night, the screams of the dying rise through the smoke from burning corpses, while a steady stream of still-throbbing hearts are devoured in honor of the Fire Dragon. &#13;
+&#13;
+Unfortunately, some very selfish bandits have chosen this time to begin raiding the caravans which bring us the captives we need to maintain the current rate of sacrifice. If we don't wipe out these maggots immediately, their greed could delay or even imperil the Fire Dragon's reawakening. &#13;
+&#13;
+The bandits in question inhabit a small village called Broken Tusk, which lies to the south of here, just across the water. Go to Broken Tusk and kill three Orkish Thugs and three Orkish Protectors. Since time is of the essence in this matter, I need you to complete this mission before two hours have passed. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Ork Thugs and three Ork Protectors.</ShortDescription>
+  <Filename>w12_the_village_of_broken_tusk.xml</Filename>
+  <TileLocation>w12</TileLocation>
+</SFComplexQuest>

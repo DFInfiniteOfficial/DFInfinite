@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<XML>
+    <VersionInformation Incremental="0" Major="0" Minor="1"/>
+    <UseProxyForMessages>
+        <SFBool Value="true"/>
+    </UseProxyForMessages>
+    <ContinueOnProxyError>
+        <SFBool Value="true"/>
+        <xSFBool Value="false"/>
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="true"/>
+        <xSFBool Value="false"/>
+    </UseEditorSocket>
+    <EnableRegeneration>
+        <SFBool Value="false"/>
+    </EnableRegeneration> 
+    <EnableIdle>
+         <SFBool Value="false"/>
+    </EnableIdle>
+    <EnableGlobalSpawning>
+         <SFBool Value="true"/>
+    </EnableGlobalSpawning>
+    <EnableBattleRoyal>
+         <SFBool Value="true"/>
+    </EnableBattleRoyal>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <FindTestWorldObject>
+        <SFBool Value="false"/>
+    </FindTestWorldObject>
+    <!-- ##  testcharacter or skilltester  ## -->
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 3666, 5015]"/>
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 3666, 5046]"/>
+    </TestWorldObjectGUID>
+    <FailureSkillName>
+        <xSFString Value="s_Mana Missile"/>
+        <SFString Value="NULL"/>
+    </FailureSkillName>
+    <AreaOfInterestRadius>
+        <SFFloat Value="400.0"/>
+    </AreaOfInterestRadius>
+    <SuccessSkillName>
+        <SFString Value="s_Archery"/>
+        <xSFString Value="s_Swordplay"/>
+        <xSFString Value="s_Lightning Bolt"/>
+    </SuccessSkillName>
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <!-- ####           EQUIPMENT FOR DFLAUNCHER           #### -->
+    <!-- ####################################### -->
+    <!-- ####################################### -->
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="aventurine"/>
+        </SFUserName>
+     <SFResourceName Quantity="2">
+     <SFString Value="r_Clan Shard" />
+     </SFResourceName>
+     <SFResourceName Quantity="100000">
+     <SFString Value="r_gold" />
+     </SFResourceName>
+     <SFResourceName>
+     <SFString Value="r_cobrastaff" />
+     </SFResourceName>
+<SFResourceName>
+<SFString Value="r_sunbow" />
+</SFResourceName>
+<SFResourceName>
+<SFString Value="r_Lightbringer" />
+</SFResourceName>
+<SFResourceName>
+<SFString Value="r_Aldaruk" />
+</SFResourceName>
+<SFResourceName>
+            <SFString Value="r_Justicebringer" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Armor Bone" />
+        </SFResourceName>
+		<SFResourceName>
+            <SFString Value="r_Armor Infernal" />
+        </SFResourceName>
+		<SFResourceName>
+            <SFString Value="r_Armor Dragon" />
+        </SFResourceName>
+	       
+	       <SFResourceName>
+            <SFString Value="r_leafblade" />
+        </SFResourceName>
+<SFResourceName>
+            <SFString Value="r_Figurine Bluetail Runner" />
+        </SFResourceName>
+		
+		<SFResourceName>
+            <SFString Value="r_Wood Axe" />
+        </SFResourceName>
+		
+		<SFResourceName>
+            <SFString Value="r_Pickaxe" />
+        </SFResourceName>
+		
+		<SFResourceName>
+            <SFString Value="r_sickle" />
+        </SFResourceName>
+		
+		<SFResourceName>
+		<SFString Value="r_house deed_01" />
+		</SFResourceName>
+		
+		<!-- CONSUMABLES -->
+		
+		<SFResourceName Quantity="100">
+            <SFString Value="r_arrow_01" />
+        </SFResourceName>
+		
+		<SFResourceName Quantity="100">
+            <SFString Value="r_bone" />
+        </SFResourceName>
+		
+		<SFResourceName Quantity="100">
+            <SFString Value="r_ashes" />
+        </SFResourceName>
+		
+		<SFResourceName Quantity="100">
+            <SFString Value="r_resin" />
+        </SFResourceName>
+		
+		<SFResourceName Quantity="100">
+            <SFString Value="r_sulfur" />
+        </SFResourceName>
+		
+		<SFResourceName Quantity="100">
+            <SFString Value="r_nacre" />
+        </SFResourceName>
+		
+		<SFResourceName Quantity="100">
+            <SFString Value="r_mandrake" />
+        </SFResourceName>
+		
+		<SFResourceName Quantity="20">
+		    <SFString Value="r_grenade_01" />
+			</SFResourceName>
+
+
+
+
+
+
+
+		<SFResourceName>
+            <SFString Value="r_shredder" />
+        </SFResourceName>
+    </SFUserEquipment>
+    <SFUserEquipment>
+    <SFUserName>
+      <SFString Value="aventurine"/>
+    </SFUserName>
+  </SFUserEquipment>
+</XML>

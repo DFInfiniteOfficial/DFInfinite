@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Arrowhead</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>701</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>702</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>703</ID>
+  <Name>Dark Forest Prophets</Name>
+  <QuestStartText>The Ciel Fey continue to create problems within southeast Merendil. Our scouts managed to capture one of the troublesome Ciel Fey and extract useful information. We discovered that the Forest Prophets are the ones behind the recent Ciel Fey attacks within the area. Why the Forest Prophets have instigated these attacks, we do not know.&#13;
+&#13;
+To the south of here, is the Lake of Stars. That is from where the Forest Prophets command the Ciel Fey attacks. You are to take out the Forest Prophets. Without them, the Ciel Fey will likely loose the will to fight. Go to the Lake of Stars, and kill four Forest Prophets.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Forest Prophets.</ShortDescription>
+  <Filename>j20_dark_forest_prophets.xml</Filename>
+  <TileLocation>j20</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Five Beards Trading Company</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2236</int>
+    <int>2237</int>
+    <int>2238</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2204</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2240</ID>
+  <Name>Trespassers on Icespear Ridge</Name>
+  <QuestStartText>To the east of here lies Icespear Ridge, a rock formation which rises dramatically out of the Frostgap sea. On the Icespear's tallest peak stands a shrine which commemorates the second lesson of Ymir the Mastersmith, which was taught there  many centuries ago.&#13;
+&#13;
+Icespear Ridge can only be reached through the dwarven village of Ymarfell, which was abandoned when the vein of ore it depended on ran out. Now that the people of Ymarfell no longer defend the entrance to Icespear Ridge, it has become infested by monsters, and in recent months, many pilgrims to this sacred site have been forced to turn back.&#13;
+&#13;
+Help clear out Icespear Ridge by killing four Windlords and one Ice Golem. When your task is complete, claim your reward from Gardar Stonevalley. He lives in Coldstone Harbor, just across the water from Ymarfell.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Windlords and one Ice Golem.</ShortDescription>
+  <Filename>q07_trespassers_on_icespear_ridge.xml</Filename>
+  <TileLocation>q07</TileLocation>
+</SFComplexQuest>

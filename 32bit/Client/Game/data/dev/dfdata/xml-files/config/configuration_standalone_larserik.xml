@@ -1,0 +1,81 @@
+<!--  Standalone configuration for Lars Erik  -->
+<SFConfiguration>
+	<WorldDataFile>
+		<SFString Value="worlddata_larserik.xml"/>
+	</WorldDataFile>
+	<WorldDataFileAI>
+		<SFString Value="worlddata_ai.xml"/>
+	</WorldDataFileAI>
+	<UserName>
+		<SFString Value="testcharacter"/>
+	</UserName>
+	<ChangeSkillDirectories>
+		<SFBool Value="false"/>
+	</ChangeSkillDirectories>
+	<UseSeveralObjectSpaceManagers>
+		<SFBool Value="true"/>
+	</UseSeveralObjectSpaceManagers>
+	<CreateClientObjectSpaceManager>
+		<SFBool Value="true"/>
+	</CreateClientObjectSpaceManager>
+
+	<!-- #####  Enable AI here  ##### -->
+	<CreateAIObjectSpaceManager>
+		<xSFBool Value="true"/>
+		<SFBool Value="false"/>
+	</CreateAIObjectSpaceManager>
+	<SkipGhostObject>
+		<SFBool Value="true"/>
+		<xSFBool Value="false"/>
+	</SkipGhostObject>
+
+	<UseDynamicLoading>
+		<SFBool Value="TRUE"/>
+	</UseDynamicLoading>
+	<ActiveZone>
+		<SFString Value="gamelogic_test_tile"/>
+		<xSFString Value="gamelogic_test_physics"/>
+		<xSFString Value="gamelogic_test_vendors"/>
+		<xSFString Value="gamelogic_test_monsters"/>
+		<xSFString Value="y18"/>
+		<xSFString Value="v21"/>
+		<xSFString Value="n22"/>
+	</ActiveZone>
+	<UseGUI>
+		<SFBool Value="true"/>
+	</UseGUI>
+	<WorldBuilderMode>
+		<SFBool Value="false"/>
+	</WorldBuilderMode>
+	<EnableGuiExtraSpam>
+		<SFBool Value="false"/>
+		<xSFBool Value="true"/>
+	</EnableGuiExtraSpam>
+	<Yield>
+		<SFBool Value="TRUE"/>
+ 	</Yield>
+	<StartInitManager>
+		<SFBool Value="FALSE" />
+	</StartInitManager>
+	<GuiDump2DRequests>
+	    <SFBool Value="false"/>
+	</GuiDump2DRequests>
+	<UseEnvironmentSystem>
+		<SFBool Value="FALSE"/>
+	</UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+		<SFBool Value="TRUE"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+		<SFDouble Value="9.0"/>
+    </EnvironmentConstantTimeValue>
+    <BrowserUrlBase>
+		<SFString Value="XXX"/>
+    </BrowserUrlBase>
+	<EnablePeriodicSaving>
+		<SFBool Value="false"/>
+    </EnablePeriodicSaving>
+	<GamelogicConfigFileName>
+		<SFString Value="gamelogic_configuration_larserik.xml" />
+	</GamelogicConfigFileName>
+</SFConfiguration>

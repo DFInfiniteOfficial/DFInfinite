@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Five Beards Trading Company</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2241</int>
+    <int>2242</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2208</int>
+    <int>2209</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2244</ID>
+  <Name>The Occluded Mirror</Name>
+  <QuestStartText>To the south of here, ancient ruins overlook a mighty canyon called the Waneride Gorge. The original inhabitants of these ruins were famous for their mastery of the occult arts and insight into hidden worlds. They are said to have produced a codex called the Occluded Mirror, which contained the essence of their philosophy and theories.&#13;
+&#13;
+In the right hands, the Occluded Mirror could be an invaluable source of information about the past and about Nithron culture. The Five Beards Trading Company would like you to search the Nithron ruins in Waneride Gorge for this book. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Occluded Mirror.</ShortDescription>
+  <Filename>r07_the_occluded_mirror.xml</Filename>
+  <TileLocation>r07</TileLocation>
+</SFComplexQuest>

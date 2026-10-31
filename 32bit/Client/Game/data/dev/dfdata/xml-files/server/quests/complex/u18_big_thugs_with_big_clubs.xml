@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2348</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2336</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2344</ID>
+  <Name>Big Thugs With Big Clubs</Name>
+  <QuestStartText>For centuries, the region of {$v16} has been a battlefield in the wars between humans and orks. After countless looting, burnings and vengeful razing, all civilians have long since been killed or displaced, while the region itself has been reduced to a barren, spell-blasted wasteland. &#13;
+&#13;
+In an attempt to gain indirect control over {$v16}, orkish authorities recently convinced a gang of Hill Giants to move into the region. These brutes have now settled in several abandoned orkish villages, and they hold up their end of the agreement by attacking all humans who enter their territory. Granted, they also attack orks, but you can only expect so much loyalty and focus from a gang of Hill Giants.&#13;
+&#13;
+We can't allow the orks and their allies to gain the upper hand in {$v16}. It may be a shattered and broken no-man's-land, but due to its location, the region is of vital strategic importance.&#13;
+&#13;
+I want you to kill four Hill Giants in{$v16}.&#13;
+&#13;
+To get to {$v16}, first follow the dirt road to {$v17}, which starts at {$u18}'s northern gate. From there, make your way still further north through the wilderness.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Hill Giant Sluggers. </ShortDescription>
+  <Filename>u18_big_thugs_with_big_clubs.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

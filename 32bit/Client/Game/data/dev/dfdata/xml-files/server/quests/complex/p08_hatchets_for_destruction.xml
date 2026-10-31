@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>327</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>328</ID>
+  <Name>Hatchets for Destruction</Name>
+  <QuestStartText>Hammerdelve is a community of trappers and furriers, many of whom now see their livelihood threatened by migrating goblins, who prey on and scare off the local prey animals. We are currently arranging a campaign of annihilation against these intruders, and we could use your help.  &#13;
+&#13;
+Most goblins fight using pathetically primitive axes that they make themselves. If we leave these sorry excuses for weapons laying about, new goblins migrating from the mountains will pick them up and put them to use again.&#13;
+&#13;
+I want you to bring the axes of your goblin victims to me, so that we may destroy them. To access a fallen goblin's possessions, you must first be unarmed. Then while targeting the remains, use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+Bring me four goblin axes and you will be rewarded.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes.</ShortDescription>
+  <Filename>p08_hatchets_for_destruction.xml</Filename>
+  <TileLocation>p08</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>507</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>508</ID>
+  <Name>Axes of the Goblin Raiders</Name>
+  <QuestStartText>A number of ruins near this village have become infested by goblins. Through sheer numbers, rather than individual strength or resourcefulness, these greenskins have managed to disrupt several trade routes leading out of this village. &#13;
+&#13;
+In combat, goblins tend to use primitive axes made of flint. Despite their rudimentary nature, these axes are highly prized by the greenskins, most of whom lack the skills necessary to make tools of any kind. &#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed. Then while targeting the remains, use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+I want you to bring me four goblin axes taken from the greenskins that infest the ruins near {$n22}.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes. </ShortDescription>
+  <Filename>n22_axes_of_the_goblin_raiders.xml</Filename>
+  <TileLocation>n22</TileLocation>
+</SFComplexQuest>

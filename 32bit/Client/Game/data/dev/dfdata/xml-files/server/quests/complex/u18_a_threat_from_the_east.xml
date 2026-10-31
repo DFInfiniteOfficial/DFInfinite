@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The White Order</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2343</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2337</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2345</ID>
+  <Name>A Threat from the East</Name>
+  <QuestStartText>Recently we have received word from our scouts that the hobgoblins of {$w18} have been busy fortifying, but also increasing their numbers with a steady income of small hobgoblin war band arriving at their camps.&#13;
+&#13;
+Many times in the past have we battled the hobgoblins, and have always been successful in defeating them and destroying their plans for expansion into Mercia.&#13;
+&#13;
+Hobgoblin are a brutal and privative race, who's loyalties belong to nobody. Very rarely would hobgoblin armies unit, and only under the leadership of a very powerful figure. We are not sure if the hobgoblins somehow have now united behind some powerful figure, and are preparing an attack into Mercia. Nor can we sit and wait to find out. We must strike out quickly, and interrupt any plans that they might be harvesting.&#13;
+&#13;
+But before we issue the command to attack the hobgoblins, we must gather as much information possible. &#13;
+&#13;
+The White Order would ask of you to go to the hobgoblins camps, and assess their strength. Killing at least six of their units should provide us with enough information. You will find their camps in the {$w18} to the east of here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>You are to kill at least six hobgblins.</ShortDescription>
+  <Filename>u18_a_threat_from_the_east.xml</Filename>
+  <TileLocation>u18</TileLocation>
+</SFComplexQuest>

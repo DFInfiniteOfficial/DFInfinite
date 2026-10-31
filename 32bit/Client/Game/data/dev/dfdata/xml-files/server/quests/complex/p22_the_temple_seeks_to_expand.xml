@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>683</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>686</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>687</ID>
+  <Name>The Temple seeks to expand</Name>
+  <QuestStartText>For some time, the Temple of the God King has been seeking new grounds to expand it's operations. &#13;
+Our agents have been searching throughout east Nagast to locate possible sites, that may accommodate our needs.&#13;
+&#13;
+There is an ancient Nithron city located here, in the Zahnal region, long now abandoned by the Nithron. This city is ideal to house our new operations, but there is one minor difficulty. &#13;
+&#13;
+Revenants and Oathbound have been sited within the city. These ancient guardians, have been left behind by the Nithron to protect their cities.&#13;
+&#13;
+We need somebody to enter the city and clear out the Revenants and the Oathbound. I believe you could take on this assignment. Go to the Nitron city, and kill three Jackal Revenants, three Hawk Revenants and two Oathbound. The city is located to the east of here. Once you return, our agents will take care of the rest.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Jackal Revenants, three Hawk Revenants and two Oathbound.</ShortDescription>
+  <Filename>p22_the_temple_seeks_to_expand.xml</Filename>
+  <TileLocation>p22</TileLocation>
+</SFComplexQuest>

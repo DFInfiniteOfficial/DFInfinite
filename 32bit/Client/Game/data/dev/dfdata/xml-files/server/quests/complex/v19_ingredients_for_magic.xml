@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2435</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2436</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2437</ID>
+  <Name>Ingredients for Magic</Name>
+  <QuestStartText>It seems that we are gaining ground in our battle against the goblin hordes. But there is a little more that can help to win this war. And that little something is magic. Magic, in the right hands can be a powerful weapon, and in our situation can be that extra little something to finish off the goblin hordes. &#13;
+&#13;
+Caradwen our local mage, is doing his part in helping Heart of Eanna defeat the goblin hordes. At the moment Caradwen is gathering up specific ingredients, materials or regents if you wish to call them, that are used in the art of spellcasting. &#13;
+&#13;
+Report to Caradwen the Mage, to see how you may help him collect the ingredients our spellcasters need.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Caradwen the Mage.</ShortDescription>
+  <Filename>v19_ingredients_for_magic.xml</Filename>
+  <TileLocation>v19</TileLocation>
+</SFComplexQuest>

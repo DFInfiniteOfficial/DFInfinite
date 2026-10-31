@@ -1,0 +1,149 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <UseProxyForMessages>
+        <xSFBool Value="true" />
+        <SFBool Value="false" />
+    </UseProxyForMessages>
+    <TryToConvertRequests>
+        <xSFBool Value="true" />
+        <SFBool Value="false" />
+    </TryToConvertRequests>
+    <ContinueOnProxyError>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </UseEditorSocket>
+    <EnableRegeneration>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </EnableRegeneration>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <TargetSelf>
+        <SFBool Value="false" />
+        <xSFBool Value="true" />
+    </TargetSelf>
+
+    <FailureSkillName>
+        <xSFString Value="s_Mana Missile" />
+        <SFString Value="NULL" />
+    </FailureSkillName>
+    <SuccessSkillName>
+        <SFString Value="NULL" />
+        <xSFString Value="s_Archery" />
+        <xSFString Value="s_Swordplay" />
+        <xSFString Value="s_Lightning Bolt" />
+    </SuccessSkillName>
+
+    <DefaultResourceName>
+        <SFString Value="r_Human Male" />
+    </DefaultResourceName>
+    <DefaultSpawnPosition>
+        <SFVector3 X="4644.1" Y="244.0" Z="-2644.4"/>
+    </DefaultSpawnPosition>
+
+<!-- ####################################### -->
+<!-- ####################################### -->
+<!--       EQUIPMENT FOR TESTCHARACTER       -->
+<!-- ####################################### -->
+<!-- ####################################### -->
+
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="gltester" />
+        </SFUserName>
+        <SFResourceName Attach="false">
+            <SFString Value="r_Mercian Wizard Staff" />
+        </SFResourceName>
+        <SFResourceName Attach="false">
+            <SFString Value="r_Small Shortbow" />
+        </SFResourceName>
+        <SFResourceName Attach="false">
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+        <SFResourceName Quantity="100">
+            <SFString Value="r_Gold" />
+        </SFResourceName>
+        <SFResourceName>
+			<SFString Value="r_Cure Disease Potion" />
+        </SFResourceName>
+<!--
+        <SFResourceName  Attach="true">
+            <SFString Value="r_Natural Slashing Small" />
+        </SFResourceName>
+
+        <SFResourceName>
+            <SFString Value="r_Shirt fine_01" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Armor Leather Hands" />
+        </SFResourceName>
+        <SFResourceName>
+            <xSFString Value="r_Swords" />
+            <SFString Value="r_Weapons" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Swords" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurines" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Gold" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Knife" />
+        </SFResourceName>
+-->
+        <SFResourceName Attach="false">
+            <SFString Value="r_Shortsword" />
+        </SFResourceName>
+        <SFResourceName Attach="true">
+            <SFString Value="r_Mahirim Greatsword" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurine Horse" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurine Sloop" />
+        </SFResourceName>
+<!--
+        <SFResourceName>
+            <SFString Value="r_Armor Full Plate Shoulders" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Figurines" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Armor Leather" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+
+        <SFResourceName>
+            <SFString Value="r_Hammer" />
+        </SFResourceName>
+-->
+        <SFResourceName quantity="10">
+            <SFString Value="r_Runestone" />
+        </SFResourceName>
+    </SFUserEquipment>
+
+<!-- ####################################### -->
+<!-- ####################################### -->
+<!--            EQUIPMENT FOR ALL            -->
+<!-- ####################################### -->
+<!-- ####################################### -->
+<!--
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="all" />
+        </SFUserName>
+    </SFUserEquipment>
+-->
+</XML>

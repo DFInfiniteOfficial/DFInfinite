@@ -1,0 +1,18 @@
+  <Level>
+    <Guid>
+      <SFInteger Value="955"/>
+    </Guid>
+    <LevelObjectList>
+      <SFLevelObjectSpawnPoint>
+        <SFGUID>
+          <SFGUID NodeID="3" ObjectGuid="10001" ObjectSpaceGuid="9559901"/>
+        </SFGUID>
+        <Position>
+          <SFVector3 X="7680.000" Y="222.600" Z="-10752.000"/>
+        </Position>
+        <DescriptionFilename>
+          <SFString Value="x27_arena_ring.xml"/>
+        </DescriptionFilename>
+      </SFLevelObjectSpawnPoint>
+    </LevelObjectList>
+  </Level>

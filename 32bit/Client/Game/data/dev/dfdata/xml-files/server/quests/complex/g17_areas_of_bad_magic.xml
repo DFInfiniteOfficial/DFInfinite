@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>726</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>3033</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>3034</ID>
+  <Name>Areas of Bad Magic</Name>
+  <QuestStartText>Among the dusty old tomes of our libraries, we discovered texts that talk about strange magical occurrences similar to the fluctuations in magic many spellcasters have been experiencing throughout Mirendil.&#13;
+&#13;
+The ancient texts of the Serene Spire talk about a time of uncontrollable and powerful magic. A time where specific areas of Mirendil came to be known as Bad Magic Areas.&#13;
+&#13;
+Since the time of Bad Magic, many of the geographic features and regional names have changed, making it difficult for us to locate these areas. Still we have managed to locate a handful of the Bad Magic Areas. One of those is located in Upper Eredras.&#13;
+&#13;
+According to our books, during the time of Bad Magic, a powerful wizard named Damanthel started experimenting with the magic found in these areas. In his many experiments, Damanthel managed to tap into the mysterious powers of the bad magic areas. The result was the creation of a crystal green tower where once existed a poisonous acid lake existed. &#13;
+&#13;
+The wizard created the green crystal tower from the acid waters of the lake, but with a cost to his life. The wizard could not leave the tower. He was bound to it. There, locked away in his tower, the wizard Damanthel continued experimenting with the effects of Bad Magic. Before Damanthel died, he created a powerful staff, the Rod of Bad Magic. &#13;
+&#13;
+This powerful and dangerous artifact is locked away in the lowest levels of the tower, somewhere among the many tombs inside the crystal green tower. It is this rod that we want. We cannot allow such dangerous and uncontrollable magic to fall into the wrong hands.&#13;
+&#13;
+If you accept to search for the Rod of Bad Magic for the Serene Spire, report to Naianir Treedancer in Mir Gelien. Naianir will fill you in on further details about the tower and its many perils.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Naianir Treedancer in Mir Gelien.</ShortDescription>
+  <Filename>g17_areas_of_bad_magic.xml</Filename>
+  <TileLocation>g17</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>729</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>732</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>733</ID>
+  <Name>Ogre Bones</Name>
+  <QuestStartText>Before the volcano in Phyrathel erupted, a clan of powerful Ogres lived in the cave at the base of the dormant volcano. &#13;
+&#13;
+The sudden reawakening of the volcano, had caught everybody unprepared, especially the Ogres. As the volcano violently came to life, the Ogres cave quickly filled with lava and rocks, turning it into a massive tomb.&#13;
+&#13;
+The recent magical fluctuations in the area, seem to have brought the Ogres back. Not to life, but as Giant Undead Skeletons. Now these Giant Skeletons mindlessly attack anybody with the vicinity of their cave.&#13;
+&#13;
+The Giant Skeletons must be put back to sleep. Go to the Ogres cave locates beneath the volcano and destroy six Giant Skeletons.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six Giant Skeletons.</ShortDescription>
+  <Filename>f17_ogre_bones.xml</Filename>
+  <TileLocation>f17</TileLocation>
+</SFComplexQuest>

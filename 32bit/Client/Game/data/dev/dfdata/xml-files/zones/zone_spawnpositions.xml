@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSpawnPositionsMap>
+  <VersionInformation Incremental="0" Major="0" Minor="1"/>
+  <Tile Filename="w13">
+    <SFPosition>
+      <SFVector3 X="6632.16" Y="221.53026" Z="3376.1836"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="k10">
+    <SFPosition>
+      <SFVector3 X="-5630.9463" Y="302.5583" Z="6770.496"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="w12">
+    <SFPosition>
+      <SFVector3 X="6516.083" Y="228.18597" Z="4786.517"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_quests">
+    <SFPosition>
+      <SFVector3 X="3.053238" Y="0.54919434" Z="-7.832306"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b22_riding">
+    <SFPosition>
+      <SFVector3 X="-341.65186" Y="224.37192" Z="-538.2274"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="o09">
+    <SFPosition>
+      <SFVector3 X="-1578.7817" Y="324.4831" Z="7959.739"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="k12">
+    <SFPosition>
+      <SFVector3 X="-5316.113" Y="312.76648" Z="4454.4424"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b22_rendertest">
+    <SFPosition>
+      <SFVector3 X="-634.37305" Y="238.21233" Z="-607.4056"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_monsters_stairs">
+    <SFPosition>
+      <SFVector3 X="-168.91609" Y="49.273712" Z="72.33905"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v19">
+    <SFPosition>
+      <SFVector3 X="5379.2017" Y="218.22794" Z="-2532.9968"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="p08">
+    <SFPosition>
+      <SFVector3 X="-207.07439" Y="244.40317" Z="8538.108"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v17">
+    <SFPosition>
+      <SFVector3 X="5609.0786" Y="289.26245" Z="-389.63605"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="r01">
+    <SFPosition>
+      <SFVector3 X="0.0" Y="0.0" Z="0.0"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v13">
+    <SFPosition>
+      <SFVector3 X="5748.803" Y="253.0" Z="3692.4822"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v14">
+    <SFPosition>
+      <SFVector3 X="5381.5254" Y="302.98184" Z="2413.778"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v12">
+    <SFPosition>
+      <SFVector3 X="6114.1865" Y="231.76405" Z="4344.1904"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="border">
+    <SFPosition>
+      <SFVector3 X="-16272.0" Y="240.0" Z="16272.0"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="d29">
+    <SFPosition>
+      <SFVector3 X="-12991.916" Y="235.8461" Z="-12853.675"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="q08">
+    <SFPosition>
+      <SFVector3 X="815.81506" Y="222.16647" Z="8353.803"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_vendors">
+    <SFPosition>
+      <SFVector3 X="0.0" Y="2.0" Z="0.0"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_distributed">
+    <SFPosition>
+      <SFVector3 X="4.926712" Y="-23.143326" Z="9.851166"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="movie_shipcombat">
+    <SFPosition>
+      <SFVector3 X="-13951.98" Y="219.94171" Z="-9703.567"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="x20">
+    <SFPosition>
+      <SFVector3 X="7476.4927" Y="221.60619" Z="-3781.0254"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v29">
+    <SFPosition>
+      <SFVector3 X="5906.588" Y="231.79314" Z="-12438.105"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b29">
+    <SFPosition>
+      <SFVector3 X="465.0" Y="220.31064" Z="-71.3"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_tile">
+    <SFPosition>
+      <SFVector3 X="0.0" Y="2.0" Z="0.0"/>
+    </SFPosition>
+    <SFPosition>
+      <SFVector3 X="-42.515305" Y="0.64164734" Z="45.117493"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v20">
+    <SFPosition>
+      <SFVector3 X="5840.967" Y="229.52048" Z="-3583.888"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="v21">
+    <SFPosition>
+      <SFVector3 X="5446.425" Y="241.01964" Z="-4729.043"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="prebeta">
+    <SFPosition>
+      <SFVector3 X="4501.5435" Y="245.14021" Z="-2597.0693"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b22">
+    <SFPosition>
+      <SFVector3 X="-680.15894" Y="220.06612" Z="-666.5596"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b23">
+    <SFPosition>
+      <SFVector3 X="-6621.5264" Y="228.25208" Z="4653.909"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b24">
+    <SFPosition>
+      <SFVector3 X="5754.9536" Y="253.6214" Z="3669.263"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b25">
+    <SFPosition>
+      <SFVector3 X="-514.79236" Y="344.74237" Z="7423.6025"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="y25">
+    <SFPosition>
+      <SFVector3 X="8449.595" Y="220.95262" Z="-8606.667"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_human_conquest">
+    <SFPosition>
+      <SFVector3 X="-2638.757" Y="163.02846" Z="-6539.281"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b26">
+    <SFPosition>
+      <SFVector3 X="4645.8213" Y="244.7327" Z="-2644.3274"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_monsters">
+    <SFPosition>
+      <SFVector3 X="-22.467026" Y="-12.702057" Z="26.794708"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="n22">
+    <SFPosition>
+      <SFVector3 X="-2933.7737" Y="230.04663" Z="-6048.9956"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="u21">
+    <SFPosition>
+      <SFVector3 X="4602.616" Y="298.2994" Z="-4735.72"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="j28">
+    <SFPosition>
+      <SFVector3 X="-6717.4546" Y="219.7355" Z="-11704.641"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="u20">
+    <SFPosition>
+      <SFVector3 X="4823.6567" Y="226.21019" Z="-3696.0544"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b02">
+    <SFPosition>
+      <SFVector3 X="5040.348" Y="467.78632" Z="-1653.0707"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="h18">
+    <SFPosition>
+      <SFVector3 X="-8947.417" Y="346.78186" Z="-1550.4067"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="o23">
+    <SFPosition>
+      <SFVector3 X="-1445.0703" Y="271.0595" Z="-6440.065"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="g18">
+    <SFPosition>
+      <SFVector3 X="-9775.613" Y="216.90909" Z="-1455.7299"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="character_creator">
+    <SFPosition>
+      <SFVector3 X="0.0" Y="6.0" Z="0.0"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="beta">
+    <SFPosition>
+      <SFVector3 X="4501.5435" Y="245.14021" Z="-2597.0693"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="collection_test">
+    <SFPosition>
+      <SFVector3 X="-9.630478" Y="4.4633026" Z="-3.5741425"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="centertest">
+    <SFPosition>
+      <SFVector3 X="-178.29617" Y="108.81462" Z="-1557.0369"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="i12_reduced">
+    <SFPosition>
+      <SFVector3 X="-7375.473" Y="234.38815" Z="4935.9917"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="full_agon">
+    <SFPosition>
+      <SFVector3 X="0.0" Y="300.0" Z="100.0"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_distributed2">
+    <SFPosition>
+      <SFVector3 X="-0.6708832" Y="-22.164932" Z="-0.8211975"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="d08">
+    <SFPosition>
+      <SFVector3 X="-12993.083" Y="216.91493" Z="8422.729"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="o21">
+    <SFPosition>
+      <SFVector3 X="-1548.109" Y="252.9028" Z="-4542.8823"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="s24">
+    <SFPosition>
+      <SFVector3 X="2725.786" Y="240.59674" Z="-7697.5435"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_physics">
+    <SFPosition>
+      <SFVector3 X="35.27202" Y="3.6353455" Z="-23.94072"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="vid_scene1_t19">
+    <SFPosition>
+      <SFVector3 X="3512.5085" Y="227.70369" Z="-2058.6882"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="s20">
+    <SFPosition>
+      <SFVector3 X="2927.0068" Y="227.12872" Z="-3565.9827"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="gamelogic_test_elevators">
+    <SFPosition>
+      <SFVector3 X="35.27202" Y="3.6353455" Z="-23.94072"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="midstrip">
+    <SFPosition>
+      <SFVector3 X="0.0" Y="300.0" Z="0.0"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="b22_boat_scene">
+    <SFPosition>
+      <SFVector3 X="-560.4649" Y="223.12236" Z="-749.4862"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="t14">
+    <SFPosition>
+      <SFVector3 X="3497.6914" Y="231.29047" Z="2499.0051"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="aa03">
+    <SFPosition>
+      <SFVector3 X="10973.113" Y="220.09018" Z="14228.299"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="u19">
+    <SFPosition>
+      <SFVector3 X="4501.5435" Y="245.14021" Z="-2597.0693"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="u18">
+    <SFPosition>
+      <SFVector3 X="4939.5527" Y="228.34377" Z="-1524.4323"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="movie_mainbattle">
+    <SFPosition>
+      <SFVector3 X="-12993.083" Y="216.91493" Z="8422.729"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="t19">
+    <SFPosition>
+      <SFVector3 X="3501.1096" Y="231.9401" Z="-2605.8804"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="f29">
+    <SFPosition>
+      <SFVector3 X="-11029.356" Y="294.44275" Z="-12776.828"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="q10">
+    <SFPosition>
+      <SFVector3 X="417.58325" Y="232.2569" Z="6558.506"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="a02">
+    <SFPosition>
+      <SFVector3 X="-87.375854" Y="-11.325928" Z="-4.48378"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="p14">
+    <SFPosition>
+      <SFVector3 X="-432.75177" Y="252.89644" Z="2208.3384"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="i11">
+    <SFPosition>
+      <SFVector3 X="-7795.0493" Y="233.99251" Z="5780.1104"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="i12">
+    <SFPosition>
+      <SFVector3 X="-7290.195" Y="231.4465" Z="4969.463"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="i13">
+    <SFPosition>
+      <SFVector3 X="-7616.348" Y="290.92786" Z="3411.178"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="s19">
+    <SFPosition>
+      <SFVector3 X="2641.4875" Y="259.62476" Z="-2581.6104"/>
+    </SFPosition>
+  </Tile>
+  <Tile Filename="j12">
+    <SFPosition>
+      <SFVector3 X="-6616.6367" Y="226.58763" Z="4667.279"/>
+    </SFPosition>
+  </Tile>
+</SFSpawnPositionsMap>

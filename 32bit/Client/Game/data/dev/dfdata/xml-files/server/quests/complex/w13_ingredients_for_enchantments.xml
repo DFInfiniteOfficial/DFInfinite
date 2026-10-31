@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2485</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>246</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>247</ID>
+  <Name>Ingredients for Enchantments</Name>
+  <QuestStartText>All monsters carry within them ingredients that can be used to craft magical items. The teeth of the lowly goblin, for instance, can come in handy when creating low-powered versions of many types of enchantments. I want you to help turn the ongoing massacre into something positive by harvesting this resource. &#13;
+&#13;
+To take the teeth from a goblin, equip your skinning knife and use it on its corpse. If you don't already own a skinner, you can buy one from Azog the Merchant. Assuming that you are a novice skinner, you should be able to extract whole teeth from around half of the goblins you kill. &#13;
+&#13;
+Harvest four goblin teeth for me.&#13;
+&#13;
+ </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin teeth.</ShortDescription>
+  <Filename>w13_ingredients_for_enchantments.xml</Filename>
+  <TileLocation>w13</TileLocation>
+</SFComplexQuest>

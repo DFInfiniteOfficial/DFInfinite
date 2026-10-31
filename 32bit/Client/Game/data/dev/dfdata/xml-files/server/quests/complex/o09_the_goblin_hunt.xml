@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dwarves Of Dvergheim</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>339</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>340</ID>
+  <Name>The Goblin Hunt</Name>
+  <QuestStartText>Eirhjelm is a mining community which supplies much of the raw material for the countless foundries and forges that constitute the dwarven weapon and armor industries. &#13;
+&#13;
+In recent weeks, the prosperity and stability of Eirhjelm has been threatened by a band of goblins, who have taken up residence within a swamp to the south of here. While these diminutive monsters pose little threat to the city itself, they have made a nuisance of themselves by raiding caravans and outlying farms.&#13;
+&#13;
+The time has come to remove this thorn in our side, and you are of course welcome to help us in the extermination effort.&#13;
+&#13;
+Kill four goblins and return here to claim your reward.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins.</ShortDescription>
+  <Filename>o09_the_goblin_hunt.xml</Filename>
+  <TileLocation>o09</TileLocation>
+</SFComplexQuest>

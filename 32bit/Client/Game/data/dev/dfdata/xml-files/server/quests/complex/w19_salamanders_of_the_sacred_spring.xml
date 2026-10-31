@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2363</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2354</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2364</ID>
+  <Name>Salamanders of the Sacred Spring</Name>
+  <QuestStartText>A group of salamanders and lizardmen recently moved south into Cranwyn Bay, after hobgoblins conquered their home region of {$w18}. Normally quite timid creatures, the salamanders in particular are desperately protecting their new home territory against all trespassers, including the herb gatherers who usually supply the alchemists of {$v19} with much needed raw materials.&#13;
+&#13;
+The invading salamanders have settled along the shores of a sacred spring, which also happens to be the part of Cranwyn Bay where herbs grow in the greatest abundance. I want you to decimate the ranks of the salamanders so that herbalists once again may gather ingredients along the shores of the sacred lake.&#13;
+&#13;
+Kill six salamanders. They are found near a sacred spring which lies south-southeast of here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill six salamanders.</ShortDescription>
+  <Filename>w19_salamanders_of_the_sacred_spring.xml</Filename>
+  <TileLocation>w19</TileLocation>
+</SFComplexQuest>

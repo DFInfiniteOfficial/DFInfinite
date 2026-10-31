@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>566</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>567</ID>
+  <Name>Isle of the Invader</Name>
+  <QuestStartText>Welcome to King's Holdfast, a village built atop the two concentric levels of a circular stone plateau. Throughout its long history, the Mirendil forest has seen countless invasions and insurrections, but the stronghold of King's Holdfast has never once fallen to an enemy, and its citizens have always remained loyal to the elflords of {$h18} and their elected king.&#13;
+&#13;
+King's Holdfast is a more or less impregnable fortress, but the territory around it is sometimes are infiltrated by small monster groups. Our scout have spotted goblin camps to the southeast and to the north of here, from where the goblins are staging increasingly frequent raids against local farms and villages.&#13;
+&#13;
+I want you to help us deal with this nuisance. Kill four greenskins then return to me for a reward.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four goblins. </ShortDescription>
+  <Filename>h19_isle_of_the_invader.xml</Filename>
+  <TileLocation>h19</TileLocation>
+</SFComplexQuest>

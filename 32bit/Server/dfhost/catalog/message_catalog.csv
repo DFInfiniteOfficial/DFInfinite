@@ -1,0 +1,134 @@
+message_id,class,base,proposed_name,confidence,field_count,fields,file
+0,ava,SFMessageBase,,,2,String Name; Object bjT,ava.java
+0,fyf,SFMessageBase,,,3,String Name; boolean aeo; Class gZt,fyf.java
+0,luw,SFMessageBase,,,0,,luw.java
+256,idf,SFMessageBase,,,3,float Z; boolean Visible; SFGUID bT,idf.java
+257,koe,SFMiddlewareMessage,SFNodeInfo,0.81,0,,koe.java
+258,cmq,SFMiddlewareMessage,SFMiddlewareMessage,0.78,1,String OO,cmq.java
+259,bck,SFMiddlewareMessage,SFMiddlewareMessage,0.78,0,,bck.java
+260,ekn,SFMiddlewareMessage,SFMiddlewareMessage,0.78,0,,ekn.java
+261,khw,SFMiddlewareMessage,SFMiddlewareMessage,0.78,0,,khw.java
+262,evo,SFMiddlewareMessage,SFMiddlewareMessage,0.78,0,,evo.java
+263,akj,SFMiddlewareMessage,SFMiddlewareMessage,0.78,0,,akj.java
+264,bna,SFMiddlewareMessage,SFMiddlewareMessage,0.78,0,,bna.java
+265,fjo,SFMiddlewareMessage,SFMiddlewareMessage,0.78,2,int M; String ml,fjo.java
+266,bsu,SFMiddlewareMessage,SFMiddlewareMessage,0.78,5,SFGUID pt; SFGUID ab; int awN; int NodeID; int cOK,bsu.java
+267,fjm,SFMiddlewareMessage,SFMiddlewareMessage,0.78,3,SFGUID pt; SFGUID ab; boolean fm,fjm.java
+268,dgc,SFMiddlewareMessage,SFMiddlewareMessage,0.78,7,SFGUID ab; int eqm; int eqn; int eqo; int eqp; int eqq; int eqr,dgc.java
+269,gxb,SFMiddlewareMessage,SFMiddlewareMessage,0.78,4,int NodeID; int M; int gP; int lf,gxb.java
+270,dky,SFMiddlewareMessage,SFOriginalMessageWrapperMessage,0.9,5,SFGUID eub; SFGUID euc; String eud; int eue; Object euf,dky.java
+271,dke,SFMiddlewareMessage,SFMiddlewareMessage,0.78,2,String XML; int O,dke.java
+272,daf,SFMiddlewareMessage,SFMiddlewareMessage,0.78,1,String XML,daf.java
+273,dsw,SFMiddlewareMessage,SFMiddlewareMessage,0.78,4,String bmM; String eyn; String ID; boolean awP,dsw.java
+274,dpc,SFMiddlewareMessage,SFMiddlewareMessage,0.78,4,String bmM; String eyn; String ID; String eyo,dpc.java
+275,ahd,SFMiddlewareMessage,SFMiddlewareMessage,0.9,5,SFGUID ab; int awN; int awO; int fg; boolean awP,ahd.java
+276,dfj,SFMiddlewareMessage,SFMiddlewareMessage,0.78,5,SFGUID ab; int awN; int awO; int fg; boolean epO,dfj.java
+277,jiu,SFMiddlewareMessage,SFMiddlewareMessage,0.78,16,SFGUID ab; long jCv; int jCw; int jCx; int jCy; int jCz; int jCA; int jCB; int jCC; int jCD; int jCE; int jCF; int axc; int axf; int axd; int axe,jiu.java
+278,jlr,SFMiddlewareMessage,SFMiddlewareLogMessage,0.885,5,int gP; int M; SFVector3 ecX; String jKd; String bD,jlr.java
+279,lro,SFMiddlewareMessage,SFMiddlewareMessage,0.78,2,int sH; int kLq,lro.java
+280,kvj,SFMiddlewareMessage,SFMiddlewareMessage,0.78,2,int sH; int kLq,kvj.java
+281,htd,SFMiddlewareMessage,SFMiddlewareMessage,0.78,3,int gdp; SFGUID izc; SFGUID[] aCu,htd.java
+282,hsk,SFMiddlewareMessage,SFMiddlewareMessage,0.78,3,boolean OH; int iE; String iyp,hsk.java
+512,dtj,SFMiddlewareMessage,SFMiddlewareMessage,0.78,0,,dtj.java
+512,kp,SFMessageBase,,,0,,kp.java
+768,blv,SFMessageBase,,,1,int RelationType,blv.java
+1024,eon,SFMessageBase,,,0,,eon.java
+1536,ivj,SFMessageBase,,,1,SFGUID LightGUID,ivj.java
+1792,asq,SFMessageBase,,,0,,asq.java
+2048,cot,SFMessageBase,,,0,,cot.java
+2304,ecm,SFMessageBase,,,1,String bmb,ecm.java
+3072,lvj,SFMessageBase,,,0,,lvj.java
+3328,kkv,SFMessageBase,,,0,,kkv.java
+3584,df,SFMessageBase,,,0,,df.java
+3840,hnb,SFMessageBase,,,0,,hnb.java
+4097,gky,SFMessageBase,SFWorldbuilderMessageBase,0.98,14,kgf hrB; boolean hrC; jtz hrD; String FileName; SFGUID bT; SFGUID hrE; SFVector3 Position; SFVector3 Rotation; double hrF; boolean hrG; List hrH; int hrI; long hrJ; boolean hrO,gky.java
+4352,col,SFMessageBase,,,0,,col.java
+4608,aox,SFMessageBase,,,0,,aox.java
+4864,bfb,SFMessageBase,,,1,int bu,bfb.java
+5376,klb,SFMessageBase,,,0,,klb.java
+5632,cqd,SFMessageBase,,,1,int bu,cqd.java
+5888,akb,SFMessageBase,,,0,,akb.java
+6144,jip,SFMessageBase,,,1,int bu,jip.java
+6400,gtc,SFMessageBase,,,0,,gtc.java
+6656,fxb,SFMessageBase,,,0,,fxb.java
+6912,lub,SFMessageBase,,,0,,lub.java
+7168,evl,SFMessageBase,,,0,,evl.java
+7424,il,SFMessageBase,,,0,,il.java
+7680,eol,SFMessageBase,,,0,,eol.java
+7936,jnu,SFMessageBase,,,1,int bu,jnu.java
+8192,iwc,SFMessageBase,,,0,,iwc.java
+8448,ckl,SFMessageBase,,,0,,ckl.java
+8704,auw,SFMessageBase,,,0,,auw.java
+8704,lgt,SFMessageBase,,,0,,lgt.java
+8960,dzi,SFMessageBase,,,0,,dzi.java
+9216,arr,SFMessageBase,,,2,int aYS; int bu,arr.java
+9984,inu,SFMessageBase,,,0,,inu.java
+10240,ebm,SFMessageBase,,,0,,ebm.java
+10752,cut,SFMessageBase,,,0,,cut.java
+11008,lnv,SFMessageBase,,,0,,lnv.java
+11264,cbx,SFMessageBase,,,0,,cbx.java
+11520,jjp,SFMessageBase,,,0,,jjp.java
+11776,fda,SFMessageBase,,,0,,fda.java
+12032,cps,SFMessageBase,,,1,int RV,cps.java
+12288,cwg,SFMessageBase,,,1,int bu,cwg.java
+12544,ehq,SFMessageBase,,,0,,ehq.java
+12800,fhc,SFMessageBase,,,0,,fhc.java
+13056,ajk,SFMessageBase,,,0,,ajk.java
+13312,yd,SFMessageBase,,,0,,yd.java
+13568,crl,SFMessageBase,,,0,,crl.java
+13824,jnc,SFMessageBase,,,0,,jnc.java
+14080,dmg,SFMessageBase,,,0,,dmg.java
+14336,hdp,SFMessageBase,,,0,,hdp.java
+14592,kmw,SFMessageBase,,,0,,kmw.java
+16384,jax,SFMessageBase,,,0,,jax.java
+16640,dfi,SFMessageBase,,,0,,dfi.java
+16896,fpu,SFMessageBase,,,0,,fpu.java
+17152,lcp,SFMessageBase,,,0,,lcp.java
+17408,jac,SFMessageBase,,,0,,jac.java
+17664,dvk,SFMessageBase,,,0,,dvk.java
+17920,bxm,SFMessageBase,,,0,,bxm.java
+18177,bic,SFMessageBase,,,1,boolean aeo,bic.java
+18178,ech,SFMessageBase,,,1,lni[] fei,ech.java
+18179,giv,SFMessageBase,,,2,lni hpu; int bu,giv.java
+18180,hzt,SFMessageBase,,,2,sk dAn; int bu,hzt.java
+18181,cee,SFMessageBase,,,2,sk dAn; int bu,cee.java
+18182,dvw,SFMessageBase,,,0,,dvw.java
+18432,iib,SFMessageBase,,,1,int bu,iib.java
+18688,lxm,SFMessageBase,,,0,,lxm.java
+18944,hyp,SFMessageBase,,,1,int bu,hyp.java
+19200,fbv,SFMessageBase,,,0,,fbv.java
+19456,kfe,SFMessageBase,,,0,,kfe.java
+19712,wa,SFMessageBase,,,0,,wa.java
+19968,dbm,SFMessageBase,,,0,,dbm.java
+20224,kjj,SFMessageBase,,,0,,kjj.java
+20480,jsr,SFMessageBase,,,0,,jsr.java
+20736,bcy,SFMessageBase,,,0,,bcy.java
+20992,flj,SFMessageBase,,,0,,flj.java
+21248,lgd,SFMessageBase,,,0,,lgd.java
+21504,fxl,SFMessageBase,,,0,,fxl.java
+21760,uu,SFMessageBase,,,0,,uu.java
+22016,gjq,SFMessageBase,,,0,,gjq.java
+22272,ivm,SFMessageBase,,,0,,ivm.java
+22784,btl,SFMessageBase,,,1,int bu,btl.java
+23040,gbp,SFMessageBase,,,0,,gbp.java
+23296,ib,SFMessageBase,,,0,,ib.java
+23552,ats,SFMessageBase,,,0,,ats.java
+23808,etj,SFMessageBase,,,0,,etj.java
+24064,acn,SFMessageBase,,,0,,acn.java
+24320,iju,SFMessageBase,,,0,,iju.java
+24576,fwc,SFMessageBase,,,0,,fwc.java
+24832,eur,SFMessageBase,,,0,,eur.java
+25088,ccu,SFMessageBase,,,0,,ccu.java
+25344,amq,SFMessageBase,,,0,,amq.java
+25600,dgp,SFMessageBase,,,0,,dgp.java
+25856,cmn,SFMessageBase,,,0,,cmn.java
+26112,fil,SFMessageBase,,,0,,fil.java
+26368,kqu,SFMessageBase,,,0,,kqu.java
+26624,oq,SFMessageBase,,,1,int bu,oq.java
+26880,cvm,SFMessageBase,,,1,int bu,cvm.java
+27136,gnm,SFMessageBase,,,0,,gnm.java
+27392,jz,SFMessageBase,,,0,,jz.java
+27648,maz,SFMessageBase,,,0,,maz.java
+,dbt,SFMessageBase,SFAbstractMessageBase,0.82,0,,dbt.java
+,fhu,SFMessageBase,SFAbstractMessage,0.82,0,,fhu.java
+,kze,SFMessageBase,SFAbstractMessageType,0.82,0,,kze.java

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Serene Spire</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>717</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>718</ID>
+  <Name>Usefull Trolls</Name>
+  <QuestStartText>I am  Aelathil Silverleaf, and I welcome you to {$g17},  home of the Serene Spire. For thousands of years, even before the Mirdain clans were ever united in a single nation, the Spire has been studying magic. Be it either spells, magical items or ancient artifacts of a forgotten past, the Spire has always been there first. &#13;
+Here within the Serene Spire, our researchers labor to create powerful new spells and  magical items of unsurpassed quality. Agon is a world  full of magical mysteries waiting to be discovered.&#13;
+&#13;
+It would seem that trolls have entered the lands surrounding Serene Spire. Though the trolls do not pose any serious threat, it is a good opportunity for them to be put to good use. The blood of a troll can be used for enchanting items. The Serene Spire would ask of you, if you could harvest three vials of troll blood. You will be rewarded.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Harvest three vials of Troll Blood.</ShortDescription>
+  <Filename>g17_usefull_trolls.xml</Filename>
+  <TileLocation>g17</TileLocation>
+</SFComplexQuest>

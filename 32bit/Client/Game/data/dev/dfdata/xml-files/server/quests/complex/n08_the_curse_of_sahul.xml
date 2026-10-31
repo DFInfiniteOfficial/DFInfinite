@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2217</int>
+    <int>2218</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2180</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2219</ID>
+  <Name>The Curse of Sahul</Name>
+  <QuestStartText>Throughout Dvergheim, misguided individuals and communities are falling under the influence of Sahul, a sinister deity whose taint turns worshippers into dark and twisted abominations called svartdvergir. &#13;
+&#13;
+A short distance to the east of here lies a mining community which recently fell under the influence of Sahul. The inhabitants have abandoned the Path of Ymir, and are reveling in the dark glory of their new master. &#13;
+&#13;
+We cannot allow such profanity upon Dvergheim's soil. The Voice of Ymir calls upon you to deliver justice to the fallen villagers. Remember, they are no longer dwarves in the eyes of Ymir.&#13;
+&#13;
+Kill eight Svartdvergir.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill eight Svartdvergir.</ShortDescription>
+  <Filename>n08_the_curse_of_sahul.xml</Filename>
+  <TileLocation>n08</TileLocation>
+</SFComplexQuest>

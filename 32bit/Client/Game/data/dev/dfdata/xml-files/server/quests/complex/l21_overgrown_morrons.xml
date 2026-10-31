@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Harn Mandean</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>768</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>769</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>770</ID>
+  <Name>Overgrown Morrons</Name>
+  <QuestStartText>While we wait for orders from {$n23}, there is more that has to be done. &#13;
+&#13;
+The Ogres have returned once more in the {$l21} region. This time it seems that they have brought some help along with them. Hill Giants. How wonderful. As if we didn't have enough on our hands with the Severii. &#13;
+&#13;
+It is time to put an end to these annoying overgrown morons and their stupid giant friends. You are to go and explain to them, that we do not find their little games charming any more. Kill two Hill Giant Sluggers and four Ogre Bosses.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Hill Giant Sluggers and four Ogre Bosses.</ShortDescription>
+  <Filename>l21_overgrown_morrons.xml</Filename>
+  <TileLocation>l21</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2366</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2357</int>
+    <int>2358</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2367</ID>
+  <Name>Quest for the Dragontorc</Name>
+  <QuestStartText>For some mysterious and vaguely disconcerting reason, long-lost Nithron artifacts have started reappearing in ruins and dungeons throughout Agon. Hopefully, the Tapestry will confirm that you recently found the Diadem of Dawn, and items of similar fame and power are being unearthed on an almost daily basis. &#13;
+&#13;
+The Diadem's original owner, Iyarthessa the Frostbringer, was a famous enchantress among the Nithron, and she is said to have possessed some of the most powerful magical items ever made. When she was finally defeated by an alliance of enemies, her conquerors divided these items among themselves and brought them home to their respective strongholds.&#13;
+&#13;
+According to the ancient texts, one of Iyarthessa's conquerors was a warlord called Arthreldir, whose citadel lay in the present-day region of {$t22}. He is said to have taken an artifact called the Dragontorc from Iyarthessa's fallen body, and he is later depicted as wearing a large, dragon-shaped necklace which glowed with a reddish light.&#13;
+&#13;
+It is quite possible that the Dragontorc is among those Nithron artifacts which have somehow reappeared on Agon. I want you to search the region of {$t22} for it. I suggest you search for a some kind of container, such as a chest or a crate. Once you locate it, use the action button.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Seek the Dragontorc.</ShortDescription>
+  <Filename>u21_quest_for_the_dragontorc.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFComplexQuest>

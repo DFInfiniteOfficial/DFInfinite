@@ -1,0 +1,11 @@
+# [stats OOM 2026-10-23] Runs dfi-watchdog.service every 60 s (first check 3 min after boot, so dfi.service's own start goes first).
+[Unit]
+Description=Darkfall Infinite host watchdog, every 60 s
+
+[Timer]
+OnBootSec=3min
+OnUnitInactiveSec=60s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Sons of Riada</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2367</int>
+    <int>2362</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2359</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2368</ID>
+  <Name>Red Pharoah Rising</Name>
+  <QuestStartText>Far to the southwest, a continent called Rubaiyat has been laid waste by an ancient and malevolent entity called Ur-Khamset, or the Red Pharaoh. Just months ago, the Red Pharaoh's huge pyramid rose slowly from the sands, and simultaneously his long-buried armies rose to serve their master once again.&#13;
+&#13;
+Traditionally, the native sharjad have controlled the enormously profitable spice trade with Rubaiyat. Now that the sharjad have been almost entirely exterminated by the Red Pharaoh's undead hordes, the flow of spice has dried out. Needless to say, the potential profits would be enormous for any organization that were able to reestablish the production of spice in Rubaiyat.&#13;
+&#13;
+In short, the Sons of Riada are planning to establish a human enclave on the north coast of the ravaged continent. But before embarking on such a momentous undertaking, we need to make sure that we have enough magical weapons and equipment to wage an effective military campaign against the undead hordes of the Red Pharaoh.&#13;
+&#13;
+We need to increase our stock of several enchantment ingredients before starting the production of magical items. Among those ingredients are quartz, that can be gathered from monsters that inhabit the region of {$s22}.&#13;
+&#13;
+Gather three quartz from the Earth Elementals that inhabit the region of {$s22}.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather three units of quartz.</ShortDescription>
+  <Filename>u21_red_pharoah_rising.xml</Filename>
+  <TileLocation>u21</TileLocation>
+</SFComplexQuest>

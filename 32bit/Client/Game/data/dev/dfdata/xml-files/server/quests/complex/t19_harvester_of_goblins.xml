@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2415</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>62</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>63</ID>
+  <Name>Harvester of Goblins</Name>
+  <QuestStartText>Enchantment is the art of imbuing items with magical properties, such as supernatural sharpness or a fiery aura. There are dozens of different enchantment recipes, each of which requires four different ingredients taken from the bodies of slain monsters. &#13;
+&#13;
+The region of Monkfield is currently crawling with goblins, amassed in such numbers that they threaten to overrun our town. The only good aspect of this situation, is that goblins contain parts, most especially the teeth, which may be used to make low powered versions of certain enchantments. &#13;
+&#13;
+To extract the teeth from slain goblins, equip your skinner and use it on their corpses. If don't already own a skinner, you may buy one from any general store, including Eanna the Merchant's here in Monkfield. Assuming that you are a novice skinner, you should be able to successfully remove intact teeth every other time you try. &#13;
+&#13;
+The nearest goblins are a group of scouts who have camped by the shores of a lake to the southwest. A small village stands in the forest to the southeast, while a large goblin settlement lies somewhere inside the mountains to the northeast.&#13;
+&#13;
+I would like you to harvest four goblin teeth and bring them to me. &#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Return to him with four goblin teeth.</ShortDescription>
+  <Filename>t19_harvester_of_goblins.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

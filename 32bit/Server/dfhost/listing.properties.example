@@ -1,0 +1,38 @@
+# Darkfall Infinite - PUBLIC LISTING of this server in the launcher's "Server Browser" (master server list).
+# Copy this file to Source/server_host/listing.properties (same folder) and edit it. Without that file, or with
+# enabled=false, the server is NOT listed (the default). The web gate (clanweb) re-reads the file every few seconds:
+# switching listing on/off or changing the text needs no restart. Details: Source/master_list/README.md "For server hosts".
+# UTF-8; one key=value per line; '#' starts a comment.
+
+# true = list this server publicly. Players anywhere then see its name, address, player count and description.
+enabled=false
+
+# The master list and the SHA-256 of its certificate (the official one, run by the Darkfall Infinite owner).
+# masterPin empty = check the master's certificate the normal way (a master with a domain name and a public CA certificate).
+master=https://@DFI_VPS_HOST@:21900/
+masterPin=0C6D5C97AD46928267735F1765C1B65AF23AD08E7D3B3B8C52F8AE7D77BE53A5
+
+# What players see. name: 3-40 characters. description: up to 300. region: NA East, NA West, NA Central, South America,
+# EU West, EU East, Asia, Oceania, Africa, Middle East or Other. maxPlayers: 1-10000 (shown as players / max).
+name=My Darkfall Infinite server
+description=
+region=NA East
+maxPlayers=200
+# optional links (https://... ; discord: https://discord.gg/<code>)
+website=
+discord=
+
+# The address players connect to: a DNS name (best) or the public IPv4. Empty = the address the master sees the
+# heartbeat come from (fine for a VPS or a home server with a fixed IP).
+publicHost=
+
+# Ports players use. Leave them out for the standard ones (game = HTTPS port - 443, i.e. 21000; web = this gate's http port
+# 21080; HTTPS = this gate's https port 21443). Set them when the router forwards other outside ports.
+#gamePort=21000
+#webPort=21080
+#httpsPort=21443
+
+# REQUIRED for listing: the master connects back to https://<publicHost>:<httpsPort>/api/status from the internet to check
+# that this really is your server (so TCP 21443 must be open / forwarded, as it already is for the launcher).
+# The listing secret is created automatically in Source/server_host/secrets/listing_secret.txt (keep it with the other
+# secrets; it is what lets only this server update or remove its entry).

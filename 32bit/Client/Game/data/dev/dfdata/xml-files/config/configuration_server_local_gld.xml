@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SFConfiguration>
+    <!-- Anything not in the dynamic loading levels, should be in a worlddatafile. Here -->
+    <WorldDataFile>
+        <SFString Value="worlddata_empty.xml" />
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_ai.xml"/>
+    </WorldDataFileAI>
+    <UseDynamicLoading>
+        <SFBool Value="true"/>
+    </UseDynamicLoading>
+    <ActiveZone>
+        <xSFString Value="gamelogic_test" />
+        <SFString Value="t19"/>
+    </ActiveZone>
+    <UserName>
+        <SFString Value="testcharacter"/>
+    </UserName>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="false"/>
+    </UseSeveralObjectSpaceManagers>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateAIObjectSpaceManager>
+    <CreateClientObjectSpaceManager>
+        <SFBool Value="false"/>
+    </CreateClientObjectSpaceManager>
+    <SkipGhostObject>
+        <SFBool Value="false"/>
+    </SkipGhostObject>
+    <UseGUI>
+        <SFBool Value="false"/>
+    </UseGUI>
+    <WorldBuilderMode>
+        <SFBool Value="false"/>
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="false"/>
+    </WriteCharacterToFile>
+    <GuiFullDebugSuppress>
+        <SFBool Value="false"/>
+    </GuiFullDebugSuppress>
+    <CreateClientObjects>
+        <SFBool Value="false"/>
+    </CreateClientObjects>
+    <Yield>
+        <SFBool Value="FALSE"/>
+    </Yield>
+    <StartInitManager>
+        <SFBool Value="TRUE"/>
+    </StartInitManager>
+    <GuiDump2DRequests>
+        <SFBool Value="false"/>
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="FALSE"/>
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="FALSE"/>
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="12.0"/>
+    </EnvironmentConstantTimeValue>
+    <SpawnFromBindstones>
+        <SFBool Value="FALSE"/>
+    </SpawnFromBindstones>
+    <UseBoardManager>
+        <SFBool Value="FALSE"/>
+    </UseBoardManager>
+		<BrowserUrlBase>
+		    <SFString Value="http://leto.office.aventurine.gr:8080/spenefett/fwd"/>
+		</BrowserUrlBase>
+		<BrowserUrlBoards>
+		    <SFString Value="http://gameforums.office.aventurine.gr/index.php?"/>
+		</BrowserUrlBoards>
+		<BrowserUrlClanBoards>
+		    <SFString Value="http://gameforums%.office.aventurine.gr"/>
+		</BrowserUrlClanBoards>
+</SFConfiguration>

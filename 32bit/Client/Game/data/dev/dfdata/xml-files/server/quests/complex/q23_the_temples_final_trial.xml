@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>693</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>694</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>695</ID>
+  <Name>The Temples Final Trial</Name>
+  <QuestStartText>When you first arrived here, you successfully passed our little Severii test. Later, while serving under Kaldahan, you showed us that you are worthy of being ranked amongst our best agents. Now the Temple of the God-King has a final test for you. One that only few agent have lived to boast about. Minotaurs. Thought inferior and laking in intelligence, these giants more then make up for their weaknesses with brute strength. Any agent that can go out and kill not one but two Minotaurs, will have their name forever echoed within the halls of the Temple of the God King. A name that will be  synonymous with the power of the Temple and the superiority of the Alfar.&#13;
+&#13;
+#PlayerName# , are you prepared for immortality, or would you have your name just fade out and forever be forgotten. The Minotaurs can be found northeast of here, in the {$q23} region. Go now, and only return to the Temple of the God King victorious. Kill two Minotaur Brutes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill two Minotaur Brutes. </ShortDescription>
+  <Filename>q23_the_temples_final_trial.xml</Filename>
+  <TileLocation>q23</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Voice of Ymir</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2216</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2198</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2217</ID>
+  <Name>Island in the Ice</Name>
+  <QuestStartText>After slaughtering the previous inhabitants, a group of undead pirates started using a small offshore fishing village as a base for attacks on merchant vessels. It is imperative that we remove this threat to Dvergheim's trade and to the livelihood of Leengate's merchants.&#13;
+&#13;
+For the benefit of brave adventurers such as yourself, a ship still leaves regularly for the pirate-infested island. Use that boat, or any other means of transportation that you prefer, to reach the island, which lies just a short distance offshore.  &#13;
+&#13;
+Once there, I want you to kill five of these undead pirates, also known as the Bonecrew.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Bonecrew.</ShortDescription>
+  <Filename>n08_island_in_the_ice.xml</Filename>
+  <TileLocation>n08</TileLocation>
+</SFComplexQuest>

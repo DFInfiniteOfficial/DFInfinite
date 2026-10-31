@@ -1,0 +1,92 @@
+<SFGamelogicFunctions>
+    <VersionInformation Incremental="0" Major="0" Minor="1" />
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_Death Animation Timer Length" />
+        </SFFunctionName>
+        <SFFunctionContent>
+            <SFString Value="10.0" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="TRUE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_Enter Death Percentage" />
+        </SFFunctionName>
+        <SFFunctionContent>
+            <SFString Value="0.2 - (0.008 * [A:Health])" />
+			<xSFString Value="100.0" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="FALSE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_GankMode Timer Long" />
+        </SFFunctionName>
+        <SFFunctionContent>
+            <SFString Value="120.0f" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="TRUE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_GankMode Timer Short" />
+        </SFFunctionName>
+        <SFFunctionContent>
+			<SFString Value="15.0f" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="TRUE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_Spell Failure" />
+        </SFFunctionName>
+        <SFFunctionContent>
+            <SFString Value="[MIN: 0.5f : [MAX: 0.0 : [A: Spell Immunity] + [STP]]]" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="FALSE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_Stats Archery Penalty" />
+        </SFFunctionName>
+        <SFFunctionContent>
+            <SFString Value="-0.2f * ([MIN: 0.0f: [IF: [SL: s_Armored Archery] - [SC: Total_Encumbrance] + 25.0f]])" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="FALSE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_Stats Magic Penalty" />
+        </SFFunctionName>
+        <SFFunctionContent>
+            <SFString Value="[MAX: 0.0f: [IF: [SC: Total_Encumbrance] - ([SL: s_Armored Casting] / 5.0f)]]" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="FALSE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+    <SFGamelogicFunction>
+        <SFFunctionName>
+            <SFString Value="gf_Stats Melee Penalty" />
+        </SFFunctionName>
+        <SFFunctionContent>
+            <SFString Value="-0.16f * ([MIN: 0.0f: [IF: [SL: s_Armor Proficiency] - [SC: Total_Encumbrance] + 50.0f]])" />
+        </SFFunctionContent>
+        <SFSimpleFunction>
+            <SFBool Value="FALSE" />
+        </SFSimpleFunction>
+    </SFGamelogicFunction>
+</SFGamelogicFunctions>

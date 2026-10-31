@@ -1,0 +1,34 @@
+# dfi_check.py exceptions: <path glob> [kind ...]   (no kind = every kind). Keep each entry narrow and say why.
+# Kinds: ident email ip secret path drive. Personal identifiers (ident) are never allowed here: fix them.
+
+# third-party code keeps its authors' copyright e-mails (SMAA, license requires it)
+64bit/Client/rebuild64/dx11_dev/mod_image_third_party/* email
+# test fixtures: made-up addresses and IPs that exercise validation code
+*/AccountWebTest.java email ip
+32bit/Client/Launcher/launcher_qt/test_launcher_qt.py email ip
+32bit/Client/Launcher/launcher_qt/test_delivery.py ip
+32bit/Client/Launcher/launcher_gui/test_launcher.py ip path
+32bit/Server/master_list/test_master_list.py ip
+Research/AbandonedServers/DFSERVER/README.md email
+# the original 2015 cluster configs carry the developer's own LAN addresses (not ours)
+32bit/Client/Game/data/dev/dfdata/xml-files/config/* ip
+64bit/Client/rebuild64/PLAYABLE_DESIGN.md ip
+# documentation examples: a home-LAN address for a router reservation, a sample fail2ban log line
+Research/Notes/docs/RELEASE_CHECKLIST.md ip
+32bit/Server/linux/fail2ban/dfi-panel.conf ip
+# the path helpers and the layout map name the OLD roots on purpose (they translate them)
+dfi_layout.tsv path
+dfi_paths.ps1 path
+dfi_paths.py path
+dfi_paths.sh path
+32bit/Client/Patcher/publish_client64.py path
+# the 64-bit middleware refuses the old 32-bit root by name (a guard, not a path it uses)
+64bit/Client/rebuild64/native/middleware/mw_core.hpp path
+# untouched "orig" snapshot that a patch tool diffs against
+64bit/Client/rebuild64/_archive_old_java_sets_20261031/rebuild64/java_ui_patches/admin_tools1/orig/* path
+# made-up user profiles in path-handling tests
+32bit/Client/Launcher/launcher_qt/test_delivery.py path
+32bit/Server/tools/prefs_test/PrefsTest.java path
+# usage examples with a sample home-LAN address
+32bit/Client/Patcher/README.md ip
+32bit/Client/Patcher/serve_patches.py ip

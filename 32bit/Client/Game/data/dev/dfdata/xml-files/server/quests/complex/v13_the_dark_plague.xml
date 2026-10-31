@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2928</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2931</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2932</ID>
+  <Name>The Dark Plague</Name>
+  <QuestStartText>Recently, the alliance has become aware of a new threat emerging from the far southwest. A race so dark and sinister, that many have come to call them the dark plague. I am referring to the alfar of Nagast.&#13;
+&#13;
+Our agents, after interrogating many of the human officers we had captured, have managed to learn quite a bit about the alfar.&#13;
+&#13;
+The alfar, are the ultimate loners. They have no allies, but still manage to survive and grow in power. Under the guidance of their twisted god Melek, they seek to destroy all life upon Agon. Their goal, and that of course of their god Melek, is total domination of Agon. For them, there is no room for any other race. &#13;
+&#13;
+This of course is total nonsense to us orks, and of course to our allies the mahirim. As two of the most powerful races upon Agon, there is no race or alliance upon Agon, that can defeat us.  &#13;
+&#13;
+Still, disturbing report have arrived from our scouts, that many alfar war parties have been spotted roam close to our borders, killing and destroying everything in their path. Your task #PlayerName#, will be to strike out at the alfar of Nagast to the far southwest, and kill at least five of them. If all ork and mahirim do our part, we will surely stop the growing threat of the alfar. Do not feel anything for these dark twisted creatures. Remember, they live to only destroy.&#13;
+&#13;
+Go now, and kill five alfar.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill five Alfar player characters.</ShortDescription>
+  <Filename>v13_the_dark_plague.xml</Filename>
+  <TileLocation>v13</TileLocation>
+</SFComplexQuest>

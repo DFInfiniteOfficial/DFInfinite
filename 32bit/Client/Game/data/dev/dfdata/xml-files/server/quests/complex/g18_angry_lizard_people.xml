@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mirdain of Mirendil</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2038</int>
+    <int>2037</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2034</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2039</ID>
+  <Name>Angry Lizard People</Name>
+  <QuestStartText>The Sadayel are a race of lizard-like humanoids, who have lived here in Mirendil for many years. Known not to be very good as fighters, but dangerous as spellcasters. &#13;
+There are two Sadayel villages situated to the Southwest of here, in the {$f18} region, by the lake. Until now, the Sadayel lived their own lives in their villages without disturbing us. But recently, some event has angered them, and now they are very hostile towards us. Reports have arrived of the Sadayel attacking our scouts. We have tried to talk to them, to find out what has created this tension between us, but to no avail. Now, we will have to shown the the cruel way, that we will not tolerate such behavior. I want you to go to their village and deliver a message, by killing three Sadayel. I will not enjoy this, but it has to be done.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Sadayel.</ShortDescription>
+  <Filename>g18_angry_lizard_people.xml</Filename>
+  <TileLocation>g18</TileLocation>
+</SFComplexQuest>

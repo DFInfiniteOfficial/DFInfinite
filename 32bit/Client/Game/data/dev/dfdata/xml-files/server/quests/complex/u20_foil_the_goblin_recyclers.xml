@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>40</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>41</ID>
+  <Name>Foil the Goblin Recyclers</Name>
+  <QuestStartText>Sandbrook lies in a region dominated by sprawling, gargantuan ruins left by the long-vanished Nithron, a race of golden-skinned giants who ruled Mercia many centuries ago. For the most part, the Nithron ruins have crumbled away quietly, disturbed only by small and transient monster populations.&#13;
+&#13;
+Recently, however, a group of goblins have invaded the  region, and getting rid of these pests has proven surprisingly difficult. Goblins breed at an almost inconceivable rate, and a new batch of greenskins grows to maturity in six to seven years. Simply killing them as they appear tends to have a limited and temporary effect on goblin populations.&#13;
+&#13;
+Unrivaled procreators they may be, but goblins are much less resourceful in other areas, such as weaponmaking. Taking the weapon from a fallen goblin, and thus ensuring that it can't be retrieved and reused, is considered a bigger blow to a goblin community than the loss of its slain wielder. &#13;
+&#13;
+To access a fallen goblin's possessions, you must first be unarmed, and then while targeting the remains use the action button. You may then drag items from his backpack and into yours. &#13;
+&#13;
+The closest goblins are a band of Scouts who were observed near an abandoned farmhouse just north of town. Larger groups are found to the southwest and to the northwest of town.&#13;
+&#13;
+I want you to bring me four goblin axes.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather four goblin axes.</ShortDescription>
+  <Filename>u20_foil_the_goblin_recyclers.xml</Filename>
+  <TileLocation>u20</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>458</int>
+    <int>460</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2001</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2006</ID>
+  <Name>Gnolls once again</Name>
+  <QuestStartText>Thanks to your efforts, we now have the goblin infestation under control here in Silverspear.   &#13;
+An old enemy from the past has appeared within the tribelands once more. It is the Gnolls. Mahirim and Gnoll have always been at war since ancient times. Many times have we defeated and driven the Gnolls out of the tribeland. This time the Gnolls have been sighted to the south of here in the {$i12} region. Silverspear must do its part in driving this enemy out of the tribelands once more. If you wish to assist us, go report to Isendia the Clever. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Isenda the Clever in the {$i12} region.</ShortDescription>
+  <Filename>i12_gnolls_once_again.xml</Filename>
+  <TileLocation>i12</TileLocation>
+</SFComplexQuest>

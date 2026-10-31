@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Knights of Malregard</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2325</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2320</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2328</ID>
+  <Name>Heart of the Forest</Name>
+  <QuestStartText>In the heart of the {$t21} stands Cloudhenge, a circle of stones which is permanently shrouded in mist. Long abandoned and overgrown, Cloudhenge was once an important religious site, and during the wars of the Mercian invasion, Imric druids are said to have drawn much power from it. &#13;
+&#13;
+Somehow, the Dark Arannog have reactivated Cloudhenge. In the manner of the ancient druids which they emulate, they are now tuned into the magic which emanates from the stone circle, and they are using it to increase the power of their spells and magical processes. If we are to decisively defeat the Dark Arannog in Wychwode, the power of Cloudhenge must first be broken.&#13;
+&#13;
+Cloudhenge is the domain of a group of Air Elementals who live on a floating island directly above it. According to our sages, the stone circle's power would fade if these arcane creatures were to be killed. &#13;
+&#13;
+Kill three Air Elementals on the floating island over Cloudhenge. The island is reached through a magical portal which stands in the center of the Cloudhenge stone circle.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three Air Elementals.</ShortDescription>
+  <Filename>s21_heart_of_the_forest.xml</Filename>
+  <TileLocation>s21</TileLocation>
+</SFComplexQuest>

@@ -1,0 +1,36 @@
+<SFXML>
+    <VersionInformation Incremental="0" Major="0" Minor="1" />
+    <SFThrowableWeaponInfo>
+        <SFResourceName>
+            <SFString Value="r_Grenade_01" />
+        </SFResourceName>
+        <SFAreaDuration>
+        	<SFFloat Value="0.0" />
+        </SFAreaDuration>
+        <SFSubSkillName>
+            <SFString Value="s_Throwing Impact_small" />
+        </SFSubSkillName>
+    </SFThrowableWeaponInfo>	
+    <SFThrowableWeaponInfo>
+        <SFResourceName>
+            <SFString Value="r_Grenade_02" />
+        </SFResourceName>
+        <SFAreaDuration>
+        	<SFFloat Value="0.0" />
+        </SFAreaDuration>
+        <SFSubSkillName>
+            <SFString Value="s_Throwing Impact_medium" />
+        </SFSubSkillName>
+    </SFThrowableWeaponInfo>	
+    <SFThrowableWeaponInfo>
+        <SFResourceName>
+            <SFString Value="r_Grenade_03" />
+        </SFResourceName>
+        <SFAreaDuration>
+        	<SFFloat Value="0.0" />
+        </SFAreaDuration>
+        <SFSubSkillName>
+            <SFString Value="s_Throwing Impact_large" />
+        </SFSubSkillName>
+    </SFThrowableWeaponInfo>		
+</SFXML>

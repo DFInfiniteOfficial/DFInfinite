@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit/>
+  <QuestEndNpcName/>
+  <QuestFinishedText>A dark liquid  fills the Banegrail, which is a simple cup made from a silvery material and decorated with strange, jagged runes. As you pick it up, tendrils of liquid start to rise from the Banegrail, wafting and waving about in a tentative fashion. The air around the artifact seems to shiver with malevolence, and you feel a pang of nausea every time you look at it. &#13;
+&#13;
+You now hold the Banegrail in your possession. Talk to Bigork Blacktongue in Emberhall if you want to exchange the terrible artifact for a reward. &#13;
+</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_X12 chest banegrail</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Use Object</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Go to {$x12} and search for the Banegrail.</QuestDiaryText>
+  <Marker>
+    <spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+      <Caption>Selengard</Caption>
+      <MarkerIconType>Target Use Skill</MarkerIconType>
+      <Position>
+        <x>7847.753</x>
+        <y>236.44127</y>
+        <z>4281.758</z>
+      </Position>
+      <MarkerTargetType>FREE</MarkerTargetType>
+      <Visible>true</Visible>
+    </spenefett.gamelogic.framework.quest.definition.SFQuestMarkerUtil>
+  </Marker>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>2293</ID>
+  <Name>banegrail in {$x12}</Name>
+  <QuestStartText>You have accepted Bigork Blacktongue's quest. Go to {$x12} and search for the Banegrail.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Go to {$x12} and search for the Banegrail.</ShortDescription>
+  <Filename>w12_banegrail_in_x12.xml</Filename>
+  <TileLocation>w12</TileLocation>
+</SFSimpleQuest>

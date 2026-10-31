@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Added 2026-10-20: the 2015 data lacks this file; the GameLogicDistributor (ewj.aJH) needs the list to exist. Empty list = no trade routes. -->
+<SFTradeRouteSystemList>
+    <VersionInformation Incremental="0" Major="0" Minor="1"/>
+</SFTradeRouteSystemList>

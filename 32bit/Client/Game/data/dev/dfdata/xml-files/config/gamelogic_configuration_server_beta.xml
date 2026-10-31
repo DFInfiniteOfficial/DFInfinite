@@ -1,0 +1,155 @@
+<XML>
+    <VersionInformation Major="0" Minor="1" Incremental="0" />
+    <UseProxyForMessages>
+        <SFBool Value="false" />
+    </UseProxyForMessages>
+    <ContinueOnProxyError>
+        <SFBool Value="true" />
+    </ContinueOnProxyError>
+    <UseEditorSocket>
+        <SFBool Value="false" />
+    </UseEditorSocket>
+    <EnableRegeneration>
+        <SFBool Value="true" />
+        <xSFBool Value="false" />
+    </EnableRegeneration>
+	<WriteCharacterToFile>
+		<SFBool Value="false"/>
+	</WriteCharacterToFile>
+
+    <FailureSkillName>
+        <xSFString Value="s_Mana Missile" />
+        <SFString Value="NULL" />
+    </FailureSkillName>
+    <SuccessSkillName>
+        <SFString Value="s_Archery" />
+        <xSFString Value="s_Swordplay" />
+        <xSFString Value="s_Lightning Bolt" />
+    </SuccessSkillName>
+	<AreaOfInterestRadius>
+	<SFFloat Value="500.0" />
+	</AreaOfInterestRadius>
+
+
+<!-- ####################################### -->
+<!-- ####################################### -->
+<!--            EQUIPMENT FOR ALL            -->
+<!-- ####################################### -->
+<!-- ####################################### -->
+
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="new_char"/>
+        </SFUserName>
+        <SFResourceName>
+            <SFString Value="r_Wormtooth"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Aldermoon"/>
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Leafblade"/>
+        </SFResourceName>
+    </SFUserEquipment>
+    <SFUserEquipment>
+        <SFUserName>
+            <SFString Value="all" />
+        </SFUserName>
+
+        <SFResourceName GroupNumber="1">
+            <SFString Value="r_Armor Full Plate" />
+        </SFResourceName>
+<!--
+        <SFResourceName GroupNumber="2">
+            <SFString Value="r_Armor Chain" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="3">
+            <SFString Value="r_Armor Dragon" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="4">
+            <SFString Value="r_Armor Leather" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="5">
+            <SFString Value="r_Armor Bone" />
+        </SFResourceName>
+-->
+<!--
+        <SFResourceName GroupNumber="5">
+            <SFString Value="r_Armor Padded" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="6">
+            <SFString Value="r_Armor Studded" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="7">
+            <SFString Value="r_Armor Scale" />
+        </SFResourceName>
+        <SFResourceName GroupNumber="8">
+            <SFString Value="r_Armor Cloth" />
+        </SFResourceName>
+-->
+        <SFResourceName>
+            <SFString Value="r_Shortsword" />
+        </SFResourceName>
+        <SFResourceName Quantity="1000">
+            <SFString Value="r_Gold" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Alfar Mage Staff" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Sunbow" />
+        </SFResourceName>
+        <SFResourceName Quantity="1000">
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Heater" />
+        </SFResourceName>
+<!--
+        <SFResourceName>
+            <SFString Value="r_Scarabios" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Visage" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Bag" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Aldaruk" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Goblin Axe" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Orkish Clubber" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Dwarven Maul" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Alfar Kriss" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Ilshard" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mahirim Moonblade" />
+        </SFResourceName>
+-->
+        <SFResourceName>
+            <SFString Value="r_Hammer" />
+        </SFResourceName>
+<!--
+        <SFResourceName>
+            <SFString Value="r_Mercian Greatsword" />
+        </SFResourceName>
+        <SFResourceName>
+            <SFString Value="r_Mercian Knife" />
+        </SFResourceName>
+-->
+        <SFResourceName>
+            <SFString Value="r_Figurines" />
+        </SFResourceName>
+    </SFUserEquipment>
+</XML>

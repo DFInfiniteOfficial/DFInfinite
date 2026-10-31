@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Emerald Throne</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>795</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+    <string>dwarf</string>
+    <string>mirdain</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>788</int>
+    <int>789</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>797</ID>
+  <Name>Lessons of the Past</Name>
+  <QuestStartText>Our scholars have discovered the possible location regarding the second orb of history left behind by our ancestors. We believe it is hidden somewhere in the old ruins by {$g21}. &#13;
+&#13;
+The Emerald Throne is very keen in acquiring this second orb. Once we have both orbs, we will have a complete picture of the events and mistakes and lead to the most tragic part of mirdains history, the dark years. The Emerald Throne wishes for all mirdain to learn from these historic events, so nobody may never have to live through such dark times again.&#13;
+&#13;
+Now, as I said earlier, the other orb is hidden somewhere in the old ruins by lake Garnadar. Based on the information we have, it is hidden in some kind of sealed well. We do not know if this structure still remains intact unit today. Nevertheless, we can only hope. The Emerald Throne would ask of you to go to lake Garnadar, and search for the orb. If you accept, when you do find the possible location of the orb, use the action button to investigate more closely.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search the ruins at {$g21} for a sealed well and the orb of history.</ShortDescription>
+  <Filename>f20_lessons_of_the_past.xml</Filename>
+  <TileLocation>f20</TileLocation>
+</SFComplexQuest>

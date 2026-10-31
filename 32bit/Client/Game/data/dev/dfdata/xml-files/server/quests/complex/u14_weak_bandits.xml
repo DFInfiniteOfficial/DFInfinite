@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Orks of Morak</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2144</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2140</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2145</ID>
+  <Name>Weak Bandits</Name>
+  <QuestStartText>The bandit orks have become too much of a nuisance lately.  We simple cannot allow them to continue disrupting our trade routes. It is only because of other pressing issues, that we haven't dealt with them earlier. Now, the Defenders of the Swamp demand that we put an end to this nonsense. &#13;
+&#13;
+This pathetic band of bandits is using jolly names to distinguish their ranks, such as, thug, protector, beastmaster and bruiser. The ones doing the dirty work are the thugs and protectors, while the beastmasters and bruisers are the leaders. We will begin by attacking the lower ranks of their little operation. I want you to kill three ork thugs and three ork protectors. &#13;
+&#13;
+The bandits are using old abandoned military outposts for the base for their operations. You will find them to the south and southwest of here.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill three ork thugs and three ork protectors.</ShortDescription>
+  <Filename>u14_weak_bandits.xml</Filename>
+  <TileLocation>u14</TileLocation>
+</SFComplexQuest>

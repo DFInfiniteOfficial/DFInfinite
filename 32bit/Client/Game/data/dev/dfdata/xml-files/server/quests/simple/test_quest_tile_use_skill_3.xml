@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>00:00:20</TimeLimit>
+  <QuestEndNpcName/>
+  <QuestFinishedText>You hit this poor creature with your missile.You will get nothing for this,go away.</QuestFinishedText>
+  <Rewards/>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Living Creatures</ResourceName>
+      <Amount>1</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName>s_Mana Missile</SkillName>
+  <ChainQuest>true</ChainQuest>
+  <QuestDiaryText>Use missile spell on a living creature</QuestDiaryText>
+  <Type>USE_SKILL_ON_OBJECT_QUEST</Type>
+  <ID>610</ID>
+  <Name>Use Skill 3</Name>
+  <QuestStartText>Use Missile Spell On A Living Creature In 20 Seconds.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Use missile spell on a living creature</ShortDescription>
+  <Filename>test_quest_tile_use_skill_3.xml</Filename>
+  <TileLocation>Test_Quest_Tile</TileLocation>
+</SFSimpleQuest>

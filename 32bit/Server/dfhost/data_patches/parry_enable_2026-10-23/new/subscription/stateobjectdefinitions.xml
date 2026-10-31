@@ -1,0 +1,1381 @@
+<XML>
+        <VersionInformation Major="0" Minor="1" Incremental="0" />
+        <!-- [housing 2026-10-23] Source/tools/housing/make_housing_data.py, Source/notes/housing_impl.md -->
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Physical_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFLocalStorageObject"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Animated_Frame_Relation"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Relation"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Animated_Mesh"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Annotation_Manager"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Private"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Bind_Stone"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="City"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Clan"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Clan"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Clan_Stone"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Empty_StateObject"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+ 
+<!-- #################################### -->
+<!-- #####     AQUATIC MONSTERS     ##### -->
+<!-- #################################### -->
+ 
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Creature_Object"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+                <SFObjectName>
+                        <SFString Value="SFAquaticMonster"/>
+                </SFObjectName>
+ 
+                <!-- ## PUBLIC ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Public"/>
+                        </SFKeyName>
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Object PositionalInfo"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Display Name"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Min"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+ 
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+ 
+                                <!-- ## PRIMARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Dexterity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Intelligence"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Quickness"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Strength"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Vitality"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Wisdom"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## SECONDARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Mana"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Waste"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Waste"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## RESISTANCE ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Constitution"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Defense"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fortitude"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Reflex"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Willpower"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## COMBAT MODIFIER ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Encumbrance"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Time Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Armor Penalty"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Cost Fraction Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Immunity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Restart Modifier"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## PROTECTIONS ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Acid Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arcane Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arrow Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Bludgeoning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Cold Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fire Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Holy Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Impact Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Infliction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Lightning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Malediction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mental Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Piercing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Slashing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Unholy Protection"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## MISCELLANEOUS ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Breath"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Weight"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED INFO ABOUT BLOCKED SKILLS ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Blocking_Item_Single" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+ 
+                <!-- ## RESTRICTED INFO ABOUT MODIFIERS AFFECTING AN OBJECT ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Modifier_Info" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+        </SFStateObjectDefinition>
+ 
+<!-- ################################### -->
+<!-- #####     FLYING MONSTERS     ##### -->
+<!-- ################################### -->
+ 
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Creature_Object"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+                <SFObjectName>
+                        <SFString Value="SFFlyingMonster"/>
+                </SFObjectName>
+ 
+                <!-- ## PUBLIC ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Public"/>
+                        </SFKeyName>
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Object PositionalInfo"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Display Name"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Min"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+ 
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+ 
+                                <!-- ## PRIMARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Dexterity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Intelligence"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Quickness"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Strength"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Vitality"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Wisdom"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## SECONDARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Mana"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Waste"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Waste"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## RESISTANCE ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Constitution"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Defense"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fortitude"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Reflex"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Willpower"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## COMBAT MODIFIER ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Encumbrance"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Time Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Armor Penalty"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Cost Fraction Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Immunity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Restart Modifier"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## PROTECTIONS ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Acid Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arcane Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arrow Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Bludgeoning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Cold Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fire Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Holy Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Impact Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Infliction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Lightning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Malediction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mental Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Piercing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Slashing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Unholy Protection"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## MISCELLANEOUS ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Breath"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Weight"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED INFO ABOUT BLOCKED SKILLS ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Blocking_Item_Single" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+ 
+                <!-- ## RESTRICTED INFO ABOUT MODIFIERS AFFECTING AN OBJECT ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Modifier_Info" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+        </SFStateObjectDefinition>
+ 
+<!-- ##################################### -->
+<!-- #####     GROUNDED MONSTERS     ##### -->
+<!-- ##################################### -->
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="GROUNDED_MONSTER"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+                <SFObjectName>
+                        <SFString Value="SFGroundedMonster"/>
+                </SFObjectName>
+ 
+                <!-- ## PUBLIC ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Public"/>
+                        </SFKeyName>
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Object PositionalInfo"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Display Name"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Min"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+ 
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+ 
+                                <!-- ## PRIMARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Dexterity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Intelligence"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Quickness"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Strength"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Vitality"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Wisdom"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## SECONDARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Mana"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Waste"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Waste"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## RESISTANCE ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Constitution"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Defense"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fortitude"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Reflex"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Willpower"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## COMBAT MODIFIER ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Encumbrance"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Time Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Armor Penalty"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Cost Fraction Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Immunity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Restart Modifier"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## PROTECTIONS ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Acid Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arcane Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arrow Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Bludgeoning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Cold Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fire Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Holy Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Impact Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Infliction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Lightning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Malediction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mental Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Piercing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Slashing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Unholy Protection"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## MISCELLANEOUS ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Breath"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Weight"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED INFO ABOUT BLOCKED SKILLS ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Blocking_Item_Single" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+ 
+                <!-- ## RESTRICTED INFO ABOUT MODIFIERS AFFECTING AN OBJECT ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Modifier_Info" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+        </SFStateObjectDefinition>
+ 
+<!-- ########################### -->
+<!-- #####     PLAYERS     ##### -->
+<!-- ########################### -->
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Player_Object"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+                <SFObjectName>
+                        <SFString Value="SFPlayerObject"/>
+                </SFObjectName>
+ 
+                <!-- ## PUBLIC ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Public"/>
+                        </SFKeyName>
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Alignment"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Alignment Suspicious"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Object PositionalInfo"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Display Name"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Health Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Invulnerable"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Player Access Level"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED ATTRIBUTES ## -->
+                <SFPropertyDefinitionSpecific>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+ 
+                        <SFEventPropertySet>
+                                <SFEventPropertyName>
+                                        <SFString Value="Attribute" />
+                                </SFEventPropertyName>
+ 
+                                <!-- ## PRIMARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Dexterity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Intelligence"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Quickness"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Strength"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Vitality"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Wisdom"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## SECONDARY ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Mana"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Waste"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Stamina Waste"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## RESISTANCE ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Constitution"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Defense"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fortitude"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Reflex"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Willpower"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## COMBAT MODIFIER ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Encumbrance"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Melee Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Restart Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Ranged Speed Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Time Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Casting Armor Penalty"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mana Cost Fraction Modifier"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Immunity"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Spell Restart Modifier"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## PROTECTIONS ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Acid Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arcane Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Arrow Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Bludgeoning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Cold Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Fire Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Holy Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Impact Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Infliction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Lightning Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Malediction Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Mental Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Piercing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Slashing Protection"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Unholy Protection"/>
+                                </SFPropertyName>
+ 
+                                <!-- ## MISCELLANEOUS ATTRIBUTES ## -->
+                                <SFPropertyName>
+                                        <SFString Value="Breath"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Max"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Breath Min"/>
+                                </SFPropertyName>
+                                <SFPropertyName>
+                                        <SFString Value="Weight"/>
+                                </SFPropertyName>
+                                <!-- [parry 2026-10-23] Enable Parry reaches the owner: the client's s_Parry checks it before it sends the start -->
+                                <SFPropertyName>
+                                        <SFString Value="Enable Parry"/>
+                                </SFPropertyName>
+                        </SFEventPropertySet>
+                </SFPropertyDefinitionSpecific>
+ 
+                <!-- ## RESTRICTED INFO ABOUT BLOCKED SKILLS ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="0" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Blocking_Item_Single" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+ 
+                <!-- ## RESTRICTED INFO ABOUT MODIFIERS AFFECTING AN OBJECT ## -->
+                <SFPropertyDefinitionGeneral>
+                        <SFIndex>
+                                <SFInteger Value="1" />
+                        </SFIndex>
+                        <SFKeyName>
+                                <SFString Value="Private"/>
+                        </SFKeyName>
+                        <SFEventPropertyName>
+                                <SFString Value="Modifier_Info" />
+                        </SFEventPropertyName>
+                </SFPropertyDefinitionGeneral>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Mount_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFMount"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Interaction_Logic"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Interaction_Manager"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Inventory_Manager"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFInventoryManagerForCreature"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Private"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Inventory_Manager"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFInventoryManagerForStorage"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Inventory_Server"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFInventoryPlayer"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Private"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Inventory_Server"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFInventoryStorage"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Inventory_Vendor"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Mesh"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Missile_Object"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Object_To_Object_Relation"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Relation"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Owned_Physical_Object"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Paperdoll_Manager"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Party"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Party"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Physical_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFBuilding"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+                <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Physical_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFGenericPhysicalObject"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Physical_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFControlPoint"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>     
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Physical_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFHouse"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>     
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Physical_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFGuardTower"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Physical_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFPhysicalObject"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Portal"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFPortal"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Relation"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Relation"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Skill"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Private"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Skill_Relation_Manager"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Private"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Special_Effect"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Storage_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFStorageObjectBank"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Storage_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFStorageObjectClanBank"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Storage_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFStorageObjectCorpse"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Storage_Object"/>
+                </SFStateObjectName>
+                <SFObjectName>
+                        <SFString Value="SFStorageObjectTrading"/>
+                </SFObjectName>
+                <SFKeyName>
+                        <SFString Value="Explicit"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Streaming_Animated_Mesh"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Streaming_Mesh"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Title_Collection"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+        <SFStateObjectDefinition>
+                <SFStateObjectName>
+                        <SFString Value="Vendor_Object"/>
+                </SFStateObjectName>
+                <SFKeyName>
+                        <SFString Value="Public"/>
+                </SFKeyName>
+        </SFStateObjectDefinition>
+</XML>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Temple of the God King</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>693</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2943</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2944</ID>
+  <Name>Nobody disobeys Shoal</Name>
+  <QuestStartText>#PlayerName#, an order has just arrived from Shoal. The Temple of the God King is to hunt down and punish a group of traitorous Melechar. &#13;
+&#13;
+For many years have the Melechar loyally served us alfar and our god king Melek. Melek had chosen these creatures to serve him, and to be sent out into the world to destroy his enemies.&#13;
+&#13;
+It has come to Shoal's attention, that a particular group of Melechar have chosen to slowly distance themselves from us alfar and the word of Melek. &#13;
+&#13;
+They have become arrogant, and too comfortable with the idea that they as a race had been chosen by Melek, and therefor will forever be in his favor. They have even gone as far as disobeying orders straight from Shoal. Nobody disobeys Shoal!&#13;
+&#13;
+I want you to report to Kaldahan Deepshadow for one more time, and deliver these orders. Kaldahan has a great knowledge of the outer regions, and knows very well where the Melechar villages are. It was also Kaldahan who had suspected that these Melechar might be trying to cut themselves from Shoal, so this mission should be of personal importance to him. Go now.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Kaldahan Deepshadow.</ShortDescription>
+  <Filename>p24_nobody_disobeys_shoal.xml</Filename>
+  <TileLocation>p24</TileLocation>
+</SFComplexQuest>

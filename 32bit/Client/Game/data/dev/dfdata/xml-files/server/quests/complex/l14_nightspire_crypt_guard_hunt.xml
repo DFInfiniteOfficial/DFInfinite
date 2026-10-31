@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Mahirim Of The Tribelands</FactionAvatar>
+  <OneTimeOnly>false</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>true</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement/>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2722</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2723</ID>
+  <Name>NIghtspire Crypt Guard Hunt</Name>
+  <QuestStartText>Many dangerous monsters occupy the ruins to the northwest of here. Among those, the dangerous Crypt Guards. These Crypt Guards must be destroyed, before they cause any serious threat to our caravans traveling through the region. Therefor we have issued a Crypt Guard hunt.&#13;
+&#13;
+Anybody who can kill at least five Crypt Guards within half an hour will be well rewarded. But, that's not all. For every Crypt Guards killed beyond the half hour required for the hunt, a little extra will be added to the reward.&#13;
+&#13;
+Well, what do you think? Do you have what I takes to kill more than five Crypt Guards within half an hour? And how many can you kill? &#13;
+&#13;
+The duration of the hunt is thirty minutes. No participants will be able to collect their reward before the end of the time limit.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill as many Crypt Guards as you can in less that half an hour.</ShortDescription>
+  <Filename>l14_nightspire_crypt_guard_hunt.xml</Filename>
+  <TileLocation>l14</TileLocation>
+</SFComplexQuest>

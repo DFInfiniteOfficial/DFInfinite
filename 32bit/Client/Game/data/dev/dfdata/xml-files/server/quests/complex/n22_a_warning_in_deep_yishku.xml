@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Alfar of Nagast</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2557</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>alfar</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>517</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>518</ID>
+  <Name>A Warning in {$n22}</Name>
+  <QuestStartText>We must spare no effort in our attempt to drive the goblins away from our hunting grounds. One thing we should use to our advantage, is the fact that goblins have an exaggerated fear of magic. It seems that the ancestors of today's goblins were blasted by too one too many fireballs, and now the entire race has an ingrained fear of spellcasters.&#13;
+&#13;
+Help us in our goblin expelling efforts by casting twenty Mana Missiles against the Goblins. In order to cast this or any other spell, you need to wield a magestaff. If you don't own one already, you may purchase one from Ilrak the Arcanist. Once you own a staff, you may equip it by dragging it from your inventory and onto your character's paperdoll. &#13;
+&#13;
+While wielding your magestaff, from your Spells options select Lesser Magic. Finally choose Mana Missile to ready this specific spell for use. You may now unleash Mana Missile repeatedly.  &#13;
+&#13;
+To complete this mission, cast twenty Mana Missiles against the Goblins.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Cast twenty Mana Missiles against the Goblins.</ShortDescription>
+  <Filename>n22_a_warning_in_deep_yishku.xml</Filename>
+  <TileLocation>n22</TileLocation>
+</SFComplexQuest>

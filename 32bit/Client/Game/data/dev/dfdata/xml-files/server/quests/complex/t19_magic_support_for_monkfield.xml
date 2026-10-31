@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2407</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>human</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2408</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2409</ID>
+  <Name>Magic Support for Monkfield</Name>
+  <QuestStartText>Until now, Monkfield has been relying on it's solid walls to protect its people, and brave heroes like yourself to fend off the goblin hordes. &#13;
+&#13;
+But these are not the only means we have to defeat the greenskins. Magic, in the right hands can be a powerful weapon, and can definitely be of help in defeating the goblin hordes. &#13;
+&#13;
+Selensha our local mage, is doing his part in helping Monkfield defeat the goblin hordes. At the moment Selensha is gathering up specific ingredients, materials or regents if you wish to call them, that are used in the art of spellcasting. &#13;
+&#13;
+Report to Selensha the Mage, to see how you may help him collect the ingredients our spellcasters need.&#13;
+</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Selensha the Mage.</ShortDescription>
+  <Filename>t19_magic_support_for_monkfield.xml</Filename>
+  <TileLocation>t19</TileLocation>
+</SFComplexQuest>

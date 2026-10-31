@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Humans of Mercia</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2919</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>dwarf</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2920</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2921</ID>
+  <Name>The Plague of Nagast</Name>
+  <QuestStartText>Welcome. You have reached Sanguine, the human capital city located in the heart of Mercia. It is here within the borders of Mercia, that we humans live our everyday lives, under the guiding light of Auros.&#13;
+&#13;
+Together with the help of our good allies, such as the dwarves of Dvergheim and the mirdain of Mirendil, we will work hard for all three races to continue to live in peace, while battling all those that wish to threaten our alliance and our way of life.&#13;
+&#13;
+#PlayerName#, you have been sent here to assist us deal with the alfar of Nagast.&#13;
+&#13;
+According to all that we have learned from our allies the mirdain, the alfar under the guidance of their twisted god Melek, have been molded into a dark and hateful race, that only seek to destroy all life upon Agon. Their goal, and that of course of their god Melek, is total domination of Agon. For them, there is no room for any other race. &#13;
+&#13;
+Reports have arrived from our scouts, that the alfar have increased their raids within our borders the last few weeks.&#13;
+&#13;
+Your task #PlayerName#, will be to strike out at the alfar of Nagast to the southwest of Mercia, and kill at least four of them. If all human, dwarf and mirdain do our part, we will surely stop the growing threat of the alfar. Do not feel anything for these dark twisted creatures. Remember, they are a race of pure evil.&#13;
+&#13;
+Go now, and slay four alfar.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Kill four Alfar player characters.</ShortDescription>
+  <Filename>u19_the_plague_of_nagast.xml</Filename>
+  <TileLocation>u19</TileLocation>
+</SFComplexQuest>

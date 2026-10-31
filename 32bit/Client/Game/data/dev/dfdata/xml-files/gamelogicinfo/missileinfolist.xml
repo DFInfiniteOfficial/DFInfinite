@@ -1,0 +1,4998 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SFXML>
+    <VersionInformation Incremental="0" Major="0" Minor="1" />
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ToungeRotMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="12" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Tongue Rot" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="35.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_tounge_rot_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+<!--    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Stone_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="22" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Throwing" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Throwing Stone" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="30.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="200.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_stone_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo> -->
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_SacredMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="15" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Sacred Missile" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_sacred_missile_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_SmallCannon_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="19" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="40.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="180.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_ship_cannon missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_SpellCurseMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="11" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Spell Curse" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="30.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_spell_curse_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_missile_fizzle3" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_StormHammer_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="24" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball stormhammer" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.3" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="120.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_warhulk_sh_electracannon_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_UnholyFireMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="13" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Unholy Flames" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="60.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_unholy_fire_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ManaMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="3" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Mana Missile" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="40.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_mana_missile_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ShrapnelMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="4" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Shrapnel" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="2.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="40.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="200.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_shrapnel_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_VenomMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="17" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Venom" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_venom_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ExplodingChargeMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="7" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Exploding Charge" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="55.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_exploding_charge_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Archery_Arrow_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="1" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Archery" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Modification_Instant" EffectName="Arrow Damage" />        
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ShardsMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="18" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Shards" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="60.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_shards_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_LightningWeakness" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="25" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Lightning Weakness" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="45.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_lightning_weakness_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Impact" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_lightning_weakness_impact" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_BallLightning_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="26" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Ball Lightning" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_ball_lightning_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Impact" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_ball_lightning_impact01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_DragonCannon_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="20" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball dragon" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.3" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="70.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_sc_dragon_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_IcicleMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="9" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Icicle" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="60.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_icicle_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_FireBoltMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="8" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Firebolt" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_firebolt_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_WeakeningBlaze_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="28" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Weakening Blaze" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="60.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_weakening_blaze_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_BlastMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="5" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Blast" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="40.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="1.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="175.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_blast_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Fireball_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="2" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fireball" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="55.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="175.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_fireball_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Inferno_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="29" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Inferno" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="40.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="100.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_inferno_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_BegoneMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="6" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Begone" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="45.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_begone_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+<!--    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ArcaneSphereMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="14" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Arcane Sphere" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_arcane_sphere_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo> -->
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_AcidArrowMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="16" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Acid Arrow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_acid_arrow_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+
+<!--    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_QuellMagicMissile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="10" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Quell Magic" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="40.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_quell_magic_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo> -->
+    
+<!--    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_DampenMagic_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="27" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Dampen Magic" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="60.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_dampen_magic_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Impact" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_dampen_magic_impact01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo> -->
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Magmastorm_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="30" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Magma Storm" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="2.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="200.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_magma_storm_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_blizzard" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="31" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_blizzard" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="40.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="100.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_blizzard_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Burden_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="32" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_burden" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="30.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="100.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_burden_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>		
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_VileForge_FireballCannon_Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="33" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball vileforge" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_warhulk_vf_fireballcannon_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Confusion" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="34" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_confusion" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="15.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_confusion_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_FleshCurse" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="35" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_flesh curse" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="25.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_fleshcurse_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Frailty" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="36" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_frailty" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="55.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_frailty_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Missilefury" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="37" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_missile fury" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="35.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_missilefury_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Rend" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="38" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_rend" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_rend_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Disease" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="39" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_disease" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="25.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_disease_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>		
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Exhaust" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="40" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_exhaust" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="45.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_exhaust_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Needles" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="41" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_needles" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="35.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_needles_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Palsy" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="42" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_palsy" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="35.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_palsy_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Pestilence" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="43" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_pestilence" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="35.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_pestilence_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Sluggish" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="44" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_sluggish" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="60.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_sluggish_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Stupidity" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="45" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_stupidity" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="35.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="100.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_stupidity_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+	    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_OminousDrain_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="46" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_ominous drain" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="35.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="666.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_ominousdrain_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Mortar_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="47" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball mortar" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.6" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_sc_mortar_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Headshot_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="48" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball headshot" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.4" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="50.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_sc_headshot_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_guiding_wind" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="49" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_guiding wind" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="40.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_guiding_wind_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_lightning_strike" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="50" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_lightning strike" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_lightning_strike_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_air_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_holy_weakness" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="51" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_holy weakness" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_holy_weakness_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_virtuous_wrath" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="52" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_virtuous wrath" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_virtuous_wrath_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_arc_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_corrosive_blast" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="53" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_corrosive blast" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_corrosive_blast_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_disintegrate" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="54" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_disintegrate" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_disintegrate_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_tarnish" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="55" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_tarnish" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_tarnish_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_bludgeoning_weakness" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="56" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_bludgeoning weakness" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_bludgeoning_weakness_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_cursed_bolt" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="57" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_cursed bolt" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_cursed_bolt_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_desecration" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="58" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_desecration" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_desecration_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_evil_eye" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="59" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_evil eye" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_evil_eye_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_mental_weakness" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="60" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_mental weakness" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_mental_weakness_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_piercing_weakness" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="61" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_piercing weakness" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_piercing_weakness_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_slashing_weakness" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="62" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_slashing weakness" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_slashing_weakness_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_undeath" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="63" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_undeath" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_undeath_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_slow" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="64" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_slow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_slow_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_delayed_shot" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="65" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_delayed shot" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_delayed_shot_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_weakening_chill" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="66" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_weakening chill" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_weakening_chill_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_wat_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_eye_rot" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="67" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_eye rot" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_eye_rot_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_nm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+	<SFMissileInfo>
+        <SFName>
+            <SFString Value="m_meteor_strike" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="68" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_meteor strike" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="70.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="216.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="216.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="250.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_meteor_strike_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>		
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_mana_drain" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="69" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Mana Drain" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="20.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="10.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_mana drain_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>   
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Grenade_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="21" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Throwing" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Grenade_01" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="20.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="200.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_grenade_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Impact" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_grenade_01_impact" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Grenade_Missile_02" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="70" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Throwing" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Grenade_02" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="20.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="200.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_grenade_02" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Impact" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_grenade_02_impact" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Grenade_Missile_03" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="71" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Throwing" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Grenade_03" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.75" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="20.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="200.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_grenade_03" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Impact" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_grenade_03_impact" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ClanCity_Cannon Normal Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="72" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_ClanCityCannon Normal Cannonball" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="25.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="80.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_clancity_cannon_normal_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ClanCity_Cannon Acid Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="73" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_ClanCityCannon Acid Cannonball" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="25.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.6" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="70.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_clancity_cannon_acid_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ClanCity_Cannon Shrapnel Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="74" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_ClanCityCannon Shrapnel Cannonball" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="25.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.6" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="70.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_clancity_cannon_shrapnel_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>		
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_ClanCity_Cannon Fireball Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="75" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_ClanCityCannon Fireball Cannonball" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="25.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="40.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_clancity_cannon_fireball_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Arrow" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="76" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Arrow" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Modification_Instant" EffectName="Arrow Damage" />
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Boulder" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="77" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Boulder" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Area_Modification_Instant" EffectName="Impact Damage" />
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Fire" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="78" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Fire" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Area_Modification_Duration" EffectName="Fire Damage" />
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Poison" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="79" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Poison" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_gm_venom_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Area_Modification_Instant" EffectName="Poison Damage" />
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_BattleArk_Cannon_Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="80" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball battle ark" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_warhulk_ba_cannon_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>		
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_SpiderScarab_Cannon_Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="81" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Cannonball Spider Scarab" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_warhulk_sc_cannon_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Acid" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="82" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Acid" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_em_acid_arrow_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Area_Modification_Duration" EffectName="Acid Damage" />
+    </SFMissileInfo>    
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Cold" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="83" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Cold" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Area_Modification_Duration" EffectName="Cold Damage" />
+    </SFMissileInfo>     
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Holy" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="84" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Holy" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Area_Modification_Instant" EffectName="Holy Damage" />
+    </SFMissileInfo>       
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Unholy" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="85" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Unholy" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Area_Modification_Instant" EffectName="Unholy Damage" />
+    </SFMissileInfo> 
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Natural_Ammo_Lightning" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="86" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Lightning" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Modification_Instant" EffectName="Lightning Damage" />
+    </SFMissileInfo>   
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_DragonFireBlast" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="87" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Dragon Fire Blast" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="75.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_mm_dragon_fire_blast_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_EldritchSphere" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="88" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Eldritch Sphere" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="45.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="95.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="150.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_eldritchsphere_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_lm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_AntitankSpell_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="89" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Antitank Spell" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="100.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_inferno_missile01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	    
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_AntitankArrow" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="90" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Archery" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Arrow Antitank" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Modification_Instant" EffectName="Impact Damage" />        
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_AntitankNaturalArrow" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="91" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Natural Ranged Bow" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Natural Ammo Antitank" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Modification_Instant" EffectName="Impact Damage" />        
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Disabling_Shot_Arrow_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="92" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Disabling Shot" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Arrow_01" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="1.0" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="100.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_general_arrow_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFNaturalMissileInfo Name="Modification_Instant" EffectName="Arrow Damage" />        
+    </SFMissileInfo>
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_DragonColdBlast" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="93" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Dragon Cold Blast" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="NULL" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="FALSE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="75.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.01" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="90.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="666.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_mm_dragon_cold_blast_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Max Distance Travelled" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fm_miss" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Funhulk01_Cannon_Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="94" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball funhulk" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="110.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_funhulk_cannon_missile" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Funhulk02_Cannon_Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="95" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball funhulk_02" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="110.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_funhulk_cannon_missile_02" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Funhulk03_Cannon_Missile" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="96" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Fire Cannon" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_cannonball funhulk_03" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="FALSE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="50.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="110.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="500.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_funhulk_cannon_missile_03" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>	
+    <SFMissileInfo>
+        <SFName>
+            <SFString Value="m_Ember_Grenade_Missile_01" />
+        </SFName>
+        <SFType>
+            <SFInteger Value="97" />
+        </SFType>
+        <SFSkillName>
+            <SFString Value="s_Throwing" />
+        </SFSkillName>
+        <SFResourceName>
+            <SFString Value="r_Ember Skies Hand Grenade" />
+        </SFResourceName>
+        <SFRotateObject>
+            <SFBool Value="TRUE" />
+        </SFRotateObject>
+        <SFUsePhysicsVelocityAutoTimer>
+            <SFBool Value="TRUE" />
+        </SFUsePhysicsVelocityAutoTimer>
+        <SFLineLength>
+            <SFFloat Value="1.0" />
+        </SFLineLength>
+        <SFUnitAdvancePerSecond>
+            <SFFloat Value="2.0" />
+        </SFUnitAdvancePerSecond>
+        <SFMass>
+            <SFFloat Value="0.5" />
+        </SFMass>
+        <SFStartVelocity>
+            <SFFloat Value="20.0" />
+        </SFStartVelocity>
+        <SFMaxVelocity>
+            <SFFloat Value="200.0" />
+        </SFMaxVelocity>
+        <SFMaxDistanceTravel>
+            <SFFloat Value="300.0" />
+        </SFMaxDistanceTravel>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Missile Fired" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_throw_grenade_emberfest_01" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+        <SFMissileSpecialEffect>
+            <SFMissileStateName>
+                <SFString Value="MissileState Impact" />
+            </SFMissileStateName>
+            <SFSpecialEffectName>
+                <SFString Value="se_fireworks_general_b" />
+            </SFSpecialEffectName>
+        </SFMissileSpecialEffect>
+    </SFMissileInfo>
+</SFXML>

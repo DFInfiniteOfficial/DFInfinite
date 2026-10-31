@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuestItemFile>
+    <VersionInformation Incremental="1" Major="0" Minor="0"/>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Medium Shield"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_b1_skirt_h"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="Another Medium shield."/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="0"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Small Shield"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_ring_17"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="A simple small shield."/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="1"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Large Shield"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_k1_elbow_h"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="Fine Large Shield"/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="2"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Magic Item"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_container_bag"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="A magic Item"/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="3"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Potions for Dunmarsh"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_quest_vial_blue"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="A crate of potions made by the  priests of Sanguine Cathedral."/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="4"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Elflord&apos;s heart"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_item_heart_normal"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="This heart still beats gently, even  though it has been torn from the  chest of its elflord owner. "/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="5"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Missing ingredients"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_item_bag_small"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="A small bag containing strange ingredients which are essential parts of a Dragonbound sacrifice ritual. "/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="6"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Eye of Yilnakh"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_item_diamond_magical"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="The outline of an eye shimmers within a large red diamond. The eye seems to move slightly but never blinks. "/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="7"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Angor Spiteskull&apos;s head"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_item_skull_normal"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value=""/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="8"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Urgent request"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_item_letter_normal"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="A letter from Skuldgrim Bighammer to Thiela Snowfeather. "/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="9"/>
+        </QuestItemCounter>
+    </QuestItem>
+    <QuestItem>
+        <SFItemName>
+            <SFString Value="Weapons crate"/>
+        </SFItemName>
+        <QuestItemIcon>
+            <SFString Value="gui_icon_item_crate_wooden"/>
+        </QuestItemIcon>
+        <QuestItemDescription>
+            <SFString Value="A crate full of new high quality weapons."/>
+        </QuestItemDescription>
+        <QuestItemCounter>
+            <SFInteger Value="10"/>
+        </QuestItemCounter>
+    </QuestItem>
+</QuestItemFile>

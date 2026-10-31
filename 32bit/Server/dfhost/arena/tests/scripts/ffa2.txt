@@ -1,0 +1,46 @@
+# [arena rev 2 2026-10-24] Free-for-All by vote: Red and Blue players all fight each other; the last one standing wins.
+# A, C = GM (suicide), B = player. A + B Red, C Blue. Votes: 2 ffa, 1 tvt -> Free-for-All although both sides are there.
+login A arenatest1 last
+login B arenatest2 last
+login C arenatest3 last
+wait 12
+A say !arena reset
+wait 4
+A say !mode hello 1
+B say !mode hello 1
+C say !mode hello 1
+A say !mode join red
+B say !mode join red
+C say !mode join blue
+wait 3
+A say !mode vote ffa
+B say !mode vote ffa
+C say !mode vote tvt
+A say !mode ready on
+B say !mode ready toggle
+wait 2
+A expect next=ffa why=majority ok=1
+C say !mode ready on
+wait 3
+A expect Free-for-All match (everyone is ready)
+wait 12
+A at ring
+B at ring
+C at ring
+B expect [mode] rule free_reagents on
+C suicide
+wait 3
+A expect is down
+A suicide
+wait 4
+B expect wins
+wait 10
+B at red
+C at blue
+B expect [mode] rule free_reagents off
+B expect [mode] me team=red ready=0 vote=ffa in=0
+note leaving the team: back to the lobby, vote cleared
+B say !mode leave
+wait 3
+B at lobby
+B expect [mode] me team=none ready=0 vote=none

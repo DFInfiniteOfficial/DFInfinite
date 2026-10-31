@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_The Dragonbound</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2313</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2301</int>
+    <int>2302</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2314</ID>
+  <Name>The Fecund Leaf</Name>
+  <QuestStartText>Before the armies of the Fire Dragon showed them the error of their ways, the people of the nearby village of Nardath worshipped an abominable swamp deity called Ul-Surgash, whose teachings were gathered in a book called the Fecund Leaf. This book is said to contain  information about the magical properties of certain rare plants that grow in the innermost reaches of Morak's swamps. &#13;
+&#13;
+The Dragonbound would like to add The Fecund Leaf to our library of heresies in Emberhall. Rumor has it that the natives secreted away several copies before Nardath fell, and we want you to search the ruins for one of these books. </QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Search for the Fecund Leaf.</ShortDescription>
+  <Filename>u12_the_fecund_leaf.xml</Filename>
+  <TileLocation>u12</TileLocation>
+</SFComplexQuest>

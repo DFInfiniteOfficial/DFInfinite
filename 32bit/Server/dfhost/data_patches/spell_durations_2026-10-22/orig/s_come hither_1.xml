@@ -1,0 +1,94 @@
+<SFSkill>
+    <VersionInformation Incremental="0" Major="0" Minor="3" />
+    <SFSkillClassName>
+        <SFString Value="SFModificationSkill" />
+    </SFSkillClassName>
+    <SFSkillName>
+        <SFString Value="s_Come Hither_1" />
+    </SFSkillName>
+    <SFAdvancementRate>
+        <SFFloat Value="0.0" />
+    </SFAdvancementRate>
+    <SFBlockingName>
+        <SFString Value="Block_Nothing" />
+    </SFBlockingName>
+    <SFDurationSkillFunctionName>
+        <SFString Value="sf_Duration Instant" />
+    </SFDurationSkillFunctionName>
+    <SFEffectDurationSkillFunctionName>
+        <SFString Value="sf_Spell Duration Standard" />
+    </SFEffectDurationSkillFunctionName>
+    <SFEffectName>
+        <SFString Value="Arcane Damage" />
+    </SFEffectName>
+    <SFEnableStopModification>
+        <SFBool Value="FALSE" />
+    </SFEnableStopModification>
+    <SFForceName>
+        <SFString Value="Force None" />
+    </SFForceName>
+    <SFForceSkillFunctionName>
+        <SFString Value="sf_Force Large Negative" />
+    </SFForceSkillFunctionName>
+    <SFFunctionName>
+        <SFString Value="f_Perform Advanced Effect" />
+    </SFFunctionName>
+    <SFImportance>
+        <SFFloat Value="0.0" />
+    </SFImportance>
+    <SFMagnitudePortion>
+        <SFFloat Value="1.0" />
+    </SFMagnitudePortion>
+    <SFModifierLayerName>
+        <SFString Value="Layer Magical Positive" />
+    </SFModifierLayerName>
+    <SFReportName>
+        <SFString Value="Report_Nothing" />
+    </SFReportName>
+    <SFSpecialEffectDuration>
+        <SFFloat Value="0.0" />
+    </SFSpecialEffectDuration>
+    <SFTargetGroupName>
+        <SFString Value="tg_Creatures" />
+    </SFTargetGroupName>
+    <SFModifierConfigType>
+        <SFTickToChangeValue>
+            <SFBool Value="FALSE" />
+        </SFTickToChangeValue>
+        <SFConvertToPermanentModification>
+            <SFBool Value="FALSE" />
+        </SFConvertToPermanentModification>
+    </SFModifierConfigType>
+    <SFSpecialEffectInfo>
+        <SFProvideSourcePosition>
+            <SFBool Value="TRUE" />
+        </SFProvideSourcePosition>
+        <SFProvideSourceObjectGUID>
+            <SFBool Value="FALSE" />
+        </SFProvideSourceObjectGUID>
+        <SFProvideDuration>
+            <SFBool Value="FALSE" />
+        </SFProvideDuration>
+        <SFProvidePower>
+            <SFBool Value="TRUE" />
+        </SFProvidePower>
+        <SFProvideSourceRotation>
+            <SFBool Value="FALSE" />
+        </SFProvideSourceRotation>
+        <SFVisibilityName>
+            <SFString Value="Visibility_Public" />
+        </SFVisibilityName>
+        <SFRelativeStartTime>
+            <SFDouble Value="0.0" />
+        </SFRelativeStartTime>
+        <SFSpecialEffectName>
+            <SFString Value="se_air_come_hither_impact" />
+        </SFSpecialEffectName>
+        <SFTargetObjectName>
+            <SFString Value="TargetObject_Skill_Target" />
+        </SFTargetObjectName>
+        <SFSkillPartName>
+            <SFString Value="SkillPart_Performing" />
+        </SFSkillPartName>
+    </SFSpecialEffectInfo>
+</SFSkill>

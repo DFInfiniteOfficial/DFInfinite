@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFComplexQuest>
+  <PartyQuest>false</PartyQuest>
+  <RumourLevelReward>0</RumourLevelReward>
+  <GloryPointsReward>0</GloryPointsReward>
+  <FactionAvatar>r_Defenders of the Swamp</FactionAvatar>
+  <OneTimeOnly>true</OneTimeOnly>
+  <RestartIfFailed>true</RestartIfFailed>
+  <RestartIfCancelled>true</RestartIfCancelled>
+  <HighScoreRecording>false</HighScoreRecording>
+  <MinPrestigeRequirement>0.0</MinPrestigeRequirement>
+  <MinGloryRequirement>0.0</MinGloryRequirement>
+  <MinAlignmentRequirement>0.0</MinAlignmentRequirement>
+  <MaxAlignmentRequirement>0.0</MaxAlignmentRequirement>
+  <SolvedQuestsRequirement>
+    <int>2284</int>
+    <int>2285</int>
+  </SolvedQuestsRequirement>
+  <RaceRequirement>
+    <string>mahirim</string>
+    <string>ork</string>
+  </RaceRequirement>
+  <SkillRequirement/>
+  <SubQuestIDs>
+    <int>2275</int>
+  </SubQuestIDs>
+  <Type>COMPLEX_QUEST</Type>
+  <ID>2286</ID>
+  <Name>Quest for the Shrine of Memory</Name>
+  <QuestStartText>Long before the rise of the ork, southern Morak belonged to the empire of a race of  toga-clad humans known as the Thaelicians. Pathetically pacifistic, the Thaelicians had a fondness for intellectual pursuits, and they would philosophize and speculate endlessly about the nature of things. When the time came to defend their empire against the mighty orks, the hilariously unprepared Thaelicians were swiftly ushered into oblivion.&#13;
+&#13;
+The ancient Thaelicians didn't believe in gods. Instead, they built shrines in which they contemplated philosophical and ethical concepts, such as humility and mercy. It is said that these shrines generated magical power that could be tapped by Thaelician philospher-priests.&#13;
+&#13;
+One of the most important Thaelician shrines was located in or near the region of {$v15}. For unknown reasons, Big Head Uzrok Deathfist has asked the Defenders of the Swamp to destroy this shrine, which supposedly was dedicated to the contemplation of memory.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText/>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Report to Hardzkul Warmaster in {$v15}.</ShortDescription>
+  <Filename>t15_quest_for_the_shrine_of_memory.xml</Filename>
+  <TileLocation>t15</TileLocation>
+</SFComplexQuest>

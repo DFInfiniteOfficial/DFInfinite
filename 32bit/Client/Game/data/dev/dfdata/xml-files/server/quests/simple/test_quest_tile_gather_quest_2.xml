@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<SFSimpleQuest>
+  <SurvivalMode>false</SurvivalMode>
+  <TimeLimit>00:00:20</TimeLimit>
+  <QuestEndNpcName>Test Vendor 4</QuestEndNpcName>
+  <QuestFinishedText>Fine, go To Test Vendor 4 to get your reward.</QuestFinishedText>
+  <Rewards>
+    <Reward>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>10</Amount>
+      <Probability>1.0</Probability>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </Reward>
+  </Rewards>
+  <TargetedResources>
+    <SFResourceAndQuantity>
+      <ResourceName>r_Gold</ResourceName>
+      <Amount>300</Amount>
+      <LeastTargets>-1</LeastTargets>
+      <outer-class class="SFSimpleQuest" reference="../../.."/>
+    </SFResourceAndQuantity>
+  </TargetedResources>
+  <SkillName/>
+  <ChainQuest>false</ChainQuest>
+  <QuestDiaryText>Gather 300 Gold Pieces In 20 Seconds.</QuestDiaryText>
+  <Type>GATHER_QUEST</Type>
+  <ID>605</ID>
+  <Name>Gather Quest 2</Name>
+  <QuestStartText>You have to Gather 300 Gold Pieces In 20 Seconds.</QuestStartText>
+  <QuestStartSourceSpecialEffect/>
+  <QuestStartTargetSpecialEffect/>
+  <QuestStartClientSpecialEffect/>
+  <QuestEndText>Get this 10 gold pieces for your help :)</QuestEndText>
+  <QuestEndSourceSpecialEffect/>
+  <QuestEndTargetSpecialEffect/>
+  <QuestEndClientSpecialEffect/>
+  <ShortDescription>Gather 300 Gold Pieces In 20 Seconds.</ShortDescription>
+  <Filename>test_quest_tile_gather_quest_2.xml</Filename>
+  <TileLocation>Test_Quest_Tile</TileLocation>
+</SFSimpleQuest>

@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<XML>
+  <BasePath Value="/opt/darkfall/run/data"/>
+  <HardShutdown Enabled="false"/>
+  <NodeID Value="104"/>
+  <GameID Value="2"/>
+  <WorldID Value="1"/>
+  <MaxFPS Value="50"/>
+  <FPSReportInterval Value="30"/>
+  <FileManager ArchiveName="/opt/darkfall/run/data/dfdata" EnablePreload="false" LoadData="false" LookupMode="NativeOnly" ReportNameFixups="false"/>
+  <TimeSync Value="true"/>
+  <ProxyDebug Level="None"/>
+  <ProxyAsserts Value="false"/>
+  <Log>
+    <LogAbsoluteTime Value="true"/>
+    <LogRelativeTime Value="true"/>
+    <LogTick Value="true"/>
+    <LogTickStartTime Value="true"/>
+		<Logger Type="UDP" IP="172.16.8.6" Port="11104"/>
+     <!-- <Logger Type="STDOUT"/> -->
+<!--	  <Logger Type="SYSLOG" Ident="dbserver">
+	    <Rule MinLevel="debug" MaxLevel="notice" Accept="false"/>
+	  </Logger> -->
+  </Log>
+  <Module Name="ConnectionManager">
+    <ServerListener Address="0.0.0.0:10104"/>
+    <RequiredNodes File="/opt/darkfall/run/data/dfdata/xml-files/config/cluster/serverlayout.xml"/>
+  </Module>
+  <Module Name="ServerBroadcaster">
+    <BindAddress Value="0.0.0.0:10001"/>
+    <SendAddress Value="172.16.255.255:10001"/>
+  </Module>
+  <Module Name="Database">
+    <SQLConnection Type="MySQL" Name="Boards">
+      <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="forums"/>
+    </SQLConnection>
+    <SQLConnection Type="MySQL" Name="Darkfall">
+      <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>
+    <SQLConnection Type="MySQL" Name="Darkfall_Read">
+      <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>
+    <SQLConnection Type="MySQL" Name="debuglog">
+      <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>
+	<SQLConnection Type="MySQL" Name="Darkfall_Write">
+		<MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+	</SQLConnection>
+    <!---------------------------------------------------------------------------------------->
+    <!------------                         Highscore connections                   ----------->
+    <!---------------------------------------------------------------------------------------->    
+    <SQLConnection Type="MySQL" Name="Highscore_Monsters">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Crafting">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Enchanting">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Destroyed_Ships">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Destroyed_Cannons">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Destroyed_City_Elements">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Destroyed_WarHulks">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Faction_0">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Faction_1">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <SQLConnection Type="MySQL" Name="Highscore_Faction_2">
+        <MySQLConnection Host="sql001" User="dfserver" Password="dfserver" Database="darkfall"/>
+    </SQLConnection>          	    
+    <!---------------------------------------------------------------------------------------->
+
+	
+  </Module>
+</XML>
