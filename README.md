@@ -33,7 +33,7 @@ client). Each branch has its own history, README, `.gitignore` and asset manifes
 ## Clone
 
 ```
-git clone -b 64bit https://github.com/DFInfiniteDev/DFInfinite.git DFInfinite
+git clone -b 64bit https://github.com/DFInfiniteOfficial/DFInfinite.git DFInfinite
 cd DFInfinite
 python dfi_check.py --install-hook
 pwsh -File assets\fetch_assets.ps1
