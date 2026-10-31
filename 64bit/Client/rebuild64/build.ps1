@@ -25,6 +25,8 @@ Push-Location $port
 try {
     python -I "$port\tools\prepare_archive_index.py"
     if ($LASTEXITCODE -ne 0) { throw 'Archive index preparation failed' }
+    python -I "$port\tools\compile_world_bindings.py"
+    if ($LASTEXITCODE -ne 0) { throw 'World bindings preparation failed' }
     python -I "$port\tools\compile_shader_definitions.py"
     if ($LASTEXITCODE -ne 0) { throw 'Shader definition preparation failed' }
     python -I "$port\tools\compile_actor_definitions.py"
