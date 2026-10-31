@@ -1,0 +1,13 @@
+# Crafting window settings (DfCraft / DfCraftPrepare, GameLogic). Copy to <stack root>\state\craft\craft.properties (git-ignored
+# state) and edit; the server re-reads the file every 10 s. A missing file = these defaults. Design: Research\Notes\CRAFTING_UI_DESIGN.md
+# Prepare bag (the crafting window at a station): the server packs a bag in the bank with the tool and the materials of a recipe
+prepare.enabled=true
+# service fee for preparing the bag (gold), not counting a bag or tool that has to be bought
+prepare.fee=1000
+# optional delivery of the prepared bag to the backpack (gold); refused without charge when it would put the player over weight
+prepare.deliveryFee=2000
+# a bag / tool not found in the bank is bought at the vendor price = its base cost (SFBaseCostValue) x this factor
+# (the game's vendors use InteractionSellAdjustValue 1.0)
+prepare.vendorPriceFactor=1.0
+# the bag bought when the bank's shown tab has no empty bag
+prepare.bagType=r_Bag

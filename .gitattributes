@@ -1,0 +1,2 @@
+# store every file byte for byte; no CRLF/LF conversion (scripts run on Windows, sources are mixed)
+* -text

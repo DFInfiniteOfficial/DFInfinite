@@ -1,0 +1,1332 @@
+[
+ {
+  "message_id": 0,
+  "class": "ava",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 2,
+  "fields": "String Name; Object bjT",
+  "file": "ava.java"
+ },
+ {
+  "message_id": 0,
+  "class": "fyf",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 3,
+  "fields": "String Name; boolean aeo; Class gZt",
+  "file": "fyf.java"
+ },
+ {
+  "message_id": 0,
+  "class": "luw",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "luw.java"
+ },
+ {
+  "message_id": 256,
+  "class": "idf",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 3,
+  "fields": "float Z; boolean Visible; SFGUID bT",
+  "file": "idf.java"
+ },
+ {
+  "message_id": 257,
+  "class": "koe",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFNodeInfo",
+  "confidence": 0.81,
+  "field_count": 0,
+  "fields": "",
+  "file": "koe.java"
+ },
+ {
+  "message_id": 258,
+  "class": "cmq",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 1,
+  "fields": "String OO",
+  "file": "cmq.java"
+ },
+ {
+  "message_id": 259,
+  "class": "bck",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 0,
+  "fields": "",
+  "file": "bck.java"
+ },
+ {
+  "message_id": 260,
+  "class": "ekn",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 0,
+  "fields": "",
+  "file": "ekn.java"
+ },
+ {
+  "message_id": 261,
+  "class": "khw",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 0,
+  "fields": "",
+  "file": "khw.java"
+ },
+ {
+  "message_id": 262,
+  "class": "evo",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 0,
+  "fields": "",
+  "file": "evo.java"
+ },
+ {
+  "message_id": 263,
+  "class": "akj",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 0,
+  "fields": "",
+  "file": "akj.java"
+ },
+ {
+  "message_id": 264,
+  "class": "bna",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 0,
+  "fields": "",
+  "file": "bna.java"
+ },
+ {
+  "message_id": 265,
+  "class": "fjo",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 2,
+  "fields": "int M; String ml",
+  "file": "fjo.java"
+ },
+ {
+  "message_id": 266,
+  "class": "bsu",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 5,
+  "fields": "SFGUID pt; SFGUID ab; int awN; int NodeID; int cOK",
+  "file": "bsu.java"
+ },
+ {
+  "message_id": 267,
+  "class": "fjm",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 3,
+  "fields": "SFGUID pt; SFGUID ab; boolean fm",
+  "file": "fjm.java"
+ },
+ {
+  "message_id": 268,
+  "class": "dgc",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 7,
+  "fields": "SFGUID ab; int eqm; int eqn; int eqo; int eqp; int eqq; int eqr",
+  "file": "dgc.java"
+ },
+ {
+  "message_id": 269,
+  "class": "gxb",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 4,
+  "fields": "int NodeID; int M; int gP; int lf",
+  "file": "gxb.java"
+ },
+ {
+  "message_id": 270,
+  "class": "dky",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFOriginalMessageWrapperMessage",
+  "confidence": 0.9,
+  "field_count": 5,
+  "fields": "SFGUID eub; SFGUID euc; String eud; int eue; Object euf",
+  "file": "dky.java"
+ },
+ {
+  "message_id": 271,
+  "class": "dke",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 2,
+  "fields": "String XML; int O",
+  "file": "dke.java"
+ },
+ {
+  "message_id": 272,
+  "class": "daf",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 1,
+  "fields": "String XML",
+  "file": "daf.java"
+ },
+ {
+  "message_id": 273,
+  "class": "dsw",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 4,
+  "fields": "String bmM; String eyn; String ID; boolean awP",
+  "file": "dsw.java"
+ },
+ {
+  "message_id": 274,
+  "class": "dpc",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 4,
+  "fields": "String bmM; String eyn; String ID; String eyo",
+  "file": "dpc.java"
+ },
+ {
+  "message_id": 275,
+  "class": "ahd",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.9,
+  "field_count": 5,
+  "fields": "SFGUID ab; int awN; int awO; int fg; boolean awP",
+  "file": "ahd.java"
+ },
+ {
+  "message_id": 276,
+  "class": "dfj",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 5,
+  "fields": "SFGUID ab; int awN; int awO; int fg; boolean epO",
+  "file": "dfj.java"
+ },
+ {
+  "message_id": 277,
+  "class": "jiu",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 16,
+  "fields": "SFGUID ab; long jCv; int jCw; int jCx; int jCy; int jCz; int jCA; int jCB; int jCC; int jCD; int jCE; int jCF; int axc; int axf; int axd; int axe",
+  "file": "jiu.java"
+ },
+ {
+  "message_id": 278,
+  "class": "jlr",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareLogMessage",
+  "confidence": 0.885,
+  "field_count": 5,
+  "fields": "int gP; int M; SFVector3 ecX; String jKd; String bD",
+  "file": "jlr.java"
+ },
+ {
+  "message_id": 279,
+  "class": "lro",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 2,
+  "fields": "int sH; int kLq",
+  "file": "lro.java"
+ },
+ {
+  "message_id": 280,
+  "class": "kvj",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 2,
+  "fields": "int sH; int kLq",
+  "file": "kvj.java"
+ },
+ {
+  "message_id": 281,
+  "class": "htd",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 3,
+  "fields": "int gdp; SFGUID izc; SFGUID[] aCu",
+  "file": "htd.java"
+ },
+ {
+  "message_id": 282,
+  "class": "hsk",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 3,
+  "fields": "boolean OH; int iE; String iyp",
+  "file": "hsk.java"
+ },
+ {
+  "message_id": 512,
+  "class": "dtj",
+  "base": "SFMiddlewareMessage",
+  "proposed_name": "SFMiddlewareMessage",
+  "confidence": 0.78,
+  "field_count": 0,
+  "fields": "",
+  "file": "dtj.java"
+ },
+ {
+  "message_id": 512,
+  "class": "kp",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "kp.java"
+ },
+ {
+  "message_id": 768,
+  "class": "blv",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int RelationType",
+  "file": "blv.java"
+ },
+ {
+  "message_id": 1024,
+  "class": "eon",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "eon.java"
+ },
+ {
+  "message_id": 1536,
+  "class": "ivj",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "SFGUID LightGUID",
+  "file": "ivj.java"
+ },
+ {
+  "message_id": 1792,
+  "class": "asq",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "asq.java"
+ },
+ {
+  "message_id": 2048,
+  "class": "cot",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "cot.java"
+ },
+ {
+  "message_id": 2304,
+  "class": "ecm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "String bmb",
+  "file": "ecm.java"
+ },
+ {
+  "message_id": 3072,
+  "class": "lvj",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "lvj.java"
+ },
+ {
+  "message_id": 3328,
+  "class": "kkv",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "kkv.java"
+ },
+ {
+  "message_id": 3584,
+  "class": "df",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "df.java"
+ },
+ {
+  "message_id": 3840,
+  "class": "hnb",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "hnb.java"
+ },
+ {
+  "message_id": 4097,
+  "class": "gky",
+  "base": "SFMessageBase",
+  "proposed_name": "SFWorldbuilderMessageBase",
+  "confidence": 0.98,
+  "field_count": 14,
+  "fields": "kgf hrB; boolean hrC; jtz hrD; String FileName; SFGUID bT; SFGUID hrE; SFVector3 Position; SFVector3 Rotation; double hrF; boolean hrG; List hrH; int hrI; long hrJ; boolean hrO",
+  "file": "gky.java"
+ },
+ {
+  "message_id": 4352,
+  "class": "col",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "col.java"
+ },
+ {
+  "message_id": 4608,
+  "class": "aox",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "aox.java"
+ },
+ {
+  "message_id": 4864,
+  "class": "bfb",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "bfb.java"
+ },
+ {
+  "message_id": 5376,
+  "class": "klb",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "klb.java"
+ },
+ {
+  "message_id": 5632,
+  "class": "cqd",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "cqd.java"
+ },
+ {
+  "message_id": 5888,
+  "class": "akb",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "akb.java"
+ },
+ {
+  "message_id": 6144,
+  "class": "jip",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "jip.java"
+ },
+ {
+  "message_id": 6400,
+  "class": "gtc",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "gtc.java"
+ },
+ {
+  "message_id": 6656,
+  "class": "fxb",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fxb.java"
+ },
+ {
+  "message_id": 6912,
+  "class": "lub",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "lub.java"
+ },
+ {
+  "message_id": 7168,
+  "class": "evl",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "evl.java"
+ },
+ {
+  "message_id": 7424,
+  "class": "il",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "il.java"
+ },
+ {
+  "message_id": 7680,
+  "class": "eol",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "eol.java"
+ },
+ {
+  "message_id": 7936,
+  "class": "jnu",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "jnu.java"
+ },
+ {
+  "message_id": 8192,
+  "class": "iwc",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "iwc.java"
+ },
+ {
+  "message_id": 8448,
+  "class": "ckl",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ckl.java"
+ },
+ {
+  "message_id": 8704,
+  "class": "auw",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "auw.java"
+ },
+ {
+  "message_id": 8704,
+  "class": "lgt",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "lgt.java"
+ },
+ {
+  "message_id": 8960,
+  "class": "dzi",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "dzi.java"
+ },
+ {
+  "message_id": 9216,
+  "class": "arr",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 2,
+  "fields": "int aYS; int bu",
+  "file": "arr.java"
+ },
+ {
+  "message_id": 9984,
+  "class": "inu",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "inu.java"
+ },
+ {
+  "message_id": 10240,
+  "class": "ebm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ebm.java"
+ },
+ {
+  "message_id": 10752,
+  "class": "cut",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "cut.java"
+ },
+ {
+  "message_id": 11008,
+  "class": "lnv",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "lnv.java"
+ },
+ {
+  "message_id": 11264,
+  "class": "cbx",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "cbx.java"
+ },
+ {
+  "message_id": 11520,
+  "class": "jjp",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "jjp.java"
+ },
+ {
+  "message_id": 11776,
+  "class": "fda",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fda.java"
+ },
+ {
+  "message_id": 12032,
+  "class": "cps",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int RV",
+  "file": "cps.java"
+ },
+ {
+  "message_id": 12288,
+  "class": "cwg",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "cwg.java"
+ },
+ {
+  "message_id": 12544,
+  "class": "ehq",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ehq.java"
+ },
+ {
+  "message_id": 12800,
+  "class": "fhc",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fhc.java"
+ },
+ {
+  "message_id": 13056,
+  "class": "ajk",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ajk.java"
+ },
+ {
+  "message_id": 13312,
+  "class": "yd",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "yd.java"
+ },
+ {
+  "message_id": 13568,
+  "class": "crl",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "crl.java"
+ },
+ {
+  "message_id": 13824,
+  "class": "jnc",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "jnc.java"
+ },
+ {
+  "message_id": 14080,
+  "class": "dmg",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "dmg.java"
+ },
+ {
+  "message_id": 14336,
+  "class": "hdp",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "hdp.java"
+ },
+ {
+  "message_id": 14592,
+  "class": "kmw",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "kmw.java"
+ },
+ {
+  "message_id": 16384,
+  "class": "jax",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "jax.java"
+ },
+ {
+  "message_id": 16640,
+  "class": "dfi",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "dfi.java"
+ },
+ {
+  "message_id": 16896,
+  "class": "fpu",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fpu.java"
+ },
+ {
+  "message_id": 17152,
+  "class": "lcp",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "lcp.java"
+ },
+ {
+  "message_id": 17408,
+  "class": "jac",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "jac.java"
+ },
+ {
+  "message_id": 17664,
+  "class": "dvk",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "dvk.java"
+ },
+ {
+  "message_id": 17920,
+  "class": "bxm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "bxm.java"
+ },
+ {
+  "message_id": 18177,
+  "class": "bic",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "boolean aeo",
+  "file": "bic.java"
+ },
+ {
+  "message_id": 18178,
+  "class": "ech",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "lni[] fei",
+  "file": "ech.java"
+ },
+ {
+  "message_id": 18179,
+  "class": "giv",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 2,
+  "fields": "lni hpu; int bu",
+  "file": "giv.java"
+ },
+ {
+  "message_id": 18180,
+  "class": "hzt",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 2,
+  "fields": "sk dAn; int bu",
+  "file": "hzt.java"
+ },
+ {
+  "message_id": 18181,
+  "class": "cee",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 2,
+  "fields": "sk dAn; int bu",
+  "file": "cee.java"
+ },
+ {
+  "message_id": 18182,
+  "class": "dvw",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "dvw.java"
+ },
+ {
+  "message_id": 18432,
+  "class": "iib",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "iib.java"
+ },
+ {
+  "message_id": 18688,
+  "class": "lxm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "lxm.java"
+ },
+ {
+  "message_id": 18944,
+  "class": "hyp",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "hyp.java"
+ },
+ {
+  "message_id": 19200,
+  "class": "fbv",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fbv.java"
+ },
+ {
+  "message_id": 19456,
+  "class": "kfe",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "kfe.java"
+ },
+ {
+  "message_id": 19712,
+  "class": "wa",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "wa.java"
+ },
+ {
+  "message_id": 19968,
+  "class": "dbm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "dbm.java"
+ },
+ {
+  "message_id": 20224,
+  "class": "kjj",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "kjj.java"
+ },
+ {
+  "message_id": 20480,
+  "class": "jsr",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "jsr.java"
+ },
+ {
+  "message_id": 20736,
+  "class": "bcy",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "bcy.java"
+ },
+ {
+  "message_id": 20992,
+  "class": "flj",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "flj.java"
+ },
+ {
+  "message_id": 21248,
+  "class": "lgd",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "lgd.java"
+ },
+ {
+  "message_id": 21504,
+  "class": "fxl",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fxl.java"
+ },
+ {
+  "message_id": 21760,
+  "class": "uu",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "uu.java"
+ },
+ {
+  "message_id": 22016,
+  "class": "gjq",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "gjq.java"
+ },
+ {
+  "message_id": 22272,
+  "class": "ivm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ivm.java"
+ },
+ {
+  "message_id": 22784,
+  "class": "btl",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "btl.java"
+ },
+ {
+  "message_id": 23040,
+  "class": "gbp",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "gbp.java"
+ },
+ {
+  "message_id": 23296,
+  "class": "ib",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ib.java"
+ },
+ {
+  "message_id": 23552,
+  "class": "ats",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ats.java"
+ },
+ {
+  "message_id": 23808,
+  "class": "etj",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "etj.java"
+ },
+ {
+  "message_id": 24064,
+  "class": "acn",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "acn.java"
+ },
+ {
+  "message_id": 24320,
+  "class": "iju",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "iju.java"
+ },
+ {
+  "message_id": 24576,
+  "class": "fwc",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fwc.java"
+ },
+ {
+  "message_id": 24832,
+  "class": "eur",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "eur.java"
+ },
+ {
+  "message_id": 25088,
+  "class": "ccu",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "ccu.java"
+ },
+ {
+  "message_id": 25344,
+  "class": "amq",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "amq.java"
+ },
+ {
+  "message_id": 25600,
+  "class": "dgp",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "dgp.java"
+ },
+ {
+  "message_id": 25856,
+  "class": "cmn",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "cmn.java"
+ },
+ {
+  "message_id": 26112,
+  "class": "fil",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "fil.java"
+ },
+ {
+  "message_id": 26368,
+  "class": "kqu",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "kqu.java"
+ },
+ {
+  "message_id": 26624,
+  "class": "oq",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "oq.java"
+ },
+ {
+  "message_id": 26880,
+  "class": "cvm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 1,
+  "fields": "int bu",
+  "file": "cvm.java"
+ },
+ {
+  "message_id": 27136,
+  "class": "gnm",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "gnm.java"
+ },
+ {
+  "message_id": 27392,
+  "class": "jz",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "jz.java"
+ },
+ {
+  "message_id": 27648,
+  "class": "maz",
+  "base": "SFMessageBase",
+  "proposed_name": "",
+  "confidence": "",
+  "field_count": 0,
+  "fields": "",
+  "file": "maz.java"
+ },
+ {
+  "message_id": "",
+  "class": "dbt",
+  "base": "SFMessageBase",
+  "proposed_name": "SFAbstractMessageBase",
+  "confidence": 0.82,
+  "field_count": 0,
+  "fields": "",
+  "file": "dbt.java"
+ },
+ {
+  "message_id": "",
+  "class": "fhu",
+  "base": "SFMessageBase",
+  "proposed_name": "SFAbstractMessage",
+  "confidence": 0.82,
+  "field_count": 0,
+  "fields": "",
+  "file": "fhu.java"
+ },
+ {
+  "message_id": "",
+  "class": "kze",
+  "base": "SFMessageBase",
+  "proposed_name": "SFAbstractMessageType",
+  "confidence": 0.82,
+  "field_count": 0,
+  "fields": "",
+  "file": "kze.java"
+ }
+]

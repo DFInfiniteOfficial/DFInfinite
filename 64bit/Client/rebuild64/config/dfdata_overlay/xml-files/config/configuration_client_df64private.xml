@@ -1,0 +1,89 @@
+<!-- rebuild64 PRIVATE client configuration (chunk E, 2026-10-25): copy of data\dev\dfdata\xml-files\config\configuration_client_dfhost.xml
+     with the live BrowserUrlBase blanked and the resolution set to the x64 client window (1600x900 as rebuild64\config\client.xml). Served to Java by the x64
+     natives from rebuild64\config\dfdata_overlay (mw_natives.cpp dataPath). No other change. -->
+<!-- Client configuration for the dfhost server, derived from configuration_client_eu1.xml (production EU1 client) with Standalone FALSE - 2026-10-20 -->
+<SFConfiguration>
+    <!-- Clans window (menu bar "CLANS", bcs.java:296): the embedded browser opens BrowserUrlBase?CharacterKey=<session key>&RequestOwner=QETUO.
+         Served by dfhost.webgate.ClanWebHost (Source/notes/clans_impl.md); 2026-10-21 -->
+    <BrowserUrlBase>
+        <SFString Value=""/>
+    </BrowserUrlBase>
+    <EnableQuickstart>
+		<SFBool Value="true"/>
+    </EnableQuickstart>
+    <ResolutionWidth>
+        <SFInteger Value="1600" />
+    </ResolutionWidth>
+    <ResolutionHeight>
+        <SFInteger Value="900" />
+    </ResolutionHeight>
+    <EnableCharacterCreator>
+		<SFBool Value="true"/>
+    </EnableCharacterCreator>
+    <WorldDataFile>
+        <SFString Value="worlddata_client_eu1.xml" />
+    </WorldDataFile>
+    <WorldDataFileAI>
+        <SFString Value="worlddata_ai.xml" />
+    </WorldDataFileAI>
+    <UserName>
+        <SFString Value="testcharacter" />
+    </UserName>
+	<UseDynamicLoading>
+		<SFBool Value="true"/>
+	</UseDynamicLoading>
+    <ActiveZone>
+        <SFString Value="u19" />
+    </ActiveZone>
+    <UseGUI>
+        <SFBool Value="TRUE" />
+    </UseGUI>
+    <Standalone>
+        <SFBool Value="FALSE" />
+    </Standalone>
+    <UseSeveralObjectSpaceManagers>
+        <SFBool Value="false" />
+    </UseSeveralObjectSpaceManagers>
+    <CreateAIObjectSpaceManager>
+        <SFBool Value="false" />
+    </CreateAIObjectSpaceManager>
+    <WorldBuilderMode>
+        <SFBool Value="FALSE" />
+    </WorldBuilderMode>
+    <WriteCharacterToFile>
+        <SFBool Value="FALSE" />
+    </WriteCharacterToFile>
+    <CreateClientObjects>
+        <SFBool Value="TRUE" />
+    </CreateClientObjects>
+    <GuiFullDebugSuppress>
+        <SFBool Value="false" />
+    </GuiFullDebugSuppress>
+    <Yield>
+        <SFBool Value="FALSE" />
+    </Yield>
+    <TestPhysicalObjectGUID>
+        <SFString Value="[3, 2001, 10017]" />
+    </TestPhysicalObjectGUID>
+    <TestWorldObjectGUID>
+        <SFString Value="[3, 2001, 10018]" />
+    </TestWorldObjectGUID>
+    <GuiDump2DRequests>
+        <SFBool Value="FALSE" />
+    </GuiDump2DRequests>
+    <UseEnvironmentSystem>
+        <SFBool Value="true" />
+    </UseEnvironmentSystem>
+    <UseEnvironmentConstantTime>
+        <SFBool Value="TRUE" />
+    </UseEnvironmentConstantTime>
+    <EnvironmentConstantTimeValue>
+        <SFDouble Value="9.0" />
+    </EnvironmentConstantTimeValue>
+  <EnvironmentDefaultConfig>
+    <SFString Value="human_test.xml"/>
+  </EnvironmentDefaultConfig>
+  <EnvironmentRealsSecondsInGametimeSeconds>
+    <SFInteger Value="8"/> <!-- 3 hours day -->
+  </EnvironmentRealsSecondsInGametimeSeconds>
+</SFConfiguration>

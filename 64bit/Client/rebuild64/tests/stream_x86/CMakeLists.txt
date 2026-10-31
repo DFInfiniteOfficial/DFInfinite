@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.20)
+project(StreamOriginalMathOracle LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+# rebuild64 folder for native/df64_paths.hpp (data, reports and out paths are derived from it, never absolute).
+get_filename_component(DF64_PORT_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../.." ABSOLUTE)
+add_compile_definitions("DF64_PORT_DIR=\"${DF64_PORT_DIR}\"")
+add_executable(dfstream_x86_oracle oracle.cpp)
+target_compile_definitions(dfstream_x86_oracle PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
+target_compile_options(dfstream_x86_oracle PRIVATE /W4 /WX /permissive-)
+target_link_options(dfstream_x86_oracle PRIVATE /DYNAMICBASE:NO /BASE:0x400000)

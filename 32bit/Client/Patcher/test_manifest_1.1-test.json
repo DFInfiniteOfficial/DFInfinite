@@ -1,0 +1,1804 @@
+{
+ "chunk_size": 1048576,
+ "chunk_threshold": 2097152,
+ "created": "2026-10-21T02:56:37Z",
+ "excludes": [
+  "*.log",
+  "*_backup*",
+  "logs",
+  "Source",
+  "docs",
+  ".patch_backup",
+  ".patch_state.json",
+  "*.patchtmp",
+  "Thumbs.db",
+  "desktop.ini"
+ ],
+ "file_count": 333,
+ "files": {
+  "Build/All/Bin/CopyLibs/org-netbeans-modules-java-j2seproject-copylibstask.jar": {
+   "mtime_ns": 1792551285852598600,
+   "sha256": "9a3babcd31df070756206ba2806075b1d7deaee3a478de77a7c48d955dd1e08d",
+   "size": 22335
+  },
+  "Build/All/Bin/JWSAntTasks/org-netbeans-modules-javawebstart-anttasks.jar": {
+   "mtime_ns": 1792551285853603700,
+   "sha256": "c2b39812db90b8ea2dbe715a4e68e2ac7b500b1c35cbac7792ae1a4c31439560",
+   "size": 64504
+  },
+  "Build/All/Bin/MiniDump_ClientEngine_java_59176.dmp": {
+   "mtime_ns": 1792551286024573100,
+   "sha256": "26dcd43fd7afe0daaaed57d0f90b04631428daa5d485784864bd494a937c02de",
+   "size": 130734
+  },
+  "Build/All/Bin/SF3DEngine.dll": {
+   "chunks": [
+    "2cbb89a0626d04a1ab0478580e88a0dd187b49a2959244f630b1cc4da1b76c24",
+    "76a595b6fa7cf67a7ccc2237a6ccfee2d9a1386e0f7e44bb15f222060e72d157",
+    "bdb77c05da1f2c2b0622af9ed0d1b2b75c8d4446113b243ce2828660e4a37ff7",
+    "d3546b86a2e459dbe87c12145312c50ddd1c4b50679b018a1b772bcb358a6dda",
+    "1f8ac36fbc4323d49ad7fb73406d5cff105b6ada80f4d88473a46307b7099a66",
+    "c4508a1894dff4b9816c4099a56d7bfdc42edb02259b6e0ddd60e689808b8ddf",
+    "b2d272947b29b7feb0687c483b878df787cc9a0453bb3b159c486dcde2c516dd"
+   ],
+   "mtime_ns": 1792551285989964600,
+   "sha256": "d218d096899317dbcecbba6977572bff2ece3fa0da009fa79f2a60561f98e26a",
+   "size": 6533120
+  },
+  "Build/All/Bin/SF3DEngine_Erik.dll": {
+   "chunks": [
+    "8434b27d0c86b40af334bd912ee130537dc4f840ba694832f4827c29b9ba3e65",
+    "6d34bc9d9d3f4728ff4816964b370299aa018b9a826e060659a5db96be3b8cc4",
+    "235c276dcfd543c92cdbc5f42b91d516709ad9774397c78f45224f3a9dcaefdd",
+    "0f5fbc560b30018d760dfc1c2dad69cc8422ac7f7bd5e99c8603d788ee11eccc",
+    "e0d04b4ba315980959384c9387886688b9d83b1a5fd9cb4a53fef51f94d86433",
+    "13a924867218ecede1351b303112a71cc1ecdaf73b3c22b0aad91936de87082f",
+    "c13c17bba37d19944e9ef5ccddcac83325b550ec450d4ce340042c4477d9918d"
+   ],
+   "mtime_ns": 1792551285994474000,
+   "sha256": "ac23a3c1d79faa173b6fbd4cc2bc5d7e48784060dcc064faaf64526b9f1fc997",
+   "size": 6537216
+  },
+  "Build/All/Bin/SFClient.dll": {
+   "chunks": [
+    "9ae0b0b1801e181dc0878c3010c85416e8482cc13e7a9be96eb5db56342089c9",
+    "822052f002215469472e825b4c79b826a58361c8961b64013fa17f9c1a5cab99",
+    "774a929ba7ce31a7965be9d57d46614c69545364c7f56796986045adc0508bbf",
+    "faccc08cc778db9a614ec2fd147566266074a119c05effe7666bd57236bbab4d",
+    "dabc4a3e3a035ad91eb04533b3146b65222189e4aa3f47db5317673a9e1e5dc8",
+    "fd8b7401a01ebf6f6a40c7090dfd03927e6ef3a8dc8c91d3a26b6242af6b1ce4",
+    "e47d497b4cf44de3113bf4c0eda61ede12a88f09a3ba81c5151a5fd4dfcb377c",
+    "2a5db868635dc0baf076de9de856752904435019cabee768897d6d1f8f1676ab",
+    "2b2151e11c94975b2c254fe8a9ae771815df4c968b7d0d65d4d8fcf250e98055",
+    "79490764ac15d99ceefa3e6e1e8f84301015439731c1f770211b5609c6fe49e3",
+    "08c95aec4d051353c0f30a8abf79f23c61c68ac67d9f4d6b42a5a6e82da3ef99",
+    "851ebe2e8a9a18a96793ee656951de4670cef5f5cea615b9c2a7474946958058",
+    "d5098c686f00627af3bb75dc04fce32e79d975f0ac431c74e79ac7e717e38880",
+    "7acb1548ab06ea7a7a26dbf8ad27c338f599a7b460cb3f8cd4b8fee34e9bc38f",
+    "36ef971fd1ca3ac8fa699e0d9b056bad6e2bda386f2dca9bea3726a3975f88f4"
+   ],
+   "mtime_ns": 1792551286002514800,
+   "sha256": "6ae288ed85107105d90fe7d6b9e53436ee1409a79b0296dce39cb94000c2aa88",
+   "size": 14778880
+  },
+  "Build/All/Bin/SFClient.exe": {
+   "mtime_ns": 1792551285976424800,
+   "sha256": "65fc135de965c715038b0a047f99dbb1f795bdecad13a8cfcd92807014f913f3",
+   "size": 2052096
+  },
+  "Build/All/Bin/SFUI.dll": {
+   "chunks": [
+    "85cff78b63df5ea400da937295c0d2b1df26ba30bda7c9e03c1b9805e9215fdf",
+    "ac80ad1852c8fa6ad965dddff2465b26c8b5445f2a983768525c2c8dc0d9278f",
+    "0b811a14287ed0d1de66cc5e12ef9f7d7a50b1352b338ffc5da60d4605a110be",
+    "09ca140737d4c6b0fc66198603d7edbae03a29b4478070895fbe5ff1bb927b6c",
+    "ca1babdb87842b6f525456ff0fb10990faacd8a6fa148f00a39b60b2596e34da",
+    "7f0648be045d6e9683cd7d8b3a107e603e4a8b7f302aed298aa8b5463b571b08"
+   ],
+   "mtime_ns": 1792551286018054200,
+   "sha256": "20100b517f765cafe8ca1e3583468db4188b5890ce82a34cf01f02f807795dae",
+   "size": 5505969
+  },
+  "Build/All/Bin/client.xml": {
+   "mtime_ns": 1792551286020062400,
+   "sha256": "3689f8c3035c7f4191b271bb34ed3abc0e2115f587c4a8cbf67c206812b778d5",
+   "size": 1688
+  },
+  "Build/All/Bin/client_multiplayer.xml": {
+   "mtime_ns": 1792551286025573800,
+   "sha256": "00762b62181335e1c8a5c50216e38aa1d9dc50e2315f4ce973379867f146dcf5",
+   "size": 1534
+  },
+  "Build/All/Bin/client_original_2015.xml": {
+   "mtime_ns": 1792551286020062400,
+   "sha256": "d3c8875e87ac2649415478d82b36501b58badc1f09da58c762021b66304402be",
+   "size": 2833
+  },
+  "Build/All/Bin/commons-collections-3.1.jar": {
+   "mtime_ns": 1792551285848088600,
+   "sha256": "c1547d185ba6880bcc2da261c5f7533512b6ffdbbc1898db5b793c0cb830fcf0",
+   "size": 559366
+  },
+  "Build/All/Bin/expat.dll": {
+   "mtime_ns": 1792551285978940000,
+   "sha256": "8170eacdc7b3d24a0339787174a6d9dd59d0cf075ad57c3ce593648b9ba30e6d",
+   "size": 151552
+  },
+  "Build/All/Bin/icudt38.dll": {
+   "chunks": [
+    "3e0a315a3f3438e0647b0ed8756dbe038565bbfa5347f0d0a5b6d5dd2b13dd7b",
+    "b6eb72dfda030b8d714bfaaec14a6295f3ea2dfb4eb192b879996c9aef66558d",
+    "b46b2531a4c1646f00103b5f6e86e44a9d4d779fa258f6c75c46df0285e46b4d",
+    "b10e0e052a143babcf6a8be30a12695e0ea0ba8b538a6058a74293000ccefd3d",
+    "6fd9152a15927814cd19e31a83b4ecf3b3718cac975d128ab5eced885d5886e1",
+    "69dbfd85d58f9c7af13fd9c51cd038dfe7c7af446352f1a988c568b31c21800b",
+    "f894fe1e662d93e68e49c550588a1fad62e02cdae415919fc9ae347a3bcc1f4f",
+    "328ea034d4b6d6e12bd340f2b97d0dab4e38de0e1681c46fc1235a55cddf0090",
+    "4d291839fa565238d293c32d01fb2574bb56e958b6ecc48bc9c936859a9875f1"
+   ],
+   "mtime_ns": 1792551285983451700,
+   "sha256": "a4f642fe108a53a6284047b2fdc1a675d18a605ecc8d27f5e0581ed40cafc668",
+   "size": 8679424
+  },
+  "Build/All/Bin/javax.servlet.jar": {
+   "mtime_ns": 1792551285850092900,
+   "sha256": "95bb04f1f114ce5c00214cb9552e274e8e9ff177dbd29bf6f935a66b8c3e852f",
+   "size": 132002
+  },
+  "Build/All/Bin/jgraph-2.0-java1.4.jar": {
+   "mtime_ns": 1792551285851092900,
+   "sha256": "a6b97feb0bb34cd2a77efc6552e230bb7d0b444337caf4950ec8038fedab2780",
+   "size": 147016
+  },
+  "Build/All/Bin/jvm.dll": {
+   "chunks": [
+    "1edcb3348474b1de4476efdb7961210754084e730ea50d2b2d9f4dc3d8454cb7",
+    "b7fe9813df85c6340ec3ca507350477232c8a83a4d7b4f4091a1ffd0a760c55e",
+    "90200e7f815b078bbe06563f65dac3a55f5b4c31dde805d6a354736de1585296"
+   ],
+   "mtime_ns": 1792551285985450300,
+   "sha256": "04cbe27a4d238e16c2e63f071bbe0ce7aace0c07c1c90c1bd8f9be9f2fe4562a",
+   "size": 2359296
+  },
+  "Build/All/Bin/nblibraries.properties": {
+   "mtime_ns": 1792551285975422800,
+   "sha256": "ef73011e6943c3fb514552020bc21b0e89d3dbbbe509b72812b947401885e748",
+   "size": 895
+  },
+  "Build/All/Bin/resin.jar": {
+   "chunks": [
+    "c086c10cacafe0c03533e71007302c6d363e474a39342755f06caf95bc58298e",
+    "6ede5a3d6d3e37d18e4ff7b59e2112c659d23f8e94cd455a8b18e6faff4be52a",
+    "0af1de29b7a19abcf96043aa58935eef65189f4ca61a96786106465e88ac2597",
+    "ce4bee80c5c7ade03962c6d267a1074831e7e72bac18f44e5eb4699ce5ce3079",
+    "1812720b5233f7ebe6d5848dca08f5ead71b174757312f84d96ff7b48955cdc8",
+    "0952d9ebe0e3fdb98046cae0140d6e8f9f897fd8af3dfe31be3565e8f1cea662",
+    "41bc7198dcfe718851cb09177203bab5cba3550f5d32a1001ef1b3843a7f7e14",
+    "d9dbf63d592c18390d64a43dd4ae84974614a0d8fff0239c93706334b99a4d3a",
+    "c713bf1b9bdf2041c327b58e7dfecb6a8e9074f13c1eb0e6349b102c5de54da8",
+    "4f86c4998fb2fd9976efddf0af8157308a4dc8c2e449ffae8d26d8cd7c57149d",
+    "100a411f48fa0dafe8bac8ce3401c416a4a699e7e37fe0b88f3aeb3acd38aedc",
+    "1f3a8d74f848621a631eb87134fb51bb3aebff5d847243496fd1e0aed036d380",
+    "fb2e75f4cad83a7bbb7b83ff5655b3e16dcae762bbcc5090597c06b77405b478",
+    "3ce7615b11ab8809c7ff1c5466a2c5354a18786365c3f690185acccb61f257a6",
+    "aeb2cccc3659fd9edacea4225551c3d9b92a40b6d3a7abefa33399f93f44aaa7",
+    "7344ec9c7d4f9f145667b196a36a27ef4fd3cd89fae23ea3f004ed1629b52207"
+   ],
+   "mtime_ns": 1792551285969394300,
+   "sha256": "778369294388d0cb090112b39831012fac3b72fbc918767d5579edabb2be8320",
+   "size": 15844538
+  },
+  "Build/All/Bin/sfjniutils.dll": {
+   "mtime_ns": 1792551286004517000,
+   "sha256": "ce0d04daab4bace52f910ad8c1170c96d1a7fc61ace192df1828b9b1b5da2729",
+   "size": 65536
+  },
+  "Build/All/Bin/sfmiddleware.dll": {
+   "chunks": [
+    "8cc1a0c2795f43dbe7ca8cfb036985508b09c61c1c5657e9d694394beb4bd91e",
+    "1296023624a8e5460b1e66a53d8fef0e980dc13dc33dfaae423eb61d4f77313f",
+    "1eddd53d058afd9f33fe370eef5b97bddecf9eb944d0ff6b49fb3d0d9aa1a4b3",
+    "4237905187f237f1f95d9ff7c5915a7481b1a50e6e074eb154ca997b04e35535",
+    "b4944d29af428589cb8d619f4b39f0c49c717033d3eef30372a3b94c182d2f3c",
+    "62861c2052e6e3609814bb3c8df05672006f1866f5518982e160b1cc56466ae1",
+    "2061dffc334314927169e55c0152cf3236c8cca9dd662b4d599f71b95aca9f79",
+    "3799bab924923c8a62a76dbc9701f977f8bfe45d6d7368920afb1bdf6015f5ce",
+    "94cef6b67c71dcf5a3aa6f725d54ac1916bf225d8c0ee0f22201fc5c3b386813",
+    "0cf99f18db092a787c94fe9c52cbe607db5e468ba34393a6ca4d28bcd27ed57e",
+    "e112b99a4b7e70526f841f6394bca6b8bbaf6c9d79078c3d489a2eedd1d9d9dc",
+    "76c2a08a6163a792b96568382ea1be41f2f6b4e76e15f7b44e1a9fe89ab93190",
+    "859dca0eaf0b896fe299ac7945d133bceb478ea375885b0e1f3427d957f79bad",
+    "ca131583d7e5f5145f668c3b97850e40ffee1a2f689703381037ad64676116bf"
+   ],
+   "mtime_ns": 1792551286013541100,
+   "sha256": "910cec4b80c3ce8a73c43780b76662a7421e1d7961b4dd7e4c31eb3983557aed",
+   "size": 14093824
+  },
+  "Build/All/Bin/standalone.xml": {
+   "mtime_ns": 1792551397437041900,
+   "sha256": "8152cbaff11aa9420be4167338a4dcd2d45cbc1d079994e8e2b0be290a1c807f",
+   "size": 1212
+  },
+  "Build/All/Bin/standalone_original.xml": {
+   "mtime_ns": 1792551286022570700,
+   "sha256": "880af399a87e66ea0c993ef3b06720454e481ae5f81f5847315dc49bf33988d4",
+   "size": 1197
+  },
+  "Build/All/Bin/swing-layout-1.0.4.jar": {
+   "mtime_ns": 1792551285970394400,
+   "sha256": "143e5551c32934263260412c1d5f4e327fe186b8a5512c0db16ef2e3ed022cad",
+   "size": 117412
+  },
+  "Build/All/Bin/swing-layout.jar": {
+   "mtime_ns": 1792551285970394400,
+   "sha256": "143e5551c32934263260412c1d5f4e327fe186b8a5512c0db16ef2e3ed022cad",
+   "size": 117412
+  },
+  "Build/All/Bin/swing-layout/swing-layout-1.0.4-doc.zip": {
+   "mtime_ns": 1792551285845578800,
+   "sha256": "1503657e36d02befc5433a57f1134209f98f3d193ea30c9ac0553814a8590a21",
+   "size": 77859
+  },
+  "Build/All/Bin/swing-layout/swing-layout-1.0.4-src.zip": {
+   "mtime_ns": 1792551285846584200,
+   "sha256": "b8169b37e4c6d2e92881e97d3023813f99c7653595e8a93e3cc6b26e5bf70351",
+   "size": 69859
+  },
+  "Build/All/Bin/swing-layout/swing-layout-1.0.4.jar": {
+   "mtime_ns": 1792551285846584200,
+   "sha256": "143e5551c32934263260412c1d5f4e327fe186b8a5512c0db16ef2e3ed022cad",
+   "size": 117412
+  },
+  "Build/All/Bin/worldbuilder.xml": {
+   "mtime_ns": 1792551286019059200,
+   "sha256": "402d6bd354db8937927047af1804dfde945e3e9c4256d1c2267ab1a0e6af9d2f",
+   "size": 1269
+  },
+  "Build/All/Bin/xercesImpl.jar": {
+   "mtime_ns": 1792551285972909200,
+   "sha256": "28a95691fb5413aafff8eab09c7b7b7cec772460bcee03ba89d16f58a2f65b55",
+   "size": 834852
+  },
+  "Build/All/Bin/xmlParserAPIs.jar": {
+   "mtime_ns": 1792551285974417200,
+   "sha256": "a9cbf1cbc3bb0dc785dfc38155aed3332049fa5adc8d97b67391249ae9ec30d2",
+   "size": 131919
+  },
+  "Build/All/test1048.jar": {
+   "chunks": [
+    "00adaa5e5af5dccde00d3d3892806d429dcf6d72ee618c49ff8e41d7a4eb6091",
+    "ef75969fb36188ab797188cf47fdccb16df80e08d53f4f959fc13950904d7a55",
+    "c30b39fe1a43cb5d07a136cad9bf05b530f7ab6dad6d6da5280b8a215599e6d8",
+    "80967935afa6e5b1951fb3abc36873aed7e95e596cc4d731d8821f3eaafd6d15",
+    "a5ba21eaa54affd4beec160a3fdf51204c982d1c17f5a9b5687e02ae87d8dd01",
+    "0923c8f5fdf0c45bb244be8339175021ddc69620c76993a2be4f674cc613131a",
+    "080a605ded063c041ae9c1335ef8a75f5a9716617ab1222787017570b1084d2d",
+    "87b5e93cd63cbfd73c7660145f74810547ada2a7d2ca2ed06e04b76404139c04",
+    "516936f4c7776b50158589c84a0dd4d6d51b69840bb94a7e33abd1e1f02b60b3",
+    "ecef947b723a6bc4c0e197682bf4e7e41bf35e7678513d26279c14d407446a77",
+    "60ffb2f1ed30d9c86a9f7b65dda395b13c8cb8b6101dfe661d18252b880fda65",
+    "85b033f4c07253bf1cb67381ebe678a16c9221ced0ab60d4492b091162a5b04a",
+    "e4f70803a1a4e30e8ca3b4465b294748d30366a12420ad842c50edfb0c908015",
+    "34aa016778e97b132932ae3e7ae495787dfee60a1992c7688d4ce8f31bc08cea"
+   ],
+   "mtime_ns": 1792551286061879900,
+   "sha256": "4250be7bef6872a6c57e777f8d3bb202556e2b89972139810954fefa6a3b9fde",
+   "size": 13726616
+  },
+  "data/dev/dfdata/xml/animations/aaa_character_collscheme_crouch.xml": {
+   "mtime_ns": 1792551286205296800,
+   "sha256": "8d427cd10b966ccca44d1b4fccef84f66f2c3f50dec9f56ab1b763211fd4d4f9",
+   "size": 4848
+  },
+  "data/dev/dfdata/xml/animations/aaa_character_collscheme_dead.xml": {
+   "mtime_ns": 1792551286281106100,
+   "sha256": "5d9f5fbede29d6b2309452d4baabc7d3ff2afb192b46e25ad758686d23ac5668",
+   "size": 4861
+  },
+  "data/dev/dfdata/xml/animations/aaa_mount_collscheme_dead.xml": {
+   "mtime_ns": 1792551286356882100,
+   "sha256": "e2f4b9da21eb096c278cad733b3a52a0a18d44c05b8c166410e572b8e398cac9",
+   "size": 4863
+  },
+  "data/dev/dfdata/xml/animations/achrid.xml": {
+   "mtime_ns": 1792551286433573900,
+   "sha256": "5f03fbf091898aebf59321052b2175cd1a7c103ad8ab50c641e64c893b0a9445",
+   "size": 5494
+  },
+  "data/dev/dfdata/xml/animations/achrid_dynhit_config.xml": {
+   "mtime_ns": 1792551286509923600,
+   "sha256": "7bae2895511a8367e1ad84869893db9b6d8629a3c5a563aa480e253db6d78111",
+   "size": 1346
+  },
+  "data/dev/dfdata/xml/animations/aelder.xml": {
+   "mtime_ns": 1792551286585598500,
+   "sha256": "94230b35e26cd28dca25961d2a85d7d73945b4ba1eb54c7f7443ed46860f00e9",
+   "size": 5538
+  },
+  "data/dev/dfdata/xml/animations/aelder_dynhit_config.xml": {
+   "mtime_ns": 1792551286660321900,
+   "sha256": "67dc678ae5f944964e4406155a0b3b75de1aa33e31215178e3b2394e5c22920c",
+   "size": 1292
+  },
+  "data/dev/dfdata/xml/animations/air_elemental.xml": {
+   "mtime_ns": 1792551286737186700,
+   "sha256": "4236694c12c5d32f9b35f33abd11ecf0a5b07daadd8495549fc62bd38ed94c59",
+   "size": 5611
+  },
+  "data/dev/dfdata/xml/animations/air_elemental_dynhit_config.xml": {
+   "mtime_ns": 1792551286810375200,
+   "sha256": "8c6a12629a1e2702acd8af65bce1d616175dd59c2ffdad249780de1a7337ab39",
+   "size": 1107
+  },
+  "data/dev/dfdata/xml/animations/akathar.xml": {
+   "mtime_ns": 1792551286882138900,
+   "sha256": "519fab83a407fd2784f7a7c5ae63acdb51b2ea88a22e54567d60f6dfc289ff3d",
+   "size": 5581
+  },
+  "data/dev/dfdata/xml/animations/akathar_dynhit_config.xml": {
+   "mtime_ns": 1792551286952437600,
+   "sha256": "52b498d75d0ced9bb87a82899fa7ea1ca14ed3ac2453ed04e747f3e95d71119c",
+   "size": 1433
+  },
+  "data/dev/dfdata/xml/animations/alfar_f.xml": {
+   "mtime_ns": 1792551287025907600,
+   "sha256": "9a96e6c48f185bd0df53e3b656ff5511f5f8891d54e7179fc24b3d29b7c29371",
+   "size": 7022
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_crouch.xml": {
+   "mtime_ns": 1792551287100718900,
+   "sha256": "8aa0d4c3743b6416ec19d40ba4467723043b786fd8058573fff591180aba1186",
+   "size": 7516
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_dragon_armour_fullhelmet.xml": {
+   "mtime_ns": 1792551287174850600,
+   "sha256": "45c4ff6132de334ccb55885bb3928b08b9832296250ec1cfcc883054930040ae",
+   "size": 3954
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_dragon_armour_torso.xml": {
+   "mtime_ns": 1792551287248010500,
+   "sha256": "b478fdf0e536b7476f15bde22efa5da5992f452e62dd748085615c564cb5e45a",
+   "size": 3655
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_dynhit_config.xml": {
+   "mtime_ns": 1792551287321805300,
+   "sha256": "67dc678ae5f944964e4406155a0b3b75de1aa33e31215178e3b2394e5c22920c",
+   "size": 1292
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_hands.xml": {
+   "mtime_ns": 1792551287395506600,
+   "sha256": "a84536bbd97e71a2f29b1ab0da31f9a40b6ab2aa2ebdcc6d4b87bcb72961f355",
+   "size": 5905
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_robe_legs.xml": {
+   "mtime_ns": 1792551287466882400,
+   "sha256": "0bb0d307c99f8ca144cd8f01f686b6985755d77db9163cf3fbe6fcfe9413031a",
+   "size": 6130
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_robe_torso.xml": {
+   "mtime_ns": 1792551287539246900,
+   "sha256": "43aa62d6a748a6a921320d65806771bb6edab5079ed8ff6a9bf112b1fb535795",
+   "size": 6173
+  },
+  "data/dev/dfdata/xml/animations/alfar_f_torso02.xml": {
+   "mtime_ns": 1792551287610167900,
+   "sha256": "72acb2c715e65a53fb5adac54be3eaf9696a757690302ed9b9c48361b091c892",
+   "size": 6170
+  },
+  "data/dev/dfdata/xml/animations/alfar_m.xml": {
+   "mtime_ns": 1792551287680049000,
+   "sha256": "371b00cc57ad4f5eec583da9c9a1958679ec4df047311cd7c011782a23a4f3bf",
+   "size": 7050
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_crouch.xml": {
+   "mtime_ns": 1792551287752385000,
+   "sha256": "7e04276f73a91eed4e5aa66ea7d82a0b825d50853ebeb7b1ae606303bfedb817",
+   "size": 7609
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_dragon_armour_fullhelmet.xml": {
+   "mtime_ns": 1792551287824766300,
+   "sha256": "16660a14afdbd47bfed352b94e705d4ed25140f02a9ce8b4f84bb415e8f7700f",
+   "size": 4134
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_dragon_armour_torso.xml": {
+   "mtime_ns": 1792551287896427800,
+   "sha256": "8195ec6c0c26203f1eab1c18df5d1bc69c6163859a4134b699b6d34c74d6596d",
+   "size": 3661
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_dynhit_config.xml": {
+   "mtime_ns": 1792551287968204800,
+   "sha256": "67dc678ae5f944964e4406155a0b3b75de1aa33e31215178e3b2394e5c22920c",
+   "size": 1292
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_hands.xml": {
+   "mtime_ns": 1792551288045659200,
+   "sha256": "9d7941aa3aa2787befb1c864c4cb8a382a561e36513c0243606c485a1ac6e67d",
+   "size": 5948
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_robe_legs.xml": {
+   "mtime_ns": 1792551288123583700,
+   "sha256": "98f06629ec8292454175f7c3deca7a04d1ff4583746bb982738d4cc376b46e90",
+   "size": 3619
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_robe_torso.xml": {
+   "mtime_ns": 1792551288197322400,
+   "sha256": "b8dd702bc402536b0083faaa25509fac0748acc938e9f7fac90ac3b0a508af2c",
+   "size": 3623
+  },
+  "data/dev/dfdata/xml/animations/alfar_m_torso02.xml": {
+   "mtime_ns": 1792551288270101600,
+   "sha256": "813b5a2f701396d60319f96fa89cb366690fc7db4b2b10839e620bd1f11a733e",
+   "size": 6126
+  },
+  "data/dev/dfdata/xml/animations/armadillo_01.xml": {
+   "mtime_ns": 1792551288341865400,
+   "sha256": "fbaada752f380863c99ff61e1f9c9f5d22dbe594005276440a5272f877630c99",
+   "size": 5517
+  },
+  "data/dev/dfdata/xml/animations/armadilo_01.xml": {
+   "mtime_ns": 1792551288415668200,
+   "sha256": "fd9d5cb2582e0a1aa85808b748282373c8d4244b7fddb9379010ab960ba3a575",
+   "size": 5612
+  },
+  "data/dev/dfdata/xml/animations/arthain.xml": {
+   "mtime_ns": 1792551288487897700,
+   "sha256": "27dbf2c31aeec36f632c4f459a18963c5c5c7143ad598d3c80e103c179fdd8b4",
+   "size": 5647
+  },
+  "data/dev/dfdata/xml/animations/arthain_2headed.xml": {
+   "mtime_ns": 1792551288559141100,
+   "sha256": "fe4d5da55278369186ff0171901bf66a0e7e18ee799bc72072c1b5539c0bc102",
+   "size": 5696
+  },
+  "data/dev/dfdata/xml/animations/arthain_2headed_dynhit_config.xml": {
+   "mtime_ns": 1792551288629875200,
+   "sha256": "51a799918c283e40f7ea5030c4d2ffd3d53d4fdad63b05cd16da1d872b2208ae",
+   "size": 1195
+  },
+  "data/dev/dfdata/xml/animations/arthain_dynhit_config.xml": {
+   "mtime_ns": 1792551288700395300,
+   "sha256": "79536df2051e7e3efd2d4648d0167941d6ba4423c515d0874b57c53c6695be0c",
+   "size": 1121
+  },
+  "data/dev/dfdata/xml/animations/arthain_fleshdog.xml": {
+   "mtime_ns": 1792551288788333100,
+   "sha256": "41fc97e3c455a6a5442125dd18f39065bf245031427e295c93a473984152031a",
+   "size": 5659
+  },
+  "data/dev/dfdata/xml/animations/arthain_fleshdog_dynhit_config.xml": {
+   "mtime_ns": 1792551288860428700,
+   "sha256": "3321ac13cbe7f259e79dfce1f3e086573a5e0693225b87886d6708cff6644254",
+   "size": 1157
+  },
+  "data/dev/dfdata/xml/animations/arthain_hump.xml": {
+   "mtime_ns": 1792551288932182400,
+   "sha256": "de729871cd7e69b4fba0a1a93d88a7c371a3ab9095af0a41fe10d1ea8612c6ba",
+   "size": 5725
+  },
+  "data/dev/dfdata/xml/animations/arthain_hump_dynhit_config.xml": {
+   "mtime_ns": 1792551289002910200,
+   "sha256": "7a357087a0888d667a8bb2af546227ae2a8f9fe47276a7c72d2dac43755dbc24",
+   "size": 1121
+  },
+  "data/dev/dfdata/xml/animations/badger_01.xml": {
+   "mtime_ns": 1792551289080098900,
+   "sha256": "1c2fde15dcf9af66fd9708ce697dd8e3182e4f35f6c278ef283094d86f141c6e",
+   "size": 5596
+  },
+  "data/dev/dfdata/xml/animations/baradron.xml": {
+   "mtime_ns": 1792551289150001400,
+   "sha256": "ef96bb7da9a9b30f7f0229ddabb474cfefc6ffe2bc4084232efa849b856faf08",
+   "size": 5715
+  },
+  "data/dev/dfdata/xml/animations/basalt_golem.xml": {
+   "mtime_ns": 1792551289221895800,
+   "sha256": "9b97c0dbf3c31ed578dd7a3b8915812e5ccf09ea51b3627bcc08c92b11dc6692",
+   "size": 5557
+  },
+  "data/dev/dfdata/xml/animations/battlehorn.xml": {
+   "mtime_ns": 1792551289294549400,
+   "sha256": "992d628ba74cf5341fb31d357c6ac7af151f01b21afe2aa9dafc5f5d6f9afd38",
+   "size": 5702
+  },
+  "data/dev/dfdata/xml/animations/battlehorn_dynhit_config.xml": {
+   "mtime_ns": 1792551289369284300,
+   "sha256": "c861fed976bb925601ecc69b5986296e3382d590acca0473638f281b7cdbab44",
+   "size": 1234
+  },
+  "data/dev/dfdata/xml/animations/bear_arctic.xml": {
+   "mtime_ns": 1792551289442992900,
+   "sha256": "02bd30d4889c93b9e1d92f6531fddcab1c46e50dc56b306872b12db30051dc7b",
+   "size": 5681
+  },
+  "data/dev/dfdata/xml/animations/bear_arctic_dynhit_config.xml": {
+   "mtime_ns": 1792551289516348500,
+   "sha256": "3ccd1975b2f2ce77957573713e7c3cba504d7174185cda1289602b80d7bb96b5",
+   "size": 1173
+  },
+  "data/dev/dfdata/xml/animations/bear_brown.xml": {
+   "mtime_ns": 1792551289602086300,
+   "sha256": "819330e7cbe37dcdd343475fa060384b104798d2d58bddd1ba34a07b173f4bd4",
+   "size": 5677
+  },
+  "data/dev/dfdata/xml/animations/bear_brown_dynhit_config.xml": {
+   "mtime_ns": 1792551289672413800,
+   "sha256": "3ccd1975b2f2ce77957573713e7c3cba504d7174185cda1289602b80d7bb96b5",
+   "size": 1173
+  },
+  "data/dev/dfdata/xml/animations/bear_polar.xml": {
+   "mtime_ns": 1792551289742855300,
+   "sha256": "dd0906e63b4ce6b8a19dc7aec5108a2fb083d3ef6297086007dff606292e4c86",
+   "size": 5677
+  },
+  "data/dev/dfdata/xml/animations/bear_polar_dynhit_config.xml": {
+   "mtime_ns": 1792551289812609500,
+   "sha256": "3ccd1975b2f2ce77957573713e7c3cba504d7174185cda1289602b80d7bb96b5",
+   "size": 1173
+  },
+  "data/dev/dfdata/xml/animations/beastman.xml": {
+   "mtime_ns": 1792551289883279200,
+   "sha256": "f52bdb1796f381734959f1ab2107636496f5c0db092282c1ae0eaab23dde9ec5",
+   "size": 5730
+  },
+  "data/dev/dfdata/xml/animations/beastman_chieftain.xml": {
+   "mtime_ns": 1792551289953706600,
+   "sha256": "92ee55e598ff2caba9784101a9afe543480abff934999fe7e95b3c0395fea293",
+   "size": 5786
+  },
+  "data/dev/dfdata/xml/animations/beastman_chieftain_dynhit_config.xml": {
+   "mtime_ns": 1792551290025511200,
+   "sha256": "fc74c058488f6358f87d6cf86d2cd21e390e93a199e0a81387264c3e3d083238",
+   "size": 1089
+  },
+  "data/dev/dfdata/xml/animations/beastman_destroyer.xml": {
+   "mtime_ns": 1792551290101966100,
+   "sha256": "f5d28defa62069c3182c2c4091d62483370cf08766e58bd7f737db0b8cc42a26",
+   "size": 5854
+  },
+  "data/dev/dfdata/xml/animations/beastman_destroyer_dynhit_config.xml": {
+   "mtime_ns": 1792551290172438800,
+   "sha256": "ae54dcf723a3a7ef74641c91384c5a639be9e2dc52b0c3a6cb5a02d5b240d0dd",
+   "size": 661
+  },
+  "data/dev/dfdata/xml/animations/beastman_devastator.xml": {
+   "mtime_ns": 1792551290242075000,
+   "sha256": "e3aa5994bb4a1e9a94f6b0a323cf064b078589d63b04b28b980b09616c8548de",
+   "size": 5681
+  },
+  "data/dev/dfdata/xml/animations/beastman_devastator_dynhit_config.xml": {
+   "mtime_ns": 1792551290315148200,
+   "sha256": "ae54dcf723a3a7ef74641c91384c5a639be9e2dc52b0c3a6cb5a02d5b240d0dd",
+   "size": 661
+  },
+  "data/dev/dfdata/xml/animations/beastman_dynhit_config.xml": {
+   "mtime_ns": 1792551290388144500,
+   "sha256": "7a357087a0888d667a8bb2af546227ae2a8f9fe47276a7c72d2dac43755dbc24",
+   "size": 1121
+  },
+  "data/dev/dfdata/xml/animations/beastman_elder.xml": {
+   "mtime_ns": 1792551290458306900,
+   "sha256": "f48386e1b1b8a864735b2ee18246f7c52adaae89ef11d2578a52362c93e5ee3a",
+   "size": 5921
+  },
+  "data/dev/dfdata/xml/animations/beastman_elder_dynhit_config.xml": {
+   "mtime_ns": 1792551290527949300,
+   "sha256": "fc74c058488f6358f87d6cf86d2cd21e390e93a199e0a81387264c3e3d083238",
+   "size": 1089
+  },
+  "data/dev/dfdata/xml/animations/beastman_rampager.xml": {
+   "mtime_ns": 1792551290597676400,
+   "sha256": "83a6f94f81340b1212c9068bfb396b11c8ad0a997c967f93966b41423ed5b3bc",
+   "size": 6171
+  },
+  "data/dev/dfdata/xml/animations/beastman_rampager_dynhit_config.xml": {
+   "mtime_ns": 1792551290670197800,
+   "sha256": "5ee0e7933bd842f278ce233bde5a36228f53ab7e457b640041fb010d1fa0996c",
+   "size": 1021
+  },
+  "data/dev/dfdata/xml/animations/beastman_warlord.xml": {
+   "mtime_ns": 1792551290740919200,
+   "sha256": "ead00d2a6e5573a8bad3c1a07da594067deb190332dce313e0c2999d92c7a78b",
+   "size": 5717
+  },
+  "data/dev/dfdata/xml/animations/beastman_warlord_dynhit_config.xml": {
+   "mtime_ns": 1792551290810966900,
+   "sha256": "ae54dcf723a3a7ef74641c91384c5a639be9e2dc52b0c3a6cb5a02d5b240d0dd",
+   "size": 661
+  },
+  "data/dev/dfdata/xml/animations/beaver.xml": {
+   "mtime_ns": 1792551290881827400,
+   "sha256": "98d228ad81527435d001450d4b73a857477bc31df7cdc54cc50c8eb693624ee7",
+   "size": 5489
+  },
+  "data/dev/dfdata/xml/animations/below.xml": {
+   "mtime_ns": 1792551290954496500,
+   "sha256": "a14840238c32d333400343878c428d0cdffe1a0dffa5ac6fcff8ef630b941a26",
+   "size": 5460
+  },
+  "data/dev/dfdata/xml/animations/below_dynhit_config.xml": {
+   "mtime_ns": 1792551291025067300,
+   "sha256": "1001dab96a9d2ff9c0323017f911cd4185ced8a409b0713885db3d08443e9d9c",
+   "size": 1086
+  },
+  "data/dev/dfdata/xml/animations/below_uber.xml": {
+   "mtime_ns": 1792551291101809800,
+   "sha256": "188c8ebba03847f323e3f26570a298b7fa1a0f772f2b9c68dc6e170acb3c36cb",
+   "size": 5454
+  },
+  "data/dev/dfdata/xml/animations/below_uber_dynhit_config.xml": {
+   "mtime_ns": 1792551291173934400,
+   "sha256": "1001dab96a9d2ff9c0323017f911cd4185ced8a409b0713885db3d08443e9d9c",
+   "size": 1086
+  },
+  "data/dev/dfdata/xml/animations/bighorn_01.xml": {
+   "mtime_ns": 1792551291246619100,
+   "sha256": "2522cd64fa4d7edf48b5a5496cdf7b7e9d28920d760cf236614341dfdf56156c",
+   "size": 5589
+  },
+  "data/dev/dfdata/xml/animations/bighorn_arctic_01.xml": {
+   "mtime_ns": 1792551291321899200,
+   "sha256": "a910f790312a93eef5d6d19e8d27ddf7de7c8c576f072e685752ad4ebd0970be",
+   "size": 5617
+  },
+  "data/dev/dfdata/xml/animations/black_knight.xml": {
+   "mtime_ns": 1792551291396554100,
+   "sha256": "81b90da29c50546808307d87b12410098ef23ca161db5978586d632b1fa57880",
+   "size": 5704
+  },
+  "data/dev/dfdata/xml/animations/black_knight_dynhit_config.xml": {
+   "mtime_ns": 1792551291473819900,
+   "sha256": "a8f0cac0e5828339e82bf0dba158bbf27a8ab05a8f4ee30b4b12f22243313d70",
+   "size": 1088
+  },
+  "data/dev/dfdata/xml/animations/black_lord.xml": {
+   "mtime_ns": 1792551291547877000,
+   "sha256": "2d8e5440fb71f9bd22be53c69ec509c3f4ce9378467aeb307dc781e7085fdabd",
+   "size": 5689
+  },
+  "data/dev/dfdata/xml/animations/black_lord_dynhit_config.xml": {
+   "mtime_ns": 1792551291620912600,
+   "sha256": "5c13c212ccd6361398c7852428c84f6b5e285c87ebe1dc4ab6abae8519178660",
+   "size": 1053
+  },
+  "data/dev/dfdata/xml/animations/blood_achrid.xml": {
+   "mtime_ns": 1792551291695364500,
+   "sha256": "f8e21eb44822898d71c1e0166a529d2133e404011f1396fc59889ee37a4428cf",
+   "size": 5519
+  },
+  "data/dev/dfdata/xml/animations/blood_achrid_dynhit_config.xml": {
+   "mtime_ns": 1792551291768302900,
+   "sha256": "7bae2895511a8367e1ad84869893db9b6d8629a3c5a563aa480e253db6d78111",
+   "size": 1346
+  },
+  "data/dev/dfdata/xml/animations/blood_knight.xml": {
+   "mtime_ns": 1792551291839951800,
+   "sha256": "e4979ae943dc5834715952d5775e6b890d71797ffd1e776dff533283a1c88d86",
+   "size": 5758
+  },
+  "data/dev/dfdata/xml/animations/blood_knight_dynhit_config.xml": {
+   "mtime_ns": 1792551291909144800,
+   "sha256": "04156eef4c57c8cd56ffd24c760a938125cb8f7d0501ad3274d870b52c82d89b",
+   "size": 1088
+  },
+  "data/dev/dfdata/xml/animations/bluetail_runner.xml": {
+   "mtime_ns": 1792551291981023400,
+   "sha256": "31b97b0601f9105ea2915b7523837b9940946d65efd8a396c1c4ae03b9aaa482",
+   "size": 3361
+  },
+  "data/dev/dfdata/xml/animations/bombardier_01.xml": {
+   "mtime_ns": 1792551292052327400,
+   "sha256": "c1e1c81c378848c7524410279bf82b054f9055173ad92367909230f65a628acb",
+   "size": 5620
+  },
+  "data/dev/dfdata/xml/animations/bombardier_green_01.xml": {
+   "mtime_ns": 1792551292131083100,
+   "sha256": "1ba464ad5cdb2c688ae42115a7bfee11309063f9996d853874523cef5cda2791",
+   "size": 5644
+  },
+  "data/dev/dfdata/xml/animations/bombardier_red_01.xml": {
+   "mtime_ns": 1792551292203408200,
+   "sha256": "2f8c5921b155bbd31237b54f7055681419776bc759dca3a1812c82ae32b8f991",
+   "size": 5636
+  },
+  "data/dev/dfdata/xml/animations/bone_exarch.xml": {
+   "mtime_ns": 1792551292703518700,
+   "sha256": "9d19d67e5411adf7602420d98c4958ce01097dd60b871a5db3c4379bd71ef1fa",
+   "size": 5762
+  },
+  "data/dev/dfdata/xml/animations/bone_knight.xml": {
+   "mtime_ns": 1792551292775946900,
+   "sha256": "85025fd6f677ec6d165cc4d5245f07603c386a4950d631b2aea9d3f830c23222",
+   "size": 5581
+  },
+  "data/dev/dfdata/xml/animations/bone_knight_dynhit_config.xml": {
+   "mtime_ns": 1792551292846460600,
+   "sha256": "2286fd34d2dc87061a83ce2a711b921049a4967f084f4c07e3e1bf36ae219ebf",
+   "size": 1089
+  },
+  "data/dev/dfdata/xml/animations/bonecrew_captain.xml": {
+   "mtime_ns": 1792551292275825000,
+   "sha256": "ea9640db9336274575fffa1692ba5933983ee7cc1904c8ee55fd3cd600b7342f",
+   "size": 5616
+  },
+  "data/dev/dfdata/xml/animations/bonecrew_captain_dynhit_config.xml": {
+   "mtime_ns": 1792551292346523900,
+   "sha256": "cc48ea65b24f04c6d499a481a0795e26a631bbdad300e1b97ed35fb5aac9943b",
+   "size": 1413
+  },
+  "data/dev/dfdata/xml/animations/bonecrew_mariner.xml": {
+   "mtime_ns": 1792551292421085100,
+   "sha256": "05cd01949d3d388d701c07905e77d018fe0cafc0f933939ad5a79a3186baf1bf",
+   "size": 5594
+  },
+  "data/dev/dfdata/xml/animations/bonecrew_mariner_dynhit_config.xml": {
+   "mtime_ns": 1792551292490627000,
+   "sha256": "cc48ea65b24f04c6d499a481a0795e26a631bbdad300e1b97ed35fb5aac9943b",
+   "size": 1413
+  },
+  "data/dev/dfdata/xml/animations/bonecrew_mutineer.xml": {
+   "mtime_ns": 1792551292561824400,
+   "sha256": "eac0df66d03a2d06f9a2e2417c84fd56c3d24fcedb1af48bf13d8731fa52ba64",
+   "size": 5812
+  },
+  "data/dev/dfdata/xml/animations/bonecrew_mutineer_dynhit_config.xml": {
+   "mtime_ns": 1792551292632511400,
+   "sha256": "8522a187a0d101c408507acec7ade1034a2f3a5c03d5ad7e3de41678a9adfc5b",
+   "size": 1372
+  },
+  "data/dev/dfdata/xml/animations/brownie.xml": {
+   "mtime_ns": 1792551292918148900,
+   "sha256": "608cc6e8776ec50bf2e65fc1649f1ffb8d3633b7393cf068828b511c43d46508",
+   "size": 6110
+  },
+  "data/dev/dfdata/xml/animations/brownie_dynhit_config.xml": {
+   "mtime_ns": 1792551292987875500,
+   "sha256": "fc74c058488f6358f87d6cf86d2cd21e390e93a199e0a81387264c3e3d083238",
+   "size": 1089
+  },
+  "data/dev/dfdata/xml/animations/cairn_giant.xml": {
+   "mtime_ns": 1792551293060895000,
+   "sha256": "f61240aff238e81aaa805388dedc55d1f6988150435ce6c838df17e9626e3dfd",
+   "size": 5783
+  },
+  "data/dev/dfdata/xml/animations/cairn_giant_dynhit_config.xml": {
+   "mtime_ns": 1792551293136580000,
+   "sha256": "391829b5cb5a3f0ca8346aff38b9d403c99ed1ca20b7e91aa390040c4321e3b3",
+   "size": 1051
+  },
+  "data/dev/dfdata/xml/animations/cassowary_01.xml": {
+   "mtime_ns": 1792551293206383000,
+   "sha256": "5396a02d75decb7f56486bb2a253fc499f55f6a93a263da457f1ab39bc644415",
+   "size": 5501
+  },
+  "data/dev/dfdata/xml/animations/cat_01.xml": {
+   "mtime_ns": 1792551293278867200,
+   "sha256": "ac8b51633644f89a9ddcd953e6b10ad743ccf42f999a9bad837cab7ff3b65b4e",
+   "size": 5581
+  },
+  "data/dev/dfdata/xml/animations/cat_02.xml": {
+   "mtime_ns": 1792551293351094000,
+   "sha256": "6c277e1b6539eac1cec88d7a6212430736479cc07750c8bc5601cd9cb53c0cc3",
+   "size": 5482
+  },
+  "data/dev/dfdata/xml/animations/cave_hag.xml": {
+   "mtime_ns": 1792551293425140200,
+   "sha256": "0fbf1173ed61427afa830254ce13980a371e378f6745271894758b81abf2a59b",
+   "size": 5709
+  },
+  "data/dev/dfdata/xml/animations/cave_hag_dynhit_config.xml": {
+   "mtime_ns": 1792551293495978800,
+   "sha256": "ae54dcf723a3a7ef74641c91384c5a639be9e2dc52b0c3a6cb5a02d5b240d0dd",
+   "size": 661
+  },
+  "data/dev/dfdata/xml/animations/cave_spider.xml": {
+   "mtime_ns": 1792551293566870800,
+   "sha256": "0fd80e14da87885a8152fff71fcd3b8d18ce8a08901c26d65bbff0cb8965bf8e",
+   "size": 5741
+  },
+  "data/dev/dfdata/xml/animations/cave_spider_dynhit_config.xml": {
+   "mtime_ns": 1792551293639130800,
+   "sha256": "ae54dcf723a3a7ef74641c91384c5a639be9e2dc52b0c3a6cb5a02d5b240d0dd",
+   "size": 661
+  },
+  "data/dev/dfdata/xml/animations/celestial_greater.xml": {
+   "mtime_ns": 1792551293710014200,
+   "sha256": "c43ef36bc383659ed5ce9b4bd63b4ea13594659b8a532329de467fe2a2964c16",
+   "size": 5675
+  },
+  "data/dev/dfdata/xml/animations/celestial_greater_dynhit_config.xml": {
+   "mtime_ns": 1792551293782778300,
+   "sha256": "617a0ff0e5553e8fb3466a30e1b61c13fab06176df2f51926ca77c17670f2927",
+   "size": 983
+  },
+  "data/dev/dfdata/xml/animations/centaur_archer.xml": {
+   "mtime_ns": 1792551293854068400,
+   "sha256": "7a4c1900f5378e6076692b4fbabe8910cdf38c733f61560d57bd58e0c85b36ce",
+   "size": 5736
+  },
+  "data/dev/dfdata/xml/animations/centaur_archer_dynhit_config.xml": {
+   "mtime_ns": 1792551293925950700,
+   "sha256": "080ab34d66b7b4911b0c9a37f0fbaa0f867766141be68195833cbda7fbbe38a7",
+   "size": 1853
+  },
+  "data/dev/dfdata/xml/animations/centaur_chieftain.xml": {
+   "mtime_ns": 1792551293996503500,
+   "sha256": "99da2cb8dbb9216694fbf23229cc412c124072489aa3562882fac05cfd53ca35",
+   "size": 5664
+  },
+  "data/dev/dfdata/xml/animations/centaur_chieftain_dynhit_config.xml": {
+   "mtime_ns": 1792551294069303800,
+   "sha256": "7b50db2a164cd7f5b11b6076b83783c05eace1b3a3021667c79a983fb0e5812e",
+   "size": 1775
+  },
+  "data/dev/dfdata/xml/animations/centaur_hunter.xml": {
+   "mtime_ns": 1792551294144338900,
+   "sha256": "8829afc1ac347809b8873bb4e241854c4f55f02ae9e9aaf23b32090284a4e563",
+   "size": 5653
+  },
+  "data/dev/dfdata/xml/animations/centaur_hunter_dynhit_config.xml": {
+   "mtime_ns": 1792551294217264300,
+   "sha256": "7b50db2a164cd7f5b11b6076b83783c05eace1b3a3021667c79a983fb0e5812e",
+   "size": 1775
+  },
+  "data/dev/dfdata/xml/animations/centaur_huntress.xml": {
+   "mtime_ns": 1792551294287169600,
+   "sha256": "95acf3e05178cb8692970d9dd10ff1d1f6e5bd32f824d1af5824217a08351296",
+   "size": 5578
+  },
+  "data/dev/dfdata/xml/animations/centaur_huntress_dynhit_config.xml": {
+   "mtime_ns": 1792551294359036900,
+   "sha256": "7b50db2a164cd7f5b11b6076b83783c05eace1b3a3021667c79a983fb0e5812e",
+   "size": 1775
+  },
+  "data/dev/dfdata/xml/animations/centaur_leader.xml": {
+   "mtime_ns": 1792551294431959900,
+   "sha256": "c876c0a01e78c348c71d7daf46acfc68cd166f9481356cb849fd8a68e848a863",
+   "size": 5652
+  },
+  "data/dev/dfdata/xml/animations/centaur_leader_dynhit_config.xml": {
+   "mtime_ns": 1792551294502110700,
+   "sha256": "7b50db2a164cd7f5b11b6076b83783c05eace1b3a3021667c79a983fb0e5812e",
+   "size": 1775
+  },
+  "data/dev/dfdata/xml/animations/centaur_reaver.xml": {
+   "mtime_ns": 1792551294571800600,
+   "sha256": "79c649508daf9cd31c30ed2e2064bc30b1d30d63d83de0e8b5431065b21f53f5",
+   "size": 5571
+  },
+  "data/dev/dfdata/xml/animations/centaur_reaver_dynhit_config.xml": {
+   "mtime_ns": 1792551294641825600,
+   "sha256": "7b50db2a164cd7f5b11b6076b83783c05eace1b3a3021667c79a983fb0e5812e",
+   "size": 1775
+  },
+  "data/dev/dfdata/xml/animations/centaur_warrior.xml": {
+   "mtime_ns": 1792551294712924600,
+   "sha256": "4a1a1b5d0948f14c1ef88f6d1975118ab7a3de14ac4b4ce6ec66597d18e9adac",
+   "size": 5575
+  },
+  "data/dev/dfdata/xml/animations/centaur_warrior_dynhit_config.xml": {
+   "mtime_ns": 1792551294786190700,
+   "sha256": "7b50db2a164cd7f5b11b6076b83783c05eace1b3a3021667c79a983fb0e5812e",
+   "size": 1775
+  },
+  "data/dev/dfdata/xml/animations/chicken_01.xml": {
+   "mtime_ns": 1792551294857894400,
+   "sha256": "96254894bb86df7307444d994f4a6341652ddf9d74e1daba4011c2e4c65d6ccd",
+   "size": 5507
+  },
+  "data/dev/dfdata/xml/animations/chicken_02.xml": {
+   "mtime_ns": 1792551294930802500,
+   "sha256": "e3f783e722f228b4cd8ebe0c78b6f4b6b283062d097d2577dca220bc36775fb8",
+   "size": 5507
+  },
+  "data/dev/dfdata/xml/animations/child_of_khamset.xml": {
+   "mtime_ns": 1792551295001560100,
+   "sha256": "5e459812f3cc2d0a692cad37edbd602241834fdda22d3ab9db5d150c0073ffc6",
+   "size": 5665
+  },
+  "data/dev/dfdata/xml/animations/child_of_khamset_dynhit_config.xml": {
+   "mtime_ns": 1792551295073126400,
+   "sha256": "c404d0e279b9b88bede2e7d9242abc73f2414bb85767bcb1eaccaee4b3850ec9",
+   "size": 1166
+  },
+  "data/dev/dfdata/xml/animations/chosen_of_khamset.xml": {
+   "mtime_ns": 1792551295149163800,
+   "sha256": "9d2246e4de8b44a04e4eec4604b563755fb8354d612ca462147db769ab7be4d8",
+   "size": 5519
+  },
+  "data/dev/dfdata/xml/animations/chosen_of_khamset_dynhit_config.xml": {
+   "mtime_ns": 1792551295220855600,
+   "sha256": "07eaa80d6e96dcc9a825317c8db5a4304353804ca54b281f8cacdc0c9103af23",
+   "size": 1339
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey.xml": {
+   "mtime_ns": 1792551295294302900,
+   "sha256": "ec3fa1cfb5b7148587fb306292adabf174f835f5871c33cb2dbb448a9bf9cfda",
+   "size": 5549
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_defender.xml": {
+   "mtime_ns": 1792551295371049100,
+   "sha256": "57113e0ccc8181ec1d0983fd4e158024a18f5fee02e32aefbb1f19c172ff345d",
+   "size": 5663
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_defender_dynhit_config.xml": {
+   "mtime_ns": 1792551295441951600,
+   "sha256": "01a4195fb423af0042597fd98a1bf69a858e2643cf99720e3cecb5a0723b9422",
+   "size": 1209
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_druid.xml": {
+   "mtime_ns": 1792551295512394400,
+   "sha256": "86580bbbf3f08254208bcfe458d08817e22471d27a79f84e4170829a7029861a",
+   "size": 5584
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_druid_dynhit_config.xml": {
+   "mtime_ns": 1792551295582304700,
+   "sha256": "6ccd962f096f401424adbf22ad743c045d90ce5f8b92b668e2d63abeeeda5636",
+   "size": 1131
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_dynhit_config.xml": {
+   "mtime_ns": 1792551295654164200,
+   "sha256": "cc48ea65b24f04c6d499a481a0795e26a631bbdad300e1b97ed35fb5aac9943b",
+   "size": 1413
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_forester.xml": {
+   "mtime_ns": 1792551295723635800,
+   "sha256": "f132a298b943b066d884566436fdc08b67deef021f25be0df8c959f136115728",
+   "size": 5602
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_forester_dynhit_config.xml": {
+   "mtime_ns": 1792551295794102900,
+   "sha256": "cc48ea65b24f04c6d499a481a0795e26a631bbdad300e1b97ed35fb5aac9943b",
+   "size": 1413
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_mage.xml": {
+   "mtime_ns": 1792551295864318300,
+   "sha256": "c10aa0db7614f3f7b4324cbef4c73be6339c8f4e366ba31f2420e7c3d05414fd",
+   "size": 5581
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_mage_dynhit_config.xml": {
+   "mtime_ns": 1792551295935761800,
+   "sha256": "cc48ea65b24f04c6d499a481a0795e26a631bbdad300e1b97ed35fb5aac9943b",
+   "size": 1413
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_warrior.xml": {
+   "mtime_ns": 1792551296007032700,
+   "sha256": "d289ccc49ce9ad4c2f9c2c5cbd51104955d1ac5a5ce649ef02267e16d6fad44b",
+   "size": 5598
+  },
+  "data/dev/dfdata/xml/animations/ciel_fey_warrior_dynhit_config.xml": {
+   "mtime_ns": 1792551296094695900,
+   "sha256": "cc48ea65b24f04c6d499a481a0795e26a631bbdad300e1b97ed35fb5aac9943b",
+   "size": 1413
+  },
+  "data/dev/dfdata/xml/animations/cow.xml": {
+   "mtime_ns": 1792551296176981100,
+   "sha256": "7c005371f454adc25ec9116b7cf98b1f7bb1287a6126603ea48504ba338e7ae9",
+   "size": 5471
+  },
+  "data/dev/dfdata/xml/animations/cow_dynhit_config.xml": {
+   "mtime_ns": 1792551296250243000,
+   "sha256": "2bb3fb3cd947047662665529ae2ad53f002ebc333aee2afee994ad77a5fd0346",
+   "size": 1274
+  },
+  "data/dev/dfdata/xml/animations/crog.xml": {
+   "mtime_ns": 1792551296322530500,
+   "sha256": "191bb14009a67df292563dc51fbe5127dcecfebd349e7b9f7f933d9a44467b98",
+   "size": 5876
+  },
+  "data/dev/dfdata/xml/animations/crog_dynhit_config.xml": {
+   "mtime_ns": 1792551296395744600,
+   "sha256": "9b71c6bf54fb81a10998a2c30cd62a784146814825dee3adc045595ce3ab9fc0",
+   "size": 1121
+  },
+  "data/dev/dfdata/xml/animations/crypt_guard.xml": {
+   "mtime_ns": 1792551296467790900,
+   "sha256": "63a3f942650597af730824b23a013a0d11177d7c246314fa5adbb17e1c6a3561",
+   "size": 5680
+  },
+  "data/dev/dfdata/xml/animations/crypt_guard_dynhit_config.xml": {
+   "mtime_ns": 1792551296538895100,
+   "sha256": "b38241ad41eca5b271b3372bbfc9fd23ee18aab7a02a9a3e559c2027b7950ef4",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/custodian.xml": {
+   "mtime_ns": 1792551296623044900,
+   "sha256": "2849a8d2fd77c56ab33918033929ce9838c47f0cf119dc6b86d65f325e454a0a",
+   "size": 5544
+  },
+  "data/dev/dfdata/xml/animations/custodian_dynhit_config.xml": {
+   "mtime_ns": 1792551296695746300,
+   "sha256": "8522a187a0d101c408507acec7ade1034a2f3a5c03d5ad7e3de41678a9adfc5b",
+   "size": 1372
+  },
+  "data/dev/dfdata/xml/animations/cyriacus.xml": {
+   "mtime_ns": 1792551296766818700,
+   "sha256": "80ede5ba9e153bf20c94c3cb85f3c0ab510744ce71b1880a674f25e58fd3690d",
+   "size": 5728
+  },
+  "data/dev/dfdata/xml/animations/darkweaver.xml": {
+   "mtime_ns": 1792551296835151300,
+   "sha256": "734b2ae6a30ed9e12421301f67043423a18a1fd42938a9c92fe881aafc565633",
+   "size": 5769
+  },
+  "data/dev/dfdata/xml/animations/darkweaver_dynhit_config.xml": {
+   "mtime_ns": 1792551296905425100,
+   "sha256": "bf8ff099eff9b3f0c333c30008ff952576b24df33dfd691f63533881d5b7c42f",
+   "size": 1207
+  },
+  "data/dev/dfdata/xml/animations/deadeye.xml": {
+   "mtime_ns": 1792551296976338800,
+   "sha256": "79a7dd0e1b1a0bcca2db7e919605019045a6d13ad7595537534984b4e5f71be2",
+   "size": 5637
+  },
+  "data/dev/dfdata/xml/animations/deadeye_dynhit_config.xml": {
+   "mtime_ns": 1792551297047238100,
+   "sha256": "b38241ad41eca5b271b3372bbfc9fd23ee18aab7a02a9a3e559c2027b7950ef4",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/death_pig.xml": {
+   "mtime_ns": 1792551297405848600,
+   "sha256": "a7d62d944d2e7e0c56219852e2645dd57952b0624bef61d58f2c8475d0bde712",
+   "size": 5691
+  },
+  "data/dev/dfdata/xml/animations/death_pig_dynhit_config.xml": {
+   "mtime_ns": 1792551297476537300,
+   "sha256": "c4d8083a2785373a532926bb5bac352f8695f5d8f83239153a73a9669675e328",
+   "size": 1458
+  },
+  "data/dev/dfdata/xml/animations/deathless_mage.xml": {
+   "mtime_ns": 1792551297119019000,
+   "sha256": "c08daadbf8e1c98a39f48f86401ced35106af9c2e991a10f061ab87a628516b5",
+   "size": 6174
+  },
+  "data/dev/dfdata/xml/animations/deathless_mage_dynhit_config.xml": {
+   "mtime_ns": 1792551297193312600,
+   "sha256": "a760a637c1b353d91d87a09c78ea96e20788e17f7bbacf02c52f5e2a19e0927b",
+   "size": 1712
+  },
+  "data/dev/dfdata/xml/animations/deathless_servant.xml": {
+   "mtime_ns": 1792551297262050400,
+   "sha256": "56c478aebf7444e1297449fe48a5b68ecad4bf26362bbcd5ca39e448cc6786ae",
+   "size": 5688
+  },
+  "data/dev/dfdata/xml/animations/deathless_servant_dynhit_config.xml": {
+   "mtime_ns": 1792551297334123300,
+   "sha256": "ae54dcf723a3a7ef74641c91384c5a639be9e2dc52b0c3a6cb5a02d5b240d0dd",
+   "size": 661
+  },
+  "data/dev/dfdata/xml/animations/deer.xml": {
+   "mtime_ns": 1792551297546733500,
+   "sha256": "fd48e97e94fb519e71e0165c362c0a0a6b04986f5d9118debaa8007fafb1070c",
+   "size": 5714
+  },
+  "data/dev/dfdata/xml/animations/deer_dynhit_config.xml": {
+   "mtime_ns": 1792551297616775800,
+   "sha256": "64032b269b9a8ec4842f7500d88a4bcd5d6428ed0ae0de5b497410d097121608",
+   "size": 1126
+  },
+  "data/dev/dfdata/xml/animations/demon.xml": {
+   "mtime_ns": 1792551297688233200,
+   "sha256": "3aa9d34f7621b9c9aa1c38f0d8613828b762abe311165aca8060ceba05a17d56",
+   "size": 5678
+  },
+  "data/dev/dfdata/xml/animations/demon_queen.xml": {
+   "mtime_ns": 1792551297760239000,
+   "sha256": "1bfc97df4f48ef19ce3775cef201c26f93e968b6e4541b43fad93a86107188fe",
+   "size": 5314
+  },
+  "data/dev/dfdata/xml/animations/devil.xml": {
+   "mtime_ns": 1792551297830223900,
+   "sha256": "4e132e61db766273b4029b4e398ae1a0e492dab351dcc2d6a487746ee07a5b3d",
+   "size": 5620
+  },
+  "data/dev/dfdata/xml/animations/devil_dynhit_config.xml": {
+   "mtime_ns": 1792551297903218200,
+   "sha256": "b19c20d071a97ee2cf3c2fa136e05f5f481cffb2cb487580985417390caec7f3",
+   "size": 1234
+  },
+  "data/dev/dfdata/xml/animations/devil_soldier.xml": {
+   "mtime_ns": 1792551297972564000,
+   "sha256": "06f6ad66fc8c7817017ae667a4342424bd11404da44603a49340df58e7bf83b6",
+   "size": 3337
+  },
+  "data/dev/dfdata/xml/animations/dire_zombie.xml": {
+   "mtime_ns": 1792551298044955100,
+   "sha256": "fa675d6acdc04be7c9cd7c514d0d7b98620278bd3011e96f9311b86d176897f0",
+   "size": 5605
+  },
+  "data/dev/dfdata/xml/animations/dire_zombie_dynhit_config.xml": {
+   "mtime_ns": 1792551298116738600,
+   "sha256": "bccb6ab7e4bf7a048589eed95e65c7be23cb542b487fa6c8460433c7ff0c8911",
+   "size": 1275
+  },
+  "data/dev/dfdata/xml/animations/dragon_dark.xml": {
+   "mtime_ns": 1792551298191127600,
+   "sha256": "adf3ce74a2a134420329edd522ccb846f2aef8f7a40e2e79f40323a4d32baacf",
+   "size": 5643
+  },
+  "data/dev/dfdata/xml/animations/dragon_desert.xml": {
+   "mtime_ns": 1792551298263587000,
+   "sha256": "1b351c2b39a6bf79aed51a8c78b3bc87018147c12943bf3fb400ffe207721af1",
+   "size": 5682
+  },
+  "data/dev/dfdata/xml/animations/dragon_ice.xml": {
+   "mtime_ns": 1792551298333809300,
+   "sha256": "08bf7f189c8055c6300907dda7ac7697445e8b5bcca65ffd2b723249ddc6479e",
+   "size": 5770
+  },
+  "data/dev/dfdata/xml/animations/dragon_swamp.xml": {
+   "mtime_ns": 1792551298409034100,
+   "sha256": "f91ea61d4c676a5246abfe36ee317556017992ccd239cf04681a7a053a456347",
+   "size": 5679
+  },
+  "data/dev/dfdata/xml/animations/dragon_sylvan.xml": {
+   "mtime_ns": 1792551298479244100,
+   "sha256": "3d06ac467cfdd10cd474d8aff8f5e4123f1e4e2f0d44ab98d10188c95aaa7a87",
+   "size": 5682
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f.xml": {
+   "mtime_ns": 1792551298548886200,
+   "sha256": "73dea3790e7bca0baf34f27a79770bbdda30a27d4715be9553e8c821c2da081f",
+   "size": 7511
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_arms.xml": {
+   "mtime_ns": 1792551298618850400,
+   "sha256": "12d6aa9bb669702408fbd5ca0044b2ede7440227489fc6341fb4553920782d31",
+   "size": 5989
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_crouch.xml": {
+   "mtime_ns": 1792551298687875300,
+   "sha256": "3e6dacafc058dc8462ca0e48327a4ebd30b4c1ecfbafba5ffb3780ee9507262c",
+   "size": 8058
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_dragon_armour_fullhelmet.xml": {
+   "mtime_ns": 1792551298760289300,
+   "sha256": "858e6ff347bd40b476b6f187866394a2fb10a06e9b89b1c65054bf476dacedcb",
+   "size": 6083
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_dragon_armour_torso.xml": {
+   "mtime_ns": 1792551298830768500,
+   "sha256": "3071761fb6bf932f6ca41e901118564b050a959fa723c4944843e1e0553dcbfd",
+   "size": 6069
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_dynhit_config.xml": {
+   "mtime_ns": 1792551298901788000,
+   "sha256": "8522a187a0d101c408507acec7ade1034a2f3a5c03d5ad7e3de41678a9adfc5b",
+   "size": 1372
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_fullhelmet.xml": {
+   "mtime_ns": 1792551298972701200,
+   "sha256": "7e2f5c87bcd4114db93d0b112c29a7303f5cf068a3dce77ce177934ca1320567",
+   "size": 6026
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_fullhelmet02.xml": {
+   "mtime_ns": 1792551299043470400,
+   "sha256": "ae04730877dd20690da40da6ce0baa99c76b7cff0e93384cede945a05186ab4f",
+   "size": 6027
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_fullhelmet03.xml": {
+   "mtime_ns": 1792551299112944200,
+   "sha256": "dd80a2848ea5430a3b7084548ae98eaef8a96e3c14aff086aa2fddf1a6da62aa",
+   "size": 6032
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_hands.xml": {
+   "mtime_ns": 1792551299187062700,
+   "sha256": "ab666479572c2e038877f3f0539321cf763367c94818af2bcb24b75f767ab26d",
+   "size": 6020
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_head.xml": {
+   "mtime_ns": 1792551299259544200,
+   "sha256": "c94641b8156cd5f00566976ffd03ba47ef15e440b09193128679445b44467c4e",
+   "size": 6001
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_legs.xml": {
+   "mtime_ns": 1792551299330122800,
+   "sha256": "ffb1fc41774256a015550e40fe4605c3ab1bd67995b35da74c650bfabbf07e82",
+   "size": 5999
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_robe_legs.xml": {
+   "mtime_ns": 1792551299404005700,
+   "sha256": "cd726d8d95d1b9bed17646bd4da658f8e9fed5dbcda6f666e2cdc36c9e235dc3",
+   "size": 6134
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_robe_torso.xml": {
+   "mtime_ns": 1792551299475494200,
+   "sha256": "70379985d79014b73a6238d36b80c498916615155cbaae4034a459b7bb35815b",
+   "size": 6222
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_torso.xml": {
+   "mtime_ns": 1792551299545250600,
+   "sha256": "e29b6b2c2516a15720ef64e9d82a2b98c257aeadd1d177250920fac6b42253b9",
+   "size": 5994
+  },
+  "data/dev/dfdata/xml/animations/dwarf_f_torso02.xml": {
+   "mtime_ns": 1792551299616032500,
+   "sha256": "053aa9e5e9a8b9a0b8ef89e11757817b948a4427dbfe2e44630109a4ffdefa1f",
+   "size": 6010
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m.xml": {
+   "mtime_ns": 1792551299685887000,
+   "sha256": "3bc01d91031a242b02c30653e86923eefda2dffeab88f79cc1717bc2c2acf159",
+   "size": 7730
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_arms.xml": {
+   "mtime_ns": 1792551299777212300,
+   "sha256": "ceeb838be2c556f8a6243f2ce57a85b927ff34633f1b9ed9f59b609918f21e17",
+   "size": 5989
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_crouch.xml": {
+   "mtime_ns": 1792551299852656000,
+   "sha256": "26b9ba50c6ee2ef54168f0cf98e6a810838e318dba823b73ad59d3b200627a4e",
+   "size": 8272
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_dragon_armour_fullhelmet.xml": {
+   "mtime_ns": 1792551299932859100,
+   "sha256": "726093935525c2108da5a521d417226ad4e028f809ec03df460a0fdceaa59479",
+   "size": 6083
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_dragon_armour_torso.xml": {
+   "mtime_ns": 1792551300004745400,
+   "sha256": "ae436069230687880bdc1f22dd0cd23a19f52836d65f350486c662229340a30b",
+   "size": 6030
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_dynhit_config.xml": {
+   "mtime_ns": 1792551300093222200,
+   "sha256": "07a817dc38bc51b58ad24364afb2a413b2432cb001fa44fb770c781d1915baba",
+   "size": 1336
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_fullhelmet01.xml": {
+   "mtime_ns": 1792551300166163600,
+   "sha256": "4d65f274516293e057a2f2c35ddd264597d2f76b01657c05caf8a28cd09ab188",
+   "size": 6031
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_fullhelmet02.xml": {
+   "mtime_ns": 1792551300242947700,
+   "sha256": "10fdacb890d488220838fc95126d28fe5ccfe2c99eacd64d70bb6a854bfe29f6",
+   "size": 6027
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_fullhelmet03.xml": {
+   "mtime_ns": 1792551300314981200,
+   "sha256": "c78131fcb330f858e154a5b27cb5a39cfc7fa33f4be5b366cc41fc41437c46b8",
+   "size": 6023
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_hands.xml": {
+   "mtime_ns": 1792551300390225000,
+   "sha256": "c0712f780de4c1c5f48e80c0b939692351d9ce2f4a3bfc59a71b9126013841da",
+   "size": 5938
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_head.xml": {
+   "mtime_ns": 1792551300473288400,
+   "sha256": "1c87e14be6a2e07502f7e6188ff31885f7276125ed7cab36d77ca8e7e624761a",
+   "size": 6003
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_legs.xml": {
+   "mtime_ns": 1792551300544325800,
+   "sha256": "dcf9883ae30ba8544adf08a5e3eff35f98b0c322c62b76a871c173aca94a0f2b",
+   "size": 5997
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_robe_legs.xml": {
+   "mtime_ns": 1792551300614715600,
+   "sha256": "69f61c82bab6a681bd35a8aec9efdece50ad13d46f36f9822b7c7d61b8aa5d88",
+   "size": 6136
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_robe_torso.xml": {
+   "mtime_ns": 1792551300684359800,
+   "sha256": "237066ef03169a7311a43f06151b1916d12633e6e4849902927299f439c1034d",
+   "size": 6179
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_torso.xml": {
+   "mtime_ns": 1792551300756585400,
+   "sha256": "c3751cc22e594f48e27706e23dc7927cbdca0318609281256d83e8217ec25c39",
+   "size": 6004
+  },
+  "data/dev/dfdata/xml/animations/dwarf_m_torso02.xml": {
+   "mtime_ns": 1792551300828027400,
+   "sha256": "2b6ea36286c607e664821124345b18d27f1ef66d759fe8ec29f3adcb2f2a7ea4",
+   "size": 6006
+  },
+  "data/dev/dfdata/xml/animations/earth_elemental.xml": {
+   "mtime_ns": 1792551300896830600,
+   "sha256": "18fa754785ed994dffaedee3702fb480a06e5511c734029d5bc6cd49d9090260",
+   "size": 5663
+  },
+  "data/dev/dfdata/xml/animations/earth_elemental_dynhit_config.xml": {
+   "mtime_ns": 1792551300973032800,
+   "sha256": "617a0ff0e5553e8fb3466a30e1b61c13fab06176df2f51926ca77c17670f2927",
+   "size": 983
+  },
+  "data/dev/dfdata/xml/animations/elemental_celestial.xml": {
+   "mtime_ns": 1792551301042840700,
+   "sha256": "badedc48d979fee0ddefcb498d8360c8036ccf63a5c4181f0586c2241116a045",
+   "size": 5673
+  },
+  "data/dev/dfdata/xml/animations/elemental_celestial_dynhit_config.xml": {
+   "mtime_ns": 1792551301115278000,
+   "sha256": "617a0ff0e5553e8fb3466a30e1b61c13fab06176df2f51926ca77c17670f2927",
+   "size": 983
+  },
+  "data/dev/dfdata/xml/animations/elemental_infernal.xml": {
+   "mtime_ns": 1792551301187868700,
+   "sha256": "4e9a503fd76badb24de220be757c3917b5df30fa480a8d9286b3202e1a2aeee9",
+   "size": 5626
+  },
+  "data/dev/dfdata/xml/animations/elemental_infernal_dynhit_config.xml": {
+   "mtime_ns": 1792551301260873400,
+   "sha256": "617a0ff0e5553e8fb3466a30e1b61c13fab06176df2f51926ca77c17670f2927",
+   "size": 983
+  },
+  "data/dev/dfdata/xml/animations/elfshade.xml": {
+   "mtime_ns": 1792551301334954500,
+   "sha256": "1651d4b99fd4b3efe899670445b7713b3ea529b9e5a725cdd6c1efc02384f254",
+   "size": 5881
+  },
+  "data/dev/dfdata/xml/animations/elfshade_dynhit_config.xml": {
+   "mtime_ns": 1792551301411994300,
+   "sha256": "67912517b2a594c434646e095a8bfb9588a8991a0f7fb1e103fca9b2ec564847",
+   "size": 1089
+  },
+  "data/dev/dfdata/xml/animations/elfwraith.xml": {
+   "mtime_ns": 1792551301484486800,
+   "sha256": "8a61d65212213b015670c406de5c74da3cc21f6f1579a014ae46521b47d369a6",
+   "size": 5885
+  },
+  "data/dev/dfdata/xml/animations/elfwraith_dynhit_config.xml": {
+   "mtime_ns": 1792551301561712900,
+   "sha256": "0c96e7a53d31e5a2964991a89d2b997ad40431bdae9cbcc0de59ae49e73b9cfe",
+   "size": 1006
+  },
+  "data/dev/dfdata/xml/animations/eodrin.xml": {
+   "mtime_ns": 1792551301636114000,
+   "sha256": "97fc55f023bad791034c140b4915d6621e5414ac5b5ae5f824c28ef57a58fa9f",
+   "size": 5576
+  },
+  "data/dev/dfdata/xml/animations/eradan.xml": {
+   "mtime_ns": 1792551301712721500,
+   "sha256": "daa191c42e7145ba650ec7bc16ef2faaa62b80d874f60840ce964ed785dd852b",
+   "size": 5743
+  },
+  "data/dev/dfdata/xml/animations/eradan_dynhit_config.xml": {
+   "mtime_ns": 1792551301785995600,
+   "sha256": "13b5f34819865b3b2cd800ec3896eb51ec190f46f35cafe59376363c94e7d407",
+   "size": 1489
+  },
+  "data/dev/dfdata/xml/animations/erodach.xml": {
+   "mtime_ns": 1792551301858171400,
+   "sha256": "5c9add67f9e821ba0851f5ebbf75c3630821485b13aa5257010e2c71a5d3fe53",
+   "size": 5588
+  },
+  "data/dev/dfdata/xml/animations/evil_eye.xml": {
+   "mtime_ns": 1792551301934356700,
+   "sha256": "c68c41422507d59e3bcf8f0af6dfb84196598880700aa77a9e09417a58c02053",
+   "size": 5700
+  },
+  "data/dev/dfdata/xml/animations/evil_eye_lesser.xml": {
+   "mtime_ns": 1792551302006310500,
+   "sha256": "259d0669eee9c3a32e2229849c079357581bb9f85ba121be28fb952c06b5c28c",
+   "size": 5702
+  },
+  "data/dev/dfdata/xml/animations/fire_dragon.xml": {
+   "mtime_ns": 1792551302150882100,
+   "sha256": "8a10d780361374044bf8fe546cd7d011afd8969aa76db005938e16dbde7b45d8",
+   "size": 5983
+  },
+  "data/dev/dfdata/xml/animations/fire_elemental.xml": {
+   "mtime_ns": 1792551302227881400,
+   "sha256": "bfa93f652f4737893c88a7ebbfe3e2f119dffdc68ae6028da174b341f30c6c54",
+   "size": 6078
+  },
+  "data/dev/dfdata/xml/animations/fire_elemental_dynhit_config.xml": {
+   "mtime_ns": 1792551302299887600,
+   "sha256": "617a0ff0e5553e8fb3466a30e1b61c13fab06176df2f51926ca77c17670f2927",
+   "size": 983
+  },
+  "data/dev/dfdata/xml/animations/fire_elemental_lesser.xml": {
+   "mtime_ns": 1792551302373235000,
+   "sha256": "e85320641a1e2491de8d5e82fce664a842e29d2f01e50acc07939f2cad394bef",
+   "size": 6106
+  },
+  "data/dev/dfdata/xml/animations/fire_elemental_lesser_dynhit_config.xml": {
+   "mtime_ns": 1792551302445892300,
+   "sha256": "617a0ff0e5553e8fb3466a30e1b61c13fab06176df2f51926ca77c17670f2927",
+   "size": 983
+  },
+  "data/dev/dfdata/xml/animations/fire_giant.xml": {
+   "mtime_ns": 1792551302516570200,
+   "sha256": "ed85f835db966c75ed198ae54de501f46998266fd152cf55360d916d998ebebf",
+   "size": 5657
+  },
+  "data/dev/dfdata/xml/animations/fire_giant_dynhit_config.xml": {
+   "mtime_ns": 1792551302589520500,
+   "sha256": "ce6591797f6deb5a953b7434608d02167d3d7a12ceea2e5f67d71f11704c44c3",
+   "size": 1402
+  },
+  "data/dev/dfdata/xml/animations/firescourge.xml": {
+   "mtime_ns": 1792551302079199300,
+   "sha256": "03724796786620b0a959befb6821a11cdcbcebe7f9f5032f46b51d7617996b10",
+   "size": 5473
+  },
+  "data/dev/dfdata/xml/animations/flesh_golem.xml": {
+   "mtime_ns": 1792551302660191700,
+   "sha256": "1cad4bb6411e999a3f6d98b71a356c4716712d6dc6a685a9bb3740c517ea9efc",
+   "size": 5464
+  },
+  "data/dev/dfdata/xml/animations/flesh_golem_dynhit_config.xml": {
+   "mtime_ns": 1792551302729765600,
+   "sha256": "5b8d030cdb5bb705ea063419ced3bdabd6d7043692e5a6d10b27c572122464ba",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/flying_snake.xml": {
+   "mtime_ns": 1792551302801709200,
+   "sha256": "10abc77394bc51edcce9b88103b3750ebed7125fd743a762975598622c0a0b3e",
+   "size": 5679
+  },
+  "data/dev/dfdata/xml/animations/flying_snake_lesser.xml": {
+   "mtime_ns": 1792551302872099900,
+   "sha256": "d3e4ee299a347198ac7a07ff3bae5a97665301d21f79e478c1e85c7a807a42eb",
+   "size": 3350
+  },
+  "data/dev/dfdata/xml/animations/forest_golem.xml": {
+   "mtime_ns": 1792551302943700700,
+   "sha256": "03cd475892abf13c5d459e49f2ed43fbb5c373d85d7cdff3d701dba2fcf81768",
+   "size": 5692
+  },
+  "data/dev/dfdata/xml/animations/forest_prophet_female.xml": {
+   "mtime_ns": 1792551303016196000,
+   "sha256": "a4e94dd3fc853680c6a1ac64677967d96b99ef5bd22f707b233254561f0a669c",
+   "size": 5950
+  },
+  "data/dev/dfdata/xml/animations/forest_prophet_female_dynhit_config.xml": {
+   "mtime_ns": 1792551303086663700,
+   "sha256": "bbd3ea625c9c21c8e52f0ff0499ee9b528173b02e1ee92fa2f0861be5e765e19",
+   "size": 1168
+  },
+  "data/dev/dfdata/xml/animations/forest_prophet_male.xml": {
+   "mtime_ns": 1792551303158979600,
+   "sha256": "663144dc4af95347a69319756c659e73433ada6efb0dcc00e13dff8eca23801a",
+   "size": 5978
+  },
+  "data/dev/dfdata/xml/animations/forest_prophet_male_dynhit_config.xml": {
+   "mtime_ns": 1792551303235479500,
+   "sha256": "a456d61385ce823ec6a54e6e2d5f9d66455ec153a30282afa79ba0c9e11d29fa",
+   "size": 1205
+  },
+  "data/dev/dfdata/xml/animations/fox_01.xml": {
+   "mtime_ns": 1792551303309935300,
+   "sha256": "caa5afd041c4a470af306b5d13f10894833df74be9c381974bb8c1f45575a21c",
+   "size": 5568
+  },
+  "data/dev/dfdata/xml/animations/fox_arctic_01.xml": {
+   "mtime_ns": 1792551303385665300,
+   "sha256": "9355fe2b9bf92c7f357a8ddeaa7cf4889e2b529d9584f4d4b0e1311ca1407a2d",
+   "size": 5497
+  },
+  "data/dev/dfdata/xml/animations/fp_hands.xml": {
+   "mtime_ns": 1792551303456230900,
+   "sha256": "044ec89b654cec170a4f772b2f943cb3072122593ff9d5d3e24949f0ca32f36b",
+   "size": 5553
+  },
+  "data/dev/dfdata/xml/animations/frostjarl.xml": {
+   "mtime_ns": 1792551303526355800,
+   "sha256": "360405f47995c425ca58952e437c7a43d7c32d1bbdc1f3be382de195cd24899f",
+   "size": 6179
+  },
+  "data/dev/dfdata/xml/animations/frostjarl_dynhit_config.xml": {
+   "mtime_ns": 1792551303597982400,
+   "sha256": "fc74c058488f6358f87d6cf86d2cd21e390e93a199e0a81387264c3e3d083238",
+   "size": 1089
+  },
+  "data/dev/dfdata/xml/animations/frostwalker.xml": {
+   "mtime_ns": 1792551303673538200,
+   "sha256": "64259e7d61e86dd3b34f9db8b9275b07c73734b3f4d83e7f464d36797a379a75",
+   "size": 5742
+  },
+  "data/dev/dfdata/xml/animations/gardoroc.xml": {
+   "mtime_ns": 1792551303749781300,
+   "sha256": "146196489a1e6d234bbd06ce5a881e34b95581ac3cc67d35179771abf99b0b8d",
+   "size": 5548
+  },
+  "data/dev/dfdata/xml/animations/gargantua.xml": {
+   "mtime_ns": 1792551303828072400,
+   "sha256": "b55973ad4e54b305ad63104f41bf5b07f09512987e3f24f312b0c8fe7eab9217",
+   "size": 5648
+  },
+  "data/dev/dfdata/xml/animations/garmir.xml": {
+   "mtime_ns": 1792551303911802800,
+   "sha256": "69d7fd244557fb71a9dafb1e7159c6df84d9a3b23cfd3a91c5d3a020899b8876",
+   "size": 5625
+  },
+  "data/dev/dfdata/xml/animations/garmir_dynhit_config.xml": {
+   "mtime_ns": 1792551303990988100,
+   "sha256": "6cd2613e1a88e2dd53020f5a865b4be4a8174a69f6ea82aae05bab0b9bf179e0",
+   "size": 1595
+  },
+  "data/dev/dfdata/xml/animations/ghost.xml": {
+   "mtime_ns": 1792551304064328500,
+   "sha256": "896d5eeebc569f1536ad5cedc0cbe5e23b5f046e7f03e05ceed16fcd3214bab2",
+   "size": 5752
+  },
+  "data/dev/dfdata/xml/animations/ghost_dynhit_config.xml": {
+   "mtime_ns": 1792551304137748900,
+   "sha256": "2499a48fee1ef3d51d8caf22e38d7b9e1692d6c2faf4504f364d9a561447b7e6",
+   "size": 1437
+  },
+  "data/dev/dfdata/xml/animations/ghoul_devourer.xml": {
+   "mtime_ns": 1792551304213832000,
+   "sha256": "a29dfb6f2aebb06318f1c83faed25057abe480a0370c6f898412500dd632fa30",
+   "size": 6090
+  },
+  "data/dev/dfdata/xml/animations/ghoul_devourer_dynhit_config.xml": {
+   "mtime_ns": 1792551304289915000,
+   "sha256": "18d6c14d994e3106ede0a31ad086fe6ad2f6ce40bdc19fbcf60275b61f96cff5",
+   "size": 1199
+  },
+  "data/dev/dfdata/xml/animations/ghoul_fleshcrafter.xml": {
+   "mtime_ns": 1792551304365268700,
+   "sha256": "040de3a3ffacdd7791e0d0e6c33922c52f56bcc20e0d4e86cf75754e84b3c1a6",
+   "size": 5674
+  },
+  "data/dev/dfdata/xml/animations/ghoul_sorcerer.xml": {
+   "mtime_ns": 1792551304442919100,
+   "sha256": "040de3a3ffacdd7791e0d0e6c33922c52f56bcc20e0d4e86cf75754e84b3c1a6",
+   "size": 5674
+  },
+  "data/dev/dfdata/xml/animations/ghoul_sorcerer_dynhit_config.xml": {
+   "mtime_ns": 1792551304515915700,
+   "sha256": "18d6c14d994e3106ede0a31ad086fe6ad2f6ce40bdc19fbcf60275b61f96cff5",
+   "size": 1199
+  },
+  "data/dev/dfdata/xml/animations/ghoul_warrior.xml": {
+   "mtime_ns": 1792551304588823400,
+   "sha256": "c81426751673e78523b6e123304b5f2272c3fb370278c104bbb29fd6b8e9878f",
+   "size": 5578
+  },
+  "data/dev/dfdata/xml/animations/ghoul_warrior_dynhit_config.xml": {
+   "mtime_ns": 1792551304659704900,
+   "sha256": "18d6c14d994e3106ede0a31ad086fe6ad2f6ce40bdc19fbcf60275b61f96cff5",
+   "size": 1199
+  },
+  "data/dev/dfdata/xml/animations/gnoll.xml": {
+   "mtime_ns": 1792551304732626700,
+   "sha256": "8454d16ddc329b9061eaa8a160e53718a04252cecb744a07aa213ef5b1c6f786",
+   "size": 5513
+  },
+  "data/dev/dfdata/xml/animations/gnoll_butcher.xml": {
+   "mtime_ns": 1792551304806527800,
+   "sha256": "6d6b53adcf3d557df9b9e15a476f4a68e612ce831e8d42002d1c350417cec322",
+   "size": 5653
+  },
+  "data/dev/dfdata/xml/animations/gnoll_butcher_dynhit_config.xml": {
+   "mtime_ns": 1792551304879160800,
+   "sha256": "ae54dcf723a3a7ef74641c91384c5a639be9e2dc52b0c3a6cb5a02d5b240d0dd",
+   "size": 661
+  },
+  "data/dev/dfdata/xml/animations/gnoll_dynhit_config.xml": {
+   "mtime_ns": 1792551304951908000,
+   "sha256": "61f556f84861ee8a556e2569e3486912c8e18b401365875325c7d2e5d2072d71",
+   "size": 1347
+  },
+  "data/dev/dfdata/xml/animations/gnoll_hunter.xml": {
+   "mtime_ns": 1792551305023907800,
+   "sha256": "a23c2eeb56d19c4b6cd92ce5d88fe9a3c88dde42337d77ce4a94b44e081aa1f8",
+   "size": 5573
+  },
+  "data/dev/dfdata/xml/animations/gnoll_hunter_dynhit_config.xml": {
+   "mtime_ns": 1792551305095319700,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/gnoll_shaman.xml": {
+   "mtime_ns": 1792551305167075100,
+   "sha256": "35fe697eae48b51555703e31baece5e95646ed7247f30728c917a9855f0b72aa",
+   "size": 5644
+  },
+  "data/dev/dfdata/xml/animations/gnoll_shaman_dynhit_config.xml": {
+   "mtime_ns": 1792551305245219600,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/gnoll_tribesman.xml": {
+   "mtime_ns": 1792551305316779700,
+   "sha256": "8965d8ad4ba8d51f858e807b9b76cd55791d33d5d10824b6381be1f485d58c46",
+   "size": 5675
+  },
+  "data/dev/dfdata/xml/animations/gnoll_tribesman_dynhit_config.xml": {
+   "mtime_ns": 1792551305391960800,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/goblin_fighter.xml": {
+   "mtime_ns": 1792551305463495100,
+   "sha256": "94bc4c5620c1bb9189e05a1fae9bec2065a74bfedde22550534c9de5a2a09afb",
+   "size": 5856
+  },
+  "data/dev/dfdata/xml/animations/goblin_fighter_dynhit_config.xml": {
+   "mtime_ns": 1792551305536373800,
+   "sha256": "3a0308f15e7964d0b8d8f2625f68c88bdb504cc7510110d21b91eb3f9bc5134d",
+   "size": 1363
+  },
+  "data/dev/dfdata/xml/animations/goblin_juvenile.xml": {
+   "mtime_ns": 1792551305610548700,
+   "sha256": "64c69eb6bbca9e2920d48cdf11e35888172c8dfc76953916f6f14cf5dfaed18f",
+   "size": 5541
+  },
+  "data/dev/dfdata/xml/animations/goblin_juvenile_dynhit_config.xml": {
+   "mtime_ns": 1792551305681676100,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/goblin_king.xml": {
+   "mtime_ns": 1792551305759011200,
+   "sha256": "5e297927beabe7c3040be5dd2860bc6412b38bca9c62e590a94f0288a0453a44",
+   "size": 5518
+  },
+  "data/dev/dfdata/xml/animations/goblin_king_dynhit_config.xml": {
+   "mtime_ns": 1792551305831708600,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/goblin_leader.xml": {
+   "mtime_ns": 1792551305903636300,
+   "sha256": "5e89f3e6ce3ceeec70910ccc101f6470f2563a7175d1cc5a9170b643efb4c1ff",
+   "size": 5535
+  },
+  "data/dev/dfdata/xml/animations/goblin_leader_dynhit_config.xml": {
+   "mtime_ns": 1792551305976527200,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/goblin_marauder.xml": {
+   "mtime_ns": 1792551306052502600,
+   "sha256": "1a684b9a99c5c2ec0020d40f6de9847832589cbef3c7e627ee6d8bc1d14f84df",
+   "size": 6119
+  },
+  "data/dev/dfdata/xml/animations/goblin_marauder_dynhit_config.xml": {
+   "mtime_ns": 1792551306126896400,
+   "sha256": "3a0308f15e7964d0b8d8f2625f68c88bdb504cc7510110d21b91eb3f9bc5134d",
+   "size": 1363
+  },
+  "data/dev/dfdata/xml/animations/goblin_scout.xml": {
+   "mtime_ns": 1792551306200763500,
+   "sha256": "72601ecbd5528d1935ae30505cd5f52e9da3e458e9c9d03b059aba8a58db6f3f",
+   "size": 5805
+  },
+  "data/dev/dfdata/xml/animations/goblin_scout_dynhit_config.xml": {
+   "mtime_ns": 1792551306280156700,
+   "sha256": "3a0308f15e7964d0b8d8f2625f68c88bdb504cc7510110d21b91eb3f9bc5134d",
+   "size": 1363
+  },
+  "data/dev/dfdata/xml/animations/goblin_shaman.xml": {
+   "mtime_ns": 1792551306354856600,
+   "sha256": "3259e08055b878d3191071fadc3cd98dcfe1599380dae3ece6fa27aed84869bc",
+   "size": 5901
+  },
+  "data/dev/dfdata/xml/animations/goblin_shaman_dynhit_config.xml": {
+   "mtime_ns": 1792551306430669100,
+   "sha256": "3a0308f15e7964d0b8d8f2625f68c88bdb504cc7510110d21b91eb3f9bc5134d",
+   "size": 1363
+  },
+  "data/dev/dfdata/xml/animations/goblin_warlord.xml": {
+   "mtime_ns": 1792551306501868800,
+   "sha256": "a07e3c3050495474d08809d945657732234f10615ee7cb95f81f96b44e5ba253",
+   "size": 5649
+  },
+  "data/dev/dfdata/xml/animations/goblin_warlord_dynhit_config.xml": {
+   "mtime_ns": 1792551306573598300,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/goblin_worker.xml": {
+   "mtime_ns": 1792551306644835200,
+   "sha256": "0c15f68933ae4e9fcb233bc970c0c783980b6f8f720cc47e2a0b737539ff0ece",
+   "size": 5529
+  },
+  "data/dev/dfdata/xml/animations/goblin_worker_dynhit_config.xml": {
+   "mtime_ns": 1792551306715840000,
+   "sha256": "ef6ca55567f46cba2b1a9dd050380bd4949a3663aaf935e6756e3c5e7a39859b",
+   "size": 1201
+  },
+  "data/dev/dfdata/xml/animations/golem_ice.xml": {
+   "mtime_ns": 1792551306788814300,
+   "sha256": "cd7b4c17a4b1d1918c6a6d9557c9bb675b92935a6e14e2ae01240cae012ac910",
+   "size": 5808
+  },
+  "data/dev/dfdata/xml/animations/golem_ice_dynhit_config.xml": {
+   "mtime_ns": 1792551306860957400,
+   "sha256": "567c8d566a0ca04b0bbe2a0d52f5c06ec66b8969b2e697f1acfac54e2f3b59d6",
+   "size": 1160
+  },
+  "data/dev/dfdata/xml/animations/gorra_dar.xml": {
+   "mtime_ns": 1792551306932597400,
+   "sha256": "9666c191cad884ab9e35874326f9580dd72c6ccfa24d1df591eca918c88bc1c8",
+   "size": 5538
+  },
+  "data/dev/dfdata/xml/animations/gorra_slave.xml": {
+   "mtime_ns": 1792551307005649200,
+   "sha256": "64a1b643a072b2a860859e6bf1b8e1b7efda49af0237fb4c1f09bd44b7146297",
+   "size": 5606
+  },
+  "data/dev/dfdata/xml/animations/granite_golem.xml": {
+   "mtime_ns": 1792551307081592400,
+   "sha256": "2a9748069aaf039b0e6a43e0affd22bbd078b2bc3cc0044a2e6d91859eb75e32",
+   "size": 5601
+  },
+  "data/dev/dfdata/xml/animations/gravelord.xml": {
+   "mtime_ns": 1792551307158111200,
+   "sha256": "ae4cccf16795581fe8c5c6917926fb8ac00da7c369d3284c4c3aa04e666acb20",
+   "size": 5650
+  },
+  "data/dev/dfdata/xml/animations/gravelord_dynhit_config.xml": {
+   "mtime_ns": 1792551307236616500,
+   "sha256": "245411623f9d5342b54ae0bc5bd437482ab5a6233da8c3942c221675f8319417",
+   "size": 1347
+  },
+  "data/dev/dfdata/xml/animations/gray_ork.xml": {
+   "mtime_ns": 1792551307316596400,
+   "sha256": "e24fc2333bf6ae51baac37193128da40fa78117e1f2e53569a7b3895e0960490",
+   "size": 5546
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_assassin.xml": {
+   "mtime_ns": 1792551307393659000,
+   "sha256": "0c5506de90664445e4ff0bdf4983506d84ad9621ad7971bd01bbd8510f632902",
+   "size": 5592
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_assassin_dynhit_config.xml": {
+   "mtime_ns": 1792551307471679900,
+   "sha256": "5af915446aedfe15d52873eabaab876393ef39d7cc574db9851395ae04c38416",
+   "size": 1174
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_captain.xml": {
+   "mtime_ns": 1792551307549748100,
+   "sha256": "bf91fcdd8ae78a1dccea869ca01b86522f04c5ef4193ca3af5de0f18a97701d6",
+   "size": 5587
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_captain_dynhit_config.xml": {
+   "mtime_ns": 1792551307624916500,
+   "sha256": "8522a187a0d101c408507acec7ade1034a2f3a5c03d5ad7e3de41678a9adfc5b",
+   "size": 1372
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_chieftain.xml": {
+   "mtime_ns": 1792551307700126100,
+   "sha256": "94e54cd1bbabb689cd313c331db8932741b5a52a488e5b8c8652c13a902b492d",
+   "size": 5597
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_chieftain_dynhit_config.xml": {
+   "mtime_ns": 1792551307778990000,
+   "sha256": "07a817dc38bc51b58ad24364afb2a413b2432cb001fa44fb770c781d1915baba",
+   "size": 1336
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_dynhit_config.xml": {
+   "mtime_ns": 1792551307854156100,
+   "sha256": "e514b543f581ff6fb554e1576149ac222bc0043b91bf1cae319427addc2db8bf",
+   "size": 1136
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_executioner.xml": {
+   "mtime_ns": 1792551307929754100,
+   "sha256": "9050fd078e2bad3a1e192614db8a83e6c28be710f9d0c9d8977bada06f834d81",
+   "size": 5698
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_malauder.xml": {
+   "mtime_ns": 1792551308015204300,
+   "sha256": "e069bbe133dfbdeb442cb517a6e148e56adf0169c889511b7661e6e3cc982842",
+   "size": 5592
+  },
+  "data/dev/dfdata/xml/animations/gray_ork_malauder_dynhit_config.xml": {
+   "mtime_ns": 1792551308107695900,
+   "sha256": "8522a187a0d101c408507acec7ade1034a2f3a5c03d5ad7e3de41678a9adfc5b",
+   "size": 1372
+  },
+  "data/dev/dfdata/xml/newfile_v2.xml": {
+   "mtime_ns": 1792551397437041900,
+   "sha256": "7aa7a5359173d05b63cfd682e3c38487f3cb4f7f1d60659fe59fab1505977d4c",
+   "size": 4
+  }
+ },
+ "files_base": "files/",
+ "format": 1,
+ "roots": [
+  "Build/All/Bin",
+  "Build/All/test1048.jar",
+  "jre",
+  "data/dev/dfdata"
+ ],
+ "total_size": 94107589,
+ "version": "1.1-test"
+}

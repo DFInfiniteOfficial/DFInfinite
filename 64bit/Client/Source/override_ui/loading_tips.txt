@@ -1,0 +1,30 @@
+# Loading screen tips (Darkfall Infinite). One tip per line; lines starting with # and empty lines are ignored.
+# A tip may wrap to at most two lines on screen (about 170 characters); make_loading_art.py stops with an error
+# if one is too long. After editing, run:
+#   make_loading_art.py of the 32-bit tools (this 64-bit copy is edited directly)
+# The game counts the tip files when it starts, so a client restart shows the new set (players get it with the patch).
+Darkfall is full loot: everything you carry can be taken when you die. Keep what you cannot afford to lose in the bank.
+Skills improve by using them. Fight, cast, gather and craft, and your character grows with every swing.
+Your bindstone is where you come back after death. Bind at a new city before you travel far from home.
+Friendly fire is always on. Arrows and area spells hit your allies too, so mind where you aim.
+Spells and arrows go where your crosshair points. Lead moving targets and watch the arc on long shots.
+Running, swimming and fighting drain stamina. Walk when you can and save it for the moment that counts.
+Spells use reagents from your backpack. Check your supplies before you leave the city.
+Watch your alignment. Attacking innocents turns you red, and city guard towers do not forgive.
+Guard towers protect cities. When you are chased, run home and let the towers fight with you.
+Anyone can loot a corpse. Win the fight, then loot fast before someone else does.
+Carrying too much slows you down. The weight bar in your backpack shows how close you are.
+Swimming drains stamina. If it runs out in deep water, you drown, so cross wide rivers with care.
+Mounts are fast but they can be killed, and they do not come back. Ride with care in hostile land.
+Clans can hold cities and hamlets. Join one, or gather your friends and found your own.
+Ships carry crews and cargo across the open sea, and they can be sunk with everything on board.
+Agon is huge. Use the world map and the compass on your screen to find your way.
+Vendors in every city buy and sell basic goods. Banks are there too: use them often.
+Mobs often hunt in packs. Pull one at a time, and keep an eye on what wanders in behind you.
+Drag skills, spells and items onto the action bar. Keys 1 to 0 fire the active set, Shift+1 to 0 switch sets.
+Drag the small grip at the bottom-right corner of the action bar to make the slots bigger or wrap it into rows.
+The Journal and Clans windows can be resized from their bottom-right corner.
+Gather wood, ore and stone in the wild. Crafters turn them into the weapons and armour everyone needs.
+Never fight on an empty stamina bar. Back off, recover, and come back when you can run again.
+Travel with friends. A small group survives roads that a lone traveller does not.
+Settings and key bindings are in the Options window, reached from the main menu bar.

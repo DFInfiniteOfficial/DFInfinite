@@ -1,0 +1,65 @@
+# Old folder layout -> this workspace. One line per moved folder: <old path>\t<path relative to the workspace root>.
+# Read by dfi_paths.ps1 / dfi_paths.py / dfi_paths.sh / dfhost.Home to turn an old absolute path or an old-layout
+# relative path into a path in this tree. Longest match wins. Old roots: 32-bit = C:\DFStandalone0.31 (alias
+# C:\DFStandalone0.2), 64-bit = C:\DFInfinite64, Unity world = C:\DFUnityWorld. Paths use forward slashes here.
+# A trailing * on the old path means "prefix of a name" (java_* matches java_merged, java_1048debug, ...).
+#
+# 32-bit root (old relative paths, e.g. Source/server_host/classes, are resolved against this block)
+@32/Source/server_host	32bit/Server/dfhost
+@32/Source/tools	32bit/Server/tools
+@32/Source/admin_panel	32bit/Server/admin_panel
+@32/Source/master_list	32bit/Server/master_list
+@32/Source/logwatch	32bit/Server/logwatch
+@32/Source/server_drafts	32bit/Server/server_drafts
+@32/Source/override_ui	32bit/Client/Source/override_ui
+@32/Source/override_wb	32bit/Client/Source/override_wb
+@32/Source/override	32bit/Client/Source/override
+@32/Source/music_replacements	32bit/Client/Source/music_replacements
+@32/Source/build_override.ps1	32bit/Client/Source/build_override.ps1
+@32/Source/ENABLE_OVERRIDE.md	32bit/Client/Source/ENABLE_OVERRIDE.md
+@32/Source/GUI_SLOT_CHECKLIST.md	32bit/Client/Source/GUI_SLOT_CHECKLIST.md
+@32/Source/launcher_qt	32bit/Client/Launcher/launcher_qt
+@32/Source/launcher_gui	32bit/Client/Launcher/launcher_gui
+@32/Source/launcher	32bit/Client/Launcher/launcher
+@32/Source/patcher	32bit/Client/Patcher
+@32/Source/RunWorldbuilder*	32bit/Client/Worldbuilder/RunWorldbuilder
+@32/Source/notes	Research/Notes/notes
+@32/Source/STATE_OF_THE_WORK.md	Research/Notes/STATE_OF_THE_WORK.md
+@32/Source/catalog	32bit/Server/dfhost/catalog
+@32/Source/build	Research/Decompiles/build
+@32/Source/logs	Research/Decompiles/logs
+@32/Source/rea	Research/Decompiles/rea
+@32/Source/java_*	Research/Decompiles/java_
+@32/Source/native	Research/NativeDumps/native
+@32/docs	Research/Notes/docs
+@32/STATE_OF_THE_WORK.md	Research/Notes/STATE_OF_THE_WORK.md
+@32/JavaDump	Research/Decompiles/JavaDump
+@32/DFSERVER_WINDOWS/UPTODATEDUMP	Research/NativeDumps
+@32/DFSERVER_WINDOWS	Research/AbandonedServers/DFSERVER_WINDOWS
+@32/DFSERVER_ORIGINAL_PROTOCOL	Research/AbandonedServers/DFSERVER_ORIGINAL_PROTOCOL
+@32/DFSERVER	Research/AbandonedServers/DFSERVER
+@32/DLLDump	Research/NativeDumps/DLLDump
+@32/linux	32bit/Server/linux
+@32/dist	32bit/Client/Publish
+@32	32bit/Client/Game
+#
+# 64-bit root
+@64/rebuild64/server_melee	64bit/Server/server_melee
+@64/rebuild64/server_ocean	64bit/Server/server_ocean
+@64/rebuild64/server_pirates	64bit/Server/server_pirates
+@64/rebuild64/server	64bit/Server/server
+@64/rebuild64/dx11_*	Research/Reports64/dx11_
+@64/rebuild64	64bit/Client/rebuild64
+@64/reports	Research/Reports64
+@64/unity_mirror/Build*	64bit/UnityClient/Builds/Build
+@64/unity_mirror	64bit/UnityClient
+@64/Source/override_ui	64bit/Client/Source/override_ui
+@64/JavaDump	Research/Decompiles/JavaDump
+@64/DLLDump	Research/NativeDumps/DLLDump
+@64/docs	Research/Notes/docs
+@64	64bit/Client
+#
+# Unity world root and loose folders
+@world	64bit/UnityClient/World
+@dump_agent	Research/DumpTools/dump_agent
+@dump	Research/DumpTools/dump

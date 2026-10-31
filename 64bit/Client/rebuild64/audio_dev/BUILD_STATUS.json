@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-25",
+  "configuration": "Windows x64 Release",
+  "compiled": true,
+  "compile_log": "build_pass2.log",
+  "cpp_flags": [
+    "/W4",
+    "/WX",
+    "/permissive-",
+    "/guard:cf"
+  ],
+  "runtime_tests_run": false,
+  "client_launched": false,
+  "audio_executables_run": false,
+  "integration_applied": false,
+  "integration_check": "integration_check.log",
+  "patched_middleware_copy_compiled": true,
+  "check_original_hashes_still_match": {
+    "CMakeLists.txt": true,
+    "native\\middleware\\mw_engine.hpp": true,
+    "native\\middleware\\mw_world.hpp": true,
+    "native\\middleware\\mw_engine.cpp": true,
+    "native\\middleware\\mw_camera.hpp": true
+  },
+  "coverage_field_rows": 123,
+  "coverage_classes": 12,
+  "disassembled_functions": 64,
+  "remaining_uncertainty": [
+    "Exact original stereo/speaker/device/resampling parity",
+    "Additional microphone Muted writers beyond constructor not identified by complete dataflow proof",
+    "Runtime request/decoder/attachment behavior deliberately untested"
+  ],
+  "artifacts": {
+    "out/Release/dfaudio.lib": "517d9964f9590ef2c3b503647b79a1a6ae7c430329f40d59ceec25b0f2121d14",
+    "out/Release/dfvorbis_audio.lib": "d1837edd49dd224787acd465ec8a1b10cc9c794c20e61ebfa07e4be132b9cfa4",
+    "out/Release/dfaudio_linkcheck.exe": "988fd638ca589b0a5871d477858224820da581ce194a9267709ed35856c513a1"
+  }
+}

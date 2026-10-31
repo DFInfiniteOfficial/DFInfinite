@@ -1,0 +1,145 @@
+{
+  "_comment": [
+    "Asset bundle definitions: what make_asset_bundles.py packs from a full workspace, and where fetch_assets puts it.",
+    "Every path is relative to the repository root (= the workspace root). Archives hold the same relative paths.",
+    "'optional': fetch_assets skips it unless asked (-All / --all or -Only / --only <name>).",
+    "'reset_engine_configs': Build/All/bin/*.xml get the @DFI_GAME_ROOT@ placeholder back inside the archive",
+    "(dfi_setup.py fills in the real folder after the fetch), so no machine path travels in a bundle.",
+    "Bump 'version' of a bundle when its content changes; the object name carries it, old versions stay fetchable."
+  ],
+  "remote_default": "r2:dfi-share/dfi-repo-assets/64bit/v1",
+  "bundles": [
+    {
+      "name": "toolchain64",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Private JDK 8 (Temurin 8u472) and the D3DX 9.29.952.8 NuGet redistributable the native build and every Java step use",
+      "include": ["64bit/Client/rebuild64/toolchain"]
+    },
+    {
+      "name": "buildlibs64",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Game-derived build inputs with no source: the compile-only test1048 jar and the server's bytecode-patched game classes",
+      "include": ["64bit/Client/rebuild64/tools/compile_jar", "64bit/Server/server/private_layer/binary"]
+    },
+    {
+      "name": "client64-runtime",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "The 2015 client install the 64-bit client runs on: Build/All (test1048.jar, libs, engine configs), jre, com, override, exes, data root files",
+      "include": [
+        "64bit/Client/Build/All",
+        "64bit/Client/jre",
+        "64bit/Client/com",
+        "64bit/Client/override",
+        "64bit/Client/DarkfallEmu.exe",
+        "64bit/Client/SFBrowser.exe",
+        "64bit/Client/icudt38.dll",
+        "64bit/Client/data/dfdata.sfai",
+        "64bit/Client/data/expat.dll",
+        "64bit/Client/data/icudt38.dll",
+        "64bit/Client/data/jvm.dll",
+        "64bit/Client/data/sfjniutils.dll",
+        "64bit/Client/data/sfmiddleware.dll",
+        "64bit/Client/data/sfbrowser.exe",
+        "64bit/Client/data/revision",
+        "64bit/Client/data/dome",
+        "64bit/Client/data/cb12.sum"
+      ],
+      "exclude": ["64bit/Client/override/screenshots/**", "**/*.log", "**/*.log.*", "**/*.err", "**/hs_err_pid*",
+                  "**/*.dmp", "**/*.bak", "**/*.bak_*", "**/*.tmp"],
+      "reset_engine_configs": true
+    },
+    {
+      "name": "trees64",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Tree collision overlay (data_trees_v1) and the tree world-collision catalog the builds and the server read",
+      "include": ["64bit/Client/data_trees_v1", "64bit/Client/rebuild64/out/assets_trees_v1"]
+    },
+    {
+      "name": "data64-core",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Game data: xml, xml-files (server content), level, classes, bitmap, veg, pathgraphs, worldbuilder",
+      "include": [
+        "64bit/Client/data/dev/dfdata/xml",
+        "64bit/Client/data/dev/dfdata/xml-files",
+        "64bit/Client/data/dev/dfdata/level",
+        "64bit/Client/data/dev/dfdata/classes",
+        "64bit/Client/data/dev/dfdata/bitmap",
+        "64bit/Client/data/dev/dfdata/veg",
+        "64bit/Client/data/dev/dfdata/pathgraphs",
+        "64bit/Client/data/dev/dfdata/worldbuilder"
+      ],
+      "exclude": ["**/*.log", "**/*.bak", "**/*.bak_*", "**/*.bak.*"]
+    },
+    {
+      "name": "data64-mesh",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Game data: mesh",
+      "include": ["64bit/Client/data/dev/dfdata/mesh"]
+    },
+    {
+      "name": "data64-texture",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Game data: texture",
+      "include": ["64bit/Client/data/dev/dfdata/texture"]
+    },
+    {
+      "name": "data64-collision",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Game data: collision",
+      "include": ["64bit/Client/data/dev/dfdata/collision"]
+    },
+    {
+      "name": "data64-audio",
+      "version": 1,
+      "format": "tar",
+      "description": "Game data: audio (already compressed, stored as plain tar)",
+      "include": ["64bit/Client/data/dev/dfdata/audio"]
+    },
+    {
+      "name": "data64-pathgraphs-generated",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Generated server path graphs (regenerable, but slow to rebuild)",
+      "include": ["64bit/Client/data/dev/dfdata/pathgraphs_generated"]
+    },
+    {
+      "name": "enhanced64",
+      "version": 1,
+      "format": "tar.gz",
+      "description": "Modern-renderer replacement assets (rebuild64/assets_enhanced): buildings, terrain, trees, tree models, water, grass, sky",
+      "include": [
+        "64bit/Client/rebuild64/assets_enhanced/buildings",
+        "64bit/Client/rebuild64/assets_enhanced/terrain",
+        "64bit/Client/rebuild64/assets_enhanced/trees",
+        "64bit/Client/rebuild64/assets_enhanced/tree_models",
+        "64bit/Client/rebuild64/assets_enhanced/water",
+        "64bit/Client/rebuild64/assets_enhanced/grass",
+        "64bit/Client/rebuild64/assets_enhanced/sky"
+      ]
+    },
+    {
+      "name": "enhanced64-gaia",
+      "version": 1,
+      "format": "tar.gz",
+      "optional": true,
+      "description": "Gaia sky / weather data converted from the owner's Gaia Pro Asset Store copy (Asset Store EULA: owner's own use, never share)",
+      "include": ["64bit/Client/rebuild64/assets_enhanced/gaia_sky", "64bit/Client/rebuild64/assets_enhanced/gaia_weather"]
+    },
+    {
+      "name": "data64-sfad",
+      "version": 1,
+      "format": "tar",
+      "optional": true,
+      "description": "The original packed archives dfdata_0000..0019.sfad (10 GB); only the original 2015 engine reads them, the 64-bit client reads data/dev",
+      "include": ["64bit/Client/data/dfdata_00*.sfad"]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<!-- rebuild64 private SFMiddleWare64 configuration for standalone mode run(2) (java spenefett.SFMainStandalone).
+     Copied next to SFMiddleWare.dll as standalone.xml by the build (00a53d10 picks <dll dir>\standalone.xml for type 2).
+     Audited: no main-build path, no network endpoint, no archive keys (the unpacked data\dev\dfdata copy is used). -->
+<SFConfiguration>
+<ResolutionWidth>
+<SFInteger Value="1280" />
+</ResolutionWidth>
+<ResolutionHeight>
+<SFInteger Value="720" />
+</ResolutionHeight>
+<Module Name='Java'>
+<JavaConfigurationFile Value='configuration_standalone_agon.xml'/>
+</Module>
+<Log>
+<Logger Filename='reports\sfmiddleware64_standalone.log' Type='FILE'/>
+</Log>
+<UserData Directory='userdata'/>
+<Standalone>
+<SFBool Value="TRUE" />
+</Standalone>
+<!-- Modern texture filtering (INTEGRATION_SLICE2_3.md): 16 = anisotropic x16 world/material samplers; 1 = original linear. -->
+<TextureAnisotropy Value="16"/>
+</SFConfiguration>

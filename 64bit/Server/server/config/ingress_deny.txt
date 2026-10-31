@@ -1,0 +1,45 @@
+# [audit3 W0-A 2026-10-27] Record types (wire proxy ids) a CLIENT may never send, to any destination (dfhost.frontend.IngressPolicy).
+# Format: <proxy id> [name ...] - the first word counts (a proxy id or a class name from Source/catalog/proxy_table.csv); # starts a comment.
+# Re-read by the running Frontend within 5 s of a change. Missing file = the same built-in list.
+# Optional line 'mode=off|log|enforce' overrides -Ddfhost.ingress.mode (rollback without a restart: mode=off).
+# NOT listed on purpose (real clients send them): 262 evo (483), 264 bna (485), 266 bsu (54) to their own node; 282 hsk (710, access-level
+# probe answer) and 11023 jep (46, logout - its target is checked instead) to their GameLogic.
+
+# [first rollout 2026-10-27] LOG mode: count + log what would be refused, forward it. After the watch period (0 refusals for
+# real players) change this line to mode=enforce - the Frontend re-reads the file within 5 s, no restart.
+mode=log
+
+66    # cmq 258 account connect/disconnect (Frontend -> gld only): forged login as any character at any access (L1-02)
+836   # ljo 11059 client login to the GL LoginManager (gld -> GL only): forged login as any character (L1-02)
+68    # koe 257 cluster node list
+423   # bck 259 SQL query
+433   # ekn 260 SQL result
+434   # khw 261 WebGate XML request/response
+484   # akj 263 character created (gld -> client)
+234   # fjo 265 login failure / kick (server -> client)
+327   # fjm 267 connection-statistics subscribe result
+171   # dgc 268 connection-statistics sample
+329   # gxb 269 server-node query (Frontend <-> gld)
+349   # dky 270 undeliverable bounce
+351   # dke 271 external admin command in
+358   # daf 272 external admin command response
+350   # dsw 273 admin command to native nodes
+393   # dpc 274 admin command result
+394   # ahd 275 network-statistics subscribe
+395   # dfj 276 network-statistics subscribe result
+396   # jiu 277 network-statistics sample
+436   # jlr 278 audit / event log line
+181   # lro 279 per-node parameter set
+232   # kvj 280 per-node parameter set
+440   # htd 281 multicast group management
+498   # ckf 513 storage operations
+499   # gks 514 storage results
+496   # lgj 515 storage GUID-range query
+497   # ewn 516 storage GUID-range result
+1220  # kp 512 storage base
+41    # sp 11018 subscriber add/remove (GL -> SubscriberManager)
+1233  # lyn 11066 subscriber table update (GL broadcast)
+1322  # ok 11067 subscriber table update (GL broadcast)
+1283  # yf 11068 subscriber table update (GL broadcast)
+367   # cvq 11015 monster spawn request (AI / GL dcg only): GM spawn from any client (L1-05)
+47    # wr 11024 logout answer (GL -> client): forced logout screen of another client (L1-06)

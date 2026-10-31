@@ -1,0 +1,35 @@
+# Auction House settings (DfAuction, GameLogic). Copy to <stack root>\state\auction\auction.properties (git-ignored state) and edit;
+# the server re-reads the file every 10 s. A missing file = these defaults. Design: Research\Notes\AUCTION_HOUSE_DESIGN.md
+enabled=true
+# percent of the buyout price (Buy Now) or of max(start bid, buyout) (Auction), taken from the seller's bank when listing; kept on cancel / expiry
+listingFeePercent=2
+# percent of the final price kept by the house when an item sells
+salesCutPercent=5
+# the durations a seller may choose, in hours
+durationsHours=24,48,72
+maxListingsPerCharacter=20
+# a new bid must beat the current one by this many percent (at least 1 gold)
+minBidRaisePercent=5
+# a bid in the last N minutes extends the auction to N minutes (0 = off)
+antiSnipeMinutes=5
+minPrice=1
+maxPrice=2000000000
+# history window for the price chart and the "average price" column
+historyDays=7
+# rows per page of the market list
+pageSize=15
+# rate limits per character: minimum gap between two changes (ms), requests per 10 s before refusing
+minRequestGapMs=700
+requestBurst=10
+# how close (metres) a player must stand to an auctioneer
+useRangeMeters=12
+# place the auctioneer NPCs (one per racial capital, next to the bank)
+npc=true
+# auctioneer positions (default: 2.5 m from the r_bank nearest each capital's greater bindstone, towards the bindstone).
+# "!ahgm npc <city> here" (GM) writes the position where the GM stands into this file.
+#city.sanguine.x=4491.55
+#city.sanguine.y=245.80
+#city.sanguine.z=-2578.59
+#city.sanguine.rot=0
+#city.sanguine.npc=r_NPC Human Elder Male
+# other cities: ymirstear, shoal, redmoon, charybdis, flamingskull

@@ -1,0 +1,26 @@
+# systemd unit for the Darkfall Infinite 64-BIT public server (all 8 hosts through /opt/dfi64/linux/stack64.sh).
+# Installed by install_dfi64.sh (enabled, not started). Use: systemctl start|stop|restart|status dfi64 ; journalctl -u dfi64 ;
+# sudo -u dfi /opt/dfi64/linux/stack64.sh status
+# Settings (ports, heaps, public address) are in /opt/dfi64/linux/stack.env ONLY: a unit Environment= would beat that file.
+# Stop = Frontend down (clients logged out), logout saves, save-all (max 120 s), then the hosts; TimeoutStopSec covers it.
+[Unit]
+Description=Darkfall Infinite 64-bit server stack (dbgate, stats, GL, gld, AI, webgate, clanweb, Frontend; port 24000)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+User=dfi
+Group=dfi
+WorkingDirectory=/opt/dfi64
+ExecStart=/bin/bash /opt/dfi64/linux/stack64.sh start
+# "-": a missed READY marker must not fail the unit (a failed oneshot unit kills its cgroup without a save-all)
+ExecStartPost=-/bin/bash /opt/dfi64/linux/stack64.sh check 900
+ExecStop=/bin/bash /opt/dfi64/linux/stack64.sh stop
+TimeoutStartSec=1200
+TimeoutStopSec=480
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,56 @@
+# dfhost.dbgate.SqlEngine schema: "table col:TYPE ... [key=a,b] [auto=col]".
+# TYPE: INT (-> cwa, czn type 0), BIGINT (-> kmb, 2), FLOAT (-> edj, 4), DOUBLE (-> csw, 5), anything else
+# (VARCHAR, DATETIME, TEXT ...) -> STRING (-> bak, 6). Declared types win over inferred ones; tables not listed
+# here are created on their first INSERT with types inferred from the values (see Source/notes/dbgate_impl.md).
+# key= is the unique key used by INSERT IGNORE / ON DUPLICATE KEY UPDATE / REPLACE (no key = always append).
+
+# --- accounts (connection "Accounts"); login_accounts / User are mirrored from the Frontend's accounts.properties
+login_accounts AccountID:INT Username:VARCHAR key=AccountID
+User AccountID:INT login:VARCHAR RemainingProtectionTime:INT FirstCharacterTS:BIGINT key=AccountID
+
+# --- characters (connections "Darkfall" / "Darkfall_Read")
+login_characters AccountID:INT GameID:INT WorldID:INT CharacterID:INT FirstName:VARCHAR LastName:VARCHAR Race:INT Gender:INT LastUpdate:DATETIME Enabled:INT
+historic_characters AccountID:INT GameID:INT WorldID:INT CharacterID:INT PreviousCharacterID:INT RestoredCharacterID:INT FirstName:VARCHAR LastName:VARCHAR Race:INT Gender:INT LastUpdate:DATETIME Enabled:INT key=GameID,WorldID,CharacterID
+login_character_state GameID:INT WorldID:INT CharacterID:INT State:INT Time_Change_State:DATETIME key=GameID,WorldID,CharacterID
+dfautologin charid:INT token:VARCHAR key=charid
+player_ignore_list GameID:INT WorldID:INT CharacterID:INT TargetCharacterID:INT key=GameID,WorldID,CharacterID,TargetCharacterID
+player_friend_list GameID:INT WorldID:INT CharacterID:INT FriendCharacterID:INT
+# [df64 2026-10-28, = linux/fresh_db audit-3 W1-A] 8 columns as the game writes them (hhp.java:48/65); was 4 = error 1136, active quests never stored
+player_active_quests GameID:INT WorldID:INT CharacterID:INT QuestID:INT CurrentSubQuest:INT ComplexQuestStartText:TEXT QuestGiverName:VARCHAR ScheduledForRemoval:INT key=GameID,WorldID,CharacterID,QuestID
+player_journal_notes NoteID:INT GameID:INT WorldID:INT CharacterID:INT TimeStamp:DATETIME Title:VARCHAR Text:TEXT auto=NoteID
+player_info GameID:INT WorldID:INT CharacterID:INT key=GameID,WorldID,CharacterID
+
+# --- clans
+# clan_info / clan_names are written by the procedures createClan / updateClanGUID / deleteClan (dfhost.dbgate.ClanProcedures)
+# and read by the WebGate (node 105) clan handlers and SFPlayerObjectServer (beo). ClanGUID is the SFClan GUID (u64).
+clan_names GameID:INT WorldID:INT ClanGUID:BIGINT ClanName:VARCHAR key=GameID,WorldID,ClanGUID
+clan_info GameID:INT WorldID:INT ClanGUID:BIGINT ClanName:VARCHAR ClanBanner:VARCHAR ClanMotto:VARCHAR CharterText:TEXT AcceptMembers:INT AllowedAlignments:VARCHAR AllowedRaces:VARCHAR ScheduledForRemoval:INT Counter:INT BankPolicy:INT PublicID:INT PrivateID:INT ManagementID:INT CreatedTS:DATETIME key=GameID,WorldID,ClanGUID
+clan_application_list GameID:INT WorldID:INT ClanGUID:BIGINT CharacterID:INT TimeStamp:DATETIME key=GameID,WorldID,ClanGUID,CharacterID
+clan_banned_list GameID:INT WorldID:INT ClanGUID:BIGINT CharacterID:INT key=GameID,WorldID,ClanGUID,CharacterID
+clan_vault GameID:INT WorldID:INT ClanGUID:BIGINT ResourceName:VARCHAR Quantity:INT
+clan_vault_transactions GameID:INT WorldID:INT Timestamp:DATETIME ClanGUID:BIGINT CharacterID:INT ResourceName:VARCHAR Quantity:INT SourceName:VARCHAR Type:INT SourceGUID:BIGINT
+clan_all_events GameID:INT WorldID:INT ClanGUID:BIGINT TimeStamp:DATETIME EventType:INT MainParameter:VARCHAR Parameters:VARCHAR
+clan_membership_transactions GameID:INT WorldID:INT TimeStamp:DATETIME ClanGUID:BIGINT CharacterID:INT TargetCharacterID:INT ClanMemberOperation:INT MemberNewAccessLevel:INT
+clan_politics_transactions GameID:INT WorldID:INT TimeStamp:DATETIME ThisClanGUID:BIGINT OtherClanGUID:BIGINT CharacterID:INT ClanPoliticType:INT
+city_found_history GameID:INT WorldID:INT ClanGUID:BIGINT ClanName:VARCHAR ObjectGUID:BIGINT ObjectName:VARCHAR ObjectType:INT
+clan_city_ownership_history ChallengeID:BIGINT GameID:INT WorldID:INT ChallengerClanGUID:BIGINT ObjectGUID:BIGINT ObjectName:VARCHAR ObjectType:INT ObjectStatus:INT
+clan_city_structure_history GameID:INT WorldID:INT ClanGUID:BIGINT ObjectGUID:BIGINT ObjectName:VARCHAR ObjectType:INT ResourceName:VARCHAR DisplayName:VARCHAR Status:INT TimeStamp:DATETIME
+clan_challenge_history ChallengeID:BIGINT GameID:INT WorldID:INT AttackerClanGUID:BIGINT AttackerClanName:VARCHAR DefenderClanGUID:BIGINT DefenderClanName:VARCHAR ObjectGUID:BIGINT ObjectName:VARCHAR CharacterID:INT AttackerChallengeStatus:INT DefenderChallengeStatus:INT TimeStamp:DATETIME EndTimeStamp:DATETIME
+clan_fortress_history RowID:INT GameID:INT WorldID:INT ClanGUID:BIGINT ClanName:VARCHAR FortressGUID:BIGINT FortressName:VARCHAR CharacterID:INT PositionX:FLOAT PositionY:FLOAT PositionZ:FLOAT Timestamp:DATETIME Reason:INT auto=RowID
+clan_wager GameID:INT WorldID:INT ClanID:BIGINT Amount:INT TS:DATETIME key=GameID,WorldID,ClanID
+# roster statistics: the *_counter tables log every event (procedures updateClanMember{Kill,Gank,Revive}Tables),
+# the *_overview tables hold one row per clan member with the running Counter (read by the roster harvesters fkq/iyf/bcu)
+clan_war_player_kill_counter GameID:INT WorldID:INT Timestamp:DATETIME ClanGUID:BIGINT CharacterID:INT VictimClanGUID:BIGINT VictimCharacterID:INT
+clan_war_player_kill_counter_overview GameID:INT WorldID:INT ClanGUID:BIGINT CharacterID:INT Timestamp:DATETIME Counter:INT key=GameID,WorldID,ClanGUID,CharacterID
+clan_war_player_gank_counter GameID:INT WorldID:INT Timestamp:DATETIME ClanGUID:BIGINT CharacterID:INT VictimClanGUID:BIGINT VictimCharacterID:INT
+clan_war_player_gank_counter_overview GameID:INT WorldID:INT ClanGUID:BIGINT CharacterID:INT Timestamp:DATETIME Counter:INT key=GameID,WorldID,ClanGUID,CharacterID
+clan_member_revive_counter GameID:INT WorldID:INT Timestamp:DATETIME ClanGUID:BIGINT CharacterID:INT RevivedCharacterID:INT
+clan_member_revive_counter_overview GameID:INT WorldID:INT ClanGUID:BIGINT CharacterID:INT Timestamp:DATETIME Counter:INT key=GameID,WorldID,ClanGUID,CharacterID
+clan_control_points_history GameID:INT WorldID:INT ClanGUID:BIGINT ClanName:VARCHAR ControlPointName:VARCHAR CharacterID:INT PositionX:FLOAT PositionY:FLOAT PositionZ:FLOAT PositionName:VARCHAR Timestamp:DATETIME
+player_pvp_clan_overview GameID:INT WorldID:INT CharacterID:INT ClanName:VARCHAR Kills:INT Deaths:INT key=GameID,WorldID,CharacterID,ClanName
+player_friend_requests GameID:INT WorldID:INT CharacterID:INT SenderCharacterID:INT TimeStamp:DATETIME key=GameID,WorldID,CharacterID,SenderCharacterID
+meditation_player GameID:INT WorldID:INT CharacterID:INT CurrentMeditationPoints:DOUBLE SkillProgressList:VARCHAR OfflineSkillingEnabled:INT ContinueSkilling:INT key=GameID,WorldID,CharacterID
+# [housing 2026-10-23] village control point (mar.cvy / cvz): INSERT without a column list, so the table must be declared
+village_lastcapturer GameID:INT WorldID:INT ControlPointGUID:BIGINT LastCapturerPSOGUID:BIGINT key=GameID,WorldID,ControlPointGUID
+# [df64 2026-10-28, = linux/fresh_db audit-3 W1-A] slot machine jackpots (gyc.java:104/171)
+gambling GameID:INT WorldID:INT SlotResourceName:VARCHAR JackPot:INT key=GameID,WorldID,SlotResourceName

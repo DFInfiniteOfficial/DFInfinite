@@ -1,0 +1,19 @@
+builtUtc=2026-10-28T09:04:22.8214280Z
+mainHead=8dfa794b221011c90e6fd28e2fcff9644e461d20
+mainSrcDirtyFiles=86 (uncommitted main src changes are part of the snapshot)
+mainSrcTreeMd5=c8241a95c3b629e51ed954d9fe9e12c0
+sources=245
+classes=611
+patches=0
+extraSources:
+  Source/override_ui/src/DfCommandLevels.java -> DfCommandLevels.java
+binaryClasses:
+  a7d769fbf158e0806230a2ecf876b03c  djw.class  <- Source\server_host\deploy_combatfluidity\new\Source\server_host\classes\djw.class
+  bbba73c177118a3759946ee3edbed701  gxu.class  <- Source\server_host\classes\gxu.class
+  6eb46f2cd1c79f4d7d293c1f39648e25  hnd.class  <- Source\server_host\classes\hnd.class
+  eff095c46b35d4b33a2eeb59c5c0c769  jua.class  <- Source\server_host\deployment_backups\deploy_audit3_r1\new\Source\server_host\classes\jua.class
+  5bc811258ebfc76ed33ce80c942d185e  kcf.class  <- Source\server_host\deploy_jumpcast\new\Source\server_host\classes\kcf.class
+  d60e83b508a128bde4e22c155f4a6a85  kfi.class  <- Source\server_host\classes\kfi.class
+  4b9ae87e3046ced00c1ef153545ddf04  loa.class  <- Source\server_host\classes\loa.class
+  3ccabac72c0ccda7d7a08a0c7b241528  nu.class  <- Source\server_host\classes\nu.class
+  6cfce4cc8c927fccc034d38728aeed4e  spenefett/gamelogic/framework/clientcontrol/SFPlayerAccessLevelType.class  <- Source\server_host\classes\spenefett\gamelogic\framework\clientcontrol\SFPlayerAccessLevelType.class

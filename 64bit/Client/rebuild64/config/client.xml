@@ -1,0 +1,24 @@
+<!-- rebuild64 private SFMiddleWare64 configuration for client mode run(1) (java spenefett.SFMainClient).
+     Chunk E network: Frontend endpoint and credentials come from the lobby block written by tools\launch_client64.ps1 -Mode Client
+     (loopback only). Java configuration: private overlay copy configuration_client_df64private.xml (no live endpoint).
+     Audited: no main-build path, no live endpoint, no archive keys. -->
+<SFConfiguration>
+<ResolutionWidth>
+<SFInteger Value="1600" />
+</ResolutionWidth>
+<ResolutionHeight>
+<SFInteger Value="900" />
+</ResolutionHeight>
+<Module Name='Java'>
+<JavaConfigurationFile Value='configuration_client_df64private.xml'/>
+</Module>
+<Log>
+<Logger Filename='reports\sfmiddleware64_client.log' Type='FILE'/>
+</Log>
+<UserData Directory='userdata'/>
+<Standalone>
+<SFBool Value="FALSE" />
+</Standalone>
+<!-- Modern texture filtering (INTEGRATION_SLICE2_3.md): 16 = anisotropic x16 world/material samplers; 1 = original linear. -->
+<TextureAnisotropy Value="16"/>
+</SFConfiguration>

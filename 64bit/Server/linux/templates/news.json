@@ -1,0 +1,10 @@
+{
+  "motd": "Welcome to Darkfall Infinite 64 - the 64-bit Modern client.",
+  "items": [
+    {
+      "date": "2026-10-30",
+      "title": "The 64-bit server is open",
+      "body": "This server runs the 64-bit Modern client. The launcher installs it from this server on your first PLAY (about 16 GB). Accounts are separate from the other servers: create one in the launcher."
+    }
+  ]
+}

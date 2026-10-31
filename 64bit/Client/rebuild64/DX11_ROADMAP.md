@@ -1,0 +1,9 @@
+# DX11 migration — active owner priority
+
+Release correction has passed actual Java GUI action/server respawn testing; owner authorized DX11 next and DX12 later. Preserve original appearance/gameplay and D3D9 fallback. Write only rebuild64; localhost only; excluded agent directories/main build/VPS remain off-limits.
+
+Implemented in dx11_dev: explicit hardware/WARP device, offscreen/readback, portable DrawDevice utility adapter, original-effect preprocessing/state inventory/SM5 compilation, reflection-driven semantic constants/resources, original geometry/texture upload and real S18 terrain. GPU checks:18,276 device,6,147 utility,8,201 original shader checks per device.829 of847 referenced shader stages compile;18 failures are recorded. The real terrain comparison matches D3D9 within1 channel level (334 channels differ out of1,048,576). See dx11_dev/IMPL.md for exact scope and limitations.
+
+Next: original material pass state/fog/alpha-test and paired image tests; static props; skinned actors/equipment; environment/effects/weather/UI/first-person; swapchain/lifecycle; main DX11 routing and interactive streaming/combat/HP/death/respawn acceptance. Keep shaders, material data and draw descriptions independent of COM for later DX12. Do not simplify authored visuals to accelerate the migration. No prop batching/instancing yet.
+
+The playable game remains D3D9. Current DX11 checks are hidden diagnostics, not full-world/client acceptance or performance benchmarks. Original32bit~500FPS versusx64~100FPS is an unmatched historical report. Preserve reports/core_blockers/stream/performance_owner_baseline.json; profile the real DX11 client when available. No promise of500FPS from changing API alone. All QA processes stopped; account access0; no native game/runtime rebuild in this DX11 checkpoint. Continue from dx11_dev/IMPL.md.

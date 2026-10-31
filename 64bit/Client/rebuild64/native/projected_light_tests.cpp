@@ -1,0 +1,26 @@
+#include "projected_light_d3d9.hpp"
+#include "asset_io.hpp"
+#include "resource_catalog.hpp"
+#include <iostream>
+#include "df64_paths.hpp"
+using namespace df64;
+int main(){try{
+ int checks=0;auto check=[&](bool ok,const char* why){++checks;if(!ok)throw std::runtime_error(why);};lights::ProjectedLights lights;uint64_t assigned=0;
+ mw::px::P361_iob q;q.jaa=0x200;q.jab=0;q.jac=mw::ColorRGBA{.5f,0,0,1};q.LightGUID=999;
+ check(lights.request(q,{},assigned)==0&&lights.all().empty()&&lights.palette()[0][0]==1,"global projected palette needs no light");q.jab=3;check(lights.request(q,{},assigned)==-1,"global palette range");
+ q.jaa=1;q.jab=0;q.LightGUID=1;q.Sk=true;q.Position=mw::Vec3{0,0,.5f};q.Rotation=mw::Quat{1,0,0,0};q.bhH=mw::Vec3{.75f,.75f,.75f};q.Radius=1;q.afr="squirt_ball_05.x";
+ check(lights.request(q,{},assigned)==0&&lights.all().size()==1,"projected create");check(lights.request(q,{},assigned)==-1,"duplicate projected light");
+ check(lights::ProjectedLights::receiptGuid(1,0,55)==55&&lights::ProjectedLights::receiptGuid(2,0,55)==~uint64_t(0),"projected original receipt GUID");
+ struct Window {HWND h=CreateWindowW(L"STATIC",L"DF64 projected light validation",WS_OVERLAPPED,0,0,64,64,nullptr,nullptr,GetModuleHandleW(nullptr),nullptr);~Window(){if(h)DestroyWindow(h);}} window;
+ ComPtr<IDirect3D9> api;api.Attach(Direct3DCreate9(D3D_SDK_VERSION));if(!api||!window.h)throw std::runtime_error("projected GPU window");D3DPRESENT_PARAMETERS pp{};pp.Windowed=TRUE;pp.SwapEffect=D3DSWAPEFFECT_DISCARD;pp.hDeviceWindow=window.h;pp.BackBufferWidth=64;pp.BackBufferHeight=64;pp.EnableAutoDepthStencil=TRUE;pp.AutoDepthStencilFormat=D3DFMT_D24S8;
+ ComPtr<IDirect3DDevice9> device;graphicsCheck(api->CreateDevice(0,D3DDEVTYPE_HAL,window.h,D3DCREATE_HARDWARE_VERTEXPROCESSING|D3DCREATE_FPU_PRESERVE,&pp,&device),"projected GPU device");ComPtr<IDirect3DTexture9> target;ComPtr<IDirect3DSurface9> surface,readback;graphicsCheck(device->CreateTexture(64,64,1,D3DUSAGE_RENDERTARGET,D3DFMT_A8R8G8B8,D3DPOOL_DEFAULT,&target,nullptr),"projected target");graphicsCheck(target->GetSurfaceLevel(0,&surface),"projected surface");graphicsCheck(device->SetRenderTarget(0,surface.Get()),"projected target bind");graphicsCheck(device->CreateOffscreenPlainSurface(64,64,D3DFMT_A8R8G8B8,D3DPOOL_SYSTEMMEM,&readback,nullptr),"projected readback");
+ ResourceCatalog catalog(readAsset(df64path::port()/L"out/assets/archive_index.raw"));lights::ProjectedRenderer renderer(device.Get(),catalog);const std::array<float,16> identity{1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1};size_t affected=0;
+ for(int step=0;step<5;++step){const float depth=step==4?.99f:.2f+float(step)*.15f;graphicsCheck(device->Clear(0,nullptr,D3DCLEAR_TARGET|D3DCLEAR_ZBUFFER|D3DCLEAR_STENCIL,0xff102030,depth,0),"projected scene depth");graphicsCheck(device->BeginScene(),"projected GPU begin");const auto stats=renderer.draw(lights,identity,identity,false);graphicsCheck(device->EndScene(),"projected GPU end");for(const auto& reason:stats.reasons)std::cerr<<reason.first<<'\n';check(stats.drawn==1&&stats.failed==0,"original projected shader draws repaired original mesh");
+  graphicsCheck(device->GetRenderTargetData(surface.Get(),readback.Get()),"projected pixels");D3DLOCKED_RECT lock{};graphicsCheck(readback->LockRect(&lock,nullptr,D3DLOCK_READONLY),"projected pixel lock");Bytes pixels(64*64*4);size_t changed=0;for(size_t y=0;y<64;++y)for(size_t x=0;x<64;++x){uint32_t p=0;std::memcpy(&p,static_cast<const uint8_t*>(lock.pBits)+y*lock.Pitch+x*4,4);std::memcpy(pixels.data()+(y*64+x)*4,&p,4);if((p&0xffffff)!=0x102030)++changed;}readback->UnlockRect();
+  if(step==4)check(changed==0,"projected light does not reach outside mesh depth");else affected+=changed;std::cout<<"projected depth="<<depth<<" changed_pixels="<<changed<<" sha256="<<sha256(pixels)<<'\n';std::ofstream out(std::filesystem::path(df64path::port()/L"reports/overnight")/("projected_"+std::to_string(step)+".bgra"),std::ios::binary);out.write(reinterpret_cast<const char*>(pixels.data()),static_cast<std::streamsize>(pixels.size()));
+ }
+ check(affected>10,"projected original volume produces meaningful receiver pixels");
+ q.jaa=0x100;q.ivg=true;check(lights.request(q,{},assigned)==0,"static-only update");graphicsCheck(device->BeginScene(),"projected filter begin");auto stats=renderer.draw(lights,identity,identity,false);check(stats.drawn==0,"static-only splat excluded from dynamic pass");stats=renderer.draw(lights,identity,identity,true);check(stats.drawn==1&&stats.failed==0,"static-only splat has own pass");graphicsCheck(device->EndScene(),"projected filter end");
+ renderer.lost();graphicsCheck(device->BeginScene(),"projected recreate begin");stats=renderer.draw(lights,identity,identity,true);graphicsCheck(device->EndScene(),"projected recreate end");check(stats.drawn==1&&stats.failed==0,"projected D3DX resources recreate safely");q.jaa=2;check(lights.request(q,{},assigned)==0&&lights.all().empty()&&lights.order().empty(),"projected delete");check(lights.request(q,{},assigned)==-1,"missing projected delete");
+ std::cout<<checks<<" projected light GPU/state checks passed (original shader + repaired meshes, full original frame parity pending)\n";return 0;
+}catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 1;}}

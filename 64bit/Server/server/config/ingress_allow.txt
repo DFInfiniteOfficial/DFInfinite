@@ -1,0 +1,4 @@
+# [audit3 W0-A stage B, 2026-10-27] Positive allow list for client records (dfhost.frontend.IngressPolicy), EMPTY = stage A only.
+# One line per destination class:  <dest>: <type>, <type>, ...   dest = gl | gld | stats | own | multicast | node<N>
+# A class with a line accepts only the listed types (proxy ids or class names). Fill it from a 48 h dfhost.ingress.mode=log run on
+# main (the "client -> node" counters in frontend_host.log + -Ddfhost.decodeAll on staging). Re-read within 5 s of a change.

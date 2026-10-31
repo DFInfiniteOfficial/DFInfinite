@@ -1,0 +1,183 @@
+# Darkfall Infinite - PIRATE SHIPS (DfPirateShips, GameLogic node). Re-read every 10 s; GM "!pirates reload" re-reads at once.
+# Path: -Ddfhost.pirates.file (default ../pirate_ships.properties from the GameLogic's working folder data/dev = data/pirate_ships.properties).
+# -Ddfhost.pirates=false switches the feature off whatever this file says. Report: Research/Reports64/PIRATE_SHIPS_2026-10-28.md
+
+# master switch (default false: no pirate ships until the operator turns them on). Switching it off removes the live pirate ships.
+enabled=true
+
+# how many pirate ships at most alive on this server, and which hulls (random pick per spawn)
+maxShips=1
+ships=r_Warship_01,r_Warship_02,r_Warship_03,r_Warship_04
+shipName=Pirate Warship
+
+# roaming area (x0,z0,x1,z1 world metres) - spawn points and roaming legs stay inside it, on OPEN SEA only:
+# sea-level water at least minDepth deep under the hull, and a ring of shoreClearance metres around a spawn / leg end also sea
+area=4500,-6500,7500,-4300
+minDepth=12
+shoreClearance=150
+
+# sailing (m/s, deg/s, leg length m)
+speed=4
+turnRateDeg=4
+legMin=300
+legMax=1200
+
+# aggression: players / player ships within aggroRadius are engaged (the ship turns to bring them abeam at broadsideDistance)
+aggroRadius=250
+broadsideDistance=110
+cannons=true
+cannonRange=250
+# seconds between two shots of one cannon (the game's own minimum for the ship cannon is 3); +0..50 % random stagger
+cannonReload=6
+# a cannon fires only at targets within +- cannonArcDeg of its own facing (broadside guns cover their side)
+cannonArcDeg=40
+cannonSpreadDeg=1.2
+cannonMuzzleSpeed=180
+# rolling broadside: seconds between two guns firing (0 = every ready gun in one salvo)
+cannonSalvoGap=0.35
+
+# pirate cannon damage x this (player cannons unchanged). Only CANNONS damage the pirate hull (spells / arrows / melee do not).
+cannonDamageMultiplier=0.5
+
+# DISABLED at or below this fraction of hull health: the ship decelerates to a stop (m/s^2), every cannon breaks, and crewSpawnDelay s
+# later the crew + the captain spawn aboard (the captain holds the helm and is invulnerable until the whole crew is dead)
+disabledAtHull=0.5
+stopDeceleration=0.3
+crewSpawnDelay=2
+# nobody on the deck within this many minutes of the disable: she sinks, no loot (the clock stops for good once a player boards)
+boardTimeoutMinutes=20
+
+# crew (cycled through the list) and captain - the game's own monster templates (AI, weapons, spells, loot). Pirate crew models
+# (2026-10-31, 64bit/Art/pirate_crew): Deckhand / Boarder = Bonecrew Mutineer gameplay, Rigger / Sea Witch = Bonecrew Mariner, Quartermaster
+# = Bonecrew Captain (1 in 9), captain r_Pirate Captain = Shroud Knight. The old crew: r_Bonecrew Mariner,r_Bonecrew Mutineer / r_Shroud Knight
+crew=r_Pirate Deckhand,r_Pirate Rigger,r_Pirate Boarder,r_Pirate Sea Witch,r_Pirate Deckhand,r_Pirate Rigger,r_Pirate Boarder,r_Pirate Sea Witch,r_Pirate Quartermaster
+# crew size per ship (min-max, random), spread over every deck level of the hull; crewSize = ships not listed
+crew.r_Warship_04=20-25
+crew.r_Warship_01=14-18
+crew.r_Warship_02=12-16
+crew.r_Warship_03=10-13
+crewSize=6
+captain=r_Pirate Captain
+captainHealthMultiplier=8
+captainName=Pirate Captain
+
+# the captain's corpse: his own loot + all of this
+loot.gold=50000
+loot.goldResource=r_Gold
+loot.treasureMaps=r_Small Treasure Map Item,r_Treasure Map Item,r_Large Treasure Map Item
+loot.deedChance=0.35
+loot.deeds=r_House Deed_01,r_House Deed_02,r_House Deed_03,r_House Deed_04,r_House Deed_05
+loot.furnitureRolls=3
+loot.furnitureChance=0.5
+# loot.furniture=<comma list of house item resources> (default: 32 interior / exterior house items of r_Buildables)
+
+# destroyed (hull to 0 % before the captain died): the game sinks her and a wreck floats there with this many ship modules (min-max)
+wreck.module=r_Module Ship
+wreck.r_Warship_04=30-40
+wreck.r_Warship_01=22-30
+wreck.r_Warship_02=20-27
+wreck.r_Warship_03=15-21
+
+# timers: hull removed cleanupMinutes after the captain died; a new ship respawnMinutes after a ship is gone; first ship after start
+cleanupMinutes=3
+respawnMinutes=60
+firstSpawnSeconds=40
+# pose frames per second to the AI node (crew on the moving deck)
+frameHz=10
+
+
+
+# ======================================================================================================================
+# THE CAPTAIN AS A BOSS (DfPirateBoss, [pirate boss 2026-10-31]; Research/Notes/PIRATE_BOSS_ABILITIES.md = numbers + the client
+# event contract "[pb] ..."). His template's own melee / spells keep running; the phases and the specials come on top.
+# Damage values are health points taken directly (boss.damageScale x); knockback values = the length of the game's force impulse
+# the client gets (4623 kzk; Force Large = 12, a Begone hit). Durations in seconds, distances in metres.
+boss.enabled=true
+# "[pb]" event lines go to players within eventRadius of the ship; appear / death announcements within announceRadius
+boss.eventRadius=300
+boss.announceRadius=1500
+# players within engageRadius of the captain are "in the fight"; nobody there for resetAfter s -> full health, phases reset
+boss.engageRadius=45
+boss.resetAfter=180
+boss.tickHz=10
+boss.damageScale=1
+# every boss push (reaper / bomb / drowned knockback + knock-up, chains pull) x knockbackScale; GM live override without editing:
+# !pirates boss knockback <0..10 | off> (not saved; off = this value again)
+boss.knockbackScale=1
+# one special every specialGapMin..specialGapMax s (each also has its own cooldown)
+boss.specialGapMin=10
+boss.specialGapMax=16
+# phases (fraction of his health): duelist above phase2At, "All hands!" from phase2At, enraged from phase3At
+boss.phase2At=0.60
+boss.phase3At=0.30
+boss.duelist.meleeMultiplier=1.25
+boss.duelist.focusTopDamage=true
+boss.enraged.meleeMultiplier=1.5
+boss.enraged.meleeSpeedBonus=0.3
+# minPhase: 1 = duelist, 2 = all hands, 3 = enraged
+# #13 Chains of the Deep: one player minRange..maxRange away (the farthest first), pulled to the captain
+boss.chains.minPhase=1
+boss.chains.cooldown=25
+boss.chains.windup=1.8
+boss.chains.minRange=8
+boss.chains.maxRange=35
+boss.chains.breakRange=45
+boss.chains.damage=35
+boss.chains.pullPerMetre=1.2
+boss.chains.pullMax=40
+boss.chains.pullUp=4
+boss.chains.shout=Chains of the deep, come here!
+# #14 Reaper's Toll (opens the enraged phase, then every cooldownMin..cooldownMax s): everyone inside the ring at the end of the wind-up
+boss.reaper.minPhase=3
+boss.reaper.windup=2.5
+boss.reaper.radius=15
+boss.reaper.height=6
+boss.reaper.damage=110
+boss.reaper.knockback=24
+boss.reaper.knockUp=8
+boss.reaper.cooldownMin=60
+boss.reaper.cooldownMax=90
+boss.reaper.shout=The reaper takes his toll!
+# #15 Raise the Drowned: countMin..countMax crewmen around him; touching a player = explosion; hit first = they just die
+boss.drowned=r_Drowned Crewman
+boss.drowned.minPhase=2
+boss.drowned.cooldown=45
+boss.drowned.windup=2
+boss.drowned.countMin=3
+boss.drowned.countMax=6
+boss.drowned.spawnRadius=5
+boss.drowned.contactRadius=1.8
+boss.drowned.explodeRadius=4
+boss.drowned.damage=45
+boss.drowned.knockback=10
+boss.drowned.knockUp=4
+boss.drowned.lifetime=30
+boss.drowned.shout=Rise, my drowned lads!
+# #19 Powder Bomb: thrown at a player minRange..maxRange away, flies at speed m/s; full damage at the centre, edgeDamage x at the edge
+boss.bomb.minPhase=1
+boss.bomb.cooldown=20
+boss.bomb.windup=1.5
+boss.bomb.minRange=6
+boss.bomb.maxRange=40
+boss.bomb.speed=18
+boss.bomb.radius=5
+boss.bomb.damage=70
+boss.bomb.edgeDamage=0.5
+boss.bomb.knockback=40
+boss.bomb.knockUp=14
+boss.bomb.shout=Powder keg, lads - duck!
+# "All hands!" (once, at phase2At): countMin..countMax crew board at the rails (boss.allhands.crew = monster list, default the crew list)
+boss.allhands.windup=2.5
+boss.allhands.countMin=4
+boss.allhands.countMax=6
+# boss.allhands.crew=r_Bonecrew Mariner,r_Bonecrew Mutineer
+boss.allhands.shout=All hands! Repel the boarders!
+# grog (enraged, once, at atHealth): windup s drinking, heals heal x his max; interruptDamage x his max taken meanwhile interrupts it
+boss.grog.atHealth=0.20
+boss.grog.windup=3
+boss.grog.heal=0.10
+boss.grog.interruptDamage=0.02
+boss.grog.shout=Grog! Bring me grog!
+# unique loot hook: resources (';' separated) added to his corpse, each with uniqueLootChance (none yet)
+boss.uniqueLoot=
+boss.uniqueLootChance=1
