@@ -723,7 +723,25 @@ def build(refs):
     for path, r in refs.items():
         im = out[path]
         assert im.w >= r["w"] and im.h >= r["h"] and im.w % 4 == 0 and im.h % 4 == 0, (path, im.w, im.h, r)
+        clamp_padding(im, r["w"], r["h"])
     return out
+
+
+def clamp_padding(im, w, h):
+    """Fill the up4 padding outside the declared w x h rect with the last declared column / row (edge clamp).
+    The game tiles 9-slice edges (button matrix 5x5 in an 8x8 file, frame / tab pieces) from the declared sub-rect;
+    with transparent padding every tile seam blended into alpha 0 (bilinear at the sub-rect edge, scaled UI, DXT
+    blocks), which drew a dashed / perforated line along every button and frame border. The 1.0 originals are
+    DXT1 files filled edge to edge; clamping gives the same seamless tiling without changing the declared art."""
+    if w <= 0 or h <= 0 or (w >= im.w and h >= im.h):
+        return
+    for y in range(h):
+        src = im.px[y * im.w + w - 1]
+        for x in range(w, im.w):
+            im.px[y * im.w + x] = list(src)
+    for y in range(h, im.h):
+        for x in range(im.w):
+            im.px[y * im.w + x] = list(im.px[(h - 1) * im.w + x])
 
 
 # ---- brand: "Darkfall Infinite" wordmark / mark / tagline (PIL + the Windows Segoe UI fonts; skipped without PIL) ------
@@ -849,6 +867,10 @@ def check(refs):
 
 
 def main():
+    global TEX_ROOT, OUT_DIR
+    if "--tex-root" in sys.argv:   # write the art into another client's data (e.g. 64bit/Client/data/dev/dfdata/texture/dds/)
+        TEX_ROOT = sys.argv[sys.argv.index("--tex-root") + 1].replace("\\", "/").rstrip("/") + "/"
+        OUT_DIR = TEX_ROOT + "gui/dfui"
     refs = scan_sources()
     if "--check" in sys.argv:
         return 1 if check(refs) else 0
@@ -864,7 +886,8 @@ def main():
         for path in sorted(tex):
             r = refs.get(path, {"w": tex[path].w, "h": tex[path].h})
             f.write("%s\t%d\t%d\t%d\t%d\n" % (path, tex[path].w, tex[path].h, r["w"], r["h"]))
-    write_java(refs)
+    if "--no-java" not in sys.argv:
+        write_java(refs)
     print("wrote %d textures under %s and %s" % (len(tex), OUT_DIR, JAVA_OUT))
     if "--preview" in sys.argv:
         preview(sys.argv[sys.argv.index("--preview") + 1], tex)
