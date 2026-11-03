@@ -24,6 +24,22 @@
  *   -Ddfhost.validate.harvestRange=8 (m)  -Ddfhost.validate.harvestKey=false (true: the harvest node key becomes the matched
  *   .lvl record instead of the client's IU, so one tree is one 50-use counter; off by default until real-client IUs are seen)
  * The source node is only trustworthy while the Frontend refuses src-spoofed records (data/ingress_deny.txt mode=enforce).
+ *
+ * [refusal reply 2026-11-01, live bug report: paperdoll / weapons locked after looting] A refused 4617 cgs was dropped SILENTLY.
+ * The client had already started that skill locally (kcf.a -> loa.e) and registered its session block (s_Use Object:
+ * Block_All_Skills_Except_Movement_Skills, client/skill/s_use object.xml); it ends only on the server's answer. With no answer
+ * the client kept every non-movement skill blocked for the rest of the session (draw / sheathe the weapon, archery, spells, use /
+ * loot) until relog. VPS 2026-11-01: the player pressed F at a corpse, the crosshair hit r_Terrain (static owner since the 10-31 hiv
+ * change), REFUSED use-static at 4986 s, no fight / loot after it, logout 7 min later. Now a refused cgs gets the game's own
+ * "not started" reply - 4628 ikw {SkillType, session id} from the skill owner to its client counterpart, exactly what kcf.d
+ * sends when startSkill fails - and the client aborts the skill (kcf.a(ikw) -> loa.col) and drops the block.
+ *
+ * [confirm-only 2026-11-01] The static rule refused real objects whose type the table does not know (972 unresolved type ids,
+ * ambiguous ids such as water / lava plains read as r_acid, a clan smelter used as r_Smelter). It now refuses only what the index
+ * can CONFIRM is fake (DfStaticObjects.find: FAKE = the area is fully indexed, no unresolved-type record nearby, the wanted type is
+ * one the table resolves, and nothing of that type is within range). When it cannot confirm (UNSURE) the use is allowed and logged
+ * ("ALLOWED unconfirmed", first 20 then every 100th; counted in the report). A use far from any real object of a known type is
+ * still refused.
  */
 import java.util.List;
 import java.util.Locale;
@@ -47,7 +63,7 @@ public final class DfInteractGuard {
     static final int P_CGS = 4617, P_HHJ = 4873;
     static int useObjectSkill = -1;
     static int[] harvestSkills;
-    static long seen, refused, wouldRefuse, errors, keyMatch, keyMiss;
+    static long seen, refused, wouldRefuse, errors, keyMatch, keyMiss, unconfirmed;
     static int lines;
     static boolean announced, warming;
     static long nextReport, reported;
@@ -112,6 +128,7 @@ public final class DfInteractGuard {
                 if (errors <= 5) log("check of " + m.getClass().getName() + " threw " + t + " (allowed)");
             }
             if (why == null) continue;
+            notStarted(m);   // [refusal reply] the client must hear that the skill did not start
             if (drop == null) drop = new boolean[a.length];
             drop[i] = true;
             dropped++;
@@ -243,12 +260,12 @@ public final class DfInteractGuard {
         }
         if ((c.ConfigType & 0x8) == 0 || !reserved(c.TargetObjectGUID) || c.TargetResourceType <= 0) return null;
         float range = use ? STATIC_RANGE : HARVEST_RANGE;
-        DfStaticObjects.Hit h = staticMatch(at, range, c.TargetResourceType, c.IU, c.TargetPosition, false);
+        DfStaticObjects.Hit h = staticMatch(at, range, c.TargetResourceType, c.IU, c.TargetPosition, false, use ? "use-static" : "harvest-static", m);
         if (h == null) {
             return verdict(STATIC, use ? "use-static" : "harvest-static", m, pso, String.format(Locale.ROOT, "no static %s (res %d) within %.0f m of the player at %s (claimed target %s, IU %s)",
                     resName(c.TargetResourceType), c.TargetResourceType, range, v(at), v(c.TargetPosition), c.IU));
         }
-        if (harvest && c.IU != null) {
+        if (harvest && c.IU != null && h.level != null && !h.level.startsWith("(")) {
             boolean match = (c.IU.getObjectGUID() & 0xfffff) == (h.guid & 0xfffff);
             if (match) keyMatch++; else keyMiss++;
             if (keyMatch + keyMiss <= 20) log("harvest key: client IU " + c.IU + (match ? " = " : " != ") + "record " + h + (HARVEST_KEY && !match ? " -> key replaced" : ""));
@@ -272,7 +289,7 @@ public final class DfInteractGuard {
                 || h.hXS == SFContextConstants$ContextCommandTypes.OPEN_CLAN_ACCOUNT.ordinal() || h.hXS == SFContextConstants$ContextCommandTypes.OPEN_LOCAL_SAFE.ordinal();
         if (bankCommand && !bank(h.ResourceType))
             return verdict(STATIC, "bank-static", m, pso, "command " + h.hXS + " on " + resName(h.ResourceType) + " (res " + h.ResourceType + "), not a bank");
-        DfStaticObjects.Hit hit = staticMatch(at, STATIC_RANGE, h.ResourceType, h.bp, h.Position, bankCommand);
+        DfStaticObjects.Hit hit = staticMatch(at, STATIC_RANGE, h.ResourceType, h.bp, h.Position, bankCommand, "bank-static", m);
         if (hit == null)
             return verdict(STATIC, "bank-static", m, pso, String.format(Locale.ROOT, "no static %s (res %d) within %.0f m of the player at %s (claimed %s)",
                     resName(h.ResourceType), h.ResourceType, STATIC_RANGE, v(at), v(h.Position)));
@@ -298,25 +315,31 @@ public final class DfInteractGuard {
 
     /**
      * The static record of type {@code res} within {@code range} m of the player: the one whose .lvl guid matches the client's
-     * key, else the one nearest to the claimed target point. Null when there is none. No index (data missing) = allow (a dummy hit).
+     * key, else the one nearest to the claimed target point. Null ONLY when the index confirms there is none (refuse); no index
+     * (data missing) or an unconfirmable case (unresolved types nearby, type unknown to the table, index loading) = allow (a dummy
+     * hit whose level is "(...)").
      */
-    static DfStaticObjects.Hit staticMatch(SFVector3 at, float range, int res, SFGUID key, SFVector3 target, boolean bankOnly) {
-        DfStaticObjects idx = DfStaticObjects.get();
+    static DfStaticObjects.Hit staticMatch(SFVector3 at, float range, int res, SFGUID key, SFVector3 target, final boolean bankOnly, String rule, SFMessageBase m) {
+        final DfStaticObjects idx = DfStaticObjects.get();
         if (idx == null) {
             DfStaticObjects.Hit h = new DfStaticObjects.Hit();
             h.level = "(no index)";
             return h;
         }
-        List<DfStaticObjects.Hit> hits = idx.near(at.x, at.y, at.z, range);
-        DfStaticObjects.Hit best = null;
-        float bd = Float.MAX_VALUE;
-        for (DfStaticObjects.Hit h : hits) {
-            if (!matches(h.res, res) || (bankOnly && !bank(h.res))) continue;
-            if (key != null && (key.getObjectGUID() & 0xfffff) == (h.guid & 0xfffff)) return h;
-            float d = target == null ? h.dist : (float) Math.sqrt((h.x - target.x) * (h.x - target.x) + (h.y - target.y) * (h.y - target.y) + (h.z - target.z) * (h.z - target.z));
-            if (d < bd) { bd = d; best = h; }
-        }
-        return best;
+        DfStaticObjects.Verdict v = idx.find(at.x, at.y, at.z, range, res, key == null ? -1 : key.getObjectGUID() & 0xfffff,
+                target == null ? null : new float[] { target.x, target.y, target.z }, new DfStaticObjects.ResMatch() {
+                    public boolean matches(int objRes, int want) {
+                        return (!bankOnly || bank(objRes)) && (DfInteractGuard.matches(objRes, want) || idx.related(objRes, want));
+                    }
+                });
+        if (v.hit != null || v.unsure == null) return v.hit;
+        unconfirmed++;
+        if (unconfirmed <= 20 || unconfirmed % 100 == 0)
+            log(String.format(Locale.ROOT, "ALLOWED unconfirmed %s (#%d): %s/%d from %s, %s (res %d) within %.0f m of %s not in the index, but %s",
+                    rule, unconfirmed, m.getClass().getName(), m.caC(), m.cC(), resName(res), res, range, v(at), v.unsure));
+        DfStaticObjects.Hit h = new DfStaticObjects.Hit();
+        h.level = "(unconfirmed)";
+        return h;
     }
 
     static String resName(int res) {
@@ -324,6 +347,35 @@ public final class DfInteractGuard {
             return hsj.bvJ().getName(res);
         } catch (Throwable t) {
             return "res " + res;
+        }
+    }
+
+    // ------------------------------------------------------------------ [refusal reply]
+
+    static long notStartedSent, notStartedFailed;
+
+    /** A refused 4617 skill start: the game's 4628 ikw "not started" reply (kcf.d), so the client ends its local skill session. */
+    static void notStarted(SFMessageBase m) {
+        if (!(m instanceof cgs)) return;
+        try {
+            cgs c = (cgs) m;
+            if (c.SkillType <= 0 || c.hQ <= 0) return;   // the client handler ignores these anyway
+            kof o = jej.gcl == null || m.alC() == null ? null : jej.gcl.br(m.alC());
+            beo p = o == null ? null : playerOf(o);
+            // only to the sender's OWN client: a foreign cgs (A names B's player) must never make the server end B's skill
+            if (p == null || p.Kw() == null || clientNode(p.Kw()) != m.cC().getNodeID()) return;
+            kcf k = p.aty();
+            if (!(k instanceof hdb) || ((hdb) k).boz() == null) { notStartedFailed++; return; }
+            drx owner = k.bWI();
+            exv md = owner.getMessageDelegator();
+            ikw r = (ikw) md.a(4628, owner.getGUID(), ((hdb) k).boz());
+            r.SkillType = c.SkillType;
+            r.hQ = c.hQ;
+            md.w(r);
+            notStartedSent++;
+        } catch (Throwable t) {
+            notStartedFailed++;
+            if (notStartedFailed <= 5) log("not-started reply failed: " + t);
         }
     }
 
@@ -343,7 +395,8 @@ public final class DfInteractGuard {
 
     public static String report() {
         DfStaticObjects s = DfStaticObjects.get();
-        return "validate: checked " + seen + " client messages, refused " + refused + ", would refuse " + wouldRefuse + ", errors " + errors
+        return "validate: checked " + seen + " client messages, refused " + refused + ", allowed unconfirmed " + unconfirmed + " (not-started replies " + notStartedSent
+                + (notStartedFailed > 0 ? ", failed " + notStartedFailed : "") + "), would refuse " + wouldRefuse + ", errors " + errors
                 + ", harvest keys matched " + keyMatch + " / missed " + keyMiss + (s == null ? "" : "; " + s.report());
     }
 }

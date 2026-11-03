@@ -1,0 +1,25 @@
+# Darkfall Infinite - official patch source, LAUNCHER SELF-UPDATE ONLY (https://<VPS>:21443/patch/launcher/), 2026-11-01.
+# The old 32-bit main server's certificate (the pin built into the launchers); the 32-bit game server stays stopped.
+# Install: /opt/dfi-officialpatch/{official_patch_https.py,patchroot/launcher,secrets/tls_cert.pem,secrets/tls_key.pem}, owner dfi.
+# Before the old 32-bit main server (dfi.service) is started again: systemctl disable --now dfi-officialpatch (it needs 21443).
+[Unit]
+Description=Darkfall Infinite official patch source (launcher self-update, HTTPS 21443)
+After=network-online.target
+Wants=network-online.target
+Conflicts=dfi.service
+
+[Service]
+User=dfi
+Group=dfi
+WorkingDirectory=/opt/dfi-officialpatch
+ExecStart=/usr/bin/python3 -I /opt/dfi-officialpatch/official_patch_https.py --root /opt/dfi-officialpatch/patchroot --cert /opt/dfi-officialpatch/secrets/tls_cert.pem --key /opt/dfi-officialpatch/secrets/tls_key.pem --port 21443
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadOnlyPaths=/opt/dfi-officialpatch
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -64,7 +64,7 @@ core = L.core
 
 OFFICIAL_URL = official_host.url(21443, "/patch/")          # the official VPS web gate (/patch/ = the published, signed base)
 OFFICIAL_PIN = "612D2688C6ADADC1E0E289A0FD7387696CC52FA1E6683055B2FAC8BBF89571B6"
-USER_AGENT = "DarkfallInfiniteLauncher/1.2.0"
+USER_AGENT = "DarkfallInfiniteLauncher/1.2.1"
 CLIENT_PROTOCOL = 1048          # [1.1.7] the game protocol of the official client this launcher plays
 DELIVERY_LEVEL = 2              # [1.1.7] delivery rules this launcher knows (2 = version matching + per-server file lists)
 MAX_MANIFEST = 256 * 1024 * 1024

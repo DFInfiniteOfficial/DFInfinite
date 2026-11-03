@@ -5,6 +5,8 @@ r"""Darkfall Infinite - the owner's OFFICIAL SIGNING tool (Ed25519). Runs on the
   python -I ...\dfi_sign.py stage-extras [--root DIR]                                build the extra official files the base ships (see below)
   python -I ...\dfi_sign.py publish-launcher --dist DIR --version 1.1.0 [--patchroot DIR]   publish + sign a launcher build
   python -I ...\dfi_sign.py sign-client64 --patchroot DIR                              sign a 64-bit patch root (publish_client64.py)
+  python -I ...\dfi_sign.py fingerprint-client64 --patchroot DIR                        [1.2.1] only the version fingerprint of an
+                                                                                     already signed 64-bit manifest (manifest untouched)
   python -I ...\dfi_sign.py verify [--patchroot DIR]                                 check every signature with the built-in public key
 
 Key: <secrets>\official_signing_key.json (DFI_SECRETS_DIR, default <workspace>\local\secrets; {"seed": 64 hex, "public": 64 hex}; git-ignored). BACK IT UP OFFLINE
@@ -97,7 +99,7 @@ def sign_base(patchroot, seed):
     hist = os.path.join(patchroot, "history")
     if os.path.isdir(hist):
         for n in sorted(os.listdir(hist)):
-            if n.startswith("manifest_") and n.endswith(".json") and not n.endswith(".sig.json"):
+            if n.startswith("manifest_") and n.endswith(".json") and not n.endswith(".sig.json") and                     n != "manifest_fingerprint.json":       # [1.2.1] the 64-bit fingerprint is not a manifest
                 p = os.path.join(hist, n)
                 if not os.path.isfile(p[:-5] + ".sig.json"):
                     with open(p, "rb") as f:
@@ -212,11 +214,16 @@ def publish_launcher(dist, patchroot, version, seed, exe="DarkfallInfiniteLaunch
 
 def verify_all(patchroot, keys=None):
     bad = 0
+    # [2026-11-01] the history list alone is conditional (before, a patch root without history\ - the launcher-only official
+    # patch root - checked nothing and printed nothing)
     for p in ([os.path.join(patchroot, "manifest.json"), os.path.join(patchroot, "launcher", "manifest.json")] +
-              [os.path.join(patchroot, "history", n) for n in sorted(os.listdir(os.path.join(patchroot, "history")))
-               if n.startswith("manifest_") and n.endswith(".json") and not n.endswith(".sig.json")]
-              if os.path.isdir(os.path.join(patchroot, "history")) else []):
+              ([os.path.join(patchroot, "history", n) for n in sorted(os.listdir(os.path.join(patchroot, "history")))
+                if n.startswith("manifest_") and n.endswith(".json") and not n.endswith(".sig.json")]
+               if os.path.isdir(os.path.join(patchroot, "history")) else [])):
         if not os.path.isfile(p):
+            continue
+        if os.path.basename(p) == "manifest_fingerprint.json":
+            bad += verify_fingerprint(patchroot, keys)
             continue
         kind = "launcher" if os.path.basename(os.path.dirname(p)) == "launcher" else "base-manifest"
         try:
@@ -243,9 +250,34 @@ def verify_all(patchroot, keys=None):
     return bad
 
 
+def verify_fingerprint(patchroot, keys=None):
+    """[1.2.1] history/manifest_fingerprint.json: signed (kind client64-fingerprint) and naming exactly manifest.json."""
+    import dfi_client64 as C64
+    p = os.path.join(patchroot, *C64.FP_FILE.split("/"))
+    try:
+        with open(p, "rb") as f:
+            data = f.read()
+        with open(os.path.join(patchroot, *C64.FP_SIG.split("/")), "r", encoding="utf-8") as f:
+            sig = json.load(f)
+        fp = C64.check_fingerprint(data, sig, keys)
+        with open(os.path.join(patchroot, "manifest.json"), "rb") as f:
+            raw = f.read()
+        if hashlib.sha256(raw).hexdigest() != fp["manifest_sha256"]:
+            raise DC.Refused("stale: it names manifest %s, manifest.json is %s (run fingerprint-client64)"
+                             % (fp["manifest_sha256"][:16], hashlib.sha256(raw).hexdigest()[:16]))
+        v = str(json.loads(raw.decode("utf-8")).get("version", ""))
+        if v != fp["version"]:
+            raise DC.Refused("stale: version %s, manifest.json is %s" % (fp["version"], v))
+        print("ok    %s  (%s %s, manifest %s)" % (p, C64.FP_KIND, fp["version"], fp["manifest_sha256"][:16]))
+        return 0
+    except (OSError, ValueError, DC.Refused) as ex:
+        print("FAIL  %s: %s" % (p, ex))
+        return 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["keygen", "sign-base", "sign-client64", "stage-extras", "publish-launcher", "verify"])
+    ap.add_argument("cmd", choices=["keygen", "sign-base", "sign-client64", "fingerprint-client64", "stage-extras", "publish-launcher", "verify"])
     ap.add_argument("--key", default=KEY_FILE)
     ap.add_argument("--root", default=ROOT)
     ap.add_argument("--patchroot", default=None)
@@ -263,6 +295,10 @@ def main(argv=None):
         import publish_client64
         if not publish_client64.sign(pr, a.key):
             return 1
+    elif a.cmd == "fingerprint-client64":           # [1.2.1] the fingerprint only (the signed manifest is not touched)
+        import publish_client64
+        fp = publish_client64.write_fingerprint(pr, load_key(a.key))
+        print("signed %s: %s, manifest sha256 %s" % ("history/manifest_fingerprint.json", fp["version"], fp["manifest_sha256"]))
     elif a.cmd == "stage-extras":
         print("staged: %s" % ", ".join(stage_extras(a.root)))
     elif a.cmd == "publish-launcher":

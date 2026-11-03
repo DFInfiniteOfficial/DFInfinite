@@ -18,7 +18,9 @@ Paths in the package are relative to the workspace's 64bit folder (--source), so
 
 The patch root (default 64bit\Client\Publish\patchroot; a 64-bit server's web gate serves it under /patch/, patchRoot=):
   manifest.json, manifest.sig.json (kind client64-manifest, the OFFICIAL key), files\<path> (copies; not with --no-copy),
-  packs\ (small files bundled), history\manifest_<version>.json (+ .sig.json)
+  packs\ (small files bundled), history\manifest_<version>.json (+ .sig.json),
+  history\manifest_fingerprint.json + .sig.json ([1.2.1] version + SHA-256 of manifest.json, kind client64-fingerprint, the
+  OFFICIAL key: launchers 1.2.1+ fetch only this at PLAY; written with every signature, removed when the manifest is unsigned)
 Signing needs the official key (dfi_sign.KEY_FILE in DFI_SECRETS_DIR) or --key FILE; without a key the manifest is left
 unsigned and every launcher refuses it.
 """
@@ -243,10 +245,40 @@ def load(path):
         return None
 
 
+def drop_fingerprint(pr):
+    """Remove the fingerprint (+ signature): it must never name another manifest than manifest.json."""
+    for rel in (C64.FP_FILE, C64.FP_SIG):
+        p = os.path.join(pr, *rel.split("/"))
+        if os.path.isfile(p):
+            os.remove(p)
+
+
+def write_fingerprint(pr, seed):
+    """[1.2.1] history/manifest_fingerprint.json (+ .sig.json, kind client64-fingerprint) for the patch root's manifest.json.
+    The manifest's own signature is checked first (with the public half of seed): a fingerprint never vouches for bytes the
+    official key did not sign. Returns the fingerprint dict."""
+    import dfi_sign
+    with open(os.path.join(pr, "manifest.json"), "rb") as f:
+        raw = f.read()
+    with open(os.path.join(pr, "manifest.sig.json"), "r", encoding="utf-8") as f:
+        msig = json.load(f)
+    DC.verify_signed(raw, msig, C64.KIND, [dfi_sign.ed25519.public_key(seed).hex()])
+    data = C64.make_fingerprint(raw)
+    fp = os.path.join(pr, *C64.FP_FILE.split("/"))
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    sig = DC.make_signature(seed, data, C64.FP_KIND, json.loads(data.decode("utf-8"))["version"])
+    with open(fp + ".next", "wb") as f:                     # both files replaced together (signature first)
+        f.write(data)
+    dfi_sign.write_json(os.path.join(pr, *C64.FP_SIG.split("/")), sig)
+    os.replace(fp + ".next", fp)
+    return json.loads(data.decode("utf-8"))
+
+
 def sign(pr, key_file):
     import dfi_sign
     if not os.path.isfile(key_file):
         print("NOTE: no signing key at %s - manifest NOT signed; launchers refuse an unsigned 64-bit package" % key_file)
+        drop_fingerprint(pr)
         return False
     seed = dfi_sign.load_key(key_file)
     m = os.path.join(pr, "manifest.json")
@@ -256,6 +288,8 @@ def sign(pr, key_file):
     if os.path.isfile(h):
         dfi_sign.sign_file(seed, h, C64.KIND, v)
     print("signed manifest.json (%s, key %s)" % (C64.KIND, os.path.basename(key_file)))
+    fp = write_fingerprint(pr, seed)
+    print("signed %s (%s %s, manifest sha256 %s)" % (C64.FP_FILE, C64.FP_KIND, fp["version"], fp["manifest_sha256"][:16]))
     return True
 
 
@@ -335,6 +369,7 @@ def publish(source=DEFAULT_SOURCE, pointer=DEFAULT_POINTER, patchroot=DEFAULT_PA
         log("packs: %d pack(s), %d members, %s" % (new["packs"]["count"], new["packs"]["members"], pl.human(new["packs"]["bytes"])))
     pl.dump_manifest(new, nxt)
     shutil.copyfile(nxt, os.path.join(pr, "history", "manifest_%s.json" % version))
+    drop_fingerprint(pr)                         # [1.2.1] the old fingerprint names the old manifest (sign() writes the new one)
     os.replace(nxt, cur)
     log("PUBLISHED %s: %d files, %s" % (version, new["file_count"], pl.human(new["total_size"])))
     if copy and old:

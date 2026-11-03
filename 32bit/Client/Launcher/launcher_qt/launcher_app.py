@@ -37,7 +37,7 @@ from widgets import (C, SHADOW, AnimButton, DarkDialog, FieldLabel, MessageDialo
                      TitleBar, ToggleSwitch, asset, font, label, mix, paint_shadow_frame, qc, set_error, stylesheet)
 
 APP_TITLE = "Darkfall Infinite"
-APP_VERSION = "1.2.0"
+APP_VERSION = "1.2.1"
 EARLY_EXIT_S = 10              # [1.1.1] a client that stops with an error within this many seconds gets the diagnosis dialog
 TAGLINE = "Darkfall is Now Forever"
 W, H = 1040, 690
@@ -685,6 +685,14 @@ class AdvancedDrawer(QFrame):
         self.lay = main_lay
         self.lay.addWidget(self.dev)
         self.dev.setVisible(False)
+        # (2026-11-01) credits for the Modern client's upscalers (NVIDIA RTX SDKs licence: credit DLSS in the about / credits;
+        # AMD FSR 2: MIT notice). The full notices ship as THIRD_PARTY_NOTICES.txt next to the Modern client (DFMirror.exe).
+        self.lay.addSpacing(10)
+        self.lay.addWidget(FieldLabel("Credits"))
+        self.lay.addWidget(label("The Modern client uses NVIDIA DLSS and AMD FidelityFX Super Resolution 2 (FSR 2). "
+                                 "NVIDIA, the NVIDIA logo and NVIDIA DLSS are trademarks and/or registered trademarks of "
+                                 "NVIDIA Corporation in the U.S. and other countries. AMD FidelityFX Super Resolution 2: "
+                                 "Copyright (c) 2022-2023 Advanced Micro Devices, Inc., MIT licence.", "hint", True))
         self.lay.addStretch(1)
         foot = QHBoxLayout()
         foot.setContentsMargins(26, 8, 20, 16)
@@ -2012,7 +2020,10 @@ class LauncherWindow(QWidget):
 
         def cb(snap):
             self.sync_snap = snap
-        job = (lambda: X.sync_client64(s, a, x64, cb, cancel, verify)) if x64 else (lambda: D.sync_server(s, a, cb, cancel, verify, req))
+        # [1.2.1] the manifest SHA-256 the server's status names: a stale fingerprint (another manifest) means the full check
+        exp = str((getattr(self, "server_x64", None) or {}).get("base_sha256") or "")
+        job = ((lambda: X.sync_client64(s, a, x64, cb, cancel, verify, expect_sha=exp)) if x64
+               else (lambda: D.sync_server(s, a, cb, cancel, verify, req)))
         self.worker.run(job, lambda r: self._sync_done(r, None, on_ok, on_fail), lambda ex: self._sync_done(None, ex, on_ok, on_fail))
 
     def install_base(self):
