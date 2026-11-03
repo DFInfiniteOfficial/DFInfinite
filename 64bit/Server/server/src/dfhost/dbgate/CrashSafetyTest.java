@@ -403,6 +403,14 @@ public final class CrashSafetyTest {
             cw = batch(msgs, table, out, in, 4, new int[] {2, 3}, new long[] {1006L, 1002L}, new Object[] {iyj, null});
             check("T12 gate: next batch after the failures works (no wedge)", cw != null && cw[0] == 0 && cw[1] == 0
                     && h.objectStore().get(1006L) != null && h.objectStore().get(1002L) == null);
+            // [security pass 2 2026-11-01, SEC-07] a batch that MIXES deletes and writes (DfConsumeWrite: consumed pending records + the
+            // character they were merged into) is all-or-nothing: the write fails (no data) -> the delete is undone too
+            cw = batch(msgs, table, out, in, 5, new int[] {3, 2}, new long[] {1006L, 1007L}, new Object[] {null, null});
+            check("T12 gate (SEC-07): mixed delete + failing write -> both cW=1, the deleted record is still there",
+                    cw != null && cw[0] == 1 && cw[1] == 1 && h.objectStore().get(1006L) != null && h.objectStore().get(1007L) == null);
+            cw = batch(msgs, table, out, in, 6, new int[] {3, 3, 2}, new long[] {1006L, 1999L, 1007L}, new Object[] {null, null, iyj});
+            check("T12 gate (SEC-07): mixed deletes + write ok -> deleted (missing one = 2) and written in one commit",
+                    cw != null && cw[0] == 0 && cw[1] == 2 && cw[2] == 0 && h.objectStore().get(1006L) == null && h.objectStore().get(1007L) != null);
         } finally {
             so.close();
         }

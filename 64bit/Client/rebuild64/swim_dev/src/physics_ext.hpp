@@ -103,6 +103,27 @@ public:
     // Unrotated StaticScheme spheres of a body whose Body::spheres a module keeps oriented (boats, 0133d640); nullptr
     // = Body::spheres are local. Set by the boat module, read by the platform module (other bodies as obstacles).
     std::function<const std::vector<ph::Sphere>*(const ph::Body&)> unrotatedSpheres;
+    // SFCollisionDetector (world +0x15c) +4: when set, the pair filter 013d9160 lets every dynamic type block (characters,
+    // mounts, small boats, wildlife, monsters). 0 at construction (012e4890 [D]); PhysicsSystemModifyRequest 0x8b mask 8
+    // DoDynamicVsDynamicCollision writes it (01333520 [D]; the client sends 1); 013dffc0 saves / sets 1 / restores it.
+    bool includeDynamics=false;
+    // Attachment chain test (visual relations, Host::attachedParent): true when one body hangs below the other (rider and
+    // mount, captain and hull). Such pairs never block each other [I: the original keeps attached children out of the
+    // parent's pairs, COOB +0x20/+0x38, not traced]; without it a mount would be blocked by its own rider.
+    bool related(uint64_t a,uint64_t b)const{
+        if(a==b)return true;if(!host_.attachedParent)return false;
+        for(uint64_t g=a,n=0;g && n<16;++n){g=host_.attachedParent(g);if(g==b)return true;}
+        for(uint64_t g=b,n=0;g && n<16;++n){g=host_.attachedParent(g);if(g==a)return true;}
+        return false;
+    }
+    // World spheres (centre, radius) of a body as a collision object at its current pose: the StaticScheme spheres (the
+    // unrotated template for boats) turned by its rotation, as the platform module offers them to the sweep.
+    std::vector<ph::Sphere> worldSpheres(const ph::Body& b)const{
+        const std::vector<ph::Sphere>* local=unrotatedSpheres?unrotatedSpheres(b):nullptr;const auto& s=local?*local:b.spheres;
+        std::vector<ph::Sphere> out;out.reserve(s.size());const ph::V3 p=ph::fvec(b.cur);
+        for(const auto& x:s)out.push_back({ph::add(p,ph::rotate(b.rotation,x.c)),x.r});
+        return out;
+    }
     template<class M> M* module(){for(auto& m:modules_)if(auto* p=dynamic_cast<M*>(m.get()))return p;return nullptr;}
     const ph::swimdev::WaterQueryStats& waterStats()const{return waterStats_;}
 private:

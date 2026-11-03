@@ -7,6 +7,12 @@
 #include "misc_physics.hpp"
 #include "mw_core.hpp"
 #include "proxy_structs.gen.hpp"
+#include <algorithm>
+#include <cctype>
+#include <cmath>
+#include <cstring>
+#include <fstream>
+#include <iterator>
 #include <map>
 #include <string>
 #include <unordered_map>
@@ -160,7 +166,8 @@ private:
         if(m&1)s.gravity=vec(k.cww);                                   // Gravity                      sim +0x08
         if(m&2)s.step=static_cast<double>(k.hiv);                      // ConstantTimeStepValue        sim +0x20 (double)
         if(m&4){sys_.useInterpolation=k.fin;if(!k.fin)report(r.id+0x40000u,r.name(),"UseInterpolation = 0 (sim +0x1c, 0133c740 render interpolation) is not modelled");}
-        if(m&8){sys_.dynamicVsDynamic=k.hiw;if(k.hiw)report(r.id+0x80000u,r.name(),"DoDynamicVsDynamicCollision = 1 (collision manager +4): the port sweeps dynamics against static objects only");}
+        if(m&8){sys_.dynamicVsDynamic=k.hiw;ext_.includeDynamics=k.hiw;   // DoDynamicVsDynamicCollision -> SFCollisionDetector +4 (01333520 [D])
+            logInfo("Physics",std::string("DoDynamicVsDynamicCollision = ")+(k.hiw?"1: characters, mounts, wildlife and monsters block each other":"0: only static and blocking dynamic types block"));}
         if(m&0x10){sys_.enableSimulation=k.hiA;if(!k.hiA)report(r.id+0x100000u,r.name(),"EnablePhysicsSimulation = 0 (sim +0: 0133bb20 runs no step) is not honoured");}
         if(m&0x20){sys_.enableDynamics=k.hiB;if(!k.hiB)report(r.id+0x200000u,r.name(),"EnableDynamics = 0 (sim +1: 0133d9e0 runs the animated pass only) is not honoured");}
         if(m&0x40){sys_.enableAnimated=k.hiC;if(!k.hiC)report(r.id+0x400000u,r.name(),"EnableAnimated = 0 (sim +2) is not honoured");}
@@ -305,15 +312,109 @@ private:
         if(m&2)b->type=static_cast<uint32_t>(k.krk);                   // dynamics +0xa4
         return 0;
     }
-    // ---------------- 0x578 hal SFPhysicsSwapCollisionSchemesRequest, 01335990 [G] -> response 0x579 oc (Java 5385)
-    // Native: +0x30 ForceCollisionSchemeSwap (hQm), +0x34 NewAnimatedInfluenceCollisionSchemeName (hQp), +0x50
-    // NewDynamicCollisionSchemeName (hQo), +0x6c NewStaticCollisionSchemeName (hQn).
+    // ---------------- 0x578 hal SFPhysicsSwapCollisionSchemesRequest, 01335990 [D] -> response 0x579 oc (Java 5385)
+    // Native: +0x30 ForceCollisionSchemeSwap (hQm), +0x34 animated influence scheme (hQp, Java always "dummy.sfc"), +0x50
+    // hQo, +0x6c hQn (the static / dynamic names of collisionschemeinfolist.xml: crouch, rest, dead, mount dead).
+    // 01335990: object lookup (-5), the three schemes loaded through 01296b20 (a failure: result -5, IS 0), a non-forced
+    // swap must pass the fit test 01334800 (else result -1, IS 0), schemes equal to the current ones: IS 1 only, else the
+    // object leaves and re-enters the simulation (0133bfd0 / 0133c4b0) with the new schemes, IS 1.
+    // Port: one sphere set per body (the StaticScheme spheres, used for the sweep and as an obstacle), so the hQn
+    // spheres replace Body::spheres (hQn = hQo for every swap mapping except Standing, whose static and dynamic files
+    // hold the same spheres). Mesh (AABB tree) schemes are not body shapes in this port: acknowledged, spheres kept.
+    struct SchemeFile {enum Status {ok,missing,mesh} status=missing;std::vector<Sphere> spheres;};
+    std::map<std::string,SchemeFile> schemes_;
+    static std::string lower(std::string s){for(auto& c:s)c=static_cast<char>(std::tolower(static_cast<unsigned char>(c)));return s;}
+    // 01296b20 for a sphere / sphere collection file of collision/partial (layouts: tools/compile_actor_collision.py).
+    const SchemeFile& scheme(const std::string& rawName){
+        const std::string name=lower(rawName);
+        if(const auto it=schemes_.find(name);it!=schemes_.end())return it->second;
+        SchemeFile f;
+        if(schemes_.size()<512 && !name.empty() && name.find_first_of("/\\:")==std::string::npos && name[0]!='.'){
+            if(name=="dummy.sfc" || name.find("sfdummycollisionscheme")!=std::string::npos)f.status=SchemeFile::mesh;   // no spheres: nothing to apply
+            else if(name.find("sfaabbtreecollisionscheme")!=std::string::npos)f.status=SchemeFile::mesh;
+            else{
+                std::ifstream in(dataRoot()/"collision"/"partial"/name,std::ios::binary);
+                const std::vector<unsigned char> raw((std::istreambuf_iterator<char>(in)),std::istreambuf_iterator<char>());
+                const auto f32=[&](size_t at){float v=0.0f;std::memcpy(&v,raw.data()+at,4);return v;};
+                const auto good=[](const Sphere& x){return std::isfinite(x.c[0])&&std::isfinite(x.c[1])&&std::isfinite(x.c[2])&&std::isfinite(x.r)&&x.r>=0.0f;};
+                if(raw.size()==19 && raw[0]==0xc5 && raw[1]==2 && raw[2]==0){Sphere x{{f32(3),f32(7),f32(11)},f32(15)};if(good(x)){f.spheres.push_back(x);f.status=SchemeFile::ok;}}
+                else if(raw.size()>=7 && raw[0]==0xc5 && raw[1]==0xb && raw[2]==0){
+                    uint32_t n=0;std::memcpy(&n,raw.data()+3,4);
+                    if(n>0 && n<=4096 && raw.size()==7+16ull*n){bool all=true;
+                        for(uint32_t q=0;q<n;++q){const size_t o=7+16ull*q;Sphere x{{f32(o),f32(o+4),f32(o+8)},f32(o+12)};all=all&&good(x);f.spheres.push_back(x);}
+                        f.status=all?SchemeFile::ok:SchemeFile::missing;if(!all)f.spheres.clear();}
+                }else if(!raw.empty())f.status=SchemeFile::mesh;   // another scheme kind: loaded by the original, no port shape
+            }
+        }
+        return schemes_.emplace(name,std::move(f)).first->second;
+    }
+    // 01334800 canInsertCollScheme [D structure, G details]: the new scheme at the object's pose (rotated, 125e0b0) against
+    // every enabled collision object of the sphere trees near it (+0x14c / +0x164, types 0x1001e dropped, the object
+    // itself skipped). It FAILS only for something ABOVE a new sphere: an obstacle sphere whose centre is higher than the
+    // new sphere's centre and that overlaps it ((ra+rb)^2 >= d^2), or a triangle touching it whose centroid is higher and
+    // whose normal faces down (dot(n, up) < -0.01). Floors and walls never refuse a swap; a ceiling refuses standing up.
+    // The object's own collision off (COOB +0x2d) = always fits. [I: the triangle query is the exact sphere distance.]
+    bool fits(const Body& self,const std::vector<Sphere>& local){
+        if(!self.collisionEnabled)return true;
+        std::vector<Sphere> mine;const V3 p=fvec(self.cur);
+        for(const auto& x:local)mine.push_back({add(p,rotate(self.rotation,x.c)),x.r});
+        std::array<float,6> box{1e30f,1e30f,1e30f,-1e30f,-1e30f,-1e30f};
+        for(const auto& x:mine)for(size_t a=0;a<3;++a){box[a]=std::min(box[a],x.c[a]-x.r-0.01f);box[a+3]=std::max(box[a+3],x.c[a]+x.r+0.01f);}
+        constexpr uint32_t kSkipTypes=0x1001e;   // 012e92e0(0x1001e): liquid, waterfall, river, tombstone, targetable non collider
+        bool blocked=false;
+        const auto spheresAbove=[&](const std::vector<Sphere>& other){
+            for(const auto& o:other)for(const auto& x:mine){
+                if(!(o.c[1]>x.c[1]))continue;const V3 d=sub(o.c,x.c);const float rr=o.r+x.r;if(rr*rr>=dot(d,d))blocked=true;}
+        };
+        ext_.scene().query(box,[&](const StaticObject& o){
+            if(blocked || !o.enabled || !o.shape || (o.physicsType&kSkipTypes))return;
+            if(o.shape->mesh){
+                for(const auto& x:mine){
+                    const V3 lc=o.toLocal(sub(x.c,fvec(o.fixed)));const float g=x.r+0.01f;
+                    o.shape->mesh->query({lc[0]-g,lc[1]-g,lc[2]-g,lc[0]+g,lc[1]+g,lc[2]+g},[&](uint32_t item){
+                        if(blocked)return;std::array<V3,3> t{};if(!o.shape->mesh->triangle(item,t))return;
+                        if(length(sub(lc,closestOnTriangle(lc,t[0],t[1],t[2])))>x.r)return;
+                        const V3 centroid=o.worldPoint(mul(add(add(t[0],t[1]),t[2]),1.0f/3.0f));if(!(centroid[1]>x.c[1]))return;
+                        V3 n{0.0f,1.0f,0.0f};float pd=0.0f;if(!planeOf(t,n,pd))n={0.0f,1.0f,0.0f};n=normalize(o.toWorldDir(n));   // 01431380, up when degenerate
+                        if(-0.01f>dot(n,kUp))blocked=true;
+                    });
+                }
+            }else{std::vector<Sphere> w;for(const auto& q:o.shape->spheres)w.push_back({o.worldPoint(q.c),q.r});spheresAbove(w);}
+        });
+        for(const auto& [g,b]:ext_.sim().bodies()){
+            if(blocked)break;
+            if(g==self.guid || !b.collisionEnabled || (b.type&kSkipTypes) || ext_.related(self.guid,g))continue;
+            spheresAbove(ext_.worldSpheres(b));
+        }
+        return !blocked;
+    }
     int32_t schemeSwap(const Record& r){
-        const auto k=px::P1400_hal::from(r);
+        const auto k=px::P1400_hal::from(r);const std::string sn=k.hQn.value_or(std::string()),dn=k.hQo.value_or(std::string());
         px::P1401_oc o;o.ada=k.ada;o.ckF=uint64_t{0};o.pt=k.GUID;o.IS=false;
-        if(!exists(k.bT)){o.cW=-5;ext_.host().post(o.to());return -5;}
-        report(r.id,r.name(),"collision scheme swap acknowledged (IS = 1) but not applied: no scheme loader (01296b20) in the port; the fit test 01334800 of a non-forced swap is not evaluated");
-        o.IS=true;o.cW=0;ext_.host().post(o.to());return 0;
+        const auto answer=[&](int32_t result,bool swapped){o.cW=result;o.IS=swapped;ext_.host().post(o.to());return result;};
+        if(!exists(k.bT))return answer(-5,false);
+        Body* b=ext_.sim().body(k.bT);   // an existing dynamics body only: a swap never creates one (ensureBody would start simulating it)
+        if(!b || (ext_.unrotatedSpheres && ext_.unrotatedSpheres(*b))){   // a static object / a boat hull (oriented spheres): no body shape to swap
+            report(r.id,r.name(),"collision scheme swap of a static object or boat hull: acknowledged (IS = 1), no port body shape to change");
+            return answer(0,true);
+        }
+        const auto& st=scheme(sn);const auto& dy=scheme(dn);
+        if(st.status==SchemeFile::missing){report(r.id+0x10000u,r.name(),"SFPhysicsSwapCollisionSchemesRequest: Could not load the static scheme to swap to: "+sn);return answer(-5,false);}
+        if(dy.status==SchemeFile::missing){report(r.id+0x20000u,r.name(),"SFPhysicsSwapCollisionSchemesRequest: Could not load the dynamic scheme to swap to: "+dn);return answer(-5,false);}
+        if(st.status!=SchemeFile::ok){report(r.id+0x30000u,r.name(),"mesh / dummy collision scheme ("+sn+") is not a body shape in the port: acknowledged (IS = 1), spheres kept");return answer(0,true);}
+        if(!k.hQm && !fits(*b,st.spheres)){
+            logInfo("Physics","collision scheme swap of "+std::to_string(b->guid)+" to "+sn+" refused: something above (01334800)");
+            return answer(-1,false);
+        }
+        bool same=b->spheres.size()==st.spheres.size();
+        for(size_t q=0;same && q<st.spheres.size();++q)same=b->spheres[q].c==st.spheres[q].c && b->spheres[q].r==st.spheres[q].r;
+        if(same)return answer(0,true);
+        // 0133bfd0 / 0133c4b0: out of the simulation and back in with the new scheme: contacts dropped, the body steps again.
+        b->spheres=st.spheres;
+        for(const auto& x:b->spheres)b->boundRadius=std::max(b->boundRadius,length(sub(x.c,b->boundCenter))+x.r);   // the actor bound stays unless the scheme exceeds it
+        b->contacts.clear();b->hasContacts=false;Simulation::wake(*b);
+        logInfo("Physics","collision scheme of "+std::to_string(b->guid)+" swapped to "+sn+" ("+std::to_string(b->spheres.size())+" spheres"+(k.hQm?", forced)":")"));
+        return answer(0,true);
     }
     // ---------------- 0x59e ado CollisionSchemeRequest, 01334390 [D] -> response 0x59f lpc (Java 5386), no 0xce receipt
     // aki (+0x30): 0 static (+0x38), 1 dynamic (+0x34), 2 animated (+0x3c) scheme; lqf = scheme kind (vtbl+0x10):

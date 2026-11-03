@@ -643,6 +643,11 @@ public final class ClanWebHost implements NodeLinks.Sink {
                 sendBytes(x, readFile(f), "image/png", "public, max-age=86400");
                 return;
             }
+            if (path.equals("/help") || path.equals("/help/") || path.equals("/help/index.html")) {
+                // [help window 2026-11-01] the in-game Help button: static text, no session key
+                sendBytes(x, ClanHtml.helpPage().getBytes("UTF-8"), "text/html; charset=UTF-8", "no-cache");
+                return;
+            }
             int gate = params.containsKey("CharacterKey") ? enterClan(remote) : 0;
             if (!params.containsKey("CharacterKey")) {
                 html = ClanHtml.noKeyPage();

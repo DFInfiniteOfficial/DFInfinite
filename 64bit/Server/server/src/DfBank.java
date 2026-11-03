@@ -7,7 +7,10 @@
  *    looks at (the "view" tab); every other tab is a server-side container: its item trees stored as the game's own persistence
  *    records (lwx with children, ProxyCodec - the format the auction house keeps listed items in), in <dir>/chars/<M>.txt;
  *  - a tab holds entriesPerTab places (default 1000: the 2 free tabs = the old 2000 entries); bought tabs 3..10 add 1000 each;
- *  - gold never leaves the live bank (it is on every tab), so bank payments always see all of it.
+ *  - [rev 3, 2026-11-01] gold is an item like any other: it stays in the tab it was put in (tabs are isolated containers). Payments
+ *    "from the bank" (vendors, tab purchases, the auction house, Prepare bag) use ensureLiveGold: the shown tab's gold first, then the
+ *    other tabs in order, brought into the shown tab by a normal crash-safe swap (a stored stack is split when only part is needed);
+ *    income lands in the live bank = the shown tab (the last shown tab while the bank is closed).
  * SWAPS (switching tab, moving an item to another tab, sort all, fetching an item for another feature): one transaction:
  *  (a) the leaving items are serialized; (b) in memory they leave the live bank and the arriving records are created in it;
  *  (c) the new stash AND a pending record (leaving items: persistent id + type; arriving items: their new persistent id + type +
@@ -63,7 +66,7 @@ public final class DfBank {
         "!bankgm info [First Last]  - tabs, places used per tab, pending purchase / swap",
         "!bankgm tabs <n> [First Last]  - set the number of tabs (test / support; logged in audit.log; never fewer than hold items)",
         "!bankgm status  - totals of this server",
-        "TEST DATA: !bankgm fill <n> [r_Type] (an old-size bank, migrated at the next sync), !bankgm unfill [r_Type], !bankgm test skipack"};
+        "TEST DATA: !bankgm fill <n> [r_Type] (an old-size bank, migrated at the next sync), !bankgm unfill [r_Type], !bankgm test skipack | skipsave"};
 
     // ------------------------------------------------------------------ configuration
     static final String DIR = System.getProperty("dfhost.bank.dir", "../bank");
@@ -83,7 +86,7 @@ public final class DfBank {
 
     /** a swap waiting for its save reply: leaving (now stashed) and arriving (now live) items */
     static final class Txn {
-        long id;
+        long id;   // also its sequence: a save reply covers every txn with an id up to the cover of its request
         int prevView, newView;
         final List<long[]> out = new ArrayList<long[]>();   // {stash id, pid, res}
         final List<Stash> in = new ArrayList<Stash>();      // the records that arrived; Stash.qty reused as the new pid
@@ -96,8 +99,8 @@ public final class DfBank {
         final Map<Long, Stash> stash = new LinkedHashMap<Long, Stash>();
         Map<Integer, Integer> oldPid = new HashMap<Integer, Integer>();   // first tab version: pid -> tab (migration only)
         int pendTab;
-        long pendBefore, pendPrice;
-        Txn txn;
+        long pendBefore, pendPrice, pendSeq;
+        final List<Txn> txns = new ArrayList<Txn>();   // swaps waiting for their save reply, oldest first
         boolean inFlight, checked, migrated;
         long lastReq;
     }
@@ -106,6 +109,9 @@ public final class DfBank {
     static final Map<Integer, Long> seenAt = new HashMap<Integer, Long>();
     static final Map<Integer, Integer> saves = new HashMap<Integer, Integer>();   // bu -> M
     static final Map<Integer, long[]> saveSent = new HashMap<Integer, long[]>();  // bu -> {sentAt, tries}
+    /** [security 2026-11-01, SEC-02] bu -> the Acc (this load of the character's bank record) the save was requested for */
+    static final Map<Integer, Acc> saveAcc = new HashMap<Integer, Acc>();
+    static final Map<Integer, Long> saveCover = new HashMap<Integer, Long>();   // bu -> the highest txn / purchase id in memory at the request
     static int nextBu = 1000000000;
     static boolean registered;
     static long nextScan;
@@ -161,8 +167,8 @@ public final class DfBank {
                     seenAt.put(m, Long.valueOf(-1));   // once per session, before the player can change anything
                     Acc a = acc(m.intValue());
                     if (!a.inFlight) {
-                        if (a.pendTab > 0) resolvePurchase(a, e.getValue(), "at login");
-                        if (a.txn != null) resolveTxn(a, DfAuction.bank(e.getValue()), "at login");
+                        long undone = a.txns.isEmpty() ? Long.MAX_VALUE : resolveTxns(a, DfAuction.bank(e.getValue()), "at login");
+                        if (a.pendTab > 0) resolvePurchase(a, e.getValue(), "at login", undone);
                     }
                     a.checked = true;
                 }
@@ -267,19 +273,22 @@ public final class DfBank {
                             a.pendTab = Integer.parseInt(p[0]);
                             a.pendBefore = Long.parseLong(p[1]);
                             a.pendPrice = Long.parseLong(p[2]);
+                            a.pendSeq = p.length > 3 ? Long.parseLong(p[3]) : 0;
                         } else if (k.equals("s")) {
                             Stash s = stashOf(x, 0);
                             a.stash.put(Long.valueOf(s.id), s);
                         } else if (k.equals("x")) {
-                            a.txn = new Txn();
-                            a.txn.id = Long.parseLong(x[0]);
-                            a.txn.prevView = Integer.parseInt(x[1]);
-                            a.txn.newView = Integer.parseInt(x[2]);
-                        } else if (k.equals("xo") && a.txn != null) {
-                            a.txn.out.add(new long[]{Long.parseLong(x[0]), Long.parseLong(x[1]), Long.parseLong(x[2])});
-                        } else if (k.equals("xi") && a.txn != null) {
-                            a.txn.inRes.add(Integer.valueOf(Integer.parseInt(x[0])));   // new pid
-                            a.txn.in.add(stashOf(x, 1));
+                            Txn t = new Txn();
+                            t.id = Long.parseLong(x[0]);
+                            t.prevView = Integer.parseInt(x[1]);
+                            t.newView = Integer.parseInt(x[2]);
+                            a.txns.add(t);
+                        } else if (k.equals("xo") && !a.txns.isEmpty()) {
+                            a.txns.get(a.txns.size() - 1).out.add(new long[]{Long.parseLong(x[0]), Long.parseLong(x[1]), Long.parseLong(x[2])});
+                        } else if (k.equals("xi") && !a.txns.isEmpty()) {
+                            Txn t = a.txns.get(a.txns.size() - 1);
+                            t.inRes.add(Integer.valueOf(Integer.parseInt(x[0])));   // new pid
+                            t.in.add(stashOf(x, 1));
                         } else if (k.startsWith("p.")) a.oldPid.put(Integer.valueOf(Integer.parseInt(k.substring(2))), Integer.valueOf(Integer.parseInt(v.trim())));
                     }
                 } finally {
@@ -322,12 +331,12 @@ public final class DfBank {
             Writer w = new OutputStreamWriter(out, "UTF-8");
             w.write("tabs=" + a.tabs + "\nview=" + a.view + "\nnext=" + a.nextId + "\n");
             if (a.migrated) w.write("migrated=1\n");
-            if (a.pendTab > 0) w.write("pend=" + a.pendTab + "," + a.pendBefore + "," + a.pendPrice + "\n");
+            if (a.pendTab > 0) w.write("pend=" + a.pendTab + "," + a.pendBefore + "," + a.pendPrice + "," + a.pendSeq + "\n");
             for (Stash s : a.stash.values()) w.write("s=" + line(s) + "\n");
-            if (a.txn != null) {
-                w.write("x=" + a.txn.id + "|" + a.txn.prevView + "|" + a.txn.newView + "\n");
-                for (long[] o : a.txn.out) w.write("xo=" + o[0] + "|" + o[1] + "|" + o[2] + "\n");
-                for (int i = 0; i < a.txn.in.size(); i++) w.write("xi=" + a.txn.inRes.get(i) + "|" + line(a.txn.in.get(i)) + "\n");
+            for (Txn t : a.txns) {
+                w.write("x=" + t.id + "|" + t.prevView + "|" + t.newView + "\n");
+                for (long[] o : t.out) w.write("xo=" + o[0] + "|" + o[1] + "|" + o[2] + "\n");
+                for (int i = 0; i < t.in.size(); i++) w.write("xi=" + t.inRes.get(i) + "|" + line(t.in.get(i)) + "\n");
             }
             if (!a.migrated) for (Map.Entry<Integer, Integer> e : a.oldPid.entrySet()) w.write("p." + e.getKey() + "=" + e.getValue() + "\n");
             w.flush();
@@ -428,9 +437,7 @@ public final class DfBank {
             for (Object o : n.xz()) {
                 aji c = (aji) o;
                 if (c.xA() instanceof buk) {
-                    lwx k = record((buk) c.xA(), c);
-                    k.lzZ = x;
-                    kids.add(k);
+                    kids.add(record((buk) c.xA(), c));   // no back pointer (lzZ): the codec would see a cycle
                 }
             }
             x.lAa = kids.toArray(new lwx[kids.size()]);
@@ -540,9 +547,15 @@ public final class DfBank {
     /**
      * One swap: the live items {@code leave} go to the stash with the tabs given ({@code toTab}), the stash entries {@code arrive}
      * come into the live bank, the view becomes {@code newView}; retags of other stash entries are applied with it. Returns null or
-     * the reason nothing was done. The caller has checked a.txn == null.
+     * the reason nothing was done. Several swaps may wait for their save replies at once (a.txns, oldest first).
      */
     static String swap(beo body, Acc a, gxu bank, List<Top> leave, List<Integer> toTab, List<Stash> arrive, int newView, Map<Long, Integer> retag) {
+        if (a.txns.size() >= 8) return "your last bank changes are still being saved - try again in a moment";
+        try {
+            if (DfAuction.busy(a.m)) return "the Auction House is still saving your last change - try again in a moment";   // its gold indicator
+        } catch (Throwable e) {
+            // no auction house
+        }
         // (a) serialize what leaves
         List<Stash> outRecs = new ArrayList<Stash>();
         try {
@@ -600,7 +613,7 @@ public final class DfBank {
             if (s != null) s.tab = e.getValue().intValue();
         }
         a.view = newView;
-        a.txn = t;
+        a.txns.add(t);
         try {
             write(a);
         } catch (IOException e) {
@@ -611,32 +624,133 @@ public final class DfBank {
         return null;
     }
 
-    /** a crash between (c) and (e): item by item from what the database loaded */
-    static void resolveTxn(Acc a, gxu bank, String how) {
-        Txn t = a.txn;
-        if (t == null || bank == null) return;
-        int back = 0, dropped = 0;
-        boolean anyOutLive = false;
-        for (long[] o : t.out) {
-            if (findPid(bank, (int) o[1], (int) o[2]) != null) {   // the database still has it in the bank: drop the stash copy
-                a.stash.remove(Long.valueOf(o[0]));
-                dropped++;
-                anyOutLive = true;
-            }
-        }
-        for (int i = 0; i < t.in.size(); i++) {
-            Stash s = t.in.get(i);
-            if (findPid(bank, t.inRes.get(i).intValue(), s.res) == null) {   // never reached the database: back into the stash
+    /**
+     * A crash after (c): every game save stores the whole character, so the database holds the state after some pending swap k
+     * (all earlier ones included). Each swap is judged from what the database loaded (a leaving item still there = not saved; an
+     * arriving item there = saved; an absent one counts only when no other pending swap explains it); the swaps after the last saved
+     * one are undone newest first: their leaving items' stored copies are dropped (the database still has those items live), their
+     * arriving records go back to their tabs. Returns the id of the oldest undone swap (Long.MAX_VALUE: none undone).
+     */
+    static long resolveTxns(Acc a, gxu bank, String how) {
+        if (a.txns.isEmpty() || bank == null) return Long.MAX_VALUE;
+        Set<String> arrivedAny = new HashSet<String>();
+        for (Txn t : a.txns) for (int i = 0; i < t.in.size(); i++) arrivedAny.add(t.inRes.get(i) + ":" + t.in.get(i).res);
+        int k = -1;
+        for (int i = 0; i < a.txns.size(); i++) if (saved(a, i, bank, arrivedAny) == 1) k = i;
+        long oldestUndone = Long.MAX_VALUE;
+        int dropped = 0, back = 0, undone = 0;
+        for (int i = a.txns.size() - 1; i > k; i--) {
+            Txn t = a.txns.get(i);
+            for (long[] o : t.out) if (a.stash.remove(Long.valueOf(o[0])) != null) dropped++;
+            for (Stash s : t.in) {
                 a.stash.put(Long.valueOf(s.id), s);
                 back++;
             }
+            a.view = t.prevView;
+            oldestUndone = t.id;
+            undone++;
         }
-        if (anyOutLive || (back > 0 && back == t.in.size() && !t.in.isEmpty())) a.view = t.prevView;
-        a.txn = null;
         recovered++;
-        audit("RESOLVED swap " + t.id + " for M=" + a.m + " " + how + ": " + dropped + " leaving item(s) were still in the bank (stash copy dropped), " + back
-                + " arriving item(s) never reached the database (back in their tab); view tab " + a.view);
+        audit("RESOLVED " + a.txns.size() + " pending swap(s) for M=" + a.m + " " + how + ": " + (k + 1) + " reached the database, " + undone + " undone ("
+                + dropped + " stored copies of items still in the bank dropped, " + back + " arriving item(s) back in their tabs); view tab " + a.view);
+        a.txns.clear();
         writeQuiet(a);
+        return oldestUndone;
+    }
+
+    /** 1 = this swap reached the database, 0 = it did not, -1 = no evidence */
+    static int saved(Acc a, int idx, gxu bank, Set<String> arrivedAny) {
+        Txn t = a.txns.get(idx);
+        Set<String> leavingLater = new HashSet<String>();
+        for (int j = idx + 1; j < a.txns.size(); j++) for (long[] o : a.txns.get(j).out) leavingLater.add(o[1] + ":" + o[2]);
+        for (long[] o : t.out) if (findPid(bank, (int) o[1], (int) o[2]) != null) return 0;
+        for (int i = 0; i < t.in.size(); i++) if (findPid(bank, t.inRes.get(i).intValue(), t.in.get(i).res) != null) return 1;
+        for (long[] o : t.out) if (!arrivedAny.contains(o[1] + ":" + o[2])) return 1;   // an item that was in the bank is gone
+        for (int i = 0; i < t.in.size(); i++) if (!leavingLater.contains(t.inRes.get(i) + ":" + t.in.get(i).res)) return 0;
+        return -1;
+    }
+
+    // ------------------------------------------------------------------ gold across tabs
+
+    /** the gold of the stored tabs (top-level gold stacks of each tab) */
+    static long storedGold(Acc a) {
+        long g = 0;
+        for (Stash s : a.stash.values()) if (s.res == DfAuction.gold() && s.entries == 1) g += s.qty;
+        return g;
+    }
+
+    /** gold per tab (index = tab): the live bank's top-level gold for the shown tab, the stored stacks for the others */
+    static long[] goldPerTab(Acc a, gxu bank) {
+        long[] g = new long[11];
+        for (Stash s : a.stash.values()) if (s.res == DfAuction.gold() && s.entries == 1 && s.tab >= 1 && s.tab <= 10) g[s.tab] += s.qty;
+        if (bank != null) g[a.view] += bank.ccY().sN(DfAuction.gold());
+        return g;
+    }
+
+    /** all the gold of the bank, every tab (API: what a payment "from the bank" may use) */
+    public static long goldTotal(beo body) {
+        gxu bank = DfAuction.bank(body);
+        if (bank == null) return 0;
+        return bank.ccY().sN(DfAuction.gold()) + storedGold(acc(body.getGUID().getObjectSpaceGUID()));
+    }
+
+    /**
+     * API: makes at least {@code amount} gold live in the bank (the shown tab) for a payment "from the bank": the shown tab first,
+     * then stored tabs in order (1, 2, ...), moved by one crash-safe swap (a stored stack is split when only part of it is needed).
+     * True = the live bank holds the amount now. With {@code settled}, also false while a swap still waits for its save (callers
+     * with their own crash indicator - the auction house, tab purchases - try again a moment later: the live gold then counts).
+     */
+    public static boolean ensureLiveGold(beo body, long amount, boolean settled) {
+        gxu bank = DfAuction.bank(body);
+        if (bank == null) return false;
+        Acc a = acc(body.getGUID().getObjectSpaceGUID());
+        long live = bank.ccY().sN(DfAuction.gold());
+        if (live >= amount) return !settled || (a.txns.isEmpty() && !a.inFlight);
+        if (!a.checked) return false;
+        long need = amount - live;
+        if (storedGold(a) < need) return false;
+        List<Stash> arrive = new ArrayList<Stash>();
+        try {
+            for (int tab = 1; tab <= a.tabs && need > 0; tab++) {
+                for (Stash s : new ArrayList<Stash>(a.stash.values())) {
+                    if (need <= 0) break;
+                    if (s.tab != tab || s.res != DfAuction.gold() || s.entries != 1 || s.qty <= 0) continue;
+                    if (s.qty <= need) {
+                        arrive.add(s);
+                        need -= s.qty;
+                    } else {   // split: the rest stays in its tab, the part needed comes over
+                        lwx x = (lwx) DfAuction.codec().decodeNested(javax.xml.bind.DatatypeConverter.parseBase64Binary(s.b64));
+                        Stash part = new Stash();
+                        part.id = a.nextId++;
+                        part.tab = s.tab;
+                        part.res = s.res;
+                        part.entries = 1;
+                        part.qty = (int) need;
+                        part.name = s.name;
+                        part.names = "";
+                        x.jW = (int) need;
+                        part.b64 = b64(x);
+                        x.jW = s.qty - (int) need;
+                        s.b64 = b64(x);
+                        s.qty = x.jW;
+                        a.stash.put(Long.valueOf(part.id), part);
+                        arrive.add(part);
+                        need = 0;
+                    }
+                }
+            }
+        } catch (Throwable e) {
+            log("gold from the other tabs for M=" + a.m + ": " + e);
+            return false;
+        }
+        String why = swap(body, a, bank, new ArrayList<Top>(), new ArrayList<Integer>(), arrive, a.view, null);
+        if (why != null) {
+            writeQuiet(a);   // a split above is kept (same gold, two stacks)
+            log("gold from the other tabs for M=" + a.m + ": " + why);
+            return false;
+        }
+        audit("GOLD M=" + a.m + ": " + (amount - live) + " gold brought from other tabs into tab " + a.view + " for a payment of " + amount);
+        return !settled && bank.ccY().sN(DfAuction.gold()) >= amount;
     }
 
     // ------------------------------------------------------------------ migration of an old-size bank
@@ -661,7 +775,7 @@ public final class DfBank {
         // tab numbers of the first version first
         for (Top t : tops) {
             Integer old = a.oldPid.get(Integer.valueOf(t.pid));
-            if (old == null || old.intValue() == a.view || old.intValue() < 1 || isGold(t.b) || !free(bank, t.node)) continue;
+            if (old == null || old.intValue() == a.view || old.intValue() < 1 || !free(bank, t.node)) continue;
             int tab = Math.min(a.tabs, old.intValue());
             if (tab == a.view) continue;
             leave.add(t);
@@ -672,7 +786,7 @@ public final class DfBank {
         // then the overflow of an old full bank: from the end of the list into the next tabs with room
         for (int i = tops.size() - 1; i >= 0 && c[a.view] > perTab; i--) {
             Top t = tops.get(i);
-            if (leave.contains(t) || isGold(t.b) || !free(bank, t.node)) continue;
+            if (leave.contains(t) || isGold(t.b) || !free(bank, t.node)) continue;   // the gold stays where the game bank has it
             int tab = -1;
             for (int k = 1; k <= a.tabs; k++) if (k != a.view && c[k] + t.entries <= perTab) {
                 tab = k;
@@ -757,14 +871,9 @@ public final class DfBank {
             return;
         }
         boolean changes = !sub.equals("sync") && !sub.equals("find");
-        if (a.txn != null && changes) {
-            if (!a.inFlight) save(body, a);   // no reply came: ask for the save again (the pending record stays until it is stored)
-            reply(pso, false, "Your last bank change is still being saved. Try again in a moment.");
-            sync(pso, a, bank);
-            return;
-        }
+        if (!a.txns.isEmpty() && changes && !a.inFlight) save(body, a);   // no reply came: ask for the save again (the records stay until stored)
         if (sub.equals("sync")) {
-            if (!a.migrated && a.txn == null) {
+            if (!a.migrated && a.txns.isEmpty()) {
                 String why = migrate(body, a, bank);
                 if (why != null) reply(pso, false, "Your bank could not be split into tabs: " + why);
             }
@@ -802,7 +911,15 @@ public final class DfBank {
         for (int t = 1; t <= a.tabs; t++) cs.append(t > 1 ? "," : "").append(c[t]);
         long next = a.tabs < maxTabs ? price(a.tabs + 1) : -1;
         long gold = bank == null ? 0 : bank.ccY().sN(DfAuction.gold());
-        machine(pso, "s " + a.tabs + "|" + maxTabs + "|" + perTab + "|" + next + "|" + gold + "|" + a.view + "|" + cs + "|" + (a.pendTab > 0 || a.txn != null ? 1 : 0));
+        long[] g = goldPerTab(a, bank);
+        StringBuilder gs = new StringBuilder();
+        long all = 0;
+        for (int t = 1; t <= a.tabs; t++) {
+            gs.append(t > 1 ? "," : "").append(g[t]);
+            all += g[t];
+        }
+        // bankGold (field 5) = every tab's gold; field 9 = gold per tab
+        machine(pso, "s " + a.tabs + "|" + maxTabs + "|" + perTab + "|" + next + "|" + all + "|" + a.view + "|" + cs + "|" + (a.pendTab > 0 || !a.txns.isEmpty() ? 1 : 0) + "|" + gs);
     }
 
     static void view(beo body, jis pso, Acc a, gxu bank, int to) {
@@ -818,7 +935,6 @@ public final class DfBank {
         List<Integer> tabs = new ArrayList<Integer>();
         int busy = 0;
         for (Top t : tops(bank)) {
-            if (isGold(t.b)) continue;
             if (!free(bank, t.node)) {
                 busy++;
                 continue;
@@ -856,10 +972,6 @@ public final class DfBank {
         int full = 0;
         for (Top t : tops(bank)) {
             if (!want.contains(t.guid)) continue;
-            if (isGold(t.b)) {
-                reply(pso, false, "Gold stays on every tab.");
-                continue;
-            }
             if (!free(bank, t.node)) continue;
             if (cnt[to] + t.entries > perTab) {
                 full++;
@@ -887,7 +999,8 @@ public final class DfBank {
         if (a.tabs >= maxTabs) why = "You have the most tabs there are (" + maxTabs + ").";
         else if (a.pendTab > 0) why = "Your last tab purchase is still being saved. Try again in a few seconds.";
         else if (c.args.length > 1 && ip(c.args[1], -1) != p) why = "The price of tab " + tab + " is " + fmt(p) + " gold now. Check it and try again.";
-        else if (DfAuction.bankGold(body) < p) why = "Tab " + tab + " costs " + fmt(p) + " gold and your bank holds " + fmt(DfAuction.bankGold(body)) + ".";
+        else if (goldTotal(body) < p) why = "Tab " + tab + " costs " + fmt(p) + " gold and your bank holds " + fmt(goldTotal(body)) + ".";
+        else if (!ensureLiveGold(body, p, true)) why = "Gold is being moved from your other bank tabs - press + again in a moment.";
         if (why != null) {
             reply(pso, false, why);
             sync(pso, a, bank);
@@ -897,6 +1010,7 @@ public final class DfBank {
         a.pendTab = tab;
         a.pendBefore = before;
         a.pendPrice = p;
+        a.pendSeq = a.nextId++;
         a.tabs = tab;
         try {
             write(a);   // (1) the intent, fsynced, before any gold moves
@@ -920,8 +1034,9 @@ public final class DfBank {
         sync(pso, a, bank);
     }
 
-    static void resolvePurchase(Acc a, beo body, String how) {
+    static void resolvePurchase(Acc a, beo body, String how, long oldestUndoneSwap) {
         long gold = DfAuction.bankGold(body);
+        if (oldestUndoneSwap < a.pendSeq) gold = Long.MAX_VALUE;   // a swap before the purchase never reached the database: neither did the payment
         if (gold <= a.pendBefore - a.pendPrice) {
             audit("RESOLVED tab " + a.pendTab + " for M=" + a.m + " " + how + ": paid (bank " + gold + " <= " + (a.pendBefore - a.pendPrice) + ") - kept");
         } else {
@@ -940,6 +1055,12 @@ public final class DfBank {
 
     /** the game's single-character save (7185 hib, as the logout save); its reply comes back through DfAuction's save-reply path */
     static void save(beo body, Acc a) {
+        if (skipSave) {   // GM test: as if the server died before saving
+            skipSave = false;
+            a.inFlight = false;
+            log("TEST: no save request for M=" + a.m);
+            return;
+        }
         int bu = nextBu++;
         boolean skip = skipAck;
         if (skip) {   // GM test: the reply carries an id nobody waits for, as if the server died after the save
@@ -949,6 +1070,8 @@ public final class DfBank {
         } else {
             saves.put(Integer.valueOf(bu), Integer.valueOf(a.m));
             saveSent.put(Integer.valueOf(bu), new long[]{System.currentTimeMillis(), 1});
+            saveAcc.put(Integer.valueOf(bu), a);
+            saveCover.put(Integer.valueOf(bu), Long.valueOf(a.nextId - 1));
         }
         a.inFlight = !skip;
         try {
@@ -969,25 +1092,38 @@ public final class DfBank {
     public static boolean onAck(int bu, String error) {
         Integer m = saves.remove(Integer.valueOf(bu));
         long[] sent = saveSent.remove(Integer.valueOf(bu));
+        Acc asked = saveAcc.remove(Integer.valueOf(bu));
+        Long cover = saveCover.remove(Integer.valueOf(bu));
+        long upTo = cover == null ? Long.MAX_VALUE : cover.longValue();
         if (m == null) return false;
         Acc a = accs.get(m);
         if (a == null) return true;
+        if (asked != null && asked != a) {
+            // [security 2026-11-01, SEC-02] the reply is for an earlier load of this character (relogged since): it proves nothing about
+            // the current record; its pending purchase / swap stays and is resolved by the login check from the inventory
+            log("save reply for M=" + m + " belongs to an earlier session - ignored (left to the login check)");
+            return true;
+        }
         a.inFlight = false;
         if (error != null) {
             log("save of M=" + m + " failed: " + error + " - resolved at the next login");
             return true;
         }
         boolean changed = false;
-        if (a.pendTab > 0) {
+        if (a.pendTab > 0 && a.pendSeq <= upTo) {
             audit("SAVED tab " + a.pendTab + " for M=" + m + (sent != null ? " (" + (System.currentTimeMillis() - sent[0]) + " ms)" : ""));
             a.pendTab = 0;
             changed = true;
         }
-        if (a.txn != null) {
-            a.txn = null;
+        for (Iterator<Txn> it = a.txns.iterator(); it.hasNext();) if (it.next().id <= upTo) {
+            it.remove();
             changed = true;
         }
         if (changed) writeQuiet(a);
+        if (!a.txns.isEmpty() || (a.pendTab > 0)) {   // changed after this request: their own save is on its way (or is asked now)
+            beo b = DfAuction.bodyOf(a.m);
+            if (b != null && !a.inFlight) save(b, a);
+        }
         return true;
     }
 
@@ -998,6 +1134,8 @@ public final class DfBank {
         for (Integer bu : again) {
             long[] s = saveSent.remove(bu);
             Integer m = saves.remove(bu);
+            saveAcc.remove(bu);
+            saveCover.remove(bu);
             Acc a = m == null ? null : accs.get(m);
             beo body = m == null ? null : on.get(m);
             if (a == null || body == null || s[1] >= 6) {
@@ -1336,7 +1474,7 @@ public final class DfBank {
         if (bank == null) return null;
         Acc a = acc(body.getGUID().getObjectSpaceGUID());
         Stash s = a.stash.get(Long.valueOf(stashId));
-        if (s == null || a.txn != null || !a.checked) return null;
+        if (s == null || !a.checked) return null;
         if (liveEntries(bank) + s.entries > 1990) return null;   // the game's own inventory limit
         Set<String> before = new HashSet<String>();
         for (Top t : tops(bank)) before.add(t.guid);
@@ -1408,11 +1546,12 @@ public final class DfBank {
             if (body == null) return;
             gxu pack = DfAuction.pack(body), bank = DfAuction.bank(body);
             if (pack == null || bank == null) return;
-            long have = pack.ccY().sN(DfAuction.gold()), inBank = bank.ccY().sN(DfAuction.gold());
+            long have = pack.ccY().sN(DfAuction.gold()), inBank = goldTotal(body);
             if (have >= price) return;
             long need = price - have;
             jis pso = DfAuction.pso(body);
-            if (inBank < need) {
+            if (inBank >= need) ensureLiveGold(body, need, false);   // [rev 3] gold of other tabs into the shown tab first
+            if (inBank < need || bank.ccY().sN(DfAuction.gold()) < need) {
                 if (pso != null && inBank > 0)
                     DfChatCommands.say(pso, "Not enough gold: this costs " + fmt(price) + ", you carry " + fmt(have) + " and your bank holds " + fmt(inBank) + ".", true);
                 return;
@@ -1503,7 +1642,10 @@ public final class DfBank {
                 + (bank == null ? " (bank not loaded)" : " (live " + liveEntries(bank) + " entries)") + ", stored items " + a.stash.size() + "; per tab:");
         for (int t = 1; t <= a.tabs; t++) b.append(" ").append(t).append("=").append(cnt[t]);
         if (a.pendTab > 0) b.append("; PENDING purchase of tab ").append(a.pendTab);
-        if (a.txn != null) b.append("; PENDING swap ").append(a.txn.id).append(a.inFlight ? " (saving)" : "");
+        if (!a.txns.isEmpty()) b.append("; PENDING swaps ").append(a.txns.size()).append(a.inFlight ? " (saving)" : "");
+        long[] g = goldPerTab(a, bank);
+        b.append("; gold per tab:");
+        for (int t = 1; t <= a.tabs; t++) b.append(" ").append(t).append("=").append(g[t]);
         c.say(b.toString());
         jis pso = DfAuction.pso(body);
         if (pso != null && sub.equals("tabs")) sync(pso, a, bank);
@@ -1513,7 +1655,7 @@ public final class DfBank {
     // marks the bank as from before tabs (the old 2000-entry bank) so the next sync migrates it; "unfill [r_Type]" removes every
     // entry of that type from the live bank AND the stored tabs (test data only); "test skipack" ignores the save reply of your next
     // change, so its pending record is resolved at your next login. Everything is in audit.log.
-    static boolean skipAck;
+    static boolean skipAck, skipSave;
 
     static void testTools(DfChatCommands.Ctx c, String sub) throws Exception {
         beo body = DfChatCommands.body(c.pso);
@@ -1525,7 +1667,8 @@ public final class DfBank {
         Acc a = acc(body.getGUID().getObjectSpaceGUID());
         if (sub.equals("test")) {
             skipAck = c.args.length > 1 && c.args[1].equalsIgnoreCase("skipack");
-            c.say("Test: " + (skipAck ? "the save reply of your next bank change will be ignored" : "off"));
+            skipSave = c.args.length > 1 && c.args[1].equalsIgnoreCase("skipsave");
+            c.say("Test: " + (skipAck ? "the save reply of your next bank change will be ignored" : skipSave ? "your next bank change asks for no save (kill the server to test the recovery)" : "off"));
             return;
         }
         String type = "r_Bone";

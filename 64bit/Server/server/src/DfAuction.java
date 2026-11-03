@@ -1,6 +1,9 @@
 /*
  * [auction house 2026-10-30, Research/Notes/AUCTION_HOUSE_DESIGN.md] The Auction House (GameLogic, default package, game classes).
  *
+ * [market stand 2026-10-31] The auctioneer's body is now the Auction House stand (r_Auction Stand, a trade kiosk with collision,
+ * 64bit/Art/market_stall); auction.properties npc=true brings the NPC look back, place=false places nothing. Same vendor either way.
+ *
  * One global market. Players use it at an "Auctioneer of <capital>" NPC that this class places next to the bank of each racial
  * capital (vendor template files df_auctioneer_<city>.xml are written into the data folder, the NPC is created through the game's own
  * vendor manager, 20225 lnk -> jwe). Using the NPC (dgy, SFUseObjectFO) opens the client's Auction House window ("[ah] open ...")
@@ -62,19 +65,25 @@ public final class DfAuction {
     }
 
     static final String[] DETAILS = {
-        "The Auction House: use an Auctioneer (next to the bank in every racial capital) to open the market window.",
+        "The Auction House: use the Auction House stand (next to the bank in every racial capital) to open the market window.",
         "Buy Now and Auction listings, 24 / 48 / 72 h; gold for buying and bidding comes from your bank; sales, refunds and",
         "unsold items go to your bank (at your next login when you are offline). The window sends these lines itself."};
     static final String[] GM_DETAILS = {
         "!ahgm status | list [First Last] | show <id> | cancel <id> [reason] | deliveries [First Last] | log [n]",
-        "!ahgm npc <city> here (moves that city's auctioneer to where you stand; saved, takes full effect at the next restart)",
+        "!ahgm stand <city> here [turn degrees] (= !ahgm npc ...): moves that city's Auction House stand (or NPC) to where you stand, facing where you look; saved",
         "cancel = the item goes back to the seller's bank, the high bid back to the bidder's bank. Every action is in audit.log.",
         "TEST DATA: !ahgm seed <n> (you list n generated items through the normal path + 7-day seed price history),",
         "!ahgm seedbids <n> (you bid on n seed auctions), !ahgm unseed (cancels every seed listing - items / bids go back - and drops the seed history)."};
 
     // ------------------------------------------------------------------ configuration
     static final String DIR = System.getProperty("dfhost.auction.dir", "../auction");
-    static volatile boolean enabled = true, npcOn = true;
+    // [market stand 2026-10-31] placeOn = put an auctioneer in every capital (auction.properties place=, default true);
+    // npcLook = the old "Auctioneer of <city>" NPC body (npc=true) instead of the Auction House stand (r_Auction Stand, the
+    // default: a trade kiosk, 64bit/Art/market_stall). Both are the same game vendor (df_auctioneer_<city>.xml), only the
+    // vendor's InteractionResourceFile / NPCTypeName differ, so use, range check and walk-away close work the same.
+    static volatile boolean enabled = true, placeOn = true, npcLook = false;
+    static String standRes = "r_Auction Stand";
+    static boolean relook;
     static double feePct = 2.0, cutPct = 5.0, bidStepPct = 5.0;
     static int[] hours = {24, 48, 72};
     static int maxListings = 20, pageSize = 15, historyDays = 7, rateMs = 700, burst = 10, snipeMinutes = 5, keepDays = 30;
@@ -92,7 +101,8 @@ public final class DfAuction {
         float x, y, z, rot;
         boolean spawned;
 
-        City(String key, String name, String race, String npc, float x, float y, float z) {
+        City(String key, String name, String race, String npc, float x, float y, float z, float rot) {
+            this.rot = rot;
             this.key = key;
             this.name = name;
             this.race = race;
@@ -107,16 +117,18 @@ public final class DfAuction {
         }
     }
 
-    /** next to the static bank (r_bank) nearest each capital's greater bindstone, 2.5 m towards the bindstone (Research/Notes) */
+    /** next to the static bank (r_bank) nearest each capital's greater bindstone, towards the bindstone (Research/Notes): [2026-10-31
+     *  market stand] 7 m from the bank's origin (was 2.5 m: the stand, 5.25 m deep, would have stood in the bank; 7 m leaves a walkway behind it), the counter (model -Z) facing
+     *  away from the bank (rot = atan2(-dx, -dz) of the bank -> stand direction) */
     static final List<City> cities = new ArrayList<City>();
 
     static {
-        cities.add(new City("sanguine", "Sanguine", "Human", "r_NPC Human Elder Male", 4491.55f, 245.8f, -2578.59f));
-        cities.add(new City("ymirstear", "Ymir's Tear", "Dwarf", "r_NPC Dwarf Elder Male", -524.71f, 346.4f, 7566.50f));
-        cities.add(new City("shoal", "Shoal", "Alfar", "r_NPC Alfar Elder Male", -2573.56f, 152.3f, -6510.20f));
-        cities.add(new City("redmoon", "Red Moon", "Mahirim", "r_NPC Mahirim Elder Male", -6385.10f, 228.2f, 4833.08f));
-        cities.add(new City("charybdis", "Charybdis", "Mirdain", "r_NPC Mirdain Elder Male", -8491.76f, 292.0f, -1557.76f));
-        cities.add(new City("flamingskull", "Flaming Skull", "Ork", "r_NPC Ork Elder Male", 5709.44f, 252.2f, 3727.02f));
+        cities.add(new City("sanguine", "Sanguine", "Human", "r_NPC Human Elder Male", 4495.96f, 245.8f, -2579.47f, -1.373f));
+        cities.add(new City("ymirstear", "Ymir's Tear", "Dwarf", "r_NPC Dwarf Elder Male", -524.55f, 346.4f, 7562.00f, -0.036f));
+        cities.add(new City("shoal", "Shoal", "Alfar", "r_NPC Alfar Elder Male", -2573.31f, 152.3f, -6514.69f, -0.056f));
+        cities.add(new City("redmoon", "Red Moon", "Mahirim", "r_NPC Mahirim Elder Male", -6385.64f, 228.2f, 4837.55f, 3.021f));
+        cities.add(new City("charybdis", "Charybdis", "Mirdain", "r_NPC Mirdain Elder Male", -8490.79f, 292.0f, -1553.37f, -2.924f));
+        cities.add(new City("flamingskull", "Flaming Skull", "Ork", "r_NPC Ork Elder Male", 5713.65f, 252.2f, 3725.44f, -1.211f));
     }
 
     // ------------------------------------------------------------------ state
@@ -169,6 +181,8 @@ public final class DfAuction {
         long id;
         int m, tries;
         long sentAt;
+        /** [security 2026-11-01, SEC-02] the character's online session (DfAuction.session) when the save was first requested */
+        int sess = -1;
     }
 
     static final Map<Integer, Txn> txns = new HashMap<Integer, Txn>();
@@ -192,13 +206,18 @@ public final class DfAuction {
     public static synchronized void register() {
         if (registered) return;
         registered = true;
+        try {
+            DfPortalNet.register();   // [portal network 2026-11-01] "!pnet" / "!portalgm" (Research/Notes/PORTAL_NETWORK_DESIGN.md)
+        } catch (Throwable t) {
+            log("portal network not registered: " + t);
+        }
         DfChatCommands.register("ah", "[open | list | hist | check | sell | buy | bid | cancel | mine]", "the Auction House (the market window sends these)",
                 DETAILS, DfChatCommands.PLAYER, new DfChatCommands.Handler() {
                     public void run(DfChatCommands.Ctx c) throws Exception {
                         command(c);
                     }
                 });
-        DfChatCommands.register("ahgm", "status | list [name] | show <id> | cancel <id> [reason] | deliveries [name] | log [n] | npc <city> here",
+        DfChatCommands.register("ahgm", "status | list [name] | show <id> | cancel <id> [reason] | deliveries [name] | log [n] | stand <city> here",
                 "Auction House staff tools: listings, cancel / return, deliveries, audit log, auctioneer placement", GM_DETAILS, DfChatCommands.GM,
                 new DfChatCommands.Handler() {
                     public void run(DfChatCommands.Ctx c) throws Exception {
@@ -216,11 +235,24 @@ public final class DfAuction {
         }
     }
 
-    /** any thread (HostBridge.ackTap, ifj): a reply to OUR single-character saves (sent with the city manager bvd.cXs as sender) */
+    /**
+     * any thread (HostBridge.ackTap, ifj): a reply to OUR single-character saves (sent with the city manager bvd.cXs as sender).
+     * [security 2026-11-01, SEC-02] Only a reply from a SERVER node counts as proof of a save: a 7186 whose sender is a client node
+     * (0 / 1024..) is dropped here (consumed, logged) - the ingress filter and the node router refuse client jkm already; this is the
+     * receiver's own check. The reply is then bound to the outstanding request (onAck: request id, character session).
+     */
+    static int forgedAcks = 0;
+
     static boolean tapAck(Object o) {
         if (!(o instanceof jkm)) return false;
         SFGUID to = ((jkm) o).alC();
         if (to == null || bvd.cXs == null || !to.equals(bvd.cXs)) return false;
+        SFGUID from = ((jkm) o).cC();
+        if (from == null || dfhost.ClientTrust.isClientNode(from.getNodeID())) {
+            int n = ++forgedAcks;
+            if (n <= 20 || n % 100 == 0) log("REFUSED a save reply from " + from + " (not a server node; request " + ((jkm) o).bu + ", #" + n + ")");
+            return true;   // consumed: never queued, never committed
+        }
         synchronized (acks) {
             acks.add(new Object[]{Integer.valueOf(((jkm) o).bu), ((jkm) o).ml});
         }
@@ -235,6 +267,7 @@ public final class DfAuction {
     // ------------------------------------------------------------------ tick (GameLogic game thread)
 
     public static void tick() {
+        DfPortalNet.tick();   // [portal network 2026-11-01] chambers, channels (own try/catch; runs even when the auction is broken)
         if (broken) return;
         try {
             tick0();
@@ -270,7 +303,19 @@ public final class DfAuction {
         }
         if (got != null) for (Object[] a : got) onAck(((Integer) a[0]).intValue(), (String) a[1]);
         if (!jobs.isEmpty()) seedTick();
-        if (npcOn && now - firstTick > 20000 && now >= npcAt) {
+        if (relook) {
+            relook = false;
+            boolean any = false;
+            for (City c : cities) any |= c.spawned;
+            if (any) {
+                for (City c : cities) {
+                    despawn(c);
+                    c.spawned = false;
+                }
+                npcAt = 0;
+            }
+        }
+        if (placeOn && now - firstTick > 20000 && now >= npcAt) {
             npcAt = now + 30000;
             spawnNpcs();
         }
@@ -301,6 +346,7 @@ public final class DfAuction {
             }
             deliver(m, body, now);
         }
+        walkAway(on);
         retrySaves(now, on);
         expire(now);
     }
@@ -330,7 +376,12 @@ public final class DfAuction {
             }
         }
         enabled = !"false".equalsIgnoreCase(p.getProperty("enabled", "true").trim());
-        npcOn = !"false".equalsIgnoreCase(p.getProperty("npc", "true").trim());
+        placeOn = !"false".equalsIgnoreCase(p.getProperty("place", "true").trim());
+        boolean look = "true".equalsIgnoreCase(p.getProperty("npc", "false").trim());
+        String sr = p.getProperty("standResource", "r_Auction Stand").trim();
+        if (look != npcLook || !sr.equals(standRes)) relook = true;   // look changed: replace every placed auctioneer (tick0)
+        npcLook = look;
+        standRes = sr;
         feePct = dbl(p, "listingFeePercent", 2.0, 0, 50);
         cutPct = dbl(p, "salesCutPercent", 5.0, 0, 50);
         bidStepPct = dbl(p, "minBidRaisePercent", 5.0, 0, 100);
@@ -361,7 +412,8 @@ public final class DfAuction {
             c.rot = (float) dbl(p, k + "rot", c.rot, -10, 10);
             c.npc = p.getProperty(k + "npc", c.npc).trim();
         }
-        log("config: enabled=" + enabled + " fee=" + feePct + "% cut=" + cutPct + "% durations=" + hs + " maxListings=" + maxListings + " npc=" + npcOn
+        log("config: enabled=" + enabled + " fee=" + feePct + "% cut=" + cutPct + "% durations=" + hs + " maxListings=" + maxListings + " place=" + placeOn
+                + " look=" + (npcLook ? "npc" : "stand " + standRes)
                 + (st == 0 ? " (no " + f + ": defaults)" : ""));
     }
 
@@ -1056,6 +1108,7 @@ public final class DfAuction {
         t.kind = kind;
         t.id = id;
         t.m = m;
+        if (t.sess < 0) { Integer cur = session.get(m); t.sess = cur == null ? -1 : cur.intValue(); }   // [security 2026-11-01] bound to this session
         t.sentAt = System.currentTimeMillis();
         t.tries++;
         if (bu > 0) txns.put(Integer.valueOf(bu), t);
@@ -1092,7 +1145,16 @@ public final class DfAuction {
     static void onAck(int bu, String error) {
         Txn t = txns.remove(Integer.valueOf(bu));
         if (t == null) {
-            try { DfBank.onAck(bu, error); } catch (Throwable e) { }   // [bank tabs] the reply to a bank tab purchase save
+            boolean bank = false;
+            try { bank = DfBank.onAck(bu, error); } catch (Throwable e) { }   // [bank tabs] the reply to a bank tab purchase save
+            if (!bank) { try { DfTradeSave.onAck(bu, error); } catch (Throwable e) { } }   // [security 2026-11-01, SEC-04] trade / loot saves
+            return;
+        }
+        Integer cur = session.get(t.m);
+        if (t.sess >= 0 && (cur == null || cur.intValue() != t.sess)) {
+            // [security 2026-11-01, SEC-02] the reply belongs to an earlier session of the character: not the proof for this one; the
+            // pending change keeps its earlier-session stamp and the login check (inspect -> earlier()) resolves it from the inventory
+            log("save reply for " + t.kind + t.id + " (M=" + t.m + ") arrived in a later session - not committed, left to the login check");
             return;
         }
         if (error != null) {
@@ -1606,9 +1668,10 @@ public final class DfAuction {
     static void writeVendorFile(File vdir, City c) throws IOException {
         String x = "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<SFInteractionTemplate>\n"
                 + "  <VersionInformation Incremental=\"0\" Major=\"0\" Minor=\"3\"/>\n  <SFInteraction>\n"
-                + "    <InteractionResourceFile>\n      <SFString Value=\"" + c.npc + "\"/>\n    </InteractionResourceFile>\n"
+                + "    <InteractionResourceFile>\n      <SFString Value=\"" + (npcLook ? c.npc : standRes) + "\"/>\n    </InteractionResourceFile>\n"
                 + "    <InteractionName>\n      <SFString Value=\"" + c.npcName().replace("'", "&apos;") + "\"/>\n    </InteractionName>\n"
-                + "    <NPCTypeName>\n      <SFString Value=\"NPC Robe Wearing 02\"/>\n    </NPCTypeName>\n"
+                // the stand wears nothing ("NPC None": no paperdoll set); the NPC look keeps its robe
+                + "    <NPCTypeName>\n      <SFString Value=\"" + (npcLook ? "NPC Robe Wearing 02" : "NPC None") + "\"/>\n    </NPCTypeName>\n"
                 + "    <InteractionSellAdjustValue>\n      <SFFloat Value=\"1.0\"/>\n    </InteractionSellAdjustValue>\n"
                 + "    <InteractionBuyAdjustValue>\n      <SFFloat Value=\"1.0\"/>\n    </InteractionBuyAdjustValue>\n"
                 + "    <VendorBehaviorList/>\n    <InteractionBuySellInventoryList/>\n    <TrainingList/>\n    <RepairingList/>\n    <InteractionQuestList/>\n"
@@ -1649,12 +1712,49 @@ public final class DfAuction {
         l.setRotation(new jei(new SFVector3(0f, c.rot, 0f)));
         l.pa(true);
         md.w(l);
-        log("auctioneer of " + c.name + " requested at " + String.format(Locale.ROOT, "[%.1f, %.1f, %.1f]", c.x, c.y, c.z));
+        log((npcLook ? "auctioneer NPC" : "auction stand (" + standRes + ")") + " of " + c.name + " requested at "
+                + String.format(Locale.ROOT, "[%.1f, %.1f, %.1f] rot %.2f", c.x, c.y, c.z, c.rot));
+    }
+
+    /** [market stand 2026-10-31] removes the placed auctioneer(s) of one city through the game's own vendor removal (20227 bzv to the
+     *  vendor manager, as a player house removes its vendor, fxj.b(jlu)); the vendor manager destroys the object */
+    static int despawn(City c) {
+        Object vm;
+        try {
+            vm = jej.gcl == null ? null : jej.gcl.br(bvd.cWF);
+        } catch (Throwable t) {
+            vm = null;
+        }
+        if (!(vm instanceof esw)) return 0;
+        scanNpcs();
+        List<SFGUID> gone = new ArrayList<SFGUID>();
+        synchronized (npcs) {
+            for (Map.Entry<SFGUID, String> e : npcs.entrySet()) if (c.key.equals(e.getValue())) gone.add(e.getKey());
+            for (SFGUID g : gone) npcs.remove(g);
+        }
+        exv md = ((esw) vm).getMessageDelegator();
+        for (SFGUID g : gone) {
+            // the vendor manager keeps a spawned vendor in one of two maps, chosen by lnk.acP() (ep(); our spawn leaves it false,
+            // lnk.pa() is another flag): ask for the removal from both, a miss is a no-op (jwe.a(bzv): remove -> null -> return)
+            try {
+                for (int k = 0; k < 2; k++) {
+                    bzv b = (bzv) md.a(20227, bvd.cWF, bvd.cWF);
+                    b.dY(k == 1);
+                    b.dW(g);
+                    md.w(b);
+                }
+            } catch (Throwable t) {
+                log("auctioneer of " + c.name + " not removed: " + t);
+            }
+        }
+        if (!gone.isEmpty()) log("removed " + gone.size() + " auctioneer object(s) of " + c.name);
+        return gone.size();
     }
 
     /** dgy (SFUseObjectFO), vendor branch: true = it is an auctioneer, the window was opened instead of a shop */
     public static boolean onVendorUse(SFGUID player, Object vendor) {
         try {
+            if (DfPortalNet.onVendorUse(player, vendor)) return true;   // [portal network 2026-11-01] a "Portal Chamber of ..." vendor
             if (!(vendor instanceof gcu)) return false;
             String n = ((gcu) vendor).bbj();
             if (n == null || !n.startsWith("Auctioneer of ")) return false;
@@ -1667,7 +1767,17 @@ public final class DfAuction {
                 return true;
             }
             int m = body.getGUID().getObjectSpaceGUID();
+            if (c != null && ((gcu) vendor).getGUID() != null) synchronized (npcs) {
+                npcs.put(((gcu) vendor).getGUID(), c.key);
+            }
+            SFVector3 at = npcPos((gcu) vendor), p = pos(body);
+            if (at == null || p == null || dist(p, at) > useRange) {   // [2026-10-31 range] the live NPC, not the configured spot
+                DfChatCommands.say(pso, tooFar(), true);
+                machine(pso, "close");
+                return true;
+            }
             if (c != null) cityOf.put(Integer.valueOf(m), c.key);
+            openAt.put(Integer.valueOf(m), Long.valueOf(System.currentTimeMillis()));
             open(pso, body, c);
             return true;
         } catch (Throwable t) {
@@ -1681,20 +1791,136 @@ public final class DfAuction {
         return null;
     }
 
-    static City nearCity(beo body) {
+    // [2026-10-31 range] the range check uses the LIVE auctioneer NPC objects (wherever they stand now), found by name in the object
+    // spaces ("Auctioneer of <capital>", jlu vendors), never the configured coordinates (those only say where to spawn them)
+    static final Map<SFGUID, String> npcs = new HashMap<SFGUID, String>();   // auctioneer object -> city key
+    static final Map<Integer, Long> openAt = new HashMap<Integer, Long>();     // M -> his window is open (closed by walking away)
+    static long npcScanAt = 0, npcRescanAt = 0;
+
+    static String tooFar() {
+        return "You need to be within " + Math.round(useRange) + " m of " + (npcLook ? "an Auctioneer" : "an Auction House stand")
+                + " (next to the bank in a capital city) to use the Auction House.";
+    }
+
+    static float dist(SFVector3 a, SFVector3 b) {
+        float dx = a.x - b.x, dy = a.y - b.y, dz = a.z - b.z;
+        return (float) Math.sqrt(dx * dx + dy * dy + dz * dz);
+    }
+
+    static SFVector3 npcPos(gcu o) {
+        try {
+            bdf b = o.bu();
+            return b == null ? null : b.getPosition();
+        } catch (Throwable t) {
+            return null;
+        }
+    }
+
+    /** every object space: the vendor objects named "Auctioneer of ..." (at most once every 3 s on a miss, else every 60 s) */
+    static void scanNpcs() {
+        long now = System.currentTimeMillis();
+        npcScanAt = now;
+        npcRescanAt = now + 60000;
+        Map<SFGUID, String> found = new HashMap<SFGUID, String>();
+        try {
+            java.lang.reflect.Field f = SFObjectSpaceManager.class.getDeclaredField("aFw");
+            f.setAccessible(true);
+            Object[] spaces = ((List) f.get(jej.gcl)).toArray();
+            for (Object sp : spaces) {
+                if (!(sp instanceof guv)) continue;
+                Object[] objs;
+                try {
+                    objs = ((guv) sp).bky().toArray();
+                } catch (Throwable t) {
+                    continue;
+                }
+                for (Object o : objs) {
+                    if (!(o instanceof jlu)) continue;
+                    String n = ((gcu) o).bbj();
+                    if (n == null || !n.startsWith("Auctioneer of ")) continue;
+                    City c = cityByName(n.substring("Auctioneer of ".length()));
+                    SFGUID g = ((gcu) o).getGUID();
+                    if (c != null && g != null) found.put(g, c.key);
+                }
+            }
+        } catch (Throwable t) {
+            log("auctioneer scan: " + t);
+            return;
+        }
+        synchronized (npcs) {
+            npcs.clear();
+            npcs.putAll(found);
+        }
+    }
+
+    /** the nearest live auctioneer within useRange of the player: {City, Float distance}, null = none in range */
+    static Object[] nearNpc(beo body) {
         SFVector3 p = pos(body);
-        if (p == null) return null;
+        if (p == null || jej.gcl == null) return null;
+        long now = System.currentTimeMillis();
+        if (now >= npcRescanAt) scanNpcs();
+        Object[] r = nearNpc0(p);
+        if (r == null && now - npcScanAt > 3000) {   // moved / respawned since the last scan
+            scanNpcs();
+            r = nearNpc0(p);
+        }
+        return r;
+    }
+
+    static Object[] nearNpc0(SFVector3 p) {
+        Map<SFGUID, String> m;
+        synchronized (npcs) {
+            m = new HashMap<SFGUID, String>(npcs);
+        }
         City best = null;
         float bd = Float.MAX_VALUE;
-        for (City c : cities) {
-            float dx = p.x - c.x, dy = p.y - c.y, dz = p.z - c.z;
-            float d = (float) Math.sqrt(dx * dx + dy * dy + dz * dz);
+        for (Map.Entry<SFGUID, String> e : m.entrySet()) {
+            Object o;
+            try {
+                o = jej.gcl.br(e.getKey());
+            } catch (Throwable t) {
+                o = null;
+            }
+            if (!(o instanceof gcu)) {   // gone (despawned)
+                synchronized (npcs) {
+                    npcs.remove(e.getKey());
+                }
+                continue;
+            }
+            SFVector3 at = npcPos((gcu) o);
+            if (at == null) continue;
+            float d = dist(p, at);
             if (d < bd) {
                 bd = d;
-                best = c;
+                best = cityByName(e.getValue());
             }
         }
-        return bd <= useRange ? best : null;
+        return best != null && bd <= useRange ? new Object[]{best, Float.valueOf(bd)} : null;
+    }
+
+    static City nearCity(beo body) {
+        Object[] r = nearNpc(body);
+        return r == null ? null : (City) r[0];
+    }
+
+    /** once a second (tick0): a player whose window is open and who walked away from every auctioneer gets it closed */
+    static void walkAway(Map<Integer, beo> on) {
+        if (openAt.isEmpty()) return;
+        for (Iterator<Map.Entry<Integer, Long>> it = openAt.entrySet().iterator(); it.hasNext();) {
+            Map.Entry<Integer, Long> e = it.next();
+            beo body = on.get(e.getKey());
+            if (body == null) {
+                it.remove();
+                continue;
+            }
+            if (nearNpc(body) != null) continue;
+            it.remove();
+            jis p = pso(body);
+            if (p != null) {
+                machine(p, "close");
+                DfChatCommands.say(p, "You walked away from the " + (npcLook ? "Auctioneer" : "Auction House stand") + " - the Auction House closed.", false);
+            }
+        }
     }
 
     // ------------------------------------------------------------------ machine lines
@@ -1773,6 +1999,10 @@ public final class DfAuction {
         }
         int m = body.getGUID().getObjectSpaceGUID();
         String sub = c.args.length == 0 ? "help" : c.args[0].toLowerCase();
+        if (sub.equals("bye")) {   // the client closed its window: no walk-away notice later
+            openAt.remove(Integer.valueOf(m));
+            return;
+        }
         boolean change = sub.equals("sell") || sub.equals("buy") || sub.equals("bid") || sub.equals("cancel");
         if (limited(m, change)) {
             refused++;
@@ -1784,17 +2014,18 @@ public final class DfAuction {
             return;
         }
         City city = nearCity(body);
-        boolean staff = c.level >= DfChatCommands.TIER_MIN[DfChatCommands.GM];
-        if (city == null && !staff) {
-            reply(pso, false, "You need to be at an Auctioneer (next to the bank in a capital city) to use the Auction House.");
+        if (city == null) {   // [2026-10-31 range] every request (open, list, hist, check, sell, buy, bid, cancel, mine), staff too
+            refused++;
+            DfChatCommands.say(pso, tooFar(), true);   // in the chat: the window closes (or never opens) so it cannot show it
+            machine(pso, "close");
+            openAt.remove(Integer.valueOf(m));
             return;
         }
-        if (city != null) cityOf.put(Integer.valueOf(m), city.key);
-        else {
-            String k = cityOf.get(Integer.valueOf(m));
-            city = k == null ? null : cityByName(k);
+        cityOf.put(Integer.valueOf(m), city.key);
+        if (sub.equals("open")) {
+            openAt.put(Integer.valueOf(m), Long.valueOf(System.currentTimeMillis()));
+            open(pso, body, city);
         }
-        if (sub.equals("open")) open(pso, body, city);
         else if (sub.equals("list")) list(pso, body, c.args);
         else if (sub.equals("hist")) hist(pso, c.args);
         else if (sub.equals("check")) check(pso, body, c.args);
@@ -2000,7 +2231,8 @@ public final class DfAuction {
         if (why == null && busy(m)) why = "The Auction House is still saving your last change - try again in a moment.";
         long price = kind == 'B' ? p1 : Math.max(0, p2), start = kind == 'A' ? p1 : 0;
         long fee = fee(kind == 'B' ? p1 : Math.max(p1, p2));
-        if (why == null && bankGold(body) < fee) why = "The listing fee is " + fee + " gold and your bank holds " + bankGold(body) + ".";
+        if (why == null && fee > 0) why = DfBank.goldTotal(body) < fee ? "The listing fee is " + fee + " gold and your bank holds " + DfBank.goldTotal(body) + "."
+                : !DfBank.ensureLiveGold(body, fee, true) ? "Gold is being moved from your other bank tabs - try again in a moment." : null;   // [bank tabs rev 3] every tab
         if (why != null) {
             reply(pso, false, why);
             return;
@@ -2076,8 +2308,9 @@ public final class DfAuction {
         if (l.seller == m) why = "That is your own listing.";
         else if (l.price <= 0) why = "That listing is an auction without a buyout price - place a bid.";
         else if (expect != l.price) why = "The price changed - look again.";
-        else if (bankGold(body) < l.price) why = "You need " + l.price + " gold in your bank (you have " + bankGold(body) + ").";
+        else if (DfBank.goldTotal(body) < l.price) why = "You need " + l.price + " gold in your bank (you have " + DfBank.goldTotal(body) + ").";
         else if (busy(m)) why = "The Auction House is still saving your last change - try again in a moment.";
+        else if (!DfBank.ensureLiveGold(body, l.price, true)) why = "Gold is being moved from your other bank tabs - try again in a moment.";   // [bank tabs rev 3]
         gxu inv = pack(body), bank = bank(body);
         if (why == null && (inv == null || bank == null)) why = "Your inventory is not available right now.";
         if (why != null) {
@@ -2156,8 +2389,9 @@ public final class DfAuction {
         else if (amt < min) why = "The lowest bid now is " + min + " gold.";
         else if (amt > maxPrice) why = "That bid is too high.";
         else if (l.price > 0 && amt >= l.price) why = "That is the buyout price or more - use Buy Now.";
-        else if (bankGold(body) < amt) why = "You need " + amt + " gold in your bank (you have " + bankGold(body) + ").";
+        else if (DfBank.goldTotal(body) < amt) why = "You need " + amt + " gold in your bank (you have " + DfBank.goldTotal(body) + ").";
         else if (busy(m)) why = "The Auction House is still saving your last change - try again in a moment.";
+        else if (!DfBank.ensureLiveGold(body, amt, true)) why = "Gold is being moved from your other bank tabs - try again in a moment.";   // [bank tabs rev 3]
         gxu bank = bank(body);
         if (why == null && bank == null) why = "Your bank is not available right now.";
         if (why != null) {
@@ -2503,22 +2737,46 @@ public final class DfAuction {
         } else if (sub.equals("log")) {
             int n = (int) Math.max(1, Math.min(40, num(c.args, 1, 15)));
             for (String l : tail(new File(dir(), "audit.log"), n)) c.say(l);
-        } else if (sub.equals("npc")) {
+        } else if (sub.equals("npc") || sub.equals("stand")) {
+            // [market stand 2026-10-31] both move the city's auctioneer (stand or NPC, whichever look is configured) to the GM:
+            // position = his feet, rotation = his facing (the stand's counter / the NPC faces where he looks) + optional degrees
             City k = c.args.length > 1 ? cityByName(c.args[1]) : null;
             beo body = DfChatCommands.body(c.pso);
             SFVector3 p = body == null ? null : pos(body);
             if (k == null || c.args.length < 3 || !c.args[2].equalsIgnoreCase("here") || p == null) {
-                c.error("Usage: !ahgm npc <sanguine|ymirstear|shoal|redmoon|charybdis|flamingskull> here");
+                c.error("Usage: !ahgm " + sub + " <sanguine|ymirstear|shoal|redmoon|charybdis|flamingskull> here [turn degrees]");
                 return;
             }
+            float yaw = k.rot;
+            try {
+                yaw = body.bu().getRotation().bPc();
+            } catch (Throwable t) {
+                log("GM facing: " + t);
+            }
+            if (c.args.length > 3) {
+                try {
+                    yaw += (float) Math.toRadians(Double.parseDouble(c.args[3]));
+                } catch (NumberFormatException e) {
+                    c.error("turn degrees must be a number, e.g. !ahgm " + sub + " " + k.key + " here 180");
+                    return;
+                }
+            }
+            yaw = (float) Math.atan2(Math.sin(yaw), Math.cos(yaw));
             k.x = p.x;
             k.y = p.y;
             k.z = p.z;
+            k.rot = yaw;
             saveCityPosition(k);
+            int removed = despawn(k);
             Object vm = jej.gcl.br(bvd.cWF);
             if (vm instanceof esw) spawn((esw) vm, k);
-            audit("GM " + actor + " moved the auctioneer of " + k.name + String.format(Locale.ROOT, " to [%.1f, %.1f, %.1f]", p.x, p.y, p.z));
-            c.say("Saved. A new auctioneer of " + k.name + " stands here now; the old one disappears at the next restart.");
+            k.spawned = true;
+            npcRescanAt = System.currentTimeMillis() + 3000;   // the range check finds the new auctioneer
+            String what = npcLook ? "auctioneer" : "Auction House stand";
+            audit("GM " + actor + " moved the " + what + " of " + k.name + String.format(Locale.ROOT, " to [%.1f, %.1f, %.1f] facing %.0f deg", p.x, p.y, p.z,
+                    Math.toDegrees(yaw)));
+            c.say("Saved. The " + what + " of " + k.name + " stands here now, facing where you look"
+                    + (removed > 0 ? " (the old one was removed)." : "."));
         } else if (sub.equals("seed") || sub.equals("seedbids")) {
             beo body = DfChatCommands.body(c.pso);
             if (body == null) return;

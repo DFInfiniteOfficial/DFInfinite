@@ -5,9 +5,12 @@
 # NOT listed on purpose (real clients send them): 262 evo (483), 264 bna (485), 266 bsu (54) to their own node; 282 hsk (710, access-level
 # probe answer) and 11023 jep (46, logout - its target is checked instead) to their GameLogic.
 
-# [first rollout 2026-10-27] LOG mode: count + log what would be refused, forward it. After the watch period (0 refusals for
-# real players) change this line to mode=enforce - the Frontend re-reads the file within 5 s, no restart.
-mode=log
+# [first rollout 2026-10-27] LOG mode: count + log what would be refused, forward it.
+# [security pass 2026-11-01, SEC-01] ENFORCE: 0 refusals for real clients in every frontend log 2026-10-27..11-01 (local + VPS), so the
+# rules now drop what they object to. Rollback without a restart: mode=log (or mode=off). Also enforced, not editable here
+# (dfhost.ClientTrust): the persistence family 7168..7231 (934 hib, 935 jkm save reply ...), staff records against the SENDER's
+# account level, the position stream (799 exx) bound to the session character.
+mode=enforce
 
 66    # cmq 258 account connect/disconnect (Frontend -> gld only): forged login as any character at any access (L1-02)
 836   # ljo 11059 client login to the GL LoginManager (gld -> GL only): forged login as any character (L1-02)
@@ -43,3 +46,5 @@ mode=log
 1283  # yf 11068 subscriber table update (GL broadcast)
 367   # cvq 11015 monster spawn request (AI / GL dcg only): GM spawn from any client (L1-05)
 47    # wr 11024 logout answer (GL -> client): forced logout screen of another client (L1-06)
+935   # jkm 7186 save reply (persistence manager -> GL): forged "saved" for DfAuction / DfBank (SEC-02; also built into ClientTrust)
+934   # hib 7185 single-character save request (GL -> persistence manager)

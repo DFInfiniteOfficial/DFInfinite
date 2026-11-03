@@ -81,6 +81,8 @@ public:
     void nodeMetadata(uint64_t guid,uint64_t owner,int32_t resource);
     int32_t objectType(const Record&);
     void objectClipping(bool enabled,float maxRadius,float function);   // 0x49 RenderOptimizeChangeRequest flag 2 (012c7ce0)
+    // [2026-11-01] Options > Video live settings (world_renderer.hpp LiveVideoOptions): backend + world renderer; logged.
+    void videoOptions(const LiveVideoOptions& options);
     std::optional<SceneNode> sceneNode(uint64_t guid);
     std::vector<SceneNode> sceneNodes(const std::array<float,6>& bounds);
     // Animation audio material probe (AAC 012cfcb0, audit 3 L3-08): ray from `origin` straight down `length` against
@@ -109,6 +111,9 @@ public:
     void freezeRenderClock(std::optional<double> totalTime);
     // Arms one FrameProbe capture (works on every backend) for the next world frame.
     void captureFrame(const std::string& tag);
+    // [2026-11-01 underwater audio] the mirror's last cameraUnderwater bit (water_flags, the HDRP weather gate's flag); false
+    // without the Unity mirror
+    bool cameraUnderwater()const;
     // 2D UI layer (ui_dev/INTEGRATION.md): overlay() runs after the 3D scene, immediately before EndScene (01210be0 is
     // the last call before EndScene in 012c6340); lost() runs when Present reports D3DERR_DEVICELOST.
     // Render backend (INTEGRATION_SLICE1.md): device lifecycle; subsystems still on D3D9 paths use renderBackend().d3d9().

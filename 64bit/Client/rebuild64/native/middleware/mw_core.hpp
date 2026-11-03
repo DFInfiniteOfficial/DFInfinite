@@ -126,6 +126,8 @@ struct Config {
     // <TextureAnisotropy Value="1..16"/> or env DF64_ANISO: world/material sampler anisotropy. 1 = previous linear
     // filtering (default when absent); >1 = MIN anisotropic with MaxAnisotropy N (clamped to the device caps), MIP linear.
     int textureAnisotropy=1;
+    // [2026-11-01] true when TextureAnisotropy / DF64_ANISO set it: Options > Video texture filtering is then not applied.
+    bool textureAnisotropyExplicit=false;
     EnhancedSettings enhanced;            // DX11 only; see EnhancedSettings
     // env DF64_FREEZE_FRAME=<seconds>: render-side frozen frame for A/B capture. After N seconds of world frames the clock
     // fed to rendering/animation/shaders and the render camera stop; streaming, gameplay, physics, network keep running.

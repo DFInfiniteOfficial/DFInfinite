@@ -388,6 +388,9 @@ public final class DfFallRescue {
         bts b = (bts) p.getMessageDelegator().a(11052, p.getGUID(), session.getGUID());
         if (b == null) return false;
         b.a(SFSessionObjectPlayer$LimboStates.TELEPORTING);
+        // [safe arrival 2026-11-01] a bindstone target: a free spot 2..10 m from the stone; any other target kept unless occupied
+        dest = a.bindstone && ("bindstone".equals(a.kind) || "capital".equals(a.kind)) ? DfSafeArrival.bind(dest, a.m, "fall rescue of " + a.m)
+                : DfSafeArrival.teleport(dest, a.m, "fall rescue of " + a.m);
         b.Position = dest;
         if (a.unstuck) {
             unstucks++;

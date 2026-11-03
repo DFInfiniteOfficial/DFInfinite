@@ -58,6 +58,18 @@ struct VisualSystem::Impl {
     }
     VisualObject& object(uint64_t id){auto it=objects.find(id);if(it==objects.end())throw std::runtime_error("visual object absent");return it->second;}
     PartState& subset(uint64_t id,int32_t n){auto& a=object(id);if(n<0||static_cast<size_t>(n)>=a.parts.size())throw std::runtime_error("visual subset absent");return a.parts[static_cast<size_t>(n)];}
+    // 2026-10-31 (native_unity32): 0xa3 / 0xa4 / 0xa7 target. The original (01320e70 for 0xa4) resolves the slot inside subset
+    // SubsetID only for subset objects (render object vtbl+0x98), any other object ignores SubsetID (vtbl+0x70). The paperdoll
+    // sends the OWNER's subset (Torso 1 / Arms 2 / Legs 3) for its attached item meshes (lbg.c(exb) -> bdf.c / bdf.a(dyy):
+    // greaves, girdles, elbows, shoulder pads), so "visual subset absent" refused their texture and shader and they kept the
+    // xml's texture_of_doom placeholder (grey in the Unity mirror) or the mesh's own tier texture. Objects without animated
+    // parts: SubsetID ignored, slot = flat material slot over the parts in order (slot < 0: the first part).
+    PartState& requestSubset(uint64_t id,int32_t n,int32_t& slot){
+        auto& a=object(id);bool subsets=false;for(const auto& p:a.parts)if(p.mesh&&p.mesh->animated){subsets=true;break;}
+        if(subsets||a.parts.empty())return subset(id,n);
+        if(slot>=0){int32_t rest=slot;for(auto& p:a.parts){const auto count=static_cast<int32_t>(p.materials.size());if(rest<count){slot=rest;return p;}rest-=count;}}
+        return a.parts[0];
+    }
     const ShaderDefinition* shader(std::string name)const{if(auto* d=shaders.find(name))return d;name=ResourceCatalog::normalizeName(name);if(name.rfind("xml/",0)==0)name.erase(0,4);if(name.rfind("shader/",0)==0)name.erase(0,7);if(name.rfind("shaders/",0)==0)name.erase(0,8);return shaders.find(name);}
     std::vector<std::shared_ptr<const AnimationClip>> clips(uint64_t id)const{
         const auto& a=objects.at(id);const auto* d=definitions.find(a.definition);if(!d)throw std::runtime_error("actor definition absent");
@@ -99,11 +111,11 @@ struct VisualSystem::Impl {
         return result;
     }
     int32_t textureModify(const mw::px::P164_inq& r){
-        auto& p=subset(r.bT,r.lh);const auto name=safe(r.iXx.value_or(""));
+        int32_t key=r.iXw;auto& p=requestSubset(r.bT,r.lh,key);const auto name=safe(r.iXx.value_or(""));
         if(!resolveDdsTexture(catalog,name)&&!catalog.byName(name)&&!catalog.byName("texture/"+name))return -1;
         const auto lower=[](std::string v){for(auto& c:v)c=static_cast<char>(std::tolower(static_cast<unsigned char>(c)));return v;};
         auto next=p.textures;
-        if(r.iXv&2){if(r.iXw<0||static_cast<size_t>(r.iXw)>=p.materials.size())return -1;next[static_cast<uint32_t>(r.iXw)]=name;}
+        if(r.iXv&2){if(key<0||static_cast<size_t>(key)>=p.materials.size())return -1;next[static_cast<uint32_t>(key)]=name;}
         if(r.iXv&1)for(uint32_t i=0;i<p.materials.size();++i){const auto found=next.find(i);bool matched=found!=next.end()&&lower(found->second)==lower(r.iXy.value_or(""));
             if(found==next.end())for(const auto& t:p.mesh->materials[i].textureNames)matched=matched||lower(animationName(t))==lower(r.iXy.value_or(""));if(matched)next[i]=name;}
         p.textures=std::move(next);return 0;
@@ -144,12 +156,12 @@ struct VisualSystem::Impl {
         target=std::move(next);return 0;
     }
     int32_t shaderModify(const mw::px::P163_iqj& r){
-        auto& p=subset(r.bT,r.lh);const ShaderDefinition* replacement=nullptr;
+        int32_t slot=r.dh;auto& p=requestSubset(r.bT,r.lh,slot);const ShaderDefinition* replacement=nullptr;
         if(r.axC&3)replacement=shader(r.Hj.value_or(""));
         if(r.axC&12){const auto found=shaderNames.find(r.axD);if(found!=shaderNames.end())replacement=shader(found->second);}
         if((r.axC&15)&&!replacement)return -1;
         if(r.axC&5)p.globalShader=replacement->name();
-        if(r.axC&10){if(r.dh<0||static_cast<size_t>(r.dh)>=p.materialShaders.size())return -1;p.materialShaders[static_cast<size_t>(r.dh)]=replacement->name();}
+        if(r.axC&10){if(slot<0||static_cast<size_t>(slot)>=p.materialShaders.size())return -1;p.materialShaders[static_cast<size_t>(slot)]=replacement->name();}
         if(r.axC&16)p.globalEnabled=r.axF;return 0;
     }
     int32_t property(const mw::px::P124_kwa& r){
@@ -160,7 +172,7 @@ struct VisualSystem::Impl {
     int32_t materialModify(const mw::px::P167_li& r){
         auto& a=object(r.bT);const auto m=r.rO;
         for(auto& p:a.parts){if(m&1)p.objectMaterial.diffuse=materialColour(r.rR);if(m&4)p.objectMaterial.ambient=materialColour(r.rQ);if(m&2){if(!std::isfinite(r.Power))return -1;p.objectMaterial.power=r.Power;}}
-        if(m&0x38){auto& p=subset(r.bT,r.lh);if(r.rP<0||static_cast<size_t>(r.rP)>=p.materials.size())return -1;auto& v=p.materials[static_cast<size_t>(r.rP)];
+        if(m&0x38){int32_t slot=r.rP;auto& p=requestSubset(r.bT,r.lh,slot);if(slot<0||static_cast<size_t>(slot)>=p.materials.size())return -1;auto& v=p.materials[static_cast<size_t>(slot)];
             if(m&0x20)v.ambient=materialColour(r.rQ);if(m&8)v.diffuse=materialColour(r.rR);if(m&0x10){if(!std::isfinite(r.Power))return -1;v.power=r.Power;}}
         return 0;
     }

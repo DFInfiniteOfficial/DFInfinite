@@ -52,12 +52,14 @@ public final class AutoAmmoTest {
             else if (args[i].equals("--steps")) steps = args[++i];
             else if (args[i].equals("--equip")) equip = args[++i];
             else if (args[i].equals("--db")) dbDir = args[++i];
+            else if (args[i].equals("--password-file")) EconomyTest.password = dfhost.webgate.AccountWeb.Options.readSecret(new java.io.File(args[++i]));   // [sea fortress 2026-11-02] the stack's dev password, never printed
         }
         EconomyTest.loadResourceTree();
         DeathMountTest.table = ProxyTable.loadDefault();
         DeathMountTest.msgs = new Msgs(new ProxyCodec(DeathMountTest.table));
         DeathMountTest.dbDir = dbDir;
         EconomyTest.table = DeathMountTest.table;
+        EconomyTest.msgs = DeathMountTest.msgs;   // [sea fortress 2026-11-02] RecallTest.say (step say:) sends through EconomyTest.msgs
         EconomyTest.msgs = DeathMountTest.msgs;
         EconomyTest.t0 = System.currentTimeMillis();
         EconomyTest.LOGGED.add(DeathMountTest.P_IKW);
@@ -96,6 +98,9 @@ public final class AutoAmmoTest {
         else if (name.equals("draw")) { skill(c, EconomyTest.S_UNSHEATHE); hold(c, 2500); }
         else if (name.equals("sheathe")) { skill(c, S_SHEATHE); hold(c, 2500); }
         else if (name.equals("fire")) fire(c, arg.length() == 0 ? 1 : Integer.parseInt(arg));
+        // [sea fortress 2026-11-02] yaw:<deg> (0 = +Z) for the next shots; say:<text> (chat / GM ! commands, RecallTest.say)
+        else if (name.equals("yaw")) { c.yaw = (float) Math.toRadians(Float.parseFloat(arg)); out.println(ts() + " YAW " + arg); }
+        else if (name.equals("say")) { RecallTest.say(c, arg); hold(c, 2000); }
         else if (name.equals("unammo")) { Obj a = slotItem(c); if (a == null) out.println(ts() + " UNAMMO: slot empty"); else moveToBackpack(c, a, true); }
         else if (name.equals("ammoslot")) { Obj a = largest(c, EconomyTest.res(arg), false); if (a == null) out.println(ts() + " AMMOSLOT: none"); else moveToPaperdoll(c, a, true); }
         else if (name.equals("rapid")) rapid(c, Integer.parseInt(arg));
@@ -179,7 +184,7 @@ public final class AutoAmmoTest {
             DeathMountTest.msgs.set(cgs, "hQ", hq);
             DeathMountTest.msgs.set(cgs, "SkillType", S_ARCHERY);
             EconomyTest.send(c, cgs);
-            hold(c, 1300);
+            hold(c, Long.getLong("fire.drawMs", 1300L).longValue());   // [sea fortress 2026-11-02] -Dfire.drawMs: a full draw before the release (the server holds an early release)
             for (int state : new int[] { 4, 5 }) {
                 Object es = DeathMountTest.msgs.create(EconomyTest.P_ES, src, EconomyTest.serverGuid(c, c.playerObj));
                 DeathMountTest.msgs.set(es, "SkillType", S_ARCHERY);

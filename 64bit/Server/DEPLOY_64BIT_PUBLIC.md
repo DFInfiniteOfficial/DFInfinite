@@ -31,8 +31,8 @@ python -I 32bit\Client\Patcher\dfi_sign.py verify --patchroot 64bit\Client\Publi
 ```
 
 The first command reads `64bit\UnityClient\WAVES_BUILD.txt`, copies the Modern package (about 16 GB, 107,000 files) into
-`64bit\Client\Publish\patchroot\files`, leaves the admin window out (it refuses to publish if a shipped class still references
-it) and signs with the key from step 1. The second must print `ok ... (client64-manifest x64-...)` for `manifest.json`.
+`64bit\Client\Publish\patchroot\files`, ships the ONE client class set `out\java_client` exactly as built (admin window included: it opens only for
+staff accounts and the server checks every command; a class set that differs from the build output is refused) and signs with the key from step 1. The second must print `ok ... (client64-manifest x64-...)` for `manifest.json`.
 No `--no-copy` for the VPS: the server serves the files from `patchroot/files`.
 
 ## 3. Deploy, install, start
@@ -94,3 +94,41 @@ Built into `32bit\Client\Release\DarkfallInfiniteLauncher_1.2.0\DarkfallInfinite
 launchers: `python -I 32bit\Client\Patcher\dfi_sign.py publish-launcher --dist 32bit\Client\Release\DarkfallInfiniteLauncher_1.2.0\DarkfallInfiniteLauncher --version 1.2.0 --patchroot <the official 32-bit patch root>`
 and copy that patch root's `launcher/` to the server that serves the official source (`https://<VPS>:21443/patch/`; that was
 the old 32-bit main server, stopped since 2026-10-30, so self-updates need it, or the zip).
+
+Done 2026-11-01: the 1.2.0 self-update is signed (publish-launcher into `local\out\officialpatch\patchroot`) and served by
+`dfi-officialpatch.service` (`32bit\Server\official_patch`): `/opt/dfi-officialpatch`, HTTPS 21443 with the old main
+server's certificate (the pin in every launcher), ONLY `/patch/launcher/...`; the 32-bit game server stays stopped. A new
+launcher build: publish-launcher again, rsync that patch root to `/opt/dfi-officialpatch/patchroot` (as dfi). Before the
+old 32-bit main is started again: `sudo systemctl disable --now dfi-officialpatch` (the unit also Conflicts= dfi.service).
+
+## Launcher 1.2.1: fast up-to-date check (2026-11-01)
+
+Launcher 1.2.1 fetches only a tiny signed version fingerprint at PLAY: `patchroot/history/manifest_fingerprint.json` +
+`.sig.json` (kind `client64-fingerprint`, the official key; version + SHA-256 of `manifest.json`). It sits in `history/`
+because every web gate already serves `/patch/history/manifest_*.json`: no server code change. Same fingerprint as the
+installed one = a stat-only check of the play folder (about 1 s for 107,139 files); otherwise the manifest and only the
+changed files. A gate without it (404) = the full check as 1.2.0; launchers before 1.2.1 never ask for it.
+`publish_client64.py` writes it with every signature (step 2); for an already published version:
+`python -I 32bit\Client\Patcher\dfi_sign.py fingerprint-client64 --patchroot 64bit\Client\Publish\patchroot` (the manifest
+and its signature are not touched), then `dfi_sign.py verify` must print `ok ... manifest_fingerprint.json`.
+
+Upload (signature first, so a launcher never sees the fingerprint without it), `<user>@<VPS>` = DFI_VPS_USER@DFI_VPS_HOST:
+
+```
+scp 64bit\Client\Publish\patchroot\history\manifest_fingerprint.sig.json 64bit\Client\Publish\patchroot\history\manifest_fingerprint.json <user>@<VPS>:/tmp/
+ssh <user>@<VPS> "sudo install -o dfi -g dfi -m 644 /tmp/manifest_fingerprint.sig.json /opt/dfi64/patchroot/history/ && sudo install -o dfi -g dfi -m 644 /tmp/manifest_fingerprint.json /opt/dfi64/patchroot/history/ && rm /tmp/manifest_fingerprint.sig.json /tmp/manifest_fingerprint.json"
+curl -sk https://<VPS>:24443/patch/history/manifest_fingerprint.json
+```
+
+(`deploy64.ps1 -Upload` rsyncs the whole patch root and carries it too.) Remove it again: delete both files on the VPS.
+
+Self-update 1.2.1 (build: `32bit\Client\Release\DarkfallInfiniteLauncher_1.2.1\DarkfallInfiniteLauncher`):
+
+```
+python -I 32bit\Client\Patcher\dfi_sign.py publish-launcher --dist 32bit\Client\Release\DarkfallInfiniteLauncher_1.2.1\DarkfallInfiniteLauncher --version 1.2.1 --patchroot local\out\officialpatch\patchroot
+python -I 32bit\Client\Patcher\dfi_sign.py verify --patchroot local\out\officialpatch\patchroot
+wsl.exe rsync -a --delete -e "ssh -o BatchMode=yes" --rsync-path="sudo -u dfi rsync" "$((wsl.exe wslpath -a ((Resolve-Path local\out\officialpatch\patchroot).Path -replace '\','/')).Trim())/" <user>@<VPS>:/opt/dfi-officialpatch/patchroot/
+curl -sk https://<VPS>:21443/patch/launcher/manifest.json
+```
+
+The last line must show `"version": "1.2.1"`; no restart of `dfi-officialpatch` is needed (it reads the files per request).

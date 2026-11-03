@@ -68,7 +68,7 @@ namespace effects_flags {constexpr uint32_t clientDoesNotDraw=1;}   // mirror-on
 namespace effect_light_flags {constexpr uint32_t outer=1,inner=2;}
 namespace effect_decal_flags {constexpr uint32_t staticOnly=1;}
 constexpr const wchar_t* kMappingName=L"Local\\DF64UnityMirror_v1";
-namespace header_flags {constexpr uint32_t inWorld=1,firstPerson=2,uiTexture=4,shuttingDown=8,mirrorOnly=16,renderLost=32,clientScene=64;}   // v1.5: bit5 render lost, bit6 client draws the frame (Unity hidden)
+namespace header_flags {constexpr uint32_t inWorld=1,firstPerson=2,uiTexture=4,shuttingDown=8,mirrorOnly=16,renderLost=32,clientScene=64,creatorScene=128;}   // v1.5: bit5 render lost, bit6 client draws the frame (Unity hidden), bit7 (2026-10-31) the eye is in the character creator page
 namespace water_flags {constexpr uint32_t surfaceFound=1,cameraUnderwater=2,localSwimming=4,localSubmerged=8;}   // v1.5 header 416
 namespace actor_extra_flags {constexpr uint32_t castsShadow=1,inWater=2,swimming=4,submerged=8,dead=16,downed=32;}   // v1.5 actor extras +12
 // v1.5 actor extras +20 lifeState (round 2): the owning game object's Java life state (keb.bBF, gfo.bdi): 0 unknown (no report),
@@ -403,7 +403,15 @@ inline bool clientScenePage(const std::string& pageName,const std::string& patte
         if(comma==std::string::npos)return false;start=comma+1;}
 }
 constexpr const char* kDefaultClientScenes="charcreator,dungeon";   // W4-A (L5-01): dungeon pages are client scenes too
-std::string clientScenePatternsFromProcess();   // DF64_UNITY_MIRROR_CLIENT_SCENES (read once), default kDefaultClientScenes
+std::string clientScenePatternsFromProcess();   // DF64_UNITY_MIRROR_CLIENT_SCENES (read once), default kDefaultClientScenes minus playerScenesFromFile(DF64_UNITY_PLAYER)
+// 2026-10-31 HDRP creator: header bit7 (creatorScene) = the eye is inside a streamed page matching kCreatorPattern (any mirror mode).
+// A Unity player that draws a page itself says so in kPlayerScenesFile next to its exe (written by its build, one page pattern
+// per line, '#' comments); those patterns leave the DEFAULT client-scene list (an explicit DF64_UNITY_MIRROR_CLIENT_SCENES is
+// used verbatim). No file / an older player: the client keeps drawing the creator itself (bit6), as before.
+constexpr const char* kCreatorPattern="charcreator";
+constexpr const wchar_t* kPlayerScenesFile=L"DFMirrorScenes.txt";
+std::string playerScenesFromFile(const std::wstring& playerExe);   // lower-case comma list, "" = no file / nothing declared
+std::string clientScenesWithout(const std::string& patterns,const std::string& drawn);   // "none" when nothing is left
 uint32_t playerRestartBudgetFromProcess();      // DF64_UNITY_PLAYER_RESTART (read once): restarts allowed, default 3, 0 = never
 
 // ---- one frame, as GameWorld fills it (writer copies it into the mapping) ----

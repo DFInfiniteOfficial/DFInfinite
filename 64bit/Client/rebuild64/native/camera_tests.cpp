@@ -27,7 +27,8 @@ int main()try{
     px::P642_dcf first;first.wp=30;first.anu=10;first.bT=20;first.enC=1|4|0x80;first.Active=true;first.wq=Vec3{0,2,0};
     check(cameras.handle(*first.to())==0,"controller ID reusable as first person");cameras.evaluate(pose,view);
     check(close(view.eye[0],100)&&close(view.eye[1],202.1f)&&close(view.eye[2],300),"first person has no stale third-person distance");
-    check(cameras.handle(*first.to())!=0,"duplicate controller rejected");
+    check(cameras.handle(*first.to())==0,"duplicate controller create replaces the registered one (2026-11-01 camera rebind)");cameras.evaluate(pose,view);
+    check(close(view.eye[0],100)&&close(view.eye[1],202.1f),"replaced first-person controller still follows");
     px::P112_fhv transform;transform.anu=10;transform.bnA=4;transform.Position=Vec3{-10,-10,-10};cameras.handle(*transform.to());cameras.evaluate(pose,view);
     check(close(view.eye[0],100),"position update does not silently detach controller");
     check(cameras.handle(*shake.to())==0,"remove first");
@@ -162,5 +163,29 @@ int main()try{
     check(close(view.eye[1],202.1f),"completed landing restores camera without moving target");
     motion.supportNormal.reset();landingCamera.handle(*impact.to());landingCamera.evaluate(pose,view,.1);
     check(close(view.eye[1],202.1f),"landing notification with no current support has no camera effect");
+    {   // [2026-11-01 camera rebind] teleport: the third-person controller of the old body is removed and the game never
+        // creates the new one -> after kGapRebind s the same controller is re-created on the walk-controlled body; the
+        // game's later create of that GUID replaces it. Stale targets are re-pointed after kStaleRebind s.
+        CameraManager tp;tp.handle(*camera.to());
+        std::array<float,3> bodyPos{500,10,500};
+        const CameraManager::ObjectPose tpPose=[&](uint64_t id,auto& p,auto& q){q={0,0,0,1};if(id==20){p={100,200,300};return true;}if(id==21){p=bodyPos;return true;}return false;};
+        px::P110_hnx create=third;create.wp=30;create.bT=20;check(tp.handle(*create.to())==0,"rebind: third create");
+        px::P643_jwh remove;remove.wp=30;remove.jTd=2;check(tp.handle(*remove.to())==0,"rebind: removed at teleport");
+        px::P112_fhv arrive;arrive.anu=10;arrive.bnA=4;arrive.Position=Vec3{1,2,3};tp.handle(*arrive.to());
+        tp.safety(0,1,tpPose,10.0);tp.evaluate(tpPose,view);check(close(view.eye[0],1)&&tp.activeTarget()==0,"rebind: no controlled body, camera held");
+        tp.safety(21,2,tpPose,10.1);tp.safety(21,2,tpPose,10.5);tp.evaluate(tpPose,view);check(close(view.eye[0],1),"rebind: waits kGapRebind");
+        tp.safety(21,2,tpPose,11.2);check(tp.activeTarget()==21,"rebind: controller re-created on the controlled body");
+        for(int i=0;i<240;++i)tp.evaluate(tpPose,view);check(close(view.eye[0],501)&&close(view.eye[2],496.5f),"rebind: camera follows the body");
+        bodyPos={520,10,500};tp.evaluate(tpPose,view);check(close(view.eye[0],521),"rebind: camera keeps following");
+        create.bT=21;create.wq=Vec3{0,1.6f,0};check(tp.handle(*create.to())==0,"rebind: game create replaces the re-created controller");
+        check(tp.activeTarget()==21,"rebind: game controller active");
+        px::P110_hnx ghost=third;ghost.wp=31;ghost.bT=77;check(tp.handle(*ghost.to())==0,"rebind: controller on an object that never appears");
+        tp.safety(21,2,tpPose,20.0);tp.safety(21,2,tpPose,21.0);check(tp.activeTarget()==77,"rebind: stale target kept when the body is older than the controller");
+        tp.safety(21,3,tpPose,22.0);tp.safety(21,3,tpPose,22.6);check(tp.activeTarget()==21,"rebind: stale target re-pointed to a newer controlled body");
+        CameraManager linked;linked.handle(*camera.to());create.wp=30;create.bT=20;linked.handle(*create.to());linked.handle(*remove.to());
+        px::P140_bxk cannonLink;cannonLink.RelationGUID=70;cannonLink.amv=21;cannonLink.amw=10;cannonLink.deb=1|8;
+        const CameraManager::ObjectExists anyObject=[](uint64_t){return true;};uint64_t linkGuid=0;check(linked.relation(*cannonLink.to(),anyObject,allocate,linkGuid)==0,"rebind: cannon-style object link");
+        linked.safety(21,2,tpPose,1.0);linked.safety(21,2,tpPose,5.0);check(linked.activeTarget()==0,"rebind: an object-linked camera is left alone");
+    }
     std::cout<<checks<<" camera checks passed\n";
 }catch(const std::exception& error){std::cerr<<error.what()<<"\n";return 1;}

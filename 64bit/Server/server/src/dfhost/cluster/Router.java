@@ -231,6 +231,24 @@ public final class Router implements NodeLink.Listener {
             return;
         }
         if (codec == null) return;
+        // [security pass 2026-11-01, dfhost.ClientTrust] a CLIENT record (src node 0 / 1024..) that came over the Frontend link: server-only
+        // records (persistence family: 7186 jkm save replies ...) are dropped, and a staff record is only believed when the Frontend checked
+        // the SENDER's account level (frame flag FLAG_STAFF_OK) - the game's own gates look at the receiving body, not at the sender.
+        boolean vouched = false;
+        Integer viaNode = nodeByLink.get(link);
+        if (viaNode != null && viaNode.intValue() == frontendNode && dfhost.ClientTrust.isClientNode(new SFGUID(f.src).getNodeID())) {
+            if (dfhost.ClientTrust.isServerOnly(f.proxyId)) {
+                refuseClient("server-only proxy " + f.proxyId, f);
+                return;
+            }
+            if (dfhost.ClientTrust.isStaffType(f.proxyId)) {
+                vouched = (f.flags & dfhost.ClientTrust.FLAG_STAFF_OK) != 0;
+                if (!vouched && REQUIRE_STAFF_FLAG) {
+                    refuseClient("staff proxy " + f.proxyId + " not checked by the Frontend", f);
+                    return;
+                }
+            }
+        }
         try {
             Object o;
             if (f.proxyId == PosData.TYPE) {
@@ -244,11 +262,27 @@ public final class Router implements NodeLink.Listener {
             String key = "node" + from + " -> " + f.proxyId + " " + o.getClass().getName();
             count(recvByNodeProxy, key);
             noteFirst(key, "received " + new SFGUID(f.src) + " -> " + new SFGUID(f.dst));
-            HostBridge.deliverFromRemote(o);
+            if (vouched) dfhost.ClientTrust.setVouched(true);
+            try {
+                HostBridge.deliverFromRemote(o);
+            } finally {
+                if (vouched) dfhost.ClientTrust.setVouched(false);
+            }
         } catch (Throwable ex) {
             decodeErrors++;
             if (decodeErrors <= 10) HostBridge.hostLog("router: decode failed for proxy " + f.proxyId + ": " + ex);
         }
+    }
+
+    /** -Ddfhost.router.requireStaffFlag=false: believe client staff records without the Frontend's check (old Frontend; NOT for a public server). */
+    static final boolean REQUIRE_STAFF_FLAG = !"false".equalsIgnoreCase(System.getProperty("dfhost.router.requireStaffFlag", "true"));
+    private long clientRefused;
+
+    private void refuseClient(String what, NodeLink.Frame f) {
+        long n;
+        synchronized (this) { n = ++clientRefused; }
+        count(recvByNodeProxy, "REFUSED client " + what);
+        if (n <= 20 || n % 100 == 0) HostBridge.hostLog("router: REFUSED client record (" + what + ") " + new SFGUID(f.src) + " -> " + new SFGUID(f.dst) + " (#" + n + ")");
     }
 
     public void onState(NodeLink link, String state) {

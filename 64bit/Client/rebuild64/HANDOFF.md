@@ -2,6 +2,11 @@
 
 Updated: 2026-10-25 (Codex, test phase6 checkpoint). The owner has opened the test/fix phase: live PRIVATE localhost client/server runs and regression tests are authorized. Current results are in `TEST_PHASE_5.md` and the phase-5 section below; older compile-only/status sections are historical. Maintain this handoff for Claude or a fresh session.
 
+## Camera stays behind after a teleport (2026-11-01, Claude) - native_unity35 + Java lit override
+- Evidence (live session 02:50-03:01, Library log): two teleports to the bindstone at (-2546.9, 224.3, -6982), both with the sword drawn; the native eye stayed exactly at the arrival point for minutes while the walk body moved 60 m (GameWorld frame vs Physics trace), rotation still followed the mouse. The Angfrost teleport (weapon sheathed) followed normally.
+- Root cause (Java, jar lit = SFCameraManager): a new player object removes the camera controller; the observe reply queues FIRST_PERSON when a weapon is drawn; the new object's weapon-mode notification (maa) calls cmi(), which saw the stale THIRD_PERSON in lkS and cancelled the pending create (FO ^= 4). No controller was created again. Fix: Source/override_ui/src/lit.java - cmi()/cmh() cancel only while a controller is live.
+- Native safety (mw_camera CameraManager::safety, physics controlledBody): duplicate controller create replaces; no controller + no object link for 1 s after a follow controller was removed -> re-created on the walk-controlled body; unresolvable follow target for 0.5 s with a newer walk body -> re-pointed; idle while an area-load sensor exists; "Camera: controller ..." lifecycle trace (first 400 lines). camera_tests 111 checks, ctest 20/21 (geometry_readers as before). Not live-tested yet.
+
 ## Workspace move and independence from 32-bit (2026-10-29, Claude)
 
 - The tree now lives in the portable workspace (`64bit\Client\rebuild64`, servers in `64bit\Server`); paths come from `dfi_paths.*` /

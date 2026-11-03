@@ -60,6 +60,7 @@ public final class HoldingsTest {
             else if (args[i].equals("--steps")) steps = args[++i];
             else if (args[i].equals("--equip")) equip = args[++i];
             else if (args[i].equals("--relog-wait")) relogWait = Integer.parseInt(args[++i]);
+            else if (args[i].equals("--password-file")) EconomyTest.password = readFile(new java.io.File(args[++i])).trim();   // [city conquest 2026-11-01] the stack's dev password, never printed
             else if (args[i].equals("--name")) { String[] nm = args[++i].split("[ _]", 2); firstName = nm[0]; lastName = nm.length > 1 ? nm[1] : "Tester"; }
         }
         EconomyTest.loadResourceTree();
@@ -103,6 +104,17 @@ public final class HoldingsTest {
             else if (name.equals("expect-build")) expectBuild(c, arg);
             else if (name.equals("expect-line")) expectLine(c, arg);
             else if (name.equals("myclan")) myClan(c);
+            // [city conquest 2026-11-01, Research/Notes/SIEGE_HOUSING_TEST_2026-11-01.md] war, clan vault, conquest notifications
+            else if (name.equals("vaultgold")) vaultGold(c, arg);
+            else if (name.equals("war")) war(c, arg);
+            else if (name.equals("notes")) { EconomyTest.hold(c, 1000); cityLines(c); }
+            else if (name.equals("mark")) { cityLines(c); noteMark = c.answers.size(); }
+            else if (name.equals("expect-note")) expectNote(c, arg);
+            else if (name.equals("expect-no-note")) expectNoNote(c, arg);
+            else if (name.equals("expect-owner")) expectOwner(c, arg);
+            else if (name.equals("hitstone")) hitStone(c, arg);
+            // [city conquest 2026-11-01] use:r_Siege Bindstone Small Item - place a siege stone (s_Use Item, DeathMountTest.useItem)
+            else if (name.equals("use")) { DeathMountTest.msgs = EconomyTest.msgs; DeathMountTest.table = EconomyTest.table; DeathMountTest.useItem(c, arg); cityLines(c); }
             else if (name.equals("quit")) { log("closing the socket (logout by disconnect)"); c.login.c.close(); c.closed = true; }
             else if (name.equals("relog")) {
                 if (!c.closed) { c.login.c.close(); c.closed = true; }
@@ -124,7 +136,7 @@ public final class HoldingsTest {
 
     static boolean enter(EconomyTest.C c) throws Exception {
         Msgs msgs = EconomyTest.msgs;
-        c.login = SelfTest.login(EconomyTest.port, c.account, "testpass", c.lobbyM);
+        c.login = SelfTest.login(EconomyTest.port, c.account, EconomyTest.password, c.lobbyM);   // default "testpass"; --password-file sets it
         if (c.login.resp == null) { log(c.account + ": no 2008 (fatal " + c.login.fatal + ")"); return false; }
         c.login.c.s.setSoTimeout(5);
         c.node = c.login.resp.clientNodeId;
@@ -460,10 +472,13 @@ public final class HoldingsTest {
         Object[] rows = (Object[]) EconomyTest.msgs.get(lastDty, "etq");
         Object pick = null;
         String want = arg.length() == 0 ? "CATEGORY_WALLS" : arg;
+        // [city conquest 2026-11-01] build:<what>@<level> = upgrade (op 1) to that level; <what> may also be part of the resource name
+        int target = 0;
+        if (want.indexOf('@') > 0) { target = Integer.parseInt(want.substring(want.indexOf('@') + 1)); want = want.substring(0, want.indexOf('@')); }
         for (Object r : rows) {
             int idx = (Integer) EconomyTest.getF(r, "kIe"), lvl = (Integer) EconomyTest.getF(r, "dvo");
-            if (lvl >= 0) continue;
-            if (want.matches("\\d+") ? idx == Integer.parseInt(want) : row(r).contains(" " + want + " ")) { pick = r; break; }
+            if (lvl != target - 1) continue;
+            if (want.matches("\\d+") ? idx == Integer.parseInt(want) : row(r).contains(" " + want + " ") || row(r).toLowerCase().contains(want.toLowerCase())) { pick = r; break; }
         }
         if (pick == null && want.equals("any")) for (Object r : rows) if ((Integer) EconomyTest.getF(r, "dvo") < 0) { pick = r; break; }
         if (pick == null) { log("FAIL build: no unbuilt element matching " + want); fails++; return; }
@@ -472,10 +487,10 @@ public final class HoldingsTest {
         Object epg = EconomyTest.msgs.create(P_EPG, Guid.make(c.node, c.characterId, 1000004), Guid.make(c.serverNode, c.characterId, 50));
         EconomyTest.msgs.set(epg, "kb", cityGuid);
         EconomyTest.msgs.set(epg, "fen", idx);
-        EconomyTest.msgs.set(epg, "feo", 0);
-        EconomyTest.msgs.set(epg, "FO", 4);
+        EconomyTest.msgs.set(epg, "feo", target);
+        EconomyTest.msgs.set(epg, "FO", target > 0 ? 1 : 4);
         EconomyTest.send(c, epg);
-        log("BUILD: 18714 epg{city " + Guid.str(cityGuid) + ", element " + row(pick) + ", target level 0, op 4 build} -> PSO");
+        log("BUILD: 18714 epg{city " + Guid.str(cityGuid) + ", element " + row(pick) + ", target level " + target + ", op " + (target > 0 ? "1 upgrade" : "4 build") + "} -> PSO");
         Object dkf = EconomyTest.awaitAnswer(c, P_DKF, 10000);
         int result = dkf == null ? -99 : (Integer) EconomyTest.msgs.get(dkf, "cW");
         log("BUILD: 18695 dkf " + (dkf == null ? "NONE" : "result " + result + " (0 = done)"));
@@ -558,7 +573,7 @@ public final class HoldingsTest {
                 log("CITYBUILD LINE " + l);
             } else {
                 int j = d.indexOf(": '");
-                if (j > 0) log("NOTIFICATION " + d.substring(j + 2, Math.min(d.length(), j + 300)));
+                log("NOTIFICATION " + noteType(a) + (j > 0 ? " " + d.substring(j + 2, Math.min(d.length(), j + 300)) : " " + clip(d, 300)));
             }
         }
         lineMark = c.answers.size();
@@ -736,6 +751,160 @@ public final class HoldingsTest {
             for (int i = checkedLines; i < CITY_LINES.size(); i++) if (CITY_LINES.get(i).startsWith("[citybuild] refused rank")) line = true;
             check("build refused (result 2, no modules taken, '[citybuild] refused rank' line)", result == 2 && modules1 == modules0 && line);
         }
+    }
+
+    // ------------------------------------------------------------------ [city conquest 2026-11-01] war, vault, notifications
+
+    /** vaultgold:N - the original ADMIN /equip_clanvault (dra EQUIP_CLANVAULT = 16644 bid ConfigType 3): N r_Gold into the clan vault */
+    static void vaultGold(EconomyTest.C c, String arg) throws Exception {
+        Class<?> ftc = Class.forName("ft");
+        Object arr = java.lang.reflect.Array.newInstance(ftc, 1);
+        java.lang.reflect.Constructor<?> k = ftc.getDeclaredConstructor(); k.setAccessible(true);
+        Object ft = k.newInstance();
+        EconomyTest.setF(ft, "ResourceType", EconomyTest.res("r_Gold"));
+        EconomyTest.setF(ft, "jW", Integer.parseInt(arg.trim()));
+        java.lang.reflect.Array.set(arr, 0, ft);
+        Object bid = EconomyTest.msgs.create(EconomyTest.P_BID, EconomyTest.proxyGuid(c), EconomyTest.serverGuid(c, c.playerObj));
+        EconomyTest.msgs.set(bid, "ConfigType", 3);
+        EconomyTest.msgs.set(bid, "ctM", arr);
+        EconomyTest.msgs.set(bid, "ctN", Boolean.FALSE);
+        EconomyTest.msgs.set(bid, "ctO", Boolean.FALSE);
+        EconomyTest.send(c, bid);
+        log("GM /equip_clanvault \"r_Gold:" + arg + "\" -> 16644 bid ConfigType 3");
+        EconomyTest.hold(c, 3000);
+    }
+
+    /** war:Clan Name[=Relation] - Politics (22) lists the clans, ClanPoliticsActionHandler (23) sets Enemy (= declare war: 2000 gold, 5 min timer) */
+    static void war(EconomyTest.C c, String arg) throws Exception {
+        if (clanId == null) myClan(c);
+        String target = arg, rel = "0";
+        if (arg.indexOf('=') > 0) { target = arg.substring(0, arg.indexOf('=')); rel = arg.substring(arg.indexOf('=') + 1); }
+        org.w3c.dom.Document d = rawXml(webBase() + "&WebGateRequest=22&ClanID=" + clanId);
+        String id = null;
+        for (org.w3c.dom.Element e : elems(d, "Clan")) if (target.equalsIgnoreCase(kid(e, "ClanName"))) id = kid(e, "ClanID");
+        if (id == null) { check("clan '" + target + "' listed on the Politics page", false); return; }
+        Thread.sleep(300);
+        String p = get(webBase() + "&WebGateRequest=23&ClanID=" + clanId + "&TargetClanID=" + id + "&ClanName=" + URLEncoder.encode(target, "UTF-8")
+                + "&PoliticAffiliationType=" + rel);
+        log("POLITICS " + target + " (ClanID " + id + ") -> " + rel + ": " + clip(text(p), 500));
+        EconomyTest.hold(c, 3000);
+        cityLines(c);
+    }
+
+    static int noteMark = 0;
+
+    static boolean noteSince(EconomyTest.C c, String text) {
+        for (int i = noteMark; i < c.answers.size(); i++) {
+            Object a = c.answers.get(i);
+            if (a == null || !a.getClass().getName().equals("heu")) continue;
+            String d = EconomyTest.msgs.describe(a) + " " + noteType(a);
+            if (d.contains(text)) return true;
+        }
+        return false;
+    }
+
+    static String noteType(Object heu) {
+        try { return String.valueOf(heu.getClass().getMethod("Ap").invoke(heu)); } catch (Exception e) { return "?"; }
+    }
+
+    /** expect-note:TEXT - a notification (2305 heu: its type name or text) containing TEXT arrived since the last mark step */
+    static void expectNote(EconomyTest.C c, String text) throws Exception {
+        EconomyTest.hold(c, 1500);
+        cityLines(c);
+        check("a notification containing '" + text + "'", noteSince(c, text));
+    }
+
+    static void expectNoNote(EconomyTest.C c, String text) throws Exception {
+        EconomyTest.hold(c, 1500);
+        cityLines(c);
+        check("no notification containing '" + text + "'", !noteSince(c, text));
+    }
+
+    /** expect-owner:City[=yes|no] - the clan's Holdings page (38) lists that holding */
+    static void expectOwner(EconomyTest.C c, String arg) throws Exception {
+        if (clanId == null) myClan(c);
+        String city = arg, want = "yes";
+        if (arg.indexOf('=') > 0) { city = arg.substring(0, arg.indexOf('=')); want = arg.substring(arg.indexOf('=') + 1); }
+        Thread.sleep(300);
+        String t = text(get(webBase() + "&WebGateRequest=38&ClanID=" + clanId));
+        boolean has = t.contains(city);
+        log("HOLDINGS page: " + clip(t.substring(Math.max(0, t.indexOf("Holdings"))), 400));
+        check("clan holdings list " + (has ? "shows" : "does not show") + " " + city + " (want " + want + ")", has == want.startsWith("y"));
+    }
+
+    static boolean wielded = false;
+
+    /**
+     * hitstone[:N[:resource]] - stand 1.8 m south of the clan stone (or the nearest object of that resource), face it (identity rotation: the disc test takes rotation*(0,0,1) = +Z),
+     * wield + draw the r_Leafblade once (DeathMountTest), then N real melee swings (cgs + es, DeathMountTest.swing): the server's
+     * disc fan (DiscService, r_Clanstones / r_Control Points are structure targets) decides what is hit.
+     */
+    static void hitStone(EconomyTest.C c, String arg) throws Exception {
+        float[] at = null;   // hitstone:N:resource@x/y/z - an explicit position of the target
+        if (arg.indexOf('@') > 0) {
+            String[] q = arg.substring(arg.indexOf('@') + 1).split("/");
+            at = new float[] { Float.parseFloat(q[0]), Float.parseFloat(q[1]), Float.parseFloat(q[2]) };
+            arg = arg.substring(0, arg.indexOf('@'));
+        }
+        String[] a = arg.split(":", 2);
+        int n = a[0].length() == 0 ? 6 : Integer.parseInt(a[0]);
+        EconomyTest.Obj target = null;
+        if (a.length > 1) {
+            int res = EconomyTest.res(a[1]);
+            for (EconomyTest.Obj o : c.objs.values()) if (o.res == res && (target == null || o.type > target.type)) target = o;
+        } else target = stone(c);
+        if (target == null && at == null) { log("FAIL hitstone: no target in view"); fails++; return; }
+        float[] p = at != null ? at : posOf(c, target);
+        if (p == null) { log("FAIL hitstone: no position for " + target.label()); fails++; return; }
+        DeathMountTest.msgs = EconomyTest.msgs; DeathMountTest.table = EconomyTest.table;
+        EconomyTest.teleport(c, new float[] { p[0], p[1] + 0.5f, p[2] - 1.8f });
+        c.x = p[0]; c.z = p[2] - 1.8f;
+        c.yaw = 0f;
+        // swords target tg_Creatures only; structures (clan stones, control points, walls) take the siege hammer (s_Siege Hammer,
+        // tg_Has Health), as in the original
+        if (!wielded) { wieldItem(c, "r_Siege Hammer"); wielded = true; }
+        log("HITSTONE: " + n + " swings at " + (target == null ? "position" : target.label()) + String.format(" [%.1f,%.1f,%.1f]", p[0], p[1], p[2]));
+        for (int i = 0; i < n; i++) DeathMountTest.swing(c, "s_Siege Hammer");
+        cityLines(c);
+    }
+
+    /** DeathMountTest.wield for any weapon: /equip it when missing, move it to the weapon hand, s_Unsheathe Object */
+    static void wieldItem(EconomyTest.C c, String res) throws Exception {
+        EconomyTest.skillAdd(c, "s_Siege Hammer", 100f);   // GM /skill_add: the hammer is only drawn with s_Siege Hammer
+        EconomyTest.hold(c, 2000);
+        int r = EconomyTest.res(res);
+        EconomyTest.Obj item = null;
+        for (EconomyTest.Obj o : c.objs.values()) if (Guid.os(o.guid) == c.characterId && o.type == 30 && o.res == r) item = o;
+        if (item == null) { EconomyTest.equip(c, res + ":1"); EconomyTest.hold(c, 4000); }
+        for (EconomyTest.Obj o : c.objs.values()) if (Guid.os(o.guid) == c.characterId && o.type == 30 && o.res == r) item = o;
+        EconomyTest.Obj inv = EconomyTest.first(c, 55, c.characterId);
+        if (item == null || inv == null) { log("wield: no " + res + " / inventory"); return; }
+        long paperdoll = 0;
+        for (Map.Entry<String, String> e : inv.attrs.entrySet())
+            if (e.getKey().startsWith("cdp#") && e.getValue().contains("dzG=3,")) { List<Long> g = EconomyTest.guidsIn(e.getValue()); paperdoll = Guid.make(c.node, Guid.os(g.get(0)), Guid.obj(g.get(0))); }
+        EconomyTest.moveItem(c, EconomyTest.serverGuid(c, c.playerObj), item, EconomyTest.rootContainer(c, inv), paperdoll, inv.guid, 0);
+        EconomyTest.hold(c, 2500);
+        DeathMountTest.skill(c, "s_Unsheathe Object");
+    }
+
+    static float[] posOf(EconomyTest.C c, EconomyTest.Obj o) {
+        float[] p = STONES.get(nearestCity(c));
+        if (o.res == EconomyTest.res("r_Clanstone City") || o.res == EconomyTest.res("r_Clanstone Hamlet")) return p;
+        Object v = o.attrs.get("pos");
+        if (v instanceof String) {
+            String[] q = ((String) v).replaceAll("[\\[\\]]", "").split(",");
+            try { return new float[] { Float.parseFloat(q[0].trim()), Float.parseFloat(q[1].trim()), Float.parseFloat(q[2].trim()) }; } catch (Exception ignored) { }
+        }
+        return null;
+    }
+
+    static String nearestCity(EconomyTest.C c) {
+        String best = null; double bd = Double.MAX_VALUE;
+        for (Map.Entry<String, float[]> e : STONES.entrySet()) {
+            double d = Math.hypot(e.getValue()[0] - c.x, e.getValue()[2] - c.z);
+            if (d < bd) { bd = d; best = e.getKey(); }
+        }
+        return best;
     }
 
     static String clip(String s, int n) { return s == null ? "" : s.length() <= n ? s : s.substring(0, n) + ".."; }

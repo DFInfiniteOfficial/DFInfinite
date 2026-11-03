@@ -58,6 +58,26 @@ public final class DfAdminHook {
             window.hA(false);
         } else {
             window.hA(true);
+            // [2026-10-31] as the bank / Auction House: straight into the cursor / GUI mode (bcs.c), mouse look back when it closes (FRAME)
+            if (window.aGQ() && !ud.IY()) {
+                ud.c(true, true);
+                guiByUs = true;
+            }
+        }
+    }
+
+    private static boolean guiByUs;
+
+    /** every frame: the window went away (Esc, X, /admin, access) while we had switched the cursor on - back to mouse look */
+    private static void guiBack() {
+        if (!guiByUs) return;
+        DfAdminWindow w = window;
+        if (w != null && w.aGQ()) return;
+        guiByUs = false;
+        try {
+            if (owner != null && owner.IY()) owner.c(false, true);
+        } catch (Throwable t) {
+            DfAdminSafe.log("gui mode", t);
         }
     }
 
@@ -90,6 +110,7 @@ public final class DfAdminHook {
                     w.hA(false);
                     dfadmin.LogTap.note("the admin window closed: the account is not staff");
                 }
+                guiBack();
             } catch (Throwable t) {
                 DfAdminSafe.log("admin access check", t);
             }

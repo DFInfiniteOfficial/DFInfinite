@@ -37,9 +37,12 @@ CameraManager::Camera* CameraManager::find(const std::optional<uint64_t>& guid){
 CameraManager::ControllerState* CameraManager::controller(uint64_t guid,const std::optional<uint64_t>& camera,Controller kind,bool create){
     auto it=controllers_.find(guid);
     if(create){
-        if(!guid || it!=controllers_.end() || !find(camera))return nullptr;
+        if(!guid || !find(camera))return nullptr;
+        // [2026-11-01 camera rebind] a create of a GUID that is still registered (a safety() re-creation, or a removal the
+        // game skipped) replaces it: before, it was refused (-5) and the camera kept the old controller / target.
+        if(it!=controllers_.end()){life("replaced by create",it->second);controllers_.erase(it);}
         ControllerState state;state.guid=guid;state.camera=*camera;state.kind=kind;
-        state.distance=kind==Controller::Sphere?3.5f:0.0f;
+        state.distance=kind==Controller::Sphere?3.5f:0.0f;state.attachSerialAtCreate=attachSerial_;
         it=controllers_.emplace(guid,state).first;
     }
     if(it==controllers_.end() || it->second.kind!=kind)return nullptr;
@@ -94,7 +97,7 @@ int32_t CameraManager::handle(const Record& r){
         return 0;}
     case px::P110_hnx::kId:{const auto q=px::P110_hnx::from(r);
         auto* c=controller(q.wp,q.anu,Controller::Sphere,(q.isX&1)!=0);if(!c)return -5;
-        if(q.isX&1){if(q.bT)c->target=*q.bT;activate(*c,q.Active);c->offset={0,1.5f,0};}
+        if(q.isX&1){if(q.bT)c->target=*q.bT;activate(*c,q.Active);c->offset={0,1.5f,0};life("create third-person",*c);}
         if(q.isX&2){activate(*c,q.Active);if(q.isY)c->sphere.current=q.Active?c->sphere.maximum:0;}
         if(q.isX&4)c->invertPitch=q.isZ;
         if((q.isX&8) && q.wq)c->offset=v3(*q.wq);
@@ -111,7 +114,7 @@ int32_t CameraManager::handle(const Record& r){
         return 0;}
     case px::P632_ekt::kId:{const auto q=px::P632_ekt::from(r);
         auto* c=controller(q.wp,q.anu,Controller::Mount,(q.fqw&1)!=0);if(!c)return -5;
-        if((q.fqw&1)&&q.bT)c->target=*q.bT;if(q.fqw&3)activate(*c,q.Active);if((q.fqw&4)&&q.wq)c->offset=v3(*q.wq);
+        if((q.fqw&1)&&q.bT)c->target=*q.bT;if(q.fqw&3)activate(*c,q.Active);if((q.fqw&4)&&q.wq)c->offset=v3(*q.wq);if(q.fqw&1)life("create mount",*c);
         // [modern ocean round 3] helm camera: the Java boat camera sends min (wr, 0x8) / max (ws, 0x10) distances and the
         // mouse-wheel zoom (wx, 0x400); recovered here and used by the Mount branch of evaluate() ONLY on a modern-ocean server
         // (ocean_state.hpp): a normal server keeps the previous mount camera (distance 0 at the pivot). The captain may zoom
@@ -128,6 +131,7 @@ int32_t CameraManager::handle(const Record& r){
     case px::P642_dcf::kId:{const auto q=px::P642_dcf::from(r);
         auto* c=controller(q.wp,q.anu,Controller::FirstPersonConfig,(q.enC&1)!=0);if(!c)return -5;
         if(q.enC&1)c->offset={0,2,0};if((q.enC&1)&&q.bT)c->target=*q.bT;if(q.enC&5)activate(*c,q.Active);if((q.enC&0x80)&&q.wq)c->offset=v3(*q.wq);
+        if(q.enC&1)life("create first-person",*c);
         if((q.enC&0x40)&&motion){const auto value=motion(c->target);if(value&&value->supportNormal&&c->landing.trigger(c->previousVelocity,*value->supportNormal)&&PhaseProfile::enabled())
             logInfo("CameraLanding","body="+std::to_string(c->target)+" previousVelocity="+std::to_string(c->previousVelocity[0])+","+std::to_string(c->previousVelocity[1])+","+std::to_string(c->previousVelocity[2])
                 +" distance="+std::to_string(c->landing.distance)+" duration="+std::to_string(c->landing.duration));}
@@ -152,7 +156,7 @@ int32_t CameraManager::handle(const Record& r){
     case px::P643_jwh::kId:{const auto q=px::P643_jwh::from(r);
         const auto it=controllers_.find(q.wp);if(it==controllers_.end())return -5;
         // 01313ec0: removal takes precedence; jTe is an additive position displacement, not look-at.
-        if(q.jTd&2){controllers_.erase(it);return 0;}
+        if(q.jTd&2){life("removed",it->second);rememberFollow(it->second);controllers_.erase(it);return 0;}
         if((q.jTd&1)&&q.jTe)it->second.displacement=v3(*q.jTe);
         return 0;}
     case px::P789_ion::kId:{const auto q=px::P789_ion::from(r);
@@ -250,7 +254,49 @@ std::vector<CameraManager::AttachedPose> CameraManager::attachmentPoses()const{
 void CameraManager::forgetObject(uint64_t guid){
     for(auto it=objectCameraLinks_.begin();it!=objectCameraLinks_.end();)if(it->second.object==guid||it->second.camera==guid)it=objectCameraLinks_.erase(it);else ++it;
     for(auto it=attachments_.begin();it!=attachments_.end();)if(it->second.object==guid||it->second.camera==guid)it=attachments_.erase(it);else ++it;
-    for(auto it=controllers_.begin();it!=controllers_.end();)if(it->second.target==guid||it->second.camera==guid)it=controllers_.erase(it);else ++it;
+    for(auto it=controllers_.begin();it!=controllers_.end();)if(it->second.target==guid||it->second.camera==guid){
+        life("forgotten with object "+std::to_string(guid),it->second);if(it->second.target==guid)rememberFollow(it->second);it=controllers_.erase(it);}else ++it;
+}
+namespace {const char* kindName(CameraManager::Controller k){
+    switch(k){case CameraManager::Controller::Sphere:return "third-person";case CameraManager::Controller::FirstPersonConfig:return "first-person";
+    case CameraManager::Controller::Mount:return "mount";case CameraManager::Controller::Free:return "free";case CameraManager::Controller::Path:return "path";default:return "other";}}}
+void CameraManager::life(const std::string& what,const ControllerState& c){
+    if(lifeLogged_>=400)return;++lifeLogged_;
+    logInfo("Camera","controller "+std::to_string(c.guid)+" ("+kindName(c.kind)+(c.synthetic?", re-created":"")+") "+what+": camera "+std::to_string(c.camera)
+        +" target "+std::to_string(c.target)+" active "+(c.active?"1":"0")+(lifeLogged_==400?" (camera lifecycle trace ends here)":""));
+}
+void CameraManager::rememberFollow(const ControllerState& c){
+    if(c.kind!=Controller::Sphere&&c.kind!=Controller::FirstPersonConfig)return;
+    lastFollow_=c;gapSince_=-1;
+}
+void CameraManager::safety(uint64_t body,uint64_t serial,const ObjectPose& pose,double now){
+    attachSerial_=serial;
+    if(cameras_.find(active_)==cameras_.end()){gapSince_=staleSince_=-1;return;}
+    std::array<float,3> p{};std::array<float,4> q{0,0,0,1};
+    const bool bodyOk=body&&pose&&pose(body,p,q);
+    ControllerState* state=nullptr;
+    for(auto& entry:controllers_){auto& candidate=entry.second;
+        if(candidate.camera==active_&&candidate.active&&(!state||candidate.order>state->order))state=&candidate;}
+    if(state){
+        gapSince_=-1;
+        const bool follow=state->kind==Controller::Sphere||state->kind==Controller::FirstPersonConfig;
+        const bool stale=follow&&bodyOk&&state->target!=body&&serial>state->attachSerialAtCreate&&!(state->target&&pose(state->target,p,q));
+        if(!stale){staleSince_=-1;return;}
+        if(staleSince_<0){staleSince_=now;return;}
+        if(now-staleSince_<kStaleRebind)return;
+        staleSince_=-1;life("target "+std::to_string(state->target)+" stale, now follows the controlled body "+std::to_string(body),*state);
+        state->target=body;state->attachSerialAtCreate=serial;return;
+    }
+    staleSince_=-1;
+    bool linked=false;for(const auto& entry:objectCameraLinks_)if(entry.second.camera==active_)linked=true;
+    if(linked||!lastFollow_||lastFollow_->camera!=active_||!bodyOk||controllers_.count(lastFollow_->guid)){gapSince_=-1;return;}
+    if(gapSince_<0){gapSince_=now;return;}
+    if(now-gapSince_<kGapRebind)return;
+    gapSince_=-1;
+    ControllerState c=*lastFollow_;c.target=body;c.active=true;c.order=++controllerOrder_;c.synthetic=true;c.attachSerialAtCreate=serial;
+    lastFollow_.reset();
+    life("re-created on the controlled body (no camera controller for "+std::to_string(kGapRebind)+" s)",c);
+    controllers_[c.guid]=c;
 }
 bool CameraManager::evaluate(const ObjectPose& pose,SceneCamera& out,double frameTime){
     auto it=cameras_.find(active_);

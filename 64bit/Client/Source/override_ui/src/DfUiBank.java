@@ -1,7 +1,8 @@
 // override_ui [bank tabs 2026-10-31, Research/Notes/BANK_TABS_DESIGN.md]: the client model of the bank tabs.
 // The game's bank inventory holds the SHOWN tab; the server (DfBank) stores the other tabs and swaps them in on "!bank view <n>".
 // Machine lines from the server ("[bank] ..."):
-//   s tabs|max|perTab|nextPrice|bankGold|view|count,count,...|busy     the tab bar's state
+//   s tabs|max|perTab|nextPrice|bankGold|view|count,count,...|busy|gold,gold,...   the tab bar's state (bankGold = every tab;
+//                                                                         the last field = the gold of each tab: tabs are isolated)
 //   f 1:n,2:n,...  then  fr <tab>|<name>|<qty>|<res> (at most 40)  then  fe     search results over every tab
 //   o <tab> guid,...  (any number)  then  oe <tab>                           the order to lay the shown tab out in
 //   ok <text> / no <text>                                                     feedback
@@ -25,6 +26,7 @@ public final class DfUiBank {
     static int tabs = 2, maxTabs = 10, perTab = 1000, view = 1;
     static long nextPrice = -1, bankGold = 0;
     static int[] counts = new int[0];
+    static long[] goldTabs = new long[0];
     static int[] matches = new int[11];
     static final List found = new ArrayList();   // String[] {tab, name, qty, res}
     static List foundBuilding;
@@ -91,6 +93,12 @@ public final class DfUiBank {
                 counts = n;
             }
             busy = f.length > 7 && "1".equals(f[7]);
+            if (f.length > 8) {
+                String[] g = f[8].length() == 0 ? new String[0] : f[8].split(",");
+                long[] n = new long[g.length];
+                for (int i = 0; i < g.length; i++) n[i] = l(g[i]);
+                goldTabs = n;
+            }
             synced = true;
             version++;
         } else if (l.startsWith("f ") || l.equals("f")) {
@@ -291,6 +299,10 @@ public final class DfUiBank {
             if (b.dfMove(c, at)) it.remove();
         }
         if (p.isEmpty() || System.currentTimeMillis() > pendingUntil) pendingOrder = null;
+    }
+
+    static long goldOf(int tab) {
+        return tab >= 1 && tab <= goldTabs.length ? goldTabs[tab - 1] : 0;
     }
 
     static int used(int tab) {

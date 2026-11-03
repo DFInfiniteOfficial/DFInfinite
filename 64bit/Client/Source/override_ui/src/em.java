@@ -33,6 +33,9 @@ import spenefett.util.SFVector3;
 //  * FPS / Ping (/ bandwidth) are appended to the CHAT window's title (kxi.cX, the jar's code; it did this for the
 //    "system" window only); the option Display FPS (Options, default off in the jar) is switched on once (persisted
 //    marker DfFpsOn in the chat scope), and the player can switch it off again in Options.
+//  * options audit 2026-11-01: Options > Chat "Log all chat" (GlobalLogging) was read by nothing in the jar; every
+//    shown chat line is now appended to chatlogs\chat_<date>.txt while it is on (DfChatLog, marked "chat log"), and
+//    the Chat options' Apply saves gui_persistence.xml soon (DfSaveOnApply, marked "save on apply").
 public class em implements bba {
    static final String DF_MAIN = "Chat";
    private boolean dfFpsOn;
@@ -199,6 +202,9 @@ public class em implements bba {
       if (DfUiBank.fromChat(var2, var1)) {
          return;                                   // [bank tabs 2026-10-31] a "[bank] ..." machine line (the bank tools window) - read, never shown or kept
       }
+      if (DfUiEnchant.fromChat(var2, var1)) {
+         return;                                   // [enchanting window 2026-11-01] an "[ench] ..." machine line (the enchanting window) - read, never shown or kept
+      }
       if (DfUiCraft.fromChat(var2, var1)) {
          return;                                   // [crafting window 2026-10-31] a "[craft] ..." machine line (the crafting window) - read, never shown or kept
       }
@@ -218,6 +224,7 @@ public class em implements bba {
          var3.d(var4);
          var2.blY = var4.a(SFChatFilterPropertyID.DisplayText).get().toString();
          DfUiChatTap.offer(var2.blY != null ? var2.blY : var2.bD, var2.blZ != null, var1);   // admin window: server replies (admin_menu.md 11)
+         if (!var1) DfChatLog.line(this.hj, var2);                                            // chat log: Options > Chat "Log all chat"
          mo var5 = (mo)var4.a(SFChatFilterPropertyID.DisplayTargets);
 
          for (Object var7_o : var5.iB()) {
@@ -766,7 +773,7 @@ public class em implements bba {
       kzw var5 = new kzw(this.aK, (String)null, SFPoint.ZERO, var4.bWC(), this.aK.kEA, true, true, true, true, this.hl.dem, eab.eVL.h());
       gqc var6 = new gqc(this, var5, SFPoint.ZERO, 464);
       var4.y(var5);
-      var5.a((aiw)var6);
+      var5.a((aiw)new DfSaveOnApply(var6));   // save on apply
       var5.a((hfa)var6);
       return var4;
    }

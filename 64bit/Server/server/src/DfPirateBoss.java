@@ -401,6 +401,11 @@ public final class DfPirateBoss {
         float[] cp = pos(b.p.captain), tp = tg == null ? null : pos(tg);
         if (tg == null || !alive(tg) || tp == null || hdist(cp, tp) > cfg.chainsBreakRange) {
             event(b, "cancel", "ability=chains id=" + c.id + " reason=target_lost");
+            DfPirateShips.log("ship " + b.p.id + ": chains #" + c.id + " target lost (target " + (tg != null) + ", alive " + (tg != null && alive(tg)) + ", at " + v(tp) + ", " + (tp == null ? "-" : f0(hdist(cp, tp))) + " m from the captain)");
+            return;
+        }
+        if (!sees(cp, tp)) {   // [on-ship mobs] the target went behind the hull / below the deck during the wind-up
+            event(b, "cancel", "ability=chains id=" + c.id + " reason=target_lost why=no_sight");
             return;
         }
         float d = hdist(cp, tp);
@@ -416,6 +421,7 @@ public final class DfPirateBoss {
         for (beo pl : players(c.at, cfg.reaperRadius + 2f)) {
             float[] q = pos(pl);
             if (hdist(c.at, q) > cfg.reaperRadius || Math.abs(q[1] - c.at[1]) > cfg.reaperHeight) continue;   // outside the ring: nothing
+            if (!sees(c.at, q)) continue;   // [on-ship mobs] another deck level / behind a wall: the scythe does not cut through the deck
             hurt(b, pl, cfg.reaperDamage);
             float[] dir = flat(q[0] - c.at[0], q[2] - c.at[2]);
             push(pl, dir[0] * cfg.reaperKnockback, cfg.reaperKnockUp, dir[1] * cfg.reaperKnockback);
@@ -430,6 +436,7 @@ public final class DfPirateBoss {
             float[] q = pos(pl);
             float d = dist3(c.at, new float[] {q[0], q[1] + 0.9f, q[2]});
             if (d > cfg.bombRadius + 0.9f) continue;
+            if (!sees(c.at, q)) continue;   // [on-ship mobs] the blast does not go through a deck / the hull wall
             float fr = Math.min(1f, d / Math.max(0.1f, cfg.bombRadius));
             hurt(b, pl, cfg.bombDamage * (1f - fr * (1f - cfg.bombEdgeDamage)));
             float[] dir = flat(q[0] - c.at[0], q[2] - c.at[2]);
@@ -641,7 +648,7 @@ public final class DfPirateBoss {
     /** a player 8-35 m away (ranged players / casters stand back): one of the two farthest */
     static beo chainsTarget(float[] cp) {
         List<beo> l = new ArrayList<beo>();
-        for (beo pl : players(cp, cfg.chainsMaxRange)) if (hdist(cp, pos(pl)) >= cfg.chainsMinRange) l.add(pl);
+        for (beo pl : players(cp, cfg.chainsMaxRange)) if (hdist(cp, pos(pl)) >= cfg.chainsMinRange && sees(cp, pos(pl))) l.add(pl);
         if (l.isEmpty()) return null;
         final float[] c = cp;
         Collections.sort(l, new Comparator<beo>() { public int compare(beo a, beo bb) { return Float.compare(hdist(c, pos(bb)), hdist(c, pos(a))); } });
@@ -650,9 +657,19 @@ public final class DfPirateBoss {
 
     static beo bombTarget(float[] cp) {
         List<beo> l = new ArrayList<beo>();
-        for (beo pl : players(cp, cfg.bombMaxRange)) if (hdist(cp, pos(pl)) >= cfg.bombMinRange) l.add(pl);
+        for (beo pl : players(cp, cfg.bombMaxRange)) if (hdist(cp, pos(pl)) >= cfg.bombMinRange && sees(cp, pos(pl))) l.add(pl);
         return l.isEmpty() ? null : l.get(DfPirateShips.rnd.nextInt(l.size()));
     }
+
+    /** [on-ship mobs 2026-11-01] a clear line between two bodies / points past the pirate hulls' decks and walls (the same rule as the
+     *  game's own target lines, dfhost.services.PirateDecks): no special through the hull or the deck between two levels */
+    static boolean sees(float[] a, float[] b) {
+        if (a == null || b == null) return true;
+        boolean ok = !dfhost.services.PirateDecks.bodiesBlocked(a[0], a[1], a[2], b[0], b[1], b[2]);
+        if (!ok) noSight++;
+        return ok;
+    }
+    static int noSight;
 
     /** a world point pulled onto the deck footprint (hull-local box minus margin) */
     static float[] deckSpot(DfPirateShips.Pirate p, float x, float y, float z, float margin) {
@@ -794,6 +811,22 @@ public final class DfPirateBoss {
         beo me = DfChatCommands.body(c.pso);
         double t = DfPirateShips.now();
         try {
+            if (sub.equals("sight")) {   // [on-ship mobs 2026-11-01] does the captain see me past the hull / decks? + my deck surface
+                float[] cp = pos(near.captain), mp = pos(me);
+                boolean blocked = dfhost.services.PirateDecks.bodiesBlocked(cp[0], cp[1], cp[2], mp[0], mp[1], mp[2]);
+                float dk = dfhost.services.PirateDecks.deckUnder(mp[0], mp[1] + 0.2f, mp[2], 2.7f), ck = dfhost.services.PirateDecks.deckUnder(cp[0], cp[1] + 0.2f, cp[2], 2.7f);
+                DfChatCommands.say(c.pso, String.format(Locale.ROOT, "pirates boss sight: %s (captain %s on deck %.2f, you %s on deck %.2f, %.1f m apart); blocked lines so far %d",
+                        blocked ? "BLOCKED by the hull" : "clear", v(cp), ck, v(mp), dk, dist3(cp, mp), noSight), false);
+                return;
+            }
+            if (sub.equals("tpbelow") || sub.equals("tpsame")) {   // [on-ship mobs] GM test: onto the deck level under the captain (or his own level, 6 m off)
+                float[] cp = pos(near.captain);
+                float[] w = dfhost.services.PirateDecks.spotOnLevel(near.res, near.x, DfPirateShips.SEA, near.z, near.yaw, cp[0], cp[1], cp[2], sub.equals("tpbelow"));
+                if (w == null) { DfChatCommands.say(c.pso, "pirates boss: no deck spot " + (sub.equals("tpbelow") ? "below the captain." : "on his level."), true); return; }
+                String err = DfPirateShips.teleport(me, w);
+                DfChatCommands.say(c.pso, String.format(Locale.ROOT, "pirates boss %s: %s [%.2f, %.2f, %.2f], captain at %s", sub, err == null ? "teleported to" : "teleport failed (" + err + ")", w[0], w[1], w[2], v(cp)), err != null);
+                return;
+            }
             if (sub.equals("spot")) {
                 // a deck point at <m> metres from the captain towards the bow (or the stern when the bow is too near): for teleport tests
                 float dist = c.args.length > 2 ? Float.parseFloat(c.args[2]) : 5f;

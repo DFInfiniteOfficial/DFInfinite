@@ -5,6 +5,12 @@
 // reason (dfSensorLog), and a hit with an invalid ResourceType clears the target like an empty hit array (ilE.DL()).
 // "static owner" (2026-10-31): a line-sweep hit with owner 0 (the x64 native's static level objects) gets the RESERVED owner
 // the original engine reports, so atl.DK() makes it a static target again (bank chest F / G).
+// "use range" (2026-10-31): F / G accept the hit distance the game's own in-range flag uses (atl.DO: 10.5 m from the camera in
+// third person, 5.5 m in first person) instead of 5.5 m always, and log one DfUse line per press (why nothing happened + hits).
+// "camera inside" (2026-10-31): a dynamic line-sweep hit at <= 5 cm (the third-person camera eye inside a client-side prop's
+// spheres) is dropped before the target is chosen, so it no longer hides the bank / station behind it.
+// "no ground use" (2026-11-01): a static r_Terrain hit (ground / walls) ends the hit list and a static hit the game marks as
+// not usable (lft.Ks false, e.g. r_Generic Prop) is skipped, so F / G never start a use on bare ground.
 /*
  * Decompiled with CFR 0.152.
  */
@@ -142,9 +148,11 @@ extends esw {
             cyv2 = this.bqO();
         }
         if (cyv2 == null) {
+            dfUseLog("G", "no target under the crosshair", null);
             return;
         }
         if (cyv2.aau == null) {
+            dfUseLog("G", "target without a physical object (aau null)", cyv2);
             return;
         }
         if (cyv2.eQ == null) {
@@ -156,9 +164,11 @@ extends esw {
         if (cyv2.Position == null) {
             return;
         }
-        if (cyv2.lB > 5.5f) {
+        if (cyv2.lB > this.dfUseRange()) {   // [use range 2026-10-31] third person: the game's own in-range rule (atl.DO)
+            dfUseLog("G", "out of use range (" + cyv2.lB + " m from the camera, limit " + this.dfUseRange() + ")", cyv2);
             return;
         }
+        dfUseLog("G", "use", cyv2);
         this.b(sFGUID, cyv2.eQ, cyv2.aau, cyv2.ResourceType);
     }
 
@@ -168,9 +178,11 @@ extends esw {
             cyv2 = this.bqO();
         }
         if (cyv2 == null) {
+            dfUseLog("F", "no target under the crosshair", null);
             return;
         }
         if (cyv2.aau == null) {
+            dfUseLog("F", "target without a physical object (aau null)", cyv2);
             return;
         }
         if (cyv2.eQ == null) {
@@ -182,9 +194,11 @@ extends esw {
         if (cyv2.Position == null) {
             return;
         }
-        if (cyv2.lB > 5.5f) {
+        if (cyv2.lB > this.dfUseRange()) {   // [use range 2026-10-31] third person: the game's own in-range rule (atl.DO)
+            dfUseLog("F", "out of use range (" + cyv2.lB + " m from the camera, limit " + this.dfUseRange() + ")", cyv2);
             return;
         }
+        dfUseLog("F", "use", cyv2);
         if (DfUiAutoTool.want(this, this.aaM.bPW().dy(), cyv2.ResourceType)) {   // auto tool: tool from the hands / backpack, then harvest
             return;
         }
@@ -205,12 +219,58 @@ extends esw {
             this.MessageDelegator.w(cgs2);
         } else {
             if (lft.Kq(cyv2.ResourceType)) {
+                dkh.c(3, "DfUse", "F: weapon / tool drawn and this target cannot sheathe-and-use - nothing sent (weapon mode " + keb2.bXK() + ")");
                 return;
             }
+            dkh.c(3, "DfUse", "F: weapon / tool drawn (weapon mode " + keb2.bXK() + ") - sheathe first, then use (4631)");   // [portal log 2026-11-01]
             gml gml2 = (gml)this.MessageDelegator.a(4631, this.GUID, sFGUID);
             gml2.ewx = cgs2;
             this.MessageDelegator.w(gml2);
         }
+    }
+
+    // [use range 2026-10-31] F / G at a target: the crosshair sensor is attached to the CAMERA (bqU glS 2), so its hit
+    // distance lB is measured from the camera eye. The game's own in-range flag (atl.DO, the nameplate / use cursor) allows
+    // 5.5 m in first person and 10.5 m in third person, but iY / iX refused everything past 5.5 m - in third person (the
+    // x64 client's default camera, ~3.4 m arm) a bank chest at arm's length is 5.5-7 m from the eye, so F and G did nothing
+    // while the target showed as in range. F / G now use the same rule as atl.DO; the server still checks the real range
+    // from the player (DfInteractGuard static range, the use / session range checks).
+    private float dfUseRange() {
+        try {
+            if (this.aaM.bPV().cmf()) return 10.5f;
+        } catch (Throwable t) {
+        }
+        return 5.5f;
+    }
+
+    private static long dfUseLogAt;
+    private static int dfUseLogs;
+    private static java.lang.reflect.Field dfHitsField;
+
+    /** one client log line per F / G press (at most 3 a second, 500 a session): what the press did and the sensor's hits */
+    private void dfUseLog(String key, String what, cyv t) {
+        long now = System.currentTimeMillis();
+        if (dfUseLogs >= 500 || now - dfUseLogAt < 300L) return;
+        dfUseLogAt = now;
+        dfUseLogs++;
+        StringBuilder b = new StringBuilder(key).append(": ").append(what);
+        try {
+            if (t != null) b.append(" | target ").append(hsj.bvJ().getName(t.ResourceType)).append(" owner ").append(t.eQ).append(" aau ").append(t.aau)
+                    .append(" lB ").append(t.lB);
+            if (dfHitsField == null) {
+                dfHitsField = atl.class.getDeclaredField("bcq");
+                dfHitsField.setAccessible(true);
+            }
+            cyv[] all = (cyv[]) dfHitsField.get(this.ilE);
+            b.append(" | hits ").append(all == null ? 0 : all.length);
+            for (int i = 0; all != null && i < all.length && i < 4; i++) {
+                cyv h = all[i];
+                if (h != null) b.append(" [").append(hsj.bvJ().getName(h.ResourceType)).append(" owner ").append(h.eQ).append(" ").append(Math.round(h.lB * 100) / 100.0).append(" m]");
+            }
+        } catch (Throwable e) {
+            b.append(" (").append(e).append(")");
+        }
+        dkh.c(3, "DfUse", b.toString());
     }
 
     private cyv bqO() {
@@ -414,6 +474,37 @@ extends esw {
             if (!hip.bqA() || cyv2.GUID.getNodeID() == 1024 || cyv2.GUID.equals(bvd.cVR) || cyv2.eQ.equals(bvd.cVR)) continue;
             cyv2.GUID = cyv2.eQ = bvd.j(cyv2.eQ, 1024);
         }
+        // [camera inside 2026-10-31] the sensor starts at the camera eye; in third person the eye regularly sits inside a
+        // client-side r_Props object's bounding spheres (owner [<client>,<own space>,1000532] in the owner's DfUse log, 8 of 11
+        // F presses at the bank), which the native reports at distance 0. Being first, it became the target (no use cursor)
+        // and atl.DK() found no physical object for it, so F did nothing until the camera moved out of it - the "spot to look
+        // at" seemed smaller than the bank. A dynamic hit at <= 5 cm (the eye inside it) is dropped; the next hit counts.
+        // [no ground use 2026-11-01] since the static-owner fix every static hit is a target again, bare ground / walls
+        // (r_Terrain) and decorative static props included, so F / G started a "use" on the ground (the player lock fixed
+        // server-side in 701f883). The original engine reported those the same way, but they are never usable: a static
+        // r_Terrain hit now ends the list (it occludes what is behind it - no use through a wall), and a static hit the game
+        // marks as not usable (lft.Ks: no use config / object info, e.g. r_Generic Prop) is skipped so the next hit counts.
+        // Liquid planes stay (atl.DK() already looks past them).
+        int dfKeep = 0;
+        int dfEnd = n2;
+        for (int i2 = 0; i2 < n2; ++i2) {
+            if (dfTerrain(cyvArray[i2])) { dfEnd = i2; break; }
+        }
+        for (int i2 = 0; i2 < dfEnd; ++i2) {
+            if (!dfDropHit(cyvArray[i2])) ++dfKeep;
+        }
+        if (dfKeep < n2) {
+            if (dfKeep == 0) {
+                this.ilE.DL();
+                return;
+            }
+            cyv[] kept = new cyv[dfKeep];
+            int k = 0;
+            for (int i2 = 0; i2 < dfEnd; ++i2) {
+                if (!dfDropHit(cyvArray[i2])) kept[k++] = cyvArray[i2];
+            }
+            cyvArray = kept;
+        }
         cyv cyv3 = cyvArray[0];
         if (this.ilE.cp() == null) {
             this.ilE.a(cyv3, cyvArray);
@@ -425,6 +516,28 @@ extends esw {
             }
         } else {
             this.ilE.a(cyv3, cyvArray);
+        }
+    }
+
+    /** [no ground use 2026-11-01] a static (RESERVED owner) hit on bare ground / level geometry */
+    private static boolean dfTerrain(cyv h) {
+        try {
+            return h.eQ.equals(bvd.cVR) && h.ResourceType > 0 && hsj.bvJ().isDescendant(h.ResourceType, lft.laC);
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    /** [camera inside] a dynamic hit with the eye inside it, or [no ground use] a static hit the game marks as not usable */
+    private static boolean dfDropHit(cyv h) {
+        boolean stat = h.eQ.equals(bvd.cVR);
+        if (!stat) return h.lB <= 0.05f;
+        try {
+            if (h.ResourceType <= 0) return false;
+            if (hsj.bvJ().isDescendant(h.ResourceType, lft.lfl)) return false;   // water: atl.DK() handles it
+            return !lft.Ks(h.ResourceType);
+        } catch (Throwable t) {
+            return false;
         }
     }
 

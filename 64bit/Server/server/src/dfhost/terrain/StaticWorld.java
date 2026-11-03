@@ -468,6 +468,14 @@ public final class StaticWorld {
     }
 
     /** Builds a tile directly from world-space triangles (tests). */
+    /** [safe arrival 2026-11-01] First hit (any face, both sides) of ONE tile along o + t d (d need not be unit), t in metres, or NaN. */
+    public static float rayTile(Tile t, float ox, float oy, float oz, float dx, float dy, float dz, float maxT) {
+        float n = (float) Math.sqrt(dx * dx + dy * dy + dz * dz);
+        if (t == null || !(n > 1e-9f) || !(maxT > 0f)) return Float.NaN;
+        float[] out = new float[5];
+        return ray(t, ox, oy, oz, dx / n, dy / n, dz / n, maxT, -1f, 1f, out) >= 0 ? out[0] : Float.NaN;
+    }
+
     public static Tile tileOf(String name, float[] v9, String objectName) {
         Tile t = new Tile(name);
         t.names = new String[] { objectName };

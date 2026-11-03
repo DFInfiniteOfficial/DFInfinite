@@ -23,6 +23,14 @@
  * (in = into a dungeon, out = back to the surface; the New UI titles its centre bar "Entering" / "Leaving")
  * reasons: damage moved armed dead mounted swimming skill gone
  * -Ddfhost.portal.channelSeconds=0 restores the game's instant teleport.
+ *
+ * [portal log 2026-11-01] Every step is logged (level 4, tag DfPortal, gl300 log): "use" when an F reaches the portal branch of
+ * dgy (player, position, portal, distance, resource), "channels" (start, destination), "refused" / "interrupted" with the
+ * reason, "teleport" with the data target and the safe arrival spot, "stale" / "failed" below. An F that never shows a "use"
+ * line did not reach the portal: it was refused earlier (DfInteractGuard "validate:" lines, or the use skill's own start rules -
+ * a 4628 not-started reply to the client). A channel older than its length + 10 s (the tick never finished it) is dropped
+ * when the player presses F again instead of swallowing every later F; one failing channel is cancelled instead of stopping
+ * every channel on the node.
  */
 import java.util.HashMap;
 import java.util.Iterator;
@@ -49,7 +57,7 @@ public final class DfPortal {
 
     /** character id -> channel */
     static final Map channels = new HashMap();
-    static int started = 0, done = 0, cancelled = 0, refused = 0;
+    static int started = 0, done = 0, cancelled = 0, refused = 0, used = 0, stale = 0, errors = 0;
 
     private DfPortal() {
     }
@@ -68,12 +76,48 @@ public final class DfPortal {
      * dgy (SFUseObjectFO) after the portal answered with its destination: start the channel. True = handled here (dgy must
      * not teleport); false = channel switched off (dgy teleports at once, the 1.0 behaviour).
      */
+    /** level 4: shown in the gl300 log of every stack (the VPS too) */
+    static void log(String s) {
+        dkh.c(4, "DfPortal", s);
+    }
+
+    public static void note(String s) {
+        log("portal: " + s);
+    }
+
+    /** dgy: an F (s_Use Object) reached the portal branch - before the portal is asked for its destination */
+    public static void used(SFGUID source, Object portalObject, int res) {
+        try {
+            used++;
+            kof o = jej.gcl == null || source == null ? null : jej.gcl.br(source);
+            if (o instanceof jis) o = ((jis) o).bQR();
+            String who = o instanceof beo ? String.valueOf(m((beo) o)) : String.valueOf(source);
+            SFVector3 at = o instanceof beo && ((beo) o).bu() != null ? ((beo) o).bu().getPosition() : null;
+            SFVector3 pp = portalObject instanceof izr && ((izr) portalObject).bu() != null ? ((izr) portalObject).bu().getPosition() : null;
+            String name = portalObject instanceof izr && ((izr) portalObject).bMQ() != null ? ((izr) portalObject).bMQ() : "?";
+            String d = at != null && pp != null ? String.format(java.util.Locale.ROOT, "%.1f m", dist(at, pp)) : "?";
+            log("portal: use by " + who + " at " + at + " on '" + name + "' " + (portalObject instanceof gcu ? ((gcu) portalObject).getGUID() : null)
+                    + " at " + pp + " (" + d + ", " + hsj.bvJ().getName(res) + ")");
+        } catch (Throwable e) {
+            log("portal: use (log failed: " + e + ")");
+        }
+    }
+
+    static float dist(SFVector3 a, SFVector3 b) {
+        float dx = a.x - b.x, dy = a.y - b.y, dz = a.z - b.z;
+        return (float) Math.sqrt(dx * dx + dy * dy + dz * dz);
+    }
+
     public static boolean channel(SFGUID source, Object portalObject, SFVector3 dest) {
-        if (CHANNEL <= 0) return false;
+        if (CHANNEL <= 0) {
+            log("portal: " + source + " instant teleport (channel off) -> " + dest);
+            return false;
+        }
         kof o = jej.gcl == null || source == null ? null : jej.gcl.br(source);
         if (o instanceof jis) o = ((jis) o).bQR();
         if (!(o instanceof beo)) {
             dkh.c(5, "DfPortal", "channel: source " + source + " is not a player - no teleport");
+            refused++;
             return true;
         }
         beo player = (beo) o;
@@ -83,13 +127,19 @@ public final class DfPortal {
         if (bad != null) {
             refused++;
             say(player, "You cannot use the portal: " + words(bad) + ".", "cancel " + bad);
-            dkh.c(3, "DfPortal", "portal: " + m + " refused at '" + name + "': " + bad);
+            log("portal: " + m + " refused at '" + name + "': " + bad);
             return true;
         }
         Integer key = new Integer(m);
         Channel old = (Channel) channels.get(key);
+        if (old != null && System.currentTimeMillis() - old.start > (long) (CHANNEL * 1000) + 10000L) {
+            stale++;
+            log("portal: " + m + " stale channel at '" + old.name + "' (" + (System.currentTimeMillis() - old.start) / 1000 + " s old, the tick never finished it) - dropped");
+            channels.remove(key);
+            old = null;
+        }
         if (old != null && old.portal != null && portalObject instanceof gcu && old.portal.equals(((gcu) portalObject).getGUID())) {
-            dkh.c(3, "DfPortal", "portal: " + m + " pressed F again at '" + name + "' - channel continues");
+            log("portal: " + m + " pressed F again at '" + name + "' - channel continues (" + (System.currentTimeMillis() - old.start) / 1000 + " s in)");
             return true;
         }
         Channel c = new Channel();
@@ -105,7 +155,7 @@ public final class DfPortal {
         started++;
         int secs = (int) Math.round(CHANNEL);
         say(player, (c.dest.y < -1000f ? "Entering " : "Leaving ") + name + " in " + secs + " s - stand still, a hit interrupts.", "start " + secs + (c.dest.y < -1000f ? " in " : " out ") + name);
-        dkh.c(3, "DfPortal", "portal: " + m + " channels '" + name + "' " + c.portal + " for " + secs + " s from " + c.from + " (health " + c.health + ") -> " + c.dest);
+        log("portal: " + m + " channels '" + name + "' " + c.portal + " for " + secs + " s from " + c.from + " (health " + c.health + ") -> " + c.dest);
         return true;
     }
 
@@ -154,6 +204,21 @@ public final class DfPortal {
         long now = System.currentTimeMillis();
         for (Iterator it = channels.values().iterator(); it.hasNext();) {
             Channel c = (Channel) it.next();
+            try {
+                if (tick(c, now)) it.remove();
+            } catch (Throwable e) {
+                // one broken channel (a player half logged out, a failed teleport) must not stop every other channel
+                it.remove();
+                errors++;
+                log("portal: " + c.m + " channel at '" + c.name + "' failed: " + e);
+                try { say(c.player, "Portal failed - try again.", "cancel gone"); } catch (Throwable ignored) { }
+            }
+        }
+    }
+
+    /** one channel's tick: true = finished (teleported or interrupted) */
+    static boolean tick(Channel c, long now) {
+        {
             String bad = c.player.bu() == null || c.player.Kw() == null ? "gone" : blocker(c.player);
             if (bad == null) {
                 SFVector3 p = c.player.bu().getPosition();
@@ -166,16 +231,16 @@ public final class DfPortal {
                 else if (h > c.health) c.health = h;   // regeneration / healing does not count
             }
             if (bad != null) {
-                it.remove();
                 cancelled++;
                 say(c.player, "Portal interrupted: " + words(bad) + ".", "cancel " + bad);
-                dkh.c(3, "DfPortal", "portal: " + c.m + " channel at '" + c.name + "' interrupted: " + bad);
-                continue;
+                log("portal: " + c.m + " channel at '" + c.name + "' interrupted: " + bad);
+                return true;
             }
             if (now - c.start >= (long) (CHANNEL * 1000)) {
-                it.remove();
                 teleport(c);
+                return true;
             }
+            return false;
         }
     }
 
@@ -183,7 +248,7 @@ public final class DfPortal {
         if (channels.remove(new Integer(c.m)) == null) return;
         cancelled++;
         say(c.player, "Portal interrupted: " + words(why) + ".", "cancel " + why);
-        dkh.c(3, "DfPortal", "portal: " + c.m + " channel at '" + c.name + "' interrupted: " + why);
+        log("portal: " + c.m + " channel at '" + c.name + "' interrupted: " + why);
     }
 
     // ------------------------------------------------------------------ the move
@@ -196,10 +261,17 @@ public final class DfPortal {
         }
         bts b = (bts) c.player.getMessageDelegator().a(11052, c.player.getGUID(), session.getGUID());
         b.a(SFSessionObjectPlayer$LimboStates.TELEPORTING);
-        b.Position = c.dest;
+        SFVector3 spot;
+        try {
+            spot = DfSafeArrival.teleport(c.dest, c.m, "portal '" + c.name + "' of " + c.m);   // [safe arrival 2026-11-01] free arrival spot
+        } catch (Throwable e) {
+            log("portal: " + c.m + " safe arrival failed (" + e + ") - the data spot");
+            spot = null;
+        }
+        b.Position = spot != null ? spot : c.dest;
         done++;
         say(c.player, (c.dest.y < -1000f ? "Entering " : "Leaving ") + c.name + ".", "done " + c.name);
-        dkh.c(3, "DfPortal", "portal: " + c.m + " through '" + c.name + "' " + c.portal + " to " + c.dest + " after " + (System.currentTimeMillis() - c.start) / 1000.0 + " s");
+        log("portal: " + c.m + " teleport through '" + c.name + "' " + c.portal + " to " + b.Position + " (data target " + c.dest + ") after " + (System.currentTimeMillis() - c.start) / 1000.0 + " s");
         ((esw) session).receiveMessage(b);
     }
 
@@ -250,7 +322,7 @@ public final class DfPortal {
     }
 
     public static String report() {
-        return "portal: channel=" + CHANNEL + " s started=" + started + " done=" + done + " cancelled=" + cancelled + " refused=" + refused
-                + " channelling=" + channels.size();
+        return "portal: channel=" + CHANNEL + " s uses=" + used + " started=" + started + " done=" + done + " cancelled=" + cancelled + " refused=" + refused
+                + " stale=" + stale + " errors=" + errors + " channelling=" + channels.size();
     }
 }

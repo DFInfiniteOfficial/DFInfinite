@@ -145,6 +145,56 @@ std::array<float,6> meshBox(const render::MeshData& m){std::array<float,6> box{1
     return box;}
 dx11::shadow::Quality shadowQuality(){wchar_t b[16]{};const DWORD n=GetEnvironmentVariableW(L"DF64_SHADOW_QUALITY",b,16);std::wstring v(b,n<16?n:0);for(auto& ch:v)ch=static_cast<wchar_t>(towlower(ch));
     if(v==L"low")return dx11::shadow::Quality::Low;if(v==L"medium")return dx11::shadow::Quality::Medium;if(v==L"ultra")return dx11::shadow::Quality::Ultra;return dx11::shadow::Quality::High;}
+// [2026-11-01] Options > Video gamma (Java kjd -> fbx mask 0x800000 fVD, 0.5..2): the original sets the device gamma ramp
+// (pow(x, 1/g) over the whole picture, UI included). Flip-model swapchains have no windowed gamma ramp, so the presented
+// back buffer is copied once and redrawn through pow(c, 1/g) right before Present. g == 1 = no pass at all (zero cost).
+bool envDefined(const wchar_t* name){wchar_t b[4];return GetEnvironmentVariableW(name,b,4)>0;}
+class GammaPass {
+public:
+    explicit GammaPass(dx11::Device& gpu):gpu_(gpu){
+        static const char* hlsl=R"HLSL(
+cbuffer G : register(b0) { float4 P; };
+Texture2D Frame : register(t0);
+float4 VS(uint id:SV_VertexID):SV_Position{ float2 p=float2((id<<1)&2,id&2); return float4(p*float2(2,-2)+float2(-1,1),0,1); }
+float4 PS(float4 pos:SV_Position):SV_Target{ float4 c=Frame.Load(int3(pos.xy,0)); return float4(pow(saturate(c.rgb),P.xxx),c.a); }
+)HLSL";
+        const auto compile=[&](const char* entry,const char* target){dx11::ComPtr<ID3DBlob> code,errors;
+            if(FAILED(D3DCompile(hlsl,std::strlen(hlsl),"df64_gamma.hlsl",nullptr,nullptr,entry,target,D3DCOMPILE_OPTIMIZATION_LEVEL3,0,&code,&errors)))
+                throw std::runtime_error(std::string("gamma shader ")+entry+": "+(errors?static_cast<const char*>(errors->GetBufferPointer()):"?"));return code;};
+        auto* d=gpu_.device();const auto v=compile("VS","vs_5_0"),p=compile("PS","ps_5_0");
+        checked(d->CreateVertexShader(v->GetBufferPointer(),v->GetBufferSize(),nullptr,&vs_),"gamma vs");checked(d->CreatePixelShader(p->GetBufferPointer(),p->GetBufferSize(),nullptr,&ps_),"gamma ps");
+        D3D11_BUFFER_DESC bd{};bd.ByteWidth=16;bd.Usage=D3D11_USAGE_DYNAMIC;bd.BindFlags=D3D11_BIND_CONSTANT_BUFFER;bd.CPUAccessFlags=D3D11_CPU_ACCESS_WRITE;checked(d->CreateBuffer(&bd,nullptr,&cb_),"gamma cb");
+        D3D11_DEPTH_STENCIL_DESC ds{};ds.DepthEnable=FALSE;ds.DepthWriteMask=D3D11_DEPTH_WRITE_MASK_ZERO;ds.DepthFunc=D3D11_COMPARISON_ALWAYS;checked(d->CreateDepthStencilState(&ds,&noDepth_),"gamma depth");
+        D3D11_RASTERIZER_DESC rs{};rs.FillMode=D3D11_FILL_SOLID;rs.CullMode=D3D11_CULL_NONE;rs.DepthClipEnable=TRUE;checked(d->CreateRasterizerState(&rs,&raster_),"gamma raster");}
+    // Redraws `back` (through `target`) with pow(c, 1/gamma). Restores every state it touches.
+    void apply(ID3D11DeviceContext* c,ID3D11Texture2D* back,ID3D11RenderTargetView* target,float gamma){
+        if(!back||!target)return;D3D11_TEXTURE2D_DESC d{};back->GetDesc(&d);if(d.SampleDesc.Count>1)return;
+        if(!copy_||desc_.Width!=d.Width||desc_.Height!=d.Height||desc_.Format!=d.Format){copy_.Reset();view_.Reset();
+            D3D11_TEXTURE2D_DESC cd=d;cd.MipLevels=1;cd.ArraySize=1;cd.Usage=D3D11_USAGE_DEFAULT;cd.BindFlags=D3D11_BIND_SHADER_RESOURCE;cd.CPUAccessFlags=0;cd.MiscFlags=0;
+            checked(gpu_.device()->CreateTexture2D(&cd,nullptr,&copy_),"gamma copy");checked(gpu_.device()->CreateShaderResourceView(copy_.Get(),nullptr,&view_),"gamma view");desc_=d;}
+        c->CopyResource(copy_.Get(),back);
+        D3D11_MAPPED_SUBRESOURCE map{};checked(c->Map(cb_.Get(),0,D3D11_MAP_WRITE_DISCARD,0,&map),"gamma map");const float p[4]{1.f/gamma,0,0,0};std::memcpy(map.pData,p,16);c->Unmap(cb_.Get(),0);
+        // save
+        SavedTargets saved;saved.save(c);dx11::ComPtr<ID3D11InputLayout> layout;c->IAGetInputLayout(&layout);D3D11_PRIMITIVE_TOPOLOGY topology{};c->IAGetPrimitiveTopology(&topology);
+        dx11::ComPtr<ID3D11VertexShader> vs;dx11::ComPtr<ID3D11PixelShader> ps;dx11::ComPtr<ID3D11GeometryShader> gs;c->VSGetShader(&vs,nullptr,nullptr);c->PSGetShader(&ps,nullptr,nullptr);c->GSGetShader(&gs,nullptr,nullptr);
+        dx11::ComPtr<ID3D11Buffer> cb;c->PSGetConstantBuffers(0,1,&cb);dx11::ComPtr<ID3D11ShaderResourceView> srv;c->PSGetShaderResources(0,1,&srv);
+        dx11::ComPtr<ID3D11BlendState> blend;float factor[4]{};UINT mask=0;c->OMGetBlendState(&blend,factor,&mask);dx11::ComPtr<ID3D11DepthStencilState> depth;UINT ref=0;c->OMGetDepthStencilState(&depth,&ref);
+        dx11::ComPtr<ID3D11RasterizerState> raster;c->RSGetState(&raster);
+        // draw
+        c->OMSetRenderTargets(1,&target,nullptr);const D3D11_VIEWPORT vp{0,0,static_cast<float>(d.Width),static_cast<float>(d.Height),0,1};c->RSSetViewports(1,&vp);
+        c->OMSetBlendState(nullptr,nullptr,0xffffffff);c->OMSetDepthStencilState(noDepth_.Get(),0);c->RSSetState(raster_.Get());
+        c->IASetInputLayout(nullptr);c->IASetPrimitiveTopology(D3D11_PRIMITIVE_TOPOLOGY_TRIANGLELIST);c->VSSetShader(vs_.Get(),nullptr,0);c->GSSetShader(nullptr,nullptr,0);c->PSSetShader(ps_.Get(),nullptr,0);
+        ID3D11Buffer* b=cb_.Get();c->PSSetConstantBuffers(0,1,&b);ID3D11ShaderResourceView* t=view_.Get();c->PSSetShaderResources(0,1,&t);
+        c->Draw(3,0);
+        // restore
+        ID3D11ShaderResourceView* oldSrv=srv.Get();c->PSSetShaderResources(0,1,&oldSrv);ID3D11Buffer* oldCb=cb.Get();c->PSSetConstantBuffers(0,1,&oldCb);
+        c->VSSetShader(vs.Get(),nullptr,0);c->PSSetShader(ps.Get(),nullptr,0);c->GSSetShader(gs.Get(),nullptr,0);c->IASetInputLayout(layout.Get());c->IASetPrimitiveTopology(topology);
+        c->OMSetBlendState(blend.Get(),factor,mask);c->OMSetDepthStencilState(depth.Get(),ref);c->RSSetState(raster.Get());saved.restore(c);}
+private:
+    dx11::Device& gpu_;dx11::ComPtr<ID3D11VertexShader> vs_;dx11::ComPtr<ID3D11PixelShader> ps_;dx11::ComPtr<ID3D11Buffer> cb_;
+    dx11::ComPtr<ID3D11DepthStencilState> noDepth_;dx11::ComPtr<ID3D11RasterizerState> raster_;
+    dx11::ComPtr<ID3D11Texture2D> copy_;dx11::ComPtr<ID3D11ShaderResourceView> view_;D3D11_TEXTURE2D_DESC desc_{};
+};
 // ---- PERF P5 (DF64_PROFILE=1 only): prop / shadow pass CPU breakdown (QPC) + GPU timestamps ----
 double qpcMs(){static const double inv=[](){LARGE_INTEGER f;QueryPerformanceFrequency(&f);return 1000.0/static_cast<double>(f.QuadPart);}();LARGE_INTEGER c;QueryPerformanceCounter(&c);return static_cast<double>(c.QuadPart)*inv;}
 struct PassPerf {
@@ -195,7 +245,7 @@ public:
         if(enh_.terrain){on+=" terrain("+std::to_string(terrainOverrides_.availableCount())+"/"+std::to_string(modterrain::overrides().size())+")";
             if(!terrainOverrides_.availableCount())logWarn("GameWorld","enhanced terrain textures: no files under "+terrainOverrides_.assetRoot().string());}
         if(enh_.grass){   // MOD_GRASS (dx11_dev/MOD_GRASS_INTEGRATION.md): density/distance from DF64_GRASS_DENSITY/DISTANCE
-            try{grassSettings_=mod::grass::settingsFromEnvironment();grassSettings_.enabled=grassSettings_.density>0;
+            try{grassSettings_=mod::grass::settingsFromEnvironment();grassSettings_.enabled=grassSettings_.density>0;grassBase_=grassSettings_;
                 if(grassSettings_.enabled){grass_=std::make_unique<mod::grass::GrassRenderer11>(gpu_);
                     grassMaterials_=mod::grass::buildMaterialTable(assets_.materials,[&](uint32_t id){return grassColour(id);});
                     on+=" grass(density "+std::to_string(grassSettings_.density).substr(0,4)+", "+std::to_string(int(grassSettings_.distance))+" m)";}}
@@ -327,7 +377,7 @@ public:
             if(in.actors&&in.actors->placed)for(const auto& a:*in.actors->placed)clearance_.push_back({a.placement.position[0],a.placement.position[1],a.placement.position[2]});
             const auto e=envEye_;const auto d2=[&](const mod::grass::V3& p){const float x=p[0]-e[0],y=p[1]-e[1],z=p[2]-e[2];return x*x+y*y+z*z;};
             std::sort(clearance_.begin(),clearance_.end(),[&](const auto& a,const auto& b){return d2(a)<d2(b);});if(clearance_.size()>mod::grass::kMaxClearance)clearance_.resize(mod::grass::kMaxClearance);}
-        shadowsActive_=false;if(!enh_.shadows||!in.lighting||!in.pages)return;
+        shadowsActive_=false;if(!enh_.shadows||!shadowOption_||(!sceneryShadows_&&!characterShadows_)||!in.lighting||!in.pages)return;   // Options > Video shadows
         auto* c=gpu_.context();const double prepareStart=perfOn_?qpcMs():0;
         struct PrepareTimer {DX11WorldRenderer& r;double start;~PrepareTimer(){if(r.perfOn_)r.perf_.ms[PassPerf::PrepareTotal]+=qpcMs()-start;}} prepareTimer{*this,prepareStart};
         try{ensureTerrainFrame(in.viewProj);if(perfOn_)perf_.ms[PassPerf::PrepareTerrain]+=qpcMs()-prepareStart;ensurePropFrame(*in.pages,in.viewProj,*in.lighting);
@@ -337,7 +387,7 @@ public:
             const auto& p=envProjection_;shadowView_=dx11::shadow::View{envEye_,{envView_[2],envView_[6],envView_[10]},2.f*std::atan(1.f/p[5]),p[5]/p[0],p[10]!=0?-p[14]/p[10]:1.f};
             sun_={light[0],light[1],light[2]};
             const bool lit=len>1e-4f&&light[1]/len<-.03f;   // light travels downward: sun/moon above the horizon
-            const auto profile=dx11::shadow::profile(shadowSettings_.quality);
+            const auto profile=shadowProfile();
             if(!shadowMaps_)shadowMaps_=std::make_unique<dx11::shadow::ShadowMaps>(gpu_,profile,shadowSettings_);
             const auto fresh=dx11::shadow::cascades(shadowView_,sun_,shadowSettings_,profile);shadowsActive_=true;shadowsLit_=lit;
             if(!lit){cascades_=fresh;shownCascades_.clear();return;}   // receivers bind with shadows disabled (never darker than classic)
@@ -356,8 +406,8 @@ public:
             cascades_=shownCascades_;
             SavedTargets saved;saved.save(c);const double shadowStart=perfOn_?qpcMs():0;if(perfOn_){gpuTimer_.mark(c,0);++perf_.shadowFrames;}
             for(uint32_t ci=0;ci<cascades_.size();++ci){if(!renderSlice[ci])continue;const auto& cs=cascades_[ci];shadowMaps_->beginCascade(c,ci);double lap=perfOn_?qpcMs():0;if(perfOn_)++perf_.cascadesRendered;
-                // terrain casters
-                for(const auto index:tf_.visible){const auto& instance=terrain_.instances()[index];const auto& pos=instance.placement.position;const auto& b=instance.box;
+                // terrain casters (Options > Video scenery shadows)
+                if(sceneryShadows_)for(const auto index:tf_.visible){const auto& instance=terrain_.instances()[index];const auto& pos=instance.placement.position;const auto& b=instance.box;
                     if(!dx11::shadow::intersects(cs,{b[0]+pos[0],b[1]+pos[1],b[2]+pos[2],b[3]+pos[0],b[4]+pos[1],b[5]+pos[2]}))continue;
                     auto& mesh=terrainMeshes_.at(instance.binding->mesh);const auto world=placementMatrix(instance.placement);
                     for(const auto& s:terrain_.subsets(index)){auto& classic=material(s.shader->name(),s.effect,s.technique,0);if(!classic.program)continue;
@@ -368,7 +418,8 @@ public:
                 if(perfOn_){const double now=qpcMs();perf_.ms[PassPerf::ShadowTerrain]+=now-lap;lap=now;}
                 // prop casters (water and enhanced water never cast)
                 drawnTrees_.clear();drawnTreeKeys_.clear();
-                if(batchOn_)drawCastersBatched(c,ci,cs,in.time,in.delta,lighting);
+                if(!sceneryShadows_){}
+                else if(batchOn_)drawCastersBatched(c,ci,cs,in.time,in.delta,lighting);
                 else for(const auto& d:pf_.draws){if(d.water||d.enhancedWater)continue;const auto mb=propBoxes_.find(d.mesh);if(mb!=propBoxes_.end()&&!dx11::shadow::intersects(cs,transformBox(mb->second,d.world)))continue;
                     if(const auto* model=treeModel(d)){if(drawnTrees_.insert({d.guid,d.mesh}).second)drawTreeModel(*model,d,cs.viewProjection,cs.projection,in.time,in.delta,lighting,{},2,&cs);continue;}
                     const auto& shader=*d.shader;auto& classic=material(shader.name(),ResourceCatalog::normalizeName(shader.effect()),shader.defaultTechnique(),0);if(!classic.program)continue;
@@ -376,8 +427,8 @@ public:
                     bindPropDraw(*m.program,d,cs.viewProjection,cs.projection,cs.view,in.time,in.delta,lighting,nullptr);
                     shadowMaps_->bindCaster(c,*m.program,cutout,classic.resolved);auto& mesh=propMeshes_.at(d.mesh);mesh.buffers.draw(c,d.range.firstFace*3,d.range.faceCount*3,layout(mesh,shader.name()+"#cast"+std::to_string(cutout),m,cutout?1u:0u));++casterDraws_;if(perfOn_){++perf_.casterCalls;++perf_.casterInstances;}}
                 if(perfOn_){const double now=qpcMs();perf_.ms[PassPerf::ShadowProps]+=now-lap;lap=now;}
-                // actor casters
-                if(in.actors&&in.actors->placed&&!in.actors->placed->empty()){auto pass=*in.actors;pass.viewProj=cs.viewProjection;pass.view=cs.view;pass.projection=cs.projection;actorLoop(pass,2,&cs);}
+                // actor casters (Options > Video character shadows)
+                if(characterShadows_&&in.actors&&in.actors->placed&&!in.actors->placed->empty()){auto pass=*in.actors;pass.viewProj=cs.viewProjection;pass.view=cs.view;pass.projection=cs.projection;actorLoop(pass,2,&cs);}
                 if(perfOn_)perf_.ms[PassPerf::ShadowActors]+=qpcMs()-lap;}
             shadowMaps_->endShadowPass(c);saved.restore(c);if(perfOn_){gpuTimer_.mark(c,1);perf_.ms[PassPerf::ShadowTotal]+=qpcMs()-shadowStart;}}
         catch(const std::exception& e){shadowsActive_=false;if(reported_.insert(std::string("shadow|")+e.what()).second)Unimplemented::get().report("dx11 enhanced shadows",0,"mod_shadow",e.what());}
@@ -444,7 +495,8 @@ public:
     // ---- projected lights (blood splats): ProjectedRenderer::draw (groups by palette slot, order(), staticOnly) ----
     LightPassStats drawProjected(const lights::ProjectedLights& lights,const Mat& view,const Mat& vp,bool staticOnly)override{
         LightPassStats stats;std::array<std::vector<const lights::ProjectedLight*>,3> groups;
-        for(auto id:lights.order()){const auto& p=lights.all().at(id);if(!p.on||p.staticOnly!=staticOnly)continue;if(p.color<0||p.color>2){++stats.invalidPalette;continue;}groups[size_t(p.color)].push_back(&p);}
+        size_t budget=maxBloodstains_;   // Options > Video max bloodstains (fbx 0x40000): the first N in the original order
+        for(auto id:lights.order()){const auto& p=lights.all().at(id);if(!p.on||p.staticOnly!=staticOnly)continue;if(p.color<0||p.color>2){++stats.invalidPalette;continue;}if(!budget)break;--budget;groups[size_t(p.color)].push_back(&p);}
         if(std::all_of(groups.begin(),groups.end(),[](const auto& g){return g.empty();}))return stats;
         ensureVolumes();auto* c=gpu_.context();SavedTargets bound;bound.save(c);if(!bound.ds)throw std::runtime_error("dx11 projected lights: no depth-stencil target");
         const auto grid=render::legacySampleGrid(vp,width_,height_);
@@ -456,7 +508,8 @@ public:
     // ---- spherical lights: SphereRenderer::draw (outer palette groups 0..7 with the slot-3 lerp, then inner glows) ----
     LightPassStats drawSpheres(const lights::Spheres& spheres,const Mat& view,const Mat& vp,const render::LightPalette* palette,double totalTime)override{
         LightPassStats stats;std::array<std::vector<const lights::Sphere*>,8> groups;bool inner=false;
-        for(const auto& pair:spheres.all()){const auto& light=pair.second;inner|=light.on&&light.innerOn;if(!light.on||!light.outerOn)continue;if(!palette||light.outerColor<0||light.outerColor>7){++stats.outerPending;continue;}groups[static_cast<size_t>(light.outerColor)].push_back(&light);}
+        size_t outerBudget=maxDynamicLights_,innerBudget=maxDynamicLights_;   // Options > Video max dynamic lights (fbx 0x20000)
+        for(const auto& pair:spheres.all()){const auto& light=pair.second;inner|=light.on&&light.innerOn;if(!light.on||!light.outerOn)continue;if(!outerBudget)continue;--outerBudget;if(!palette||light.outerColor<0||light.outerColor>7){++stats.outerPending;continue;}groups[static_cast<size_t>(light.outerColor)].push_back(&light);}
         const bool outer=std::any_of(groups.begin(),groups.end(),[](const auto& g){return !g.empty();});
         if(!outer&&!inner)return stats;
         ensureVolumes();auto* c=gpu_.context();const auto grid=render::legacySampleGrid(vp,width_,height_);
@@ -469,7 +522,7 @@ public:
                     for(const auto* light:groups[i])volumes_->sphere(c,mesh,grid,light->position,light->outerRadius);
                     volumes_->composite(c,dx11::lightvol::StencilVolumes11::Kind::Sphere,dx11::lightvol::packPalette(colors[i]));stats.drawn+=groups[i].size();}
                 catch(const std::exception& e){++stats.failed;++stats.reasons[e.what()];}}}
-        for(const auto& pair:spheres.all()){const auto& light=pair.second;if(!light.on||!light.innerOn)continue;
+        for(const auto& pair:spheres.all()){const auto& light=pair.second;if(!light.on||!light.innerOn)continue;if(!innerBudget)break;--innerBudget;
             try{glow_->draw(c,glowPolygon(),view,grid,sphereTexture(light.texture),sampling_.Get(),light.position,light.innerColor,light.innerRadius,light.innerIntensity);++stats.innerDrawn;}
             catch(const std::exception& e){++stats.failed;++stats.reasons[e.what()];}}
         return stats;
@@ -477,7 +530,7 @@ public:
     // ---- particles + weather: particle_forward_core::run with the DX11 draws (ForwardRenderer::draw order) ----
     ParticlePassStats drawParticles(const ParticlePass& in)override{
         ParticlePassStats out;if(!in.system||!in.host||!in.lighting)return out;
-        auto* c=gpu_.context();
+        auto* c=gpu_.context();particleBudget_=maxParticles_;   // Options > Video max particles (fbx 0x80000): quads drawn per frame
         dx11::FxFrame f;f.viewProjection=in.viewProj;f.width=width_;f.height=height_;f.fogParams=in.lighting->fogParams;f.packedFogColor=unpack(in.lighting->packedFogColor&0xffffffu);
         ID3D11RenderTargetView* rt=nullptr;ID3D11DepthStencilView* ds=nullptr;c->OMGetRenderTargets(1,&rt,&ds);f.target=rt;f.depth=ds;
         try{const auto loop=particles::forward::run(*in.system,weatherState_,*in.host,*in.lighting,[&](uint64_t guid,particles::Emitter& emitter){
@@ -808,7 +861,9 @@ private:
             particles_->launchMesh(launches.data(),sizeof(particles::LaunchVertex),static_cast<UINT>(particles::forward::maxQuads),ix);}
         auto& p=particles_->program(dx11::Particles11::Kind::Quad,q.hdr);particleGlobals(p,in);FxSink sink(p);particles::forward::quadConstants(sink,q);
         auto* t=fxTexture(q.texture,*in.host);p.texture("LinearSampler_2",t);p.sampler("LinearSampler_2",sampling_.Get());
-        if(q.count<0)throw std::runtime_error("negative particle count");particles_->drawQuads(gpu_.context(),q.hdr,static_cast<UINT>(q.count),f);}
+        if(q.count<0)throw std::runtime_error("negative particle count");
+        const size_t n=std::min<size_t>(static_cast<size_t>(q.count),particleBudget_);particleBudget_-=n;if(!n)return;
+        particles_->drawQuads(gpu_.context(),q.hdr,static_cast<UINT>(n),f);}
     void drawExplosion(const particles::Explosion& x,const ParticlePass& in,const dx11::FxFrame& f){
         particles::forward::validatePass(*in.host,x.hdr,x.motionBlur);if(in.skipDraw)return;ensureFx();
         auto& p=particles_->program(dx11::Particles11::Kind::Explosion,x.hdr);particleGlobals(p,in);FxSink sink(p);particles::forward::explosionConstants(sink,x);
@@ -1084,6 +1139,37 @@ public:
     }
     void testWeatherSky(float cover,float thickness)override{testCover_=cover;testThickness_=thickness;}
     void adminWeatherActive(bool on)override{adminWeather_=on;}
+    // [2026-11-01] Options > Video, world side (LiveVideoOptions). Shadows / quality / smoothing drive the ENHANCED sun
+    // shadows (classic DX11 draws no shadows: nothing to switch); the vegetation options scale the ENHANCED grass (the
+    // original procedural vegetation layer is not ported). Filtering / anisotropy rebuild the world sampler; the caps limit
+    // particle quads, spherical lights and blood splats per frame. Applied between frames (Java dispatch, run thread).
+    std::string videoOptions(const LiveVideoOptions& o)override{
+        std::string note;const auto add=[&](const std::string& s){note+=(note.empty()?"":", ")+s;};
+        const auto flag=[&](int v,bool& field,const char* what){if(v<0||(v!=0)==field)return false;field=v!=0;add(std::string(what)+(field?" on":" off")+(enh_.shadows?"":" (no DX11 shadows without ENHANCED)"));return true;};
+        bool shadowsChanged=false;
+        shadowsChanged|=flag(o.shadows,shadowOption_,"shadows");shadowsChanged|=flag(o.sceneryShadows,sceneryShadows_,"scenery shadows");shadowsChanged|=flag(o.characterShadows,characterShadows_,"character shadows");
+        if(o.shadowQuality>=0&&!envDefined(L"DF64_SHADOW_QUALITY")){static const dx11::shadow::Quality q[4]{dx11::shadow::Quality::Low,dx11::shadow::Quality::Medium,dx11::shadow::Quality::High,dx11::shadow::Quality::Ultra};
+            const auto want=q[std::clamp(o.shadowQuality,0,3)];if(want!=shadowSettings_.quality){shadowSettings_.quality=want;shadowMaps_.reset();shadowsChanged=true;add(std::string("shadow quality ")+dx11::shadow::name(want));}}
+        if(o.shadowSmoothing>=0){const int s=std::clamp(o.shadowSmoothing,0,3);if(s!=shadowSmoothing_){shadowSmoothing_=s;shadowMaps_.reset();shadowsChanged=true;add("shadow smoothing pcf "+std::to_string(shadowProfile().pcfRadius));}}
+        if(shadowsChanged){shownCascades_.clear();cascades_.clear();}
+        if(o.filtering>=0||o.anisotropyLevel>=0){const int f=o.filtering>=0?std::clamp(o.filtering,0,2):(filtering_>=0?filtering_:2),a=o.anisotropyLevel>=0?std::clamp(o.anisotropyLevel,0,3):(anisotropyLevel_>=0?anisotropyLevel_:2);
+            if(f!=filtering_||a!=anisotropyLevel_){filtering_=f;anisotropyLevel_=a;const UINT x=f==2?(2u<<a):1u;rebuildSampler(f==0?D3D11_FILTER_MIN_MAG_MIP_POINT:x>1?D3D11_FILTER_ANISOTROPIC:D3D11_FILTER_MIN_MAG_MIP_LINEAR,x);
+                add(std::string("texture filtering ")+(f==0?"point":f==1?"linear":"anisotropic x"+std::to_string(x)));}}
+        const auto cap=[&](int v,size_t& field,const char* what){if(v<0||static_cast<size_t>(v)==field)return;field=static_cast<size_t>(v);add(std::string(what)+" "+std::to_string(v));};
+        cap(o.maxParticles,maxParticles_,"max particles");cap(o.maxDynamicLights,maxDynamicLights_,"max dynamic lights");cap(o.maxBloodstains,maxBloodstains_,"max bloodstains");
+        if(o.vegetationArea>=0||o.vegetationDensity>=0){const int area=o.vegetationArea>=0?std::clamp(o.vegetationArea,50,200):vegetationArea_,density=o.vegetationDensity>=0?std::clamp(o.vegetationDensity,10000,100000):vegetationDensity_;
+            if(area!=vegetationArea_||density!=vegetationDensity_){vegetationArea_=area;vegetationDensity_=density;
+                // Java defaults 50 / 30000 = the grass as configured (DF64_GRASS_DISTANCE / DENSITY); the options scale it.
+                if(grass_){grassSettings_.distance=std::clamp(grassBase_.distance*vegetationArea_/50.f,20.f,400.f);grassSettings_.density=std::clamp(grassBase_.density*vegetationDensity_/30000.f,0.f,3.f);
+                    add("grass distance "+std::to_string(int(grassSettings_.distance))+" m density "+std::to_string(grassSettings_.density).substr(0,4));}
+                else add("vegetation "+std::to_string(vegetationArea_)+" / "+std::to_string(vegetationDensity_)+" (no DX11 vegetation layer without ENHANCED grass)");}}
+        return note;}
+    dx11::shadow::Profile shadowProfile()const{auto p=dx11::shadow::profile(shadowSettings_.quality);   // Options > Video shadow smoothing: Low 0 / Medium 1 / High = quality default / Max 2 texel PCF
+        if(shadowSmoothing_==0)p.pcfRadius=0;else if(shadowSmoothing_==1)p.pcfRadius=1;else if(shadowSmoothing_==3)p.pcfRadius=2;return p;}
+    // The old sampler stays referenced until the next rebuild (draw code may still hold the raw pointer bound this frame).
+    void rebuildSampler(D3D11_FILTER filter,UINT anisotropy){D3D11_SAMPLER_DESC sd{};sd.Filter=filter;sd.MaxAnisotropy=std::clamp<UINT>(anisotropy,1,16);
+        sd.AddressU=sd.AddressV=sd.AddressW=D3D11_TEXTURE_ADDRESS_WRAP;sd.MaxLOD=D3D11_FLOAT32_MAX;sd.ComparisonFunc=D3D11_COMPARISON_NEVER;
+        dx11::ComPtr<ID3D11SamplerState> next;checked(gpu_.device()->CreateSamplerState(&sd,&next),"world sampler (options)");retiredSampler_=sampling_;sampling_=next;}
     void objectClipping(bool enabled,float maxRadius,float function)override{   // 0x49 (012c7ce0 flag 2); DF64_OBJECT_CLIPPING=0 always wins
         if(!envFlag(L"DF64_OBJECT_CLIPPING",true))return;clipping_.enabled=enabled;if(std::isfinite(maxRadius)&&maxRadius>0)clipping_.maxRadius=maxRadius;if(function>0&&std::isfinite(function))clipping_.k=1.f/function;}
     std::string perfReport(bool reset)override{
@@ -1122,7 +1208,10 @@ private:
     float actorGlow_=1.f;bool perfOn_=PhaseProfile::enabled();PassPerf perf_;GpuPassTimer gpuTimer_;double perfWindow_=0;const void* perfLastProgram_=nullptr;uint64_t perfUploads0_=0,perfBytes0_=0,perfBinds0_=0;
     dx11::Device& gpu_;uint32_t width_,height_;WorldRenderData data_;EnhancedSettings enh_;
     stream11::Assets assets_;stream11::GapLog gaps_;stream11::TerrainWorld terrain_;stream11::PropWorld props_;
-    std::vector<std::filesystem::path> packs_;dx11::ComPtr<ID3D11SamplerState> sampling_;
+    std::vector<std::filesystem::path> packs_;dx11::ComPtr<ID3D11SamplerState> sampling_,retiredSampler_;
+    // Options > Video (videoOptions): Java defaults; filtering_ / anisotropyLevel_ start unknown (-1) so the first record applies
+    bool shadowOption_=true,sceneryShadows_=true,characterShadows_=true;int shadowSmoothing_=2,filtering_=-1,anisotropyLevel_=-1;
+    size_t maxParticles_=1000,maxDynamicLights_=1000,maxBloodstains_=1000,particleBudget_=SIZE_MAX;int vegetationArea_=50,vegetationDensity_=30000;mod::grass::Settings grassBase_;
     std::map<std::tuple<std::string,bool,int,uint32_t>,Material> materials_;std::map<std::string,Mesh> terrainMeshes_,propMeshes_;std::set<std::string> propEffects_;
     std::map<uint32_t,dx11::ComPtr<ID3D11ShaderResourceView>> terrainTextures_,propTextures_;dx11::ComPtr<ID3D11ShaderResourceView> environment_;
     std::unique_ptr<env::SkyRenderer11> sky_;std::unique_ptr<env::EnvironmentFrameBuilder> builder_;env::EnvironmentFrame frame_;bool domeReady_=false;
@@ -1157,7 +1246,9 @@ class DX11Backend final:public RenderBackend {
 public:
     explicit DX11Backend(const RenderBackendCreateInfo& info):gpu_(dx11::Driver::Hardware),window_(info.window),width_(info.width),height_(info.height),anisotropy_(info.anisotropy),enh_(info.enhanced){
         interval_=info.presentInterval>=0?static_cast<UINT>(std::min(info.presentInterval,4)):(info.waitForVSync?1u:0u);
-        const bool tearing=interval_==0&&dx11::Swapchain::tearingSupported(gpu_);
+        // [2026-11-01] tearing is allowed on the swapchain whenever supported (Present uses it only at interval 0), so the
+        // Options > Video vsync switch (videoOptions) can turn vsync off live without recreating the swapchain.
+        const bool tearing=dx11::Swapchain::tearingSupported(gpu_);
         chain_=std::make_unique<dx11::Swapchain>(gpu_,window_,width_,height_,tearing);
         logInfo("GameWorld",std::string("presentation: dx11 flip-model swapchain ")+std::to_string(width_)+"x"+std::to_string(height_)+" WaitForVSync="+(info.waitForVSync?"true":"false")+" interval="+std::to_string(interval_)+" tearing="+(chain_->tearingEnabled()?"yes":"no")+" adapter "+gpu_.adapterName());
         pending_.clear();   // projected lights, spherical lights, particles/weather: drawn (light_volumes11, fx_particle11, fx_weather11)
@@ -1195,11 +1286,12 @@ public:
     void bind(){auto* c=gpu_.context();ID3D11RenderTargetView* rt=chain_->target();c->OMSetRenderTargets(1,&rt,chain_->depthView());
         D3D11_VIEWPORT v{0,0,static_cast<float>(width_),static_cast<float>(height_),0,1};c->RSSetViewports(1,&v);}
     void beginWorldFrame(const render::EnvironmentLighting& lighting)override{
-        auto* c=gpu_.context();bind();
+        auto* c=gpu_.context();bind();postOption_=postWanted_;   // an Options change takes effect on a frame boundary
         // 10075fd0: clear with the global fog object's packed colour, else 0 (no sRGB reinterpretation).
         const uint32_t clear=(lighting.present&render::env_present::fog)?lighting.packedFogColor:0u;
         const auto color=unpack(clear);c->ClearRenderTargetView(chain_->target(),color.data());
         c->ClearDepthStencilView(chain_->depthView(),D3D11_CLEAR_DEPTH|D3D11_CLEAR_STENCIL,1,0);
+        if(!postOption_)return;   // Options > Video post process off: the scene goes straight to the back buffer
         if(image_)image_->begin(c,clear,chain_->depthView());
         else if(post_&&post_->active())post_->begin(c,clear,chain_->depthView());
     }
@@ -1210,6 +1302,10 @@ public:
     void endScene(const char*)override{}
     void abortScene()override{bind();}
     PresentStatus present()override{
+        if(gamma_!=1.f&&!mirrorOnly_&&!lost()){   // Options > Video gamma (GammaPass); mirror-only: Unity owns the picture
+            try{if(!gammaPass_&&!gammaFailed_)gammaPass_=std::make_unique<GammaPass>(gpu_);
+                if(gammaPass_)gammaPass_->apply(gpu_.context(),chain_->backBuffer(),chain_->target(),gamma_);}
+            catch(const std::exception& e){gammaPass_.reset();gammaFailed_=true;logWarn("VideoOptions",std::string("gamma pass unavailable (gamma stays 1.0): ")+e.what());}}
         try{const auto s=chain_->present(interval_);
             if(s==dx11::PresentStatus::DeviceLost){lost_=true;return PresentStatus::DeviceLost;}
             return PresentStatus::Presented;}   // Ok or Occluded
@@ -1239,8 +1335,9 @@ public:
             return std::string("dx11 post11 ")+(post_->active()?"active":"inactive")+", motion blur off, SSAO off (side targets pending)";}
         catch(const std::exception& e){post_.reset();pending_+=std::string(pending_.empty()?"":", ")+"post ("+e.what()+")";return std::string("dx11 post11 unavailable: ")+e.what();}
     }
-    bool postStageActive()const override{return image_||(post_&&post_->active());}
+    bool postStageActive()const override{return postOption_&&(image_||(post_&&post_->active()));}
     void runPostStage(const PostFrame& f)override{
+        if(!postOption_)return;
         if(image_){auto* c=gpu_.context();image_->endSideTargets(c);
             image_->run(c,post::Frame{f.nearPlane,f.farPlane,f.totalTime,f.frameTime,f.lighting},chain_->target(),static_cast<float>(f.frameTime),firstImage_);firstImage_=false;bind();return;}
         if(!post_||!post_->active())return;auto* c=gpu_.context();
@@ -1309,9 +1406,19 @@ public:
         c->Unmap(staging_.Get(),0);targetIsSwapchain=true;return true;
     }
     std::string pendingSubsystems()const override{return pending_;}
+    // [2026-11-01] Options > Video, presentation side: vsync (dur mask 16) = present interval 1 / 0 (tearing when supported);
+    // post process (fbx 0x100000) = the post11 / mod_image stage on or off; gamma (fbx 0x800000) = GammaPass before Present.
+    std::string videoOptions(const LiveVideoOptions& o)override{
+        std::string note;const auto add=[&](const std::string& s){note+=(note.empty()?"":", ")+s;};
+        if(o.vsync>=0){const UINT want=o.vsync?1u:0u;if(want!=interval_){interval_=want;add(std::string("vsync ")+(want?"on (interval 1)":(chain_->tearingEnabled()?"off (interval 0, tearing)":"off (interval 0)")));}}
+        if(o.postProcess>=0){const bool on=o.postProcess!=0;if(on!=postWanted_){postWanted_=on;firstImage_=true;
+            add(std::string("post process ")+(on?(image_||(post_&&post_->active())?"on":"on (no post stage was created at start)"):"off"));}}
+        if(o.gamma>=0){const float g=std::clamp(o.gamma,.5f,2.f);if(std::abs(g-gamma_)>1e-4f){gamma_=std::abs(g-1.f)<1e-4f?1.f:g;add("gamma "+std::to_string(gamma_).substr(0,4)+(mirrorOnly_?" (mirror-only: Unity draws the picture)":""));}}
+        return note;}
 private:
     // Release order (reverse): staging, post, swapchain, then the device last.
     dx11::Device gpu_;HWND window_=nullptr;uint32_t width_=0,height_=0,anisotropy_=1;UINT interval_=0;bool lost_=false;std::string failure_,pending_;
+    bool postOption_=true,postWanted_=true,gammaFailed_=false;float gamma_=1.f;std::unique_ptr<GammaPass> gammaPass_;   // Options > Video (videoOptions)
     std::unique_ptr<dx11::Swapchain> chain_;std::unique_ptr<dx11::post11::PostGraph11> post_;std::unique_ptr<dx11::modimage::ImagePipeline11> image_;float imageActorGlow_=1.f;bool firstImage_=true;PostProcessSettings postSettings_;bool postCreated_=false;EnhancedSettings enh_;
     dx11::ComPtr<ID3D11Texture2D> staging_;UINT stagingW_=0,stagingH_=0;
     // Unity mirror-only (inert unless DF64_UNITY_MIRROR=1 + DF64_UNITY_MIRROR_ONLY=1 + this backend).

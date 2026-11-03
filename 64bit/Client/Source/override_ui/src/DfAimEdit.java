@@ -84,6 +84,7 @@ public final class DfAimEdit implements aiw {
         DfAim.shoulderAmount = this.amountEdit.getValue();
         DfHoldAttack.on = this.holdEdit.getValue();
         DfAim.set(this.bowEdit.getValue(), this.magicEdit.getValue());
+        DfPrefsSave.request();   // options audit 2026-11-01: mouse (input_persistence) + aim (gui_persistence) saved within ~1.5 s
     }
 
     /** Default */

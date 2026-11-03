@@ -253,6 +253,36 @@ public final class ClanHtml {
         return b.toString();
     }
 
+    /**
+     * [help window 2026-11-01] The in-game Help window (client bcs: HELP button) used to open the dead darkfallonline.com help page.
+     * It now opens this page of the server's own web host (BrowserUrlBase + "help/index.html"): no session key needed, static text.
+     */
+    public static String helpPage() {
+        StringBuilder b = new StringBuilder();
+        b.append(head("Darkfall Infinite - Help", null)).append(header("HELP"));
+        b.append("<div id='main'>").append(pageHead("Help", "Playing Darkfall Infinite"));
+        b.append(card("Asking for help", "<p>Type <code>/gm_help your question</code> in the chat to send a help request to the staff who are online. "
+                + "To report a player or a bug, type <code>/gm_report what happened</code>. The game answers with a short confirmation. "
+                + "Staff who are online see these lines in their chat.</p>"
+                + "<p>For the server's own website, Discord and rules, open this server's entry in the launcher's server list.</p>", null));
+        b.append(card("Chat channels", "<p>Chat lines starting with <code>/</code> are commands. A line without one goes to the area channel (everyone near you).</p>"
+                + "<ul><li><code>/say text</code> - area</li><li><code>/clan text</code> - your clan, <code>/officers text</code> - clan officers</li>"
+                + "<li><code>/party text</code> - your party</li><li><code>/race text</code> - your race, <code>/alliance text</code> - allied races, "
+                + "<code>/calliance text</code> - allied clans</li><li><code>/trade text</code> - trade</li>"
+                + "<li><code>/tell First Last text</code> - a private message to one player (also <code>/msg</code>)</li>"
+                + "<li><code>/ignore Name reason</code>, <code>/unignore Name</code>, <code>/ignorelist</code> - block players' chat</li>"
+                + "<li><code>/roll</code>, <code>/roll_clan</code>, <code>/roll_party</code> - a dice roll shown to everyone near you / your clan / your party</li></ul>", null));
+        b.append(card("Server commands", "<ul><li><code>/unstuck</code> - gets you out of a stuck spot or a fall through the world (not within 20 s of a fight)</li>"
+                + "<li><code>/ext</code> - the skill extensions window (also key <b>K</b> or Options &gt; Skill Extensions)</li>"
+                + "<li><code>/ah</code> - the Auction House</li><li><code>/citybuild</code> - your clan's city building rule (clan leaders)</li>"
+                + "<li><code>/partykick Name</code>, <code>/partyleader Name</code> - party leader tools</li>"
+                + "<li><code>/resetui</code> - put the windows back to their default places</li></ul>", null));
+        b.append(card("Windows", "<p>The menu bar opens the game's windows: <b>Clans</b> and <b>Journal</b> are web pages served by this server "
+                + "(they need you to be in the game), <b>Help</b> is this page.</p>", null));
+        b.append("</div>").append(foot());
+        return b.toString();
+    }
+
     public static String errorPage(String msg, Map<String, String> p) {
         boolean j = isJournal(p);
         StringBuilder b = new StringBuilder();

@@ -122,6 +122,9 @@ public final class SensorService {
         float fx, fy, fz, fqx, fqy, fqz, fqw = 1f;   // what was sent last
         long[] spaceKeys = new long[0];   // bySpace keys this object is filed under (owner's space and the requester's space)
         Object walkShape; long walkShapeNs;   // [monstercollision 2026-10-29] WalkBodies' cached body cylinders
+        // [security 2026-11-01, SEC-03] client position check: distance budget (m), when it was last topped up, the last server-side move
+        // (bog / gng / follow / remote host: resets the budget), the last client report (resync after a teleport the index never saw)
+        double moveBudget = -1; long budgetNs, serverMoveNs, refusedSinceNs, clientNs; float cx, cy, cz;
         Obj(SFGUID engine) { this.engine = engine; }
         SFVector3 pos() { return new SFVector3(x, y, z); }
         public String toString() { return "obj{engine=" + engine + " owner=" + owner + " type=" + type + " pos=[" + x + "," + y + "," + z + "]}"; }
@@ -288,6 +291,7 @@ public final class SensorService {
 
     /** @param local the move originated on this host (Java bog/gng, client exx, position multicast): forward it to the other node hosts */
     private void move(Obj o, float x, float y, float z, boolean local) {
+        if (!clientMoving) o.serverMoveNs = System.nanoTime();   // [security 2026-11-01] every non-client move is server-authorised
         long c = cellKey(x, z);
         if (c != o.cell) { cellRemove(o); o.x = x; o.y = y; o.z = z; cellAdd(o); }
         else { o.x = x; o.y = y; o.z = z; }
@@ -311,6 +315,16 @@ public final class SensorService {
         if (o == null) { movesUnknown++; return false; }
         move(o, x, y, z, true);
         rotate(o, qx, qy, qz, qw, true);
+        moved++;
+        return true;
+    }
+
+    /** [dragon flight 2026-11-01] one step of the dragon flight controller (WalkService, 3350 byv): position and yaw (Y-axis quaternion). */
+    synchronized boolean flyMove(SFGUID engine, float x, float y, float z, double yaw, boolean turn) {
+        Obj o = objectByEngine(engine);
+        if (o == null || o.remoteReplica) return false;
+        move(o, x, y, z, true);
+        if (turn) rotate(o, 0f, (float) Math.sin(yaw / 2), 0f, (float) Math.cos(yaw / 2), true);
         moved++;
         return true;
     }
@@ -1465,6 +1479,16 @@ public final class SensorService {
             if (mq == null || to == null) return;
             posMessages++;
             SFGUID from = ((spenefett.gamelogic.message.SFMessageBase)msg).cC();
+            if (from != null && dfhost.ClientTrust.isClientNode(from.getNodeID())) {
+                // [security 2026-11-01, SEC-03] a CLIENT's position report is checked BEFORE it touches the index
+                String why = clientMoveProblem(from, to, mq);
+                if (why != null) {
+                    clientMovesRefused++;
+                    if (clientMovesRefused <= 20 || clientMovesRefused % 500 == 0) log("sensors: client position REFUSED (" + why + ") " + from + " -> " + to + " (#" + clientMovesRefused + ")");
+                    return;
+                }
+                clientMoving = true;
+            }
             List<Obj> indexed = bySpace.get(spaceKey(to));
             if (indexed != null && from != null) for (Obj o : indexed) {
                 o.remoteDriven = from.getNodeID() >= 400 && from.getNodeID() < 500;
@@ -1473,10 +1497,81 @@ public final class SensorService {
             float x = Refl.getInt(mq, "vU") / 65536f, y = Refl.getInt(mq, "vV") / 65536f, z = Refl.getInt(mq, "vW") / 65536f;
             if (objectsMovedInSpace(to.getNodeID(), to.getObjectSpaceGUID(), x, y, z) == 0) posMessagesUnknown++;
             List<Obj> movers = bySpace.get(spaceKey(to));
-            if (movers != null) for (Obj o : movers) rotate(o, Refl.getFloat(mq, "vX"), Refl.getFloat(mq, "vY"), Refl.getFloat(mq, "vZ"), Refl.getFloat(mq, "wa"), true);
+            float[] q = normQuat(Refl.getFloat(mq, "vX"), Refl.getFloat(mq, "vY"), Refl.getFloat(mq, "vZ"), Refl.getFloat(mq, "wa"));
+            if (movers != null && q != null) for (Obj o : movers) rotate(o, q[0], q[1], q[2], q[3], true);
         } catch (Throwable e) {
             if (posMessagesUnknown++ < 3) log("sensors: observeMessage threw " + e);
+        } finally {
+            clientMoving = false;
         }
+    }
+
+    // ------------------------------------------------------------------ [security pass 2026-11-01, SEC-03] client position check
+
+    /** -Ddfhost.sensors.clientMaxSpeed (m/s, sustained; 0 = no speed check), clientMoveBurst (m), clientResyncMs (refused this long
+     *  while the client's own reports are consistent = accept: a teleport the index never saw). */
+    static final double CLIENT_MAX_SPEED = Double.parseDouble(System.getProperty("dfhost.sensors.clientMaxSpeed", "50"));
+    static final double CLIENT_BURST = Double.parseDouble(System.getProperty("dfhost.sensors.clientMoveBurst", "60"));
+    static final long CLIENT_RESYNC_NS = Long.getLong("dfhost.sensors.clientResyncMs", 5000L).longValue() * 1000000L;
+    long clientMovesRefused, clientMovesResynced;
+    private boolean clientMoving;
+
+    /** Null = the report may move the index. Binding (the sender's own object space), finite values, then the distance budget. */
+    String clientMoveProblem(SFGUID from, SFGUID to, Object mq) {
+        if (from.getObjectSpaceGUID() != to.getObjectSpaceGUID()) return "object space " + to.getObjectSpaceGUID() + " is not the sender's " + from.getObjectSpaceGUID();
+        float x = Refl.getInt(mq, "vU") / 65536f, y = Refl.getInt(mq, "vV") / 65536f, z = Refl.getInt(mq, "vW") / 65536f;
+        float qx = Refl.getFloat(mq, "vX"), qy = Refl.getFloat(mq, "vY"), qz = Refl.getFloat(mq, "vZ"), qw = Refl.getFloat(mq, "wa");
+        if (!finite(qx) || !finite(qy) || !finite(qz) || !finite(qw)) return "rotation not finite";
+        if (CLIENT_MAX_SPEED <= 0) return null;
+        List<Obj> l = bySpace.get(spaceKey(to));
+        if (l == null) return null;
+        Obj o = null;
+        for (Obj c : l) if (!c.removed) { o = c; break; }
+        if (o == null) return null;
+        long now = System.nanoTime();
+        double full = CLIENT_BURST;
+        if (o.moveBudget < 0 || o.serverMoveNs > o.budgetNs) { o.moveBudget = full; o.budgetNs = now; }   // first report / after a server move
+        else {
+            o.moveBudget = Math.min(full + CLIENT_MAX_SPEED, o.moveBudget + CLIENT_MAX_SPEED * (now - o.budgetNs) / 1e9);
+            o.budgetNs = now;
+        }
+        double dx = x - o.x, dy = y - o.y, dz = z - o.z, d = Math.sqrt(dx * dx + dy * dy + dz * dz);
+        boolean consistent = o.clientNs != 0 && dist(x, y, z, o.cx, o.cy, o.cz) <= CLIENT_BURST + CLIENT_MAX_SPEED * (now - o.clientNs) / 1e9;
+        o.cx = x; o.cy = y; o.cz = z;
+        o.clientNs = now;
+        if (d <= o.moveBudget) {
+            o.moveBudget -= d;
+            o.refusedSinceNs = 0;
+            return null;
+        }
+        if (!consistent || o.refusedSinceNs == 0) o.refusedSinceNs = now;
+        if (CLIENT_RESYNC_NS > 0 && now - o.refusedSinceNs >= CLIENT_RESYNC_NS) {
+            clientMovesResynced++;
+            o.refusedSinceNs = 0;
+            o.moveBudget = full;
+            log("sensors: client position RESYNC for " + to + ": " + Math.round(d) + " m from the index position after " + (CLIENT_RESYNC_NS / 1000000L)
+                    + " ms of consistent reports (a teleport the index did not see; #" + clientMovesResynced + ")");
+            return null;
+        }
+        return Math.round(d) + " m jump, budget " + Math.round(o.moveBudget) + " m";
+    }
+
+    private static boolean finite(float f) {
+        return !Float.isNaN(f) && !Float.isInfinite(f);
+    }
+
+    private static double dist(float x, float y, float z, float a, float b, float c) {
+        double dx = x - a, dy = y - b, dz = z - c;
+        return Math.sqrt(dx * dx + dy * dy + dz * dz);
+    }
+
+    /** Unit quaternion, or null when it is not finite / (near) zero. */
+    static float[] normQuat(float x, float y, float z, float w) {
+        if (!finite(x) || !finite(y) || !finite(z) || !finite(w)) return null;
+        double n = Math.sqrt((double) x * x + (double) y * y + (double) z * z + (double) w * w);
+        if (n < 1e-3) return null;
+        if (Math.abs(n - 1.0) < 1e-3) return new float[]{x, y, z, w};
+        return new float[]{(float) (x / n), (float) (y / n), (float) (z / n), (float) (w / n)};
     }
 
     // ------------------------------------------------------------------ [positions 2026-10-21] sendMCPosUpdates feed
@@ -1606,7 +1701,7 @@ public final class SensorService {
         }
         schedReportTicks = schedTicks; schedReportNs = nowNs;
         return "sensors: objects indexed=" + byEngine.size() + " (created=" + created + " moved=" + moved + " removed=" + removed
-                + " unknownMoves=" + movesUnknown + " unknownRemoves=" + removesUnknown + " posMsgs=" + posMessages + "/" + posMessagesUnknown + " mcPos=" + mcUpdates + " applied=" + mcUpdatesApplied + " bySpace=" + mcUpdatesBySpace + " unknown=" + mcUpdatesUnknown + " groups=" + groupMembers.size() + "/" + mcGroupsCreated + " groupUnknown=" + mcUpdatesGroupUnknown + ")"
+                + " unknownMoves=" + movesUnknown + " unknownRemoves=" + removesUnknown + " posMsgs=" + posMessages + "/" + posMessagesUnknown + " clientPosRefused=" + clientMovesRefused + " resynced=" + clientMovesResynced + " mcPos=" + mcUpdates + " applied=" + mcUpdatesApplied + " bySpace=" + mcUpdatesBySpace + " unknown=" + mcUpdatesUnknown + " groups=" + groupMembers.size() + "/" + mcGroupsCreated + " groupUnknown=" + mcUpdatesGroupUnknown + ")"
                 + " | sensors live=" + sensors.size() + " (sphere=" + sphere + " aoi=" + aoi + " positional=" + positional + " physics=" + physics + " replicas=" + replicas + " dormant=" + dormant + ", " + inside + " objects inside)"
                 + " created=" + createdSensors + " deleted=" + deletedSensors + " modified=" + modified + " notFound=" + notFound
                 + " | notifications=" + notifications + " receipts=" + receipts + " other-512-types-to-generic-receipt=" + deferredToGeneric

@@ -144,6 +144,7 @@ public final class DeployProbe {
             float w = water(x, z);
             if (!Float.isNaN(w) && w - g > 1.4f) continue;           // deep water: not here
             if (!clear(ox, oy, oz, x, g + 1.2f, z)) continue;          // a wall / hill between the eye and the spot
+            if (SafeArrival.occupied(x, g, z, 1.5f, 0)) continue;      // [safe arrival 2026-11-01] another player / creature stands there
             r.ok = true; r.x = x; r.y = g + 0.05f; r.z = z;
             r.note = String.format(Locale.ROOT, "mount aim=%s t=%.1f -> h=%.1f (wanted %.1f) at (%.2f, %.2f, %.2f) src=%s", what, t, h, hDesired, r.x, r.y, r.z, FallProbe.sourceName(out[0]));
             return r;

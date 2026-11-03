@@ -2,10 +2,12 @@
 #include "audio_resource_name.hpp"
 #include "audio_backend.hpp"
 #include "audio_relation_math.hpp"
+#include "audio_weather.hpp"
 #include "mw_core.hpp"
 #include "asset_io.hpp"
 #include "proxy_structs.gen.hpp"
 #include <algorithm>
+#include <optional>
 #include <chrono>
 #include <cmath>
 #include <limits>
@@ -44,6 +46,7 @@ struct AudioSystem::Impl {
         bool loop=false,appliedLoop=false,play=false,stop=false,restart=false,playing=false;
         bool streamStart=false,fadePending=false,streamStop=false,failed=false;
         double requested=0,started=0,fadeStarted=0;float fadeTime=0,fadeFrom=0,fadeTarget=0,volume=0;
+        int weather=-1;   // [underwater audio] -1 not classified yet, 0 no, 1 rain / wind ambience
         Vec3 position{},velocity{},cone{0,0,1},appliedCone{0,0,1};float minimum=1,maximum=10000,appliedMin=1,appliedMax=1.0e9f,audibleRadius=10000;
         int appliedInside=360,appliedOutside=360,appliedOutsideVolume=100;
         int inside=0,outside=360,outsideVolume=100,rolloff=0,appliedRolloff=0;uint32_t dirty3D=0;
@@ -64,6 +67,12 @@ struct AudioSystem::Impl {
     std::optional<uint64_t> active;uint64_t revision=0;
     bool cacheEnabled=true,indexed=false,relationPose=false,closed=false;
     float groupVolume=1;
+    // [2026-11-01] Options > Sound: the last sound volume (0x6b mask 0x400) / max 3D sounds (mask 0x80) asked for. Java (laj)
+    // sends them only on a change, possibly before the microphone exists (createMic 0x126) or before a relog creates a new one,
+    // so they are kept here and applied to every microphone created later.
+    std::optional<float> optionVolume;std::optional<int32_t> optionMaxSounds;
+    // [2026-11-01 underwater audio] the camera is under water; duck = the weather ambience gain, eased towards its target
+    bool underwater=false;float duck=1.0f;double duckAt=-1;
     std::map<std::string,std::filesystem::path> files;
     std::map<std::string,std::weak_ptr<const Sample>> samples;
     Impl(Host h,std::filesystem::path p):host(std::move(h)),root(std::move(p)){
@@ -231,9 +240,11 @@ struct AudioSystem::Impl {
         if(!(r.kqJ&1))return 0;
         Microphone m;m.position=vector(r.Position);m.searchPosition=m.position;m.front=vector(r.fTm);m.top=vector(r.fTl);m.velocity=vector(r.Vt);
         valid(r.fTo);m.radius=r.fTo;m.distance=r.fTk;m.rolloff=r.fTj;m.doppler=r.fTi;m.maxSounds=r.fTn;m.minDelta=r.fTp;
+        if(optionVolume&&m.volume!=*optionVolume){m.volume=*optionVolume;m.volumeDirty=true;}if(optionMaxSounds)m.maxSounds=*optionMaxSounds;
         microphones[r.fVT]=m;if(r.Active)active=r.fVT;return 0;
     }
     int32_t modifyMic(const mw::px::P107_ixq& r){
+        if(r.jlH&0x400){valid(r.jlI);optionVolume=r.jlI;}if(r.jlH&0x80)optionMaxSounds=r.fTn;   // kept even without a microphone (createMic applies them)
         const auto found=microphones.find(r.fVT);if(found==microphones.end())return -5;auto& m=found->second;const auto bits=r.jlH;
         if(bits&0x400){valid(r.jlI);if(m.volume!=r.jlI){m.volume=r.jlI;m.volumeDirty=true;}}
         if(bits&1)m.doppler=r.fTi;if(bits&2)m.rolloff=r.fTj;if(bits&4)m.distance=r.fTk;
@@ -306,6 +317,9 @@ struct AudioSystem::Impl {
         applyRelations();
         if(!active)return;const auto found=microphones.find(*active);if(found==microphones.end()||found->second.muted)return;auto& m=found->second;
         if(m.volumeDirty){groupVolume=m.volume;m.volumeDirty=false;}
+        {const float target=underwater?AudioSystem::kUnderwaterAmbienceGain:1.0f;const double dt=duckAt<0?0.0:std::clamp(now-duckAt,0.0,0.5);duckAt=now;
+         // exponential ease, ~95 % of the way in 0.25 s (time constant 0.083 s)
+         duck=target+(duck-target)*static_cast<float>(std::exp(-dt/0.083));if(std::fabs(duck-target)<0.002f)duck=target;}
         std::vector<VoiceFrame> frames;
         for(auto& item:objects){auto& a=item.second;
             if(a.group==Group::Stream){
@@ -345,6 +359,7 @@ struct AudioSystem::Impl {
             if(!a.playing||a.failed)continue;
             VoiceFrame f;f.id=a.id;f.revision=a.revision;f.group=a.group;f.sample=a.sample;f.stream=a.file;f.offsetSeconds=position(a,now);f.loop=a.appliedLoop;
             f.gain=a.group==Group::Stream?a.volume:a.group==Group::Sample3D?spatial(a,m,f.pan):1.0f;
+            if(duck<1.0f){if(a.weather<0)a.weather=AudioSystem::weatherAmbience(a.file)?1:0;if(a.weather==1)f.gain*=duck;}
             if(f.group==Group::Stream||f.gain*unit(groupVolume)>0)frames.push_back(std::move(f));
         }
         // Stable deterministic top 64; virtual sample clocks continue in Object.
@@ -352,6 +367,10 @@ struct AudioSystem::Impl {
             if((a.group==Group::Stream)!=(b.group==Group::Stream))return a.group==Group::Stream;
             return a.gain*unit(groupVolume)>b.gain*unit(groupVolume);
         });
+        // [2026-11-01] Options > Sound max 3D sounds (Java laj -> 0x6b mask 0x80 fTn, 8..512, default 45): the loudest N 3D
+        // samples are mixed; streams and 2D samples are not counted. Then the 64-voice output cap as before.
+        {const size_t max3D=static_cast<size_t>(std::clamp(m.maxSounds,8,512));size_t n3D=0;
+         frames.erase(std::remove_if(frames.begin(),frames.end(),[&](const VoiceFrame& f){return f.group==Group::Sample3D&&++n3D>max3D;}),frames.end());}
         if(frames.size()>64)frames.resize(64);lastFrames=std::move(frames);sync();
     }
 };
@@ -394,6 +413,8 @@ void AudioSystem::cameraFallback(const std::array<float,3>& p,const std::array<f
     const auto rotate=[v,w](Vec3 a){const auto t=cross(v,a),u=cross(v,t);return Vec3{a.x+2*(w*t.x+u.x),a.y+2*(w*t.y+u.y),a.z+2*(w*t.z+u.z)};};
     cameraFallback({p[0],p[1],p[2]},rotate({0,0,1}),rotate({0,1,0}));
 }
+void AudioSystem::setListenerUnderwater(bool underwater){impl_->underwater=underwater;}
+bool AudioSystem::weatherAmbience(const std::filesystem::path& file){return weatherAmbienceFile(file.generic_string());}
 void AudioSystem::useAudioCache(bool enabled){impl_->cacheEnabled=enabled;if(!enabled)impl_->samples.clear();}
 bool AudioSystem::tryDispatch(const mw::Record& r,double now){
     if(handles(r.id)){dispatch(r,now);return true;}

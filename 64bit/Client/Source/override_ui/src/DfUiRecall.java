@@ -281,6 +281,7 @@ public final class DfUiRecall {
     public static void onPortalLine(String line, long now) {
         String[] w = line.trim().split("\\s+");
         if (w.length == 0) return;
+        dkh.c(3, "DfPortal", "server: [portal] " + line.trim());   // [portal log 2026-11-01] the server's answer to F at a portal, in the client log
         changes++;
         if (w[0].equals("start")) {
             channel = PORTAL;

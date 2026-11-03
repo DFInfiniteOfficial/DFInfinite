@@ -1,0 +1,53 @@
+# ShipTest scene (Research/Notes/SHIPS_PASS_2026-11-01.md section 6): cannon hits with the real ballistics, sink by cannon fire
+# with a rider, swim, net ladder, sink at the helm. Accounts df64ship1/2/3 (level 16) exist only in the private test instance.
+wait 40
+login A df64ship1 50020
+login B df64ship2 50021
+login C df64ship3 50022
+A say !ocean clearships 3000
+wait 6
+A gm
+B gm
+C gm
+A equip r_Figurine Warship_02:1
+C equip r_Figurine Warship_02:1
+B equip r_Black Powder:80
+A tp 6200 214.8 -4140
+C tp 6160 214.8 -4260
+A summon r_Figurine Warship_02 180 20
+C summon r_Figurine Warship_02 180 20
+C objs fishnet
+A helm helm
+B board A 3 5.4 10
+B use cannon
+note cannon hits with the real ballistics (180 m/s, drop g t^2)
+B fireat C 3 4
+wait 3
+A hull C
+note sink C's ship by cannon fire with C on its deck
+C board C 0 5.4 0
+C say !ocean hullhp 120 80
+wait 2
+A hull C
+B fireat C 5 4
+wait 20
+A hull C
+C me
+C swimming
+A seen C 3
+note C climbs A's ship by the net ladder
+C ladder A 4
+wait 3
+A seen C 3
+C me
+note sink A's ship with A at the helm, B at a cannon, C on the deck
+C say !ocean sinkship 40
+wait 20
+A me
+B me
+C me
+A swimming
+B swimming
+C swimming
+B seen A 3
+A seen C 3

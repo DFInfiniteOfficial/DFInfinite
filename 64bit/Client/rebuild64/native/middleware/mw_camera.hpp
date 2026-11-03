@@ -43,6 +43,7 @@ public:
         float collisionTuning=.3f;bool invertPitch=false,disableCollision=false;
         uint32_t ignoreTypes=0;std::vector<uint64_t> ignoreObjects;
         uint64_t order=0;
+        uint64_t attachSerialAtCreate=0;bool synthetic=false;   // [2026-11-01 camera rebind] see safety()
     };
     struct AttachedPose {uint64_t object=0;std::array<float,3> position{};std::array<float,4> rotation{0,0,0,1};};
     using ObjectExists=std::function<bool(uint64_t)>;
@@ -65,6 +66,17 @@ public:
     bool activeMount()const;   // DF64_UNITY_MIRROR v1.5: the newest active controller of the active camera is a mount controller (activeTarget = the mount)   // DF64_UNITY_MIRROR: the newest active controller of the active camera is the first-person controller
     const Camera* audioLookup(uint64_t id)const{const auto found=cameras_.find(id);return found==cameras_.end()?nullptr:&found->second;} // read-only audio relation lookup
     bool created()const{return !cameras_.empty();}
+    // [2026-11-01 camera rebind, NOT original] keeps the active camera on the controlled character (the body the walk
+    // controller is attached to; body 0 = none, serial = how many walk attaches happened so far). Called each frame
+    // before evaluate() while no area-load sensor is pending:
+    //  * stale: the newest active third-person / first-person controller's target has not resolved for kStaleRebind s
+    //    while the body was walk-attached after that controller was created -> the controller follows the body;
+    //  * detached: the camera has no active controller and no object link for kGapRebind s after a third-person /
+    //    first-person controller was removed -> that controller is re-created on the body (the game's next create of
+    //    the same controller GUID replaces it, a removal removes it).
+    void safety(uint64_t body,uint64_t serial,const ObjectPose& pose,double now);
+    static constexpr double kStaleRebind=0.5,kGapRebind=1.0;
+    void attachSerial(uint64_t serial){attachSerial_=serial;}
     // Fired after a create/modify with the streaming parameters (LoadSphere setup 013126d0 / 01313440).
     std::function<void(const SceneCamera&)> onCreate;
 private:
@@ -73,6 +85,10 @@ private:
     void activate(ControllerState& state,bool active);
     std::map<uint64_t,Camera> cameras_;uint64_t active_=0;int logged_=0;
     std::map<uint64_t,ControllerState> controllers_;uint64_t controllerOrder_=0;
+    // [2026-11-01 camera rebind] lifecycle trace (create / replace / remove / forget / rebind; capped) and safety state
+    int lifeLogged_=0;void life(const std::string& what,const ControllerState& c);
+    void rememberFollow(const ControllerState& c);
+    std::optional<ControllerState> lastFollow_;double gapSince_=-1,staleSince_=-1;uint64_t attachSerial_=0;
     struct Attachment {uint64_t camera=0,object=0;uint16_t kind=0;bool active=true;std::array<float,3> offset{};std::array<float,4> rotation{0,0,0,1};};
     std::map<uint64_t,Attachment> attachments_;
     struct ObjectCameraLink {uint64_t object=0,camera=0;uint32_t flags=0;std::array<float,3> offset{};std::array<float,4> rotation{0,0,0,1};};

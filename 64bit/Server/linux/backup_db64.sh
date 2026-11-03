@@ -20,12 +20,17 @@ items=()
 [ -d state/dbgate/sql ] && items+=(state/dbgate/sql)
 for f in state/dbgate/schema.txt state/accounts state/listing.properties state/news.json state/pirate_ships.properties \
          state/map_sharing.properties state/recall_cooldowns.properties state/clan_build_ranks.properties state/skill_extensions.properties \
-         state/tester_token.properties state/tester_token_ledger.txt state/ocean.properties state/parry_disabled.properties; do
+         state/tester_token.properties state/tester_token_ledger.txt state/ocean.properties state/parry_disabled.properties \
+         state/auction state/bank state/craft; do
   [ -e "$f" ] && items+=("$f")
 done
 [ ${#items[@]} -gt 0 ] || { log "nothing to back up"; exit 0; }
 tmp="$OUT/.$stamp.tar.gz"
-tar -czf "$tmp" --exclude='*.lock' --exclude='*.tmp*' --exclude='*.torn-*' "${items[@]}"
+# tar exit 1 = "file changed as we read it" (the server is live, set -e would abort the backup): a warning; 2 = a real error
+rc=0
+tar -czf "$tmp" --warning=no-file-changed --warning=no-file-removed --exclude='*.lock' --exclude='*.tmp*' --exclude='*.torn-*' "${items[@]}" || rc=$?
+if [ "$rc" -gt 1 ]; then rm -f "$tmp"; log "ABORT: tar failed (rc $rc)"; exit 1; fi
+[ "$rc" -eq 0 ] || log "WARNING: files changed during the copy (tar rc 1); kept"
 tar -tzf "$tmp" >/dev/null
 mv "$tmp" "$OUT/$stamp.tar.gz"
 log "wrote $OUT/$stamp.tar.gz ($(du -h "$OUT/$stamp.tar.gz" | cut -f1))"

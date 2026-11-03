@@ -217,6 +217,8 @@ public final class DfChatCommands {
     public static void tick() {
         try { DfPartyCommands.tick(); } catch (Throwable e) { }   // [party leader + kick 2026-10-23] party watcher (notes/party_impl.md 8)
         try { DfTesterToken.tick(); } catch (Throwable e) { }     // [tester token 2026-10-24] new_char equipment + token uses in progress (notes/tester_token.md)
+        try { DfStaffBadge.tick(); } catch (Throwable e) { }      // [staff badge 2026-11-01] hidden badges stay hidden after the game resets attribute 1136
+        try { DfDrawnWeapon.tick(); } catch (Throwable e) { }     // [drawn weapon 2026-11-01] WeaponMode Combat back for a weapon still drawn after a respawn
         if (pending.isEmpty()) return;
         long now = System.currentTimeMillis();
         for (Iterator<Pending> it = pending.iterator(); it.hasNext();) {
@@ -368,6 +370,11 @@ public final class DfChatCommands {
         register("testertoken", "[First Last]", "give a Tester's Token to an online player / show the token state (GM)", DfTesterToken.DETAILS, GM, new Handler() {
             public void run(Ctx c) throws Exception {
                 DfTesterToken.command(c);
+            }
+        });
+        register("badge", "[on|off]", "show or hide the staff shield badge over your head (kept after relog)", DfStaffBadge.DETAILS, SUPPORT, new Handler() {
+            public void run(Ctx c) {
+                DfStaffBadge.command(c);
             }
         });
         registerExternal("citybuild","[rank <rank> [clan <Clan Name>]]", "clan leaders: who in the clan may build in the city (players)", "DfCityRights");

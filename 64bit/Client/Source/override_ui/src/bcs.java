@@ -787,7 +787,8 @@ public final class bcs extends kns implements djv {
       hip.ikn + "?CharacterKey=" + hip.OO + "&RequestOwner=" + SFWebGateRequestOwner.CLAN.Value,
       fti.gSA
    );
-   private final his bzt = new his((String)null, "HELP", this.byg.kgi, this.byg.kbb, eab.eUy, "http://www.eu1.darkfallonline.com/help/index.html", fti.gSC);
+   // [help window 2026-11-01] the original opened the dead http://www.eu1.darkfallonline.com/help/index.html; now the help page of this server's own web host (the one the Clans / Journal windows use, clanweb /help/index.html)
+   private final his bzt = new his((String)null, "HELP", this.byg.kgi, this.byg.kbb, eab.eUy, (hip.ikn.endsWith("/") ? hip.ikn : hip.ikn + "/") + "help/index.html", fti.gSC);
    private final his bzu = new his((String)null, "BOARDS", this.byg.kgj, this.byg.kbb, eab.eUw, hip.iko, fti.gSy);
    private final his bzv = new his(
       (String)null,

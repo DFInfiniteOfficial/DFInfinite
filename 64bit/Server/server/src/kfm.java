@@ -12,6 +12,10 @@
  *  1. first count: refused when count >= limit; second count (after the insert): rolled back when count > limit.
  *  2. the refusal text names the limit (it reaches the client as the 265 fjo text through the gld).
  *  3. the stage switch is an if-chain (no synthetic kfm$1 switch-map class).
+ *  4. [2026-10-31 character creation rework] DfCharCreateRules.check() before the parser (race 1..6, gender 1..2, appearance
+ *     features from that race/gender's cc_feature_set); jcl.pk exceptions refuse instead of escaping; the start bindstone may
+ *     be forced by -Ddfhost.starterBindstone (default off).
+ *  5. [2026-10-31] the start bindstone is the race's capital (DfCharCreateRules.bindstone(race, sheet)), not the client's pick.
  */
 import spenefett.gamelogic.darkfall.charactercreator.SFCharacterCreatorUtility$SFNameCheckResult;
 import spenefett.gamelogic.framework.clientcontrol.SFPlayerAccessLevelType;
@@ -132,7 +136,18 @@ extends liu {
             this.pI("CharacterID is invalid");
             return;
         }
-        this.koP = jcl.pk(this.koO);
+        // [character creation rework 2026-10-31] race 1..6, gender 1..2, features from that race/gender's feature set
+        String bad = DfCharCreateRules.check(this.koO);
+        if (bad != null) {
+            dkh.c(4, "SFPersistenceWorkerNewCharacter", "Account " + this.gP + ": character sheet refused: " + bad);
+            this.pI("Invalid character data");
+            return;
+        }
+        try {
+            this.koP = jcl.pk(this.koO);
+        } catch (RuntimeException e) {
+            this.koP = null;
+        }
         if (this.koP == null) {
             this.pI("Invalid character data XML");
             return;
@@ -223,7 +238,9 @@ extends liu {
         jis2.Fm(n2);
         jis2.du(0);
         kpe kpe2 = new kpe(jis2);
-        kpe2.ca(this.koP.getBindstoneName());
+        String start = DfCharCreateRules.bindstone(jis2.uw(), this.koP.getBindstoneName());   // starter island > race capital > sheet
+        dkh.c(3, "SFPersistenceWorkerNewCharacter", "Character " + this.M + " race " + jis2.uw() + " starts at bindstone '" + start + "'");
+        kpe2.ca(start);
         kpe2.dP(1);
         kpe2.aR(new SFVector3());
         jis2.a(kpe2);

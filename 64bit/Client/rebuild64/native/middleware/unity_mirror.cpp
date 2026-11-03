@@ -6,6 +6,8 @@
 #include <cwctype>
 #include <iterator>
 #include <mutex>
+#include <fstream>
+#include <vector>
 #include <unordered_map>
 namespace df64::unity_mirror {
 namespace {
@@ -110,8 +112,34 @@ void lifeStates(std::unordered_map<uint64_t,uint32_t>& out,size_t pruneAbove,con
 }
 void clearLifeStates(){std::lock_guard<std::mutex> l(lifeMutex());lifeMap().clear();}
 void forgetLifeState(uint64_t id){std::lock_guard<std::mutex> l(lifeMutex());lifeMap().erase(id);}
+namespace {
+std::string trimLower(std::string p){
+    while(!p.empty()&&(p.front()==' '||p.front()==9))p.erase(p.begin());while(!p.empty()&&(p.back()==' '||p.back()==9||p.back()==13))p.pop_back();
+    for(auto& c:p)c=static_cast<char>(std::tolower(static_cast<unsigned char>(c)));return p;}
+}
+std::string playerScenesFromFile(const std::wstring& playerExe){
+    const auto slash=playerExe.find_last_of(L"\\/");
+    const std::wstring path=(slash==std::wstring::npos?std::wstring():playerExe.substr(0,slash+1))+kPlayerScenesFile;
+    std::ifstream in(path);if(!in)return {};
+    std::string line,out;
+    while(std::getline(in,line)){line=trimLower(line);if(line.empty()||line[0]=='#'||line=="none"||line=="0"||line.find(',')!=std::string::npos)continue;
+        if(!out.empty())out+=',';out+=line;}
+    return out;
+}
+std::string clientScenesWithout(const std::string& patterns,const std::string& drawn){
+    auto split=[](const std::string& s){std::vector<std::string> v;size_t start=0;
+        for(;;){const auto comma=s.find(',',start);auto p=trimLower(s.substr(start,comma==std::string::npos?std::string::npos:comma-start));if(!p.empty())v.push_back(p);
+            if(comma==std::string::npos)return v;start=comma+1;}};
+    const auto gone=split(drawn);std::string out;
+    for(const auto& p:split(patterns)){bool drop=false;for(const auto& g:gone)if(g==p)drop=true;if(drop)continue;if(!out.empty())out+=',';out+=p;}
+    return out.empty()?std::string("none"):out;
+}
 std::string clientScenePatternsFromProcess(){
-    static const std::string patterns=[]{char* v=nullptr;size_t n=0;std::string out=kDefaultClientScenes;if(_dupenv_s(&v,&n,"DF64_UNITY_MIRROR_CLIENT_SCENES")==0&&v)out=v;free(v);return out;}();
+    static const std::string patterns=[]{char* v=nullptr;size_t n=0;std::string out=kDefaultClientScenes;
+        if(_dupenv_s(&v,&n,"DF64_UNITY_MIRROR_CLIENT_SCENES")==0&&v){out=v;free(v);return out;}   // explicit list: verbatim
+        free(v);wchar_t* player=nullptr;size_t pn=0;
+        if(_wdupenv_s(&player,&pn,L"DF64_UNITY_PLAYER")==0&&player&&*player){const auto drawn=playerScenesFromFile(player);if(!drawn.empty())out=clientScenesWithout(out,drawn);}
+        free(player);return out;}();
     return patterns;
 }
 uint32_t playerRestartBudgetFromProcess(){

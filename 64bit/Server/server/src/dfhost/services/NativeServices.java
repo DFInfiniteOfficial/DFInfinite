@@ -168,7 +168,7 @@ public final class NativeServices implements HostBridge.RequestHandler {
                 int type = Refl.getInt(request, "jsf");
                 if (AreaSensorService.handles(type) || (type == 535 && areaSensors.owns(request))) consumed = areaSensors.handle(request, st);   // [area spells 2026-10-22]
                 else if ((type & 0xFF00) == 512) consumed = sensors.handle(request, st);          // sensor manager
-                else if (type == 3333 || type == 3329) consumed = walk.handle(request, st);
+                else if (type == 3333 || type == 3329 || type == 3350) consumed = walk.handle(request, st);   // 3350 byv = dragon (flight / swim path) controller
                 else if ((type & 0xFF00) == 2304) consumed = shooter.handle(request, st);     // timer manager: projectiles (the base djr receipt alone left every missile unlaunched)
                 else if ((type & 0xFF00) == 768) consumed = relations.handle(request, st);     // relation manager: mounts / attach points (receipt ckF = relation GUID, children follow)
                 else {
@@ -185,7 +185,7 @@ public final class NativeServices implements HostBridge.RequestHandler {
         AiProbe.maybeSample();   // [ai review 2026-10-23] TEST ONLY, no-op unless -Ddfhost.aiProbe=true
         if (total % 5000 == 0) { lastReportMs = System.currentTimeMillis(); log("services: " + total + " requests so far\n" + report()); }
         long nowMs = System.currentTimeMillis();
-        if (nowMs - lastPeriodicReport > 60000L) { lastPeriodicReport = nowMs; lastReportMs = nowMs; log("services: periodic" + "\n" + report() + "\n   " + requests.typedReport() + "\n   " + Ground.report() + sensors.dump(12)
+        if (nowMs - lastPeriodicReport > 60000L) { lastPeriodicReport = nowMs; lastReportMs = nowMs; log("services: periodic" + "\n" + report() + "\n   " + requests.typedReport() + "\n   " + Ground.report() + "\n   " + SafeArrival.report() + sensors.dump(12)
                 + (RelationService.DIAG ? "\n" + RelationService.diagnose(3) : "")); }
         return consumed;
     }

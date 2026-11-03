@@ -37,6 +37,7 @@ class NativePhysics final : public PhysicsWorld, private EngineLink, public visu
     std::set<uint64_t> aboard_;   // [round 4] bodies frozen because they are attached to a hull
     // Controllers by GUID (SFWalkPhysicsController 0x17e; swim 0x202 / ladder 0x224 are kept as records only).
     std::map<uint64_t,std::shared_ptr<WalkController>> walk_;
+    uint64_t lastWalkAttach_=0,walkAttachSerial_=0;   // [2026-11-01 camera rebind] controlledBody()
     struct OtherController {uint16_t kind=0;uint64_t guid=0,object=0;bool attached=false;};
     std::map<uint64_t,OtherController> other_;
     struct StreamController {AnimationStream buffer;StreamRender render;uint64_t object=0;bool active=false,attached=false,apF=false,apJ=true,apM=false,apN=false;float step=0.04f,teleport=4,groundStart=0.8f,groundDistance=0.8f,groundMin=0.15f;};
@@ -208,6 +209,7 @@ class NativePhysics final : public PhysicsWorld, private EngineLink, public visu
                 b->controller=w->second;c.attached=true;c.active=true;c.objectGuid=b->guid;c.airSteps=0x2a;   // 012e8750 [D] sets controller +0x08 Active = 1 and +0x18 object GUID; 012d81d0: counter 42, position from the engine
                 Fix3 p{};Q4 q{};if(pose(b->guid,p,q)){b->cur=b->next=p;b->rotation=q;}
                 Simulation::wake(*b);
+                lastWalkAttach_=cg;++walkAttachSerial_;
                 logInfo("Physics","walk controller "+std::to_string(cg)+" attached to "+std::to_string(b->guid)+" spheres "+std::to_string(b->spheres.size()));
             }else if(auto stream=streams_.find(cg);stream!=streams_.end()){
                 for(auto& entry:streams_)if(entry.second.object==b->guid)detachStream(entry.second);
@@ -481,6 +483,10 @@ public:
         for(auto it=bodyRenderPublished_.begin();it!=bodyRenderPublished_.end();){if(!sim_.body(*it)){host_.bodyRenderPose(*it,std::nullopt);it=bodyRenderPublished_.erase(it);}else ++it;}
     }
     std::optional<std::array<int32_t,3>> fixedPosition(uint64_t guid)const override{const auto* b=sim_.body(guid);if(!b)return std::nullopt;return b->cur;}
+    uint64_t controlledBody(uint64_t& serial)const override{
+        serial=walkAttachSerial_;const auto it=walk_.find(lastWalkAttach_);if(it==walk_.end()||!it->second->attached)return 0;
+        const auto* b=sim_.body(it->second->objectGuid);return b&&b->controller==it->second?b->guid:0;
+    }
     int32_t waterState(uint64_t guid)const override{const auto* b=sim_.body(guid);return b?b->waterState:-1;}
     std::optional<CameraMotion> cameraMotion(uint64_t guid)const override{
         const auto* b=sim_.body(guid);if(!b)return std::nullopt;

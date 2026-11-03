@@ -94,6 +94,12 @@ extends alc {
             dkh.c(4, "DfCraft", "frame: " + t);
         }
         try {
+            DfUiEnchant.frame(this.ud);   // [enchanting window 2026-11-01] the enchant queue (the game's moves / request), queued !ench lines
+            DfUiEnchantWindow.poll();
+        } catch (Throwable t) {
+            dkh.c(4, "DfEnchant", "frame: " + t);
+        }
+        try {
             DfUiBank.frame(this.ud);   // [bank tabs 2026-10-31] bank tabs / tools window, Loot all bar, quick-move queue
         } catch (Throwable t) {
             dkh.c(4, "DfBank", "frame: " + t);

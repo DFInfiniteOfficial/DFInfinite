@@ -214,8 +214,10 @@ hits with n.y ≥ 0.5 averaged; distance = Floating + avg; states by Touching/Su
 
 ### 2.13 Platforms, dynamic pairs, LadderContact facing, 0x88 mask 0x20 (platform module, no request ids)
 - Collision detector (world +0x15c, 012e4890 [D]: flag 0, mask 0x10010); pair filter 013d9160 [D] for every candidate:
-  skip when (type & 0x1ebfc0) && !(type & 0x9e20), or type & 0x10010. **Characters, mounts, small boats, wildlife and
-  monsters never block anyone (no player-vs-player / player-vs-mount collision in the original)**; blocking dynamic
+  skip when (!flag && (type & 0x1ebfc0) && !(type & 0x9e20)), or type & 0x10010. The flag (+4) is written by 0x8b mask 8
+  DoDynamicVsDynamicCollision (01333520 [D]) and the client sends 1 (LIVE 2026-10-31), so in the game characters,
+  mounts, wildlife and monsters DO block each other (body blocking); attached pairs (rider/mount) are skipped [I]. With
+  the flag 0 only the blocking dynamic
   types: tank 0x200, large boat 0x400, elevator 0x800, spawnable 0x1000, medium boat 0x8000; tombstones (0x10) and
   targetable non-colliders (0x10000) never block. Port: such bodies are offered to the sweep as sphere collections at
   their pose (StaticScheme spheres [I], no DynamicScheme), contacts marked otherDynamic and refreshed against the body.
@@ -240,7 +242,7 @@ Receipt 0xce for all except 0x59e (dispatcher skips it) [D]; 0x565 `gaw` has no 
 - 0x8b `gfn` 01333520: Gravity, step, MaxSimulationStepsPerFrame, WaterCheckEveryNthFrame, MaxNonContactSpeed,
   RepulsiveSpeed into the Simulation settings; other flags stored and reported (0x100 parking 0x583 not done).
 - 0x23e `ivs` -> 0x23f `gij` (bound sphere / CanWalkOnWater); 0x59e `ado` -> 0x59f `lpc` (scheme spheres/box);
-  0x578 `hal` -> 0x579 `oc` (scheme swap not applied: no scheme loader); 0x4d3 `khc` -> 0x4d4 / set type;
+  0x578 `hal` -> 0x579 `oc` (2026-11-01: sphere schemes loaded from collision/partial and applied to the body; non-forced swaps pass the 01334800 fit test, refused only by something above); 0x4d3 `khc` -> 0x4d4 / set type;
   0x294 `kwh` -> 0x295 (no influence objects).
 - 0x37c `emh` SimpleStream controller 0133a860 (012d6690/012d6860/012d6710): kinematic sample stream, separate from
   Codex's 0x236/0x382.
@@ -289,7 +291,7 @@ original return codes but no simulation, **elsewhere** = handled by existing mai
 | 0x382 | gag stream sample | ajq ctw emt | elsewhere (Codex) | – | – |
 | 0x43e | byv dragon | alp enj | records (no flight, no `ced`) | misc | D |
 | 0x4d3 | khc physics object type | none | impl | misc | D |
-| 0x578 | hal scheme swap | ber gop kso | partial (0x579 answer, swap not applied) | misc | G |
+| 0x578 | hal scheme swap | ber gop kso | applied (sphere schemes; mesh schemes acknowledged only) | misc | D/G |
 | 0x59e | ado scheme query | kcp kfz | impl (0x59f, no receipt as original) | misc | D |
 Not dispatched: 0x565 `gaw` (no case: logged, no receipt; no Java sender), 0x8a `zc` (abstract base).
 

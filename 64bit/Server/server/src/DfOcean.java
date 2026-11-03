@@ -35,7 +35,7 @@ public final class DfOcean {
         if (registered) return;
         registered = true;
         dfhost.OceanWaves.onChange(new Runnable() { public void run() { push(); } });
-        DfChatCommands.register("ocean", "[hello | clearships [radius] | weather calm|rain|storm|auto|0..1|file]", "this server's ocean (normal = flat, modern = real waves); GM: !ocean clearships, !ocean weather", DETAILS, DfChatCommands.PLAYER,
+        DfChatCommands.register("ocean", "[hello | clearships [radius] | sinkship [radius] | hullhp <health> [radius] | weather calm|rain|storm|auto|0..1|file]", "this server's ocean (normal = flat, modern = real waves); GM: !ocean clearships, !ocean sinkship, !ocean hullhp, !ocean weather", DETAILS, DfChatCommands.PLAYER,
                 new DfChatCommands.Handler() {
                     public void run(DfChatCommands.Ctx c) throws Exception {
                         command(c);
@@ -67,11 +67,28 @@ public final class DfOcean {
     static void command(DfChatCommands.Ctx c) {
         boolean hello = c.args.length > 0 && c.args[0].equalsIgnoreCase("hello");   // args = the words after "!ocean"
         if (c.args.length > 0 && c.args[0].equalsIgnoreCase("clearships")) {   // [round 6] GM: test-ship cleanup through the game's own removal queue
-            if (c.level < DfChatCommands.GM) { DfChatCommands.say(c.pso, "clearships is a GM command.", true); return; }
+            if (DfChatCommands.tierOf(c.level) < DfChatCommands.GM) { DfChatCommands.say(c.pso, "clearships is a GM command.", true); return; }
             float radius = 600f;
             try { if (c.args.length > 1) radius = Float.parseFloat(c.args[1]); } catch (NumberFormatException e) { }
             int n = DfOceanShips.clearShips(c.pso, radius);
             DfChatCommands.say(c.pso, "clearships: " + n + " ship(s) within " + (int) radius + " m queued for the game's removal (figurines are returned where they float).", false);
+            return;
+        }
+        if (c.args.length > 0 && c.args[0].equalsIgnoreCase("sinkship")) {   // [ships 2026-11-01] GM test: sink the nearest player ship
+            if (DfChatCommands.tierOf(c.level) < DfChatCommands.GM) { DfChatCommands.say(c.pso, "sinkship is a GM command.", true); return; }
+            float radius = 60f;
+            try { if (c.args.length > 1) radius = Float.parseFloat(c.args[1]); } catch (NumberFormatException e) { }
+            String r = DfOceanShips.sinkNearest(c.pso, radius);
+            DfChatCommands.say(c.pso, "sinkship: " + r, false);
+            return;
+        }
+        if (c.args.length > 1 && c.args[0].equalsIgnoreCase("hullhp")) {   // [ships 2026-11-01] GM test: set the nearest ship's hull health
+            if (DfChatCommands.tierOf(c.level) < DfChatCommands.GM) { DfChatCommands.say(c.pso, "hullhp is a GM command.", true); return; }
+            float hp, radius = 60f;
+            try { hp = Float.parseFloat(c.args[1]); if (c.args.length > 2) radius = Float.parseFloat(c.args[2]); }
+            catch (NumberFormatException e) { DfChatCommands.say(c.pso, "usage: !ocean hullhp <health> [radius]", true); return; }
+            if (!(hp > 0f)) { DfChatCommands.say(c.pso, "hullhp: health must be above 0 (!ocean sinkship sinks)", true); return; }
+            DfChatCommands.say(c.pso, "hullhp: " + DfOceanShips.sinkNearest(c.pso, radius, hp), false);
             return;
         }
         if (c.args.length > 0 && c.args[0].equalsIgnoreCase("weather")) {   // [storm swells] GM: the weather at sea (wave scale follows)
@@ -80,7 +97,7 @@ public final class DfOcean {
                         + String.format(java.util.Locale.ROOT, "%.2f", dfhost.OceanWaves.scaleNow()) + ". GM: !ocean weather calm|rain|storm|auto|0..1|file", false);
                 return;
             }
-            if (c.level < DfChatCommands.GM) { DfChatCommands.say(c.pso, "!ocean weather <...> is a GM command.", true); return; }
+            if (DfChatCommands.tierOf(c.level) < DfChatCommands.GM) { DfChatCommands.say(c.pso, "!ocean weather <...> is a GM command.", true); return; }
             if (!dfhost.OceanWaves.modern()) { DfChatCommands.say(c.pso, "This server runs the normal ocean (flat water): no sea weather.", true); return; }
             if (!dfhost.OceanWaves.setWeatherOverride(c.args[1])) { DfChatCommands.say(c.pso, "weather: calm, rain, storm, auto, a number 0..1, or file.", true); return; }
             log("weather " + c.args[1] + " by a GM");

@@ -16,6 +16,7 @@
 #include <cstdlib>
 #include <filesystem>
 #include <cctype>
+#include <algorithm>
 #include <set>
 #include <string>
 namespace df64 {
@@ -51,7 +52,15 @@ public:
         r.end();
     }
     const WorldCollisionType* type(uint32_t id)const{const auto it=types_.find(id);return it==types_.end()?nullptr:&it->second;}
-    const ActorPhysicsInfo* actor(const std::string& source)const{const auto it=actors_.find(source);return it==actors_.end()?nullptr:&it->second;}
+    // [ships 2026-11-01] the original resource tree spells the hull definitions "prop//all//boats_playercontrolled//..." (the
+    // engine path "xml/prop//all//..."); the catalog keys are single-slash: fold backslashes and repeated '/' (and case) before the lookup.
+    static std::string normalizedSource(std::string s){
+        for(auto& c:s){if(c=='\\')c='/';else c=static_cast<char>(std::tolower(static_cast<unsigned char>(c)));}
+        s.erase(std::unique(s.begin(),s.end(),[](char a,char b){return a=='/'&&b=='/';}),s.end());return s;}
+    const ActorPhysicsInfo* actor(const std::string& source)const{
+        auto it=actors_.find(source);
+        if(it==actors_.end()){const auto n=normalizedSource(source);if(n!=source)it=actors_.find(n);}
+        return it==actors_.end()?nullptr:&it->second;}
     int32_t resourceId(std::string name)const{for(auto& c:name)c=static_cast<char>(std::tolower(static_cast<unsigned char>(c)));const auto found=resourceNames_.find(name);return found==resourceNames_.end()?-1:found->second;}
     size_t types()const{return types_.size();}
 };

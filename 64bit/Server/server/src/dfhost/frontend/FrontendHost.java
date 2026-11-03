@@ -791,8 +791,22 @@ public final class FrontendHost implements ServerSideHandshake.SetupHook, Fronte
         }
         s.recordsIn++;
         // [audit3 W0-A 2026-10-27] ingress filter, before anything is forwarded (IngressPolicy; L1-02, L1-05, L1-06)
-        String refused = ingress == null ? null : ingress.check(s.nodeId, r.type, r.src, r.dst, r.payload);
+        // [security pass 2026-11-01] + staff records checked against THIS account's level, server-only records, movement bound to the
+        // session character (IngressPolicy.check(ClientSession, ...)); a staff record that passed goes on with ClientTrust.FLAG_STAFF_OK
+        boolean[] staffOk = new boolean[1];
+        String refused = ingress == null ? null : ingress.check(s, r.type, r.src, r.dst, r.payload, staffOk);
         if (refused != null && refuseIngress(s, r, refused)) return;
+        if (ingress != null && ingress.allowLogOnly()) {
+            String miss = ingress.allowMiss(s.nodeId, r.type, r.dst);
+            if (miss != null) noteAllowMiss(s, r, miss);
+        }
+        int fwdFlags = staffOk[0] ? dfhost.ClientTrust.FLAG_STAFF_OK : 0;
+        {   // [security pass 2026-11-01] log-only data for a later destination binding: records into ANOTHER character's object space
+            int dnode = Guid.node(r.dst), dspace = Guid.os(r.dst);
+            if (dnode >= 300 && dnode <= 399 && dspace >= 50000 && dspace < 0x100000 && s.characterId != 0 && dspace != s.characterId) {
+                count("client -> another character's object space: " + msgs.name(r.type), null);
+            }
+        }
         if (r.type == P_JEP) logoutGuard(s);   // [revive fix 2026-10-23] a logout must always end on the client
         if (r.type == 799 && Guid.node(r.src) == s.nodeId && Guid.os(r.src) == s.characterId) {
             try {
@@ -840,7 +854,7 @@ public final class FrontendHost implements ServerSideHandshake.SetupHook, Fronte
             notImplemented("native service " + Guid.str(r.dst) + " <- " + msgs.name(r.type), r.type, r.src, r.dst);
             return;
         }
-        if (links.send(dn, new NodeLink.Frame(r.type, 0, r.src, r.dst, r.payload))) {
+        if (links.send(dn, new NodeLink.Frame(r.type, fwdFlags, r.src, r.dst, r.payload))) {
             count("client -> node" + dn, null);
             if (cfg.decodeAll) {
                 logDecoded("client node" + s.nodeId + " -> node" + dn, r.type, r.payload, r.src, r.dst);
@@ -867,16 +881,18 @@ public final class FrontendHost implements ServerSideHandshake.SetupHook, Fronte
 
     /**
      * A client record the ingress filter objects to: counted ("ingress refused"), logged (account, node, type, src, dst, reason;
-     * the first 5 per session, then every 100th, at most 20 lines per second overall). Mode log: true = forwarded anyway (false
+     * the first 12 per session, then every 100th, at most 20 lines per second overall). Mode log: true = forwarded anyway (false
      * returned). Mode enforce: dropped (never bounced), and the session is closed after IngressPolicy.closeAfter refusals.
      */
     private boolean refuseIngress(ClientSession s, Record r, String reason) {
         boolean enforce = ingress.mode() == IngressPolicy.Mode.ENFORCE;
-        int n = ++s.ingressRefused;
+        // [security pass 2026-11-01] a refused position report (10 per second) never closes the session by itself
+        boolean movement = reason.startsWith("movement");
+        int n = movement ? ++s.movementRefused : ++s.ingressRefused;
         count(enforce ? "ingress refused" : "ingress would refuse (mode log)", null);
         count((enforce ? "ingress refused: " : "ingress would refuse: ") + msgs.name(r.type) + " -> " + ingress.destClass(s.nodeId, Guid.node(r.dst)), null);
         for (String m : ingress.drainMessages()) log(m);
-        if (n <= 5 || n % 100 == 0) {
+        if (n <= 16 || n % 100 == 0) {   // [security 2026-11-01] 12 (was 5), [security pass 2] 16: every probe of SecurityTest is logged
             long now = System.currentTimeMillis(), ws = ingressLogWindow.get();
             if (now - ws >= 1000 && ingressLogWindow.compareAndSet(ws, now)) ingressLogsInWindow.set(0);
             if (ingressLogsInWindow.incrementAndGet() <= 20) {
@@ -886,7 +902,7 @@ public final class FrontendHost implements ServerSideHandshake.SetupHook, Fronte
             }
         }
         if (!enforce) return false;
-        if (ingress.closeAfter > 0 && n == ingress.closeAfter) {
+        if (!movement && ingress.closeAfter > 0 && n == ingress.closeAfter) {
             log("ingress: closing " + s + " after " + n + " refused records");
             count("ingress sessions closed", null);
             try {
@@ -897,6 +913,18 @@ public final class FrontendHost implements ServerSideHandshake.SetupHook, Fronte
             s.conn.close();
         }
         return true;
+    }
+
+    /** [security pass 2026-11-01] a client record type the allow list (log mode) does not list: counted, the first per type logged. */
+    private final java.util.Set<String> allowMissLogged = java.util.Collections.synchronizedSet(new java.util.HashSet<String>());
+
+    private void noteAllowMiss(ClientSession s, Record r, String miss) {
+        String key = msgs.name(r.type) + " -> " + ingress.destClass(s.nodeId, Guid.node(r.dst));
+        count("ingress allow list miss (log only): " + key, null);
+        if (allowMissLogged.size() < 500 && allowMissLogged.add(key)) {
+            log("ingress allow list miss (log only, forwarded): account '" + s.account.name + "' client node" + s.nodeId + " level " + s.accessLevel
+                    + ": " + msgs.name(r.type) + " " + Guid.str(r.src) + " -> " + Guid.str(r.dst) + " (" + miss + ")");
+        }
     }
 
     /** The client's native login endpoint (C,1,1): 264 consumed, 262 forwarded to the gld. */

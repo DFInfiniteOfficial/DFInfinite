@@ -46,6 +46,7 @@ final class LosService {
     static final int MAX_ALL_HITS = 32;
 
     private final SensorService sensors;
+    long hitsHull;
     long lines, nonUnit, hitsBody, hitsStatic, hitsTerrain, hitsLiquid, ignoredBodies, requests, allHitRequests, liquidOff, clearLines;
 
     LosService(SensorService sensors) { this.sensors = sensors; }
@@ -77,6 +78,16 @@ final class LosService {
                 out.add(h);
                 if (!all) { limit = h.t; break; }
                 from = h.t + 1e-3f;
+            }
+        }
+        // [on-ship mobs 2026-11-01] a pirate hull's own collision (decks, walls, hull sides) blocks the line like placed geometry:
+        // a monster no longer sees (and casts at) a player through the hull or the deck between two deck levels
+        {
+            float hh = PirateDecks.hullHit(ox, oy, oz, ox + dx * limit, oy + dy * limit, oz + dz * limit, 0.2f);
+            if (!Float.isNaN(hh)) {
+                out.add(world(hh, ox, oy, oz, dx, dy, dz, -dx, -dy, -dz, R_TERRAIN, "hull"));
+                hitsHull++;
+                if (!all) limit = hh;
             }
         }
         // terrain mesh + tile pieces, then liquids (exact)
@@ -249,6 +260,6 @@ final class LosService {
     String report() {
         return "los(native=" + NATIVE + "): requests=" + requests + " (all-hits " + allHitRequests + ") lines=" + lines + " clear=" + clearLines
                 + " hits body=" + hitsBody + " static=" + hitsStatic + " terrain=" + hitsTerrain + " liquid=" + hitsLiquid
-                + " ignoredBodies=" + ignoredBodies + " liquidsOff=" + liquidOff + " nonUnit=" + nonUnit;
+                + " hull=" + hitsHull + " ignoredBodies=" + ignoredBodies + " liquidsOff=" + liquidOff + " nonUnit=" + nonUnit;
     }
 }

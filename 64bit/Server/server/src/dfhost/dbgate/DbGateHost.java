@@ -720,6 +720,26 @@ public final class DbGateHost {
                     tally[type[i]]++;
                 }
             }
+            // [security pass 2 2026-11-01, SEC-07] a request that MIXES writes and deletes (only DfConsumeWrite builds one: a loaded
+            // character written together with the pending records merged into it) is all-or-nothing: any failed op undoes the batch
+            boolean undoAll = false;
+            if (tally[2] > 0 && tally[3] > 0) {
+                for (int i = 0; i < n && !undoAll; i++) {
+                    if ((type[i] == 2 || type[i] == 3) && result[i] == 1) undoAll = true;
+                }
+                if (fatal != null) undoAll = true;
+                if (undoAll) {
+                    store.abort();
+                    int undone = 0;
+                    for (int i = 0; i < n; i++) {
+                        if ((type[i] == 2 || type[i] == 3) && result[i] != 1) { result[i] = 1; undone++; }
+                    }
+                    failed += undone;
+                    count("513 mixed batch undone");
+                    log("dbgate: mixed write/delete ops #" + ctx + " from " + Guid.str(f.src) + " UNDONE (" + undone + " op(s) answered as failed, nothing of the batch stored): "
+                            + firstError);
+                }
+            }
             try {
                 store.flush();
             } catch (Throwable e) {

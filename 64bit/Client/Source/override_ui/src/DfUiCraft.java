@@ -29,6 +29,7 @@ final class DfUiCraft {
     static final Map bankBuilding = new HashMap();
     static String[] quote;                         // the last "[craft] quote" fields
     static boolean quoteWanted;                    // the confirm panel is shown
+    static boolean deliverAsk;                     // the bag is ready: "Deliver it to your backpack?" is shown
     static String notice = "";
     static boolean noticeError;
     static long noticeAt;
@@ -117,10 +118,17 @@ final class DfUiCraft {
             boolean ok = f.length > 2 && l(f[2]) > 0;
             say(f.length > 4 ? f[4] : l, !ok);
             if (ok) {
-                quoteWanted = false;
                 quote = null;
+                deliverAsk = f.length > 5 && f[5].equals("1");   // the follow-up question: deliver it to the backpack?
+                quoteWanted = deliverAsk;
                 requestOpen();   // the bank counts changed
             }
+        } else if (l.startsWith("delivered ")) {
+            String[] f = split(l.substring(10), '|');
+            boolean ok = f.length > 0 && f[0].equals("1");
+            say(f.length > 2 ? f[2] : l, !ok);
+            deliverAsk = false;
+            quoteWanted = false;
         } else if (l.startsWith("stopped ")) {
             say("The series stops after the current item.", false);
         } else if (l.startsWith("notice ")) {
@@ -197,6 +205,9 @@ final class DfUiCraft {
         int res;
         String name;
         float rank = -1f;            // the game's Weapon Rank (weaponpropertylist SFWeaponRank, hsj.bwd fmy.ghU); -1 = none
+        int rankNo;                  // Rank 1, 2 ... (rankNo), 0 = no rank
+        String group;                // the type group (Axes, Bows ... / armour: the piece)
+        int groupOrder;
         final Set cats = new HashSet();   // Integer: every category node above it
     }
 
@@ -243,6 +254,7 @@ final class DfUiCraft {
         builtSkill = skill.Type;
         builtStation = wst;
         recipes.clear();
+        groupOrder.clear();
         Node root = new Node();
         root.type = 0;
         root.name = "All recipes";
@@ -267,6 +279,14 @@ final class DfUiCraft {
 
     static void walk(aur a, Node into, List path, bie skill, gft g, int st, Map ranks, int depth) {
         if (a == null || depth > 12) return;
+        boolean apparel = false;
+        try {
+            dux t = hsj.bvJ();
+            int ap = t.getType("r_Apparel");
+            apparel = ap > 0 && (a.Type == ap || t.isDescendant(a.Type, ap));
+        } catch (Throwable e) {
+            // not apparel
+        }
         if (a.bHi() == null) {
             aax r = a.eo(st);
             if (r == null) return;
@@ -284,6 +304,22 @@ final class DfUiCraft {
                 // no rank
             }
             x.cats.addAll(path);
+            x.rankNo = rankNo(x.rank);
+            // the type group: armour / clothing by the paperdoll piece it is worn on, everything else by its resource-tree
+            // category (Swords, Axes, Polearms, Bows, Magic Staffs ...)
+            String grp = null;
+            if (apparel) {
+                try {
+                    Object layer = a.zr();
+                    if (layer != null) grp = piece(layer.toString());
+                } catch (Throwable t) {
+                    // no layer
+                }
+            }
+            if (grp == null) grp = into != null && into.name != null && into.type != 0 ? into.name : "Other";
+            x.group = grp;
+            if (!groupOrder.containsKey(grp)) groupOrder.put(grp, new Integer(groupOrder.size()));
+            x.groupOrder = ((Integer) groupOrder.get(grp)).intValue();
             recipes.add(x);
             return;
         }
@@ -297,6 +333,128 @@ final class DfUiCraft {
         for (aur c = (aur) a.bHi(); c != null; c = (aur) c.bHj()) walk(c, n, p2, skill, g, st, ranks, depth + 1);
         n.count = recipes.size() - before;
         if (n.count > 0) into.kids.add(n);
+    }
+
+    static final Map groupOrder = new HashMap();   // group name -> order of first appearance in the resource tree
+
+    /** "LAYER_ARMOR_TORSO" style paperdoll layer -> "Torso" */
+    static String piece(String layer) {
+        String n = layer.toUpperCase();
+        if (n.startsWith("LAYER_")) n = n.substring(6);
+        if (n.startsWith("ARMOR_")) n = n.substring(6);
+        if (n.startsWith("ARMOUR_")) n = n.substring(7);
+        if (n.length() == 0 || n.equals("UNDEFINED") || n.equals("NONE")) return null;
+        if (n.equals("PANTSARMOR")) return "Leg Armor";
+        if (n.equals("ELBOW")) return "Elbows";
+        StringBuilder b = new StringBuilder();
+        boolean up = true;
+        for (int i = 0; i < n.length(); i++) {
+            char c = n.charAt(i);
+            if (c == '_') {
+                b.append(' ');
+                up = true;
+            } else {
+                b.append(up ? c : Character.toLowerCase(c));
+                up = false;
+            }
+        }
+        return b.toString();
+    }
+
+    // ---- ranks: the game's Weapon Rank values (weaponpropertylist SFWeaponRank, hsj.bwd fmy.ghU) as Rank 1, 2, ... ----------
+    static float[] rankValues;
+
+    /** the distinct Weapon Rank values of the game's data, lowest first (0, 10, 20, ... 60, 65, 70, 80) */
+    static float[] rankValues() {
+        if (rankValues != null) return rankValues;
+        java.util.TreeSet v = new java.util.TreeSet();
+        try {
+            Map m = hsj.bwd();
+            for (java.util.Iterator it = m.values().iterator(); it.hasNext(); ) {
+                Object o = it.next();
+                if (o instanceof fmy) v.add(new Float(((fmy) o).ghU));
+            }
+        } catch (Throwable t) {
+            // none
+        }
+        float[] r = new float[v.size()];
+        int i = 0;
+        for (java.util.Iterator it = v.iterator(); it.hasNext(); ) r[i++] = ((Float) it.next()).floatValue();
+        rankValues = r;
+        return r;
+    }
+
+    /** Rank 1 = the lowest Weapon Rank value of the data, Rank 2 the next ...; 0 = no rank */
+    static int rankNo(float value) {
+        if (value < 0) return 0;
+        float[] r = rankValues();
+        for (int i = 0; i < r.length; i++) if (r[i] == value) return i + 1;
+        return 0;
+    }
+
+    static String rankName(int no) {
+        return no <= 0 ? "No rank" : "Rank " + no;
+    }
+
+    // ---- the skill opened first at a station: the last one used there (this client), else the first the character has ------
+    static final Map lastSkill = new HashMap();   // Integer station type -> Integer skill type
+    static boolean lastLoaded;
+
+    static java.io.File skillFile() {
+        String base = System.getenv("LOCALAPPDATA");
+        if (base == null || base.length() == 0) base = System.getProperty("user.home") + java.io.File.separator + "AppData" + java.io.File.separator + "Local";
+        return new java.io.File(base + java.io.File.separator + "DFInfinite64", "craft_skills.txt");
+    }
+
+    static void loadLast() {
+        if (lastLoaded) return;
+        lastLoaded = true;
+        try {
+            byte[] b = DfPrefsIO.readFile(skillFile());
+            if (b == null) return;
+            String[] lines = new String(b, "UTF-8").split("\n");
+            for (int i = 0; i < lines.length; i++) {
+                int e = lines[i].indexOf('=');
+                if (e > 0) lastSkill.put(new Integer((int) l(lines[i].substring(0, e))), new Integer((int) l(lines[i].substring(e + 1))));
+            }
+        } catch (Throwable t) {
+            // defaults
+        }
+    }
+
+    static void rememberSkill(int station, int skill) {
+        loadLast();
+        if (station <= 0 || skill <= 0) return;
+        Integer old = (Integer) lastSkill.put(new Integer(station), new Integer(skill));
+        if (old != null && old.intValue() == skill) return;
+        try {
+            StringBuilder b = new StringBuilder();
+            for (java.util.Iterator it = lastSkill.entrySet().iterator(); it.hasNext(); ) {
+                Map.Entry en = (Map.Entry) it.next();
+                b.append(en.getKey()).append('=').append(en.getValue()).append('\n');
+            }
+            java.io.File f = skillFile();
+            f.getParentFile().mkdirs();
+            DfPrefsIO.writeFile(f, b.toString().getBytes("UTF-8"));
+        } catch (Throwable t) {
+            log("skill file: " + t);
+        }
+    }
+
+    /** kdk (the game's crafting window controller): the skill to open the window with, or null (none of them: the game's chooser) */
+    static bie defaultSkill(bie[] offered, aur station) {
+        try {
+            loadLast();
+            List mine = new ArrayList();
+            for (int i = 0; offered != null && i < offered.length; i++) if (game().aHN.d(offered[i]) != null) mine.add(offered[i]);
+            if (mine.isEmpty()) return null;
+            Integer last = station == null ? null : (Integer) lastSkill.get(new Integer(station.Type));
+            for (int i = 0; last != null && i < mine.size(); i++) if (((bie) mine.get(i)).Type == last.intValue()) return (bie) mine.get(i);
+            return (bie) mine.get(0);
+        } catch (Throwable t) {
+            log("default skill: " + t);
+            return null;
+        }
     }
 
     static Recipe find(int res) {
@@ -375,9 +533,9 @@ final class DfUiCraft {
         return String.valueOf(Math.round(d * 10) / 10.0);
     }
 
-    /** "R4" for Weapon Rank 40 (rank / 10), "R6.5" for 65 */
+    /** "Rank 5" for the game's Weapon Rank value (see rankNo), "No rank" */
     static String rankLabel(float v) {
-        return v < 0 ? "-" : "R" + fmt(v / 10.0);
+        return rankName(rankNo(v));
     }
 
     // ---- the craft queue ----------------------------------------------------------------------------------------------------

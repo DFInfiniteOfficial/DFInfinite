@@ -80,6 +80,7 @@ public final class DfUiAuction {
     // ---- server lines -----------------------------------------------------------------------------------------------
 
     static boolean fromChat(avz e, boolean history) {
+        if (DfUiPortalNet.fromChat(e, history)) return true;   // [portal network 2026-11-01] a "[pnet] ..." line (the portal window)
         if (e.blZ == null) return false;                    // only server notifications, never a player's chat line
         String m = machine(e.bD);
         if (m == null) m = machine(e.blY);
@@ -242,6 +243,9 @@ public final class DfUiAuction {
         } else if (l.startsWith("notice ")) {
             say(l.substring(7), false);
             refreshSoon();
+        } else if (l.equals("close")) {   // [2026-10-31 range] the server: not (any more) within range of an auctioneer
+            openWanted = false;
+            DfUiAuctionWindow.closeFromServer();
         } else if (l.startsWith("changed")) {
             bankGold = l(l.substring(7));
             refreshSoon();
@@ -342,6 +346,7 @@ public final class DfUiAuction {
 
     /** every frame (DfUiVoiceHud): sends queued lines 0.6 s apart, re-asks after a change */
     static void frame(bcs ud) {
+        DfUiPortalNet.frame(ud);   // [portal network 2026-11-01] the portal window: open on the server's list, the channel bar, requests
         long now = System.currentTimeMillis();
         if (openWanted && ud != null) {
             openWanted = false;

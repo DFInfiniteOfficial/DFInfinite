@@ -36,7 +36,7 @@ else
   fi
 fi
 render() { local f; for f in "$@"; do [ -f "$f" ] && grep -q "$T" "$f" && sed -i "s|$T|$VPS_HOST|g" "$f"; done; return 0; }
-for need in linux/stack64.sh classes/dfhost/Main.class Build/All/test1048.jar Build/All/Bin/standalone.xml catalog/proxy_table.csv webgate_static; do
+for need in linux/stack64.sh gen/static_world_types.csv classes/dfhost/Main.class Build/All/test1048.jar Build/All/Bin/standalone.xml catalog/proxy_table.csv webgate_static; do
   [ -e "$STAGE/$need" ] || { echo "stage incomplete: $STAGE/$need missing" >&2; exit 1; }
 done
 JDK=$(ls -d /usr/lib/jvm/temurin-8-jdk*/bin 2>/dev/null | head -1)
@@ -53,11 +53,11 @@ asdfi mkdir -p "$R/linux" "$R/state/accounts" "$R/state/dbgate" "$R/patchroot" "
 if [ -f "$R/classes/dfhost/Main.class" ]; then   # rollback point: the code that runs now (state, secrets, data not included)
   asdfi mkdir -p "$R/deployment_backups"
   bk="$R/deployment_backups/code_$(date +%Y%m%d_%H%M%S).tar.gz"
-  asdfi tar -czf "$bk" -C "$R" --exclude=linux/stack.env classes Build catalog webgate_static linux
+  asdfi tar -czf "$bk" -C "$R" --exclude=linux/stack.env classes Build catalog webgate_static gen linux
   log "previous code saved: $bk   (rollback: deploy64.ps1 -Rollback -Code $bk)"
 fi
 log "code from $STAGE"
-for d in classes Build catalog webgate_static; do asdfi rsync -a --delete "$STAGE/$d/" "$R/$d/"; done
+for d in classes Build catalog webgate_static gen; do asdfi rsync -a --delete "$STAGE/$d/" "$R/$d/"; done
 for d in data_trees_v1 navmesh_trees_v1; do if [ -d "$STAGE/$d" ]; then asdfi rsync -a --delete "$STAGE/$d/" "$R/$d/"; fi; done
 asdfi rsync -a --delete --exclude stack.env "$STAGE/linux/" "$R/linux/"
 asdfi rsync -a --ignore-existing "$STAGE/config/" "$R/config/" 2>/dev/null || true      # ingress lists: the operator's edits stay
@@ -80,6 +80,10 @@ else
 fi
 for f in listing.properties news.json pirate_ships.properties; do
   if [ ! -f "$R/state/$f" ]; then asdfi cp "$R/linux/templates/$f" "$R/state/$f"; render "$R/state/$f"; log "state/$f installed"; fi
+done
+for f in auction bank craft; do        # [2026-10-31] auction house (stand placement), bank tabs, crafting window: state/<f>/<f>.properties
+  asdfi mkdir -p "$R/state/$f"
+  if [ ! -f "$R/state/$f/$f.properties" ]; then asdfi cp "$R/linux/templates/$f.properties" "$R/state/$f/$f.properties"; log "state/$f/$f.properties installed"; fi
 done
 render "$R"/linux/*.service
 if grep -l "$T" "$R/linux/stack.env" "$R"/linux/*.service "$R"/state/*.properties 2>/dev/null; then

@@ -55,6 +55,8 @@ public final class SpawnSweep {
 
     /** --same-group: visit members of one linked group at the same time (players at two members must both see monsters). */
     static boolean sameGroup = false;
+    static long holdMs = 0;
+    static boolean god = true;
 
     static void log(String s) { EconomyTest.out.println(EconomyTest.ts() + " " + s); EconomyTest.out.flush(); }
 
@@ -78,6 +80,8 @@ public final class SpawnSweep {
             else if (args[i].equals("--snapshot")) snapshot = args[++i];
             else if (args[i].equals("--out")) outPath = args[++i];
             else if (args[i].equals("--account")) account = args[++i];
+            else if (args[i].equals("--hold")) holdMs = (long) (Float.parseFloat(args[++i]) * 1000);   // [dragon flight 2026-11-01] stay at the last spawnpoints
+            else if (args[i].equals("--no-god")) god = false;                                          // [dragon flight 2026-11-01] monsters may hurt the probes
         }
         Map<String, Sp> table = loadTable();
         log("spawn table: " + table.size() + " spawnpoints in full_agon levels");
@@ -102,7 +106,7 @@ public final class SpawnSweep {
             EconomyTest.C c = new EconomyTest.C();
             c.account = account + i;
             if (!HoldingsTest.enter(c)) { log("FAIL login " + c.account); System.exit(2); }
-            godMode(c);
+            if (god) godMode(c);
             cs.add(c);
         }
         log("logged in " + cs.size() + "; waiting 30 s for the AI node's first snapshot");
@@ -156,6 +160,7 @@ public final class SpawnSweep {
                 }
             }
         }
+        if (holdMs > 0) { log("holding the characters at their last spawnpoints for " + holdMs / 1000 + " s"); tickAll(cs, holdMs); }
         if (despawnCheck) despawn(cs, done, table, snapshot);
         report(done, outPath);
         for (EconomyTest.C c : cs) { try { c.login.c.close(); } catch (Throwable ignored) { } }

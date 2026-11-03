@@ -81,6 +81,11 @@ public final class ChatCommandRelay {
         } catch (Throwable e) {
             bankTabs = null;
         }
+        try {
+            tradeTick = Class.forName("DfTradeSave").getMethod("tick");
+        } catch (Throwable e) {
+            tradeTick = null;
+        }
         // [crafting window 2026-10-31, Research/Notes/CRAFTING_UI_DESIGN.md] "!craft" (DfCraft: bank counts, favourites, stop, Prepare bag)
         try {
             craft = Class.forName("DfCraft");
@@ -90,6 +95,20 @@ public final class ChatCommandRelay {
         } catch (Throwable e) {
             craft = null;
         }
+        // [enchanting window 2026-11-01, Research/Notes/ENCHANTING_SYSTEM.md] "!ench" (DfEnchant: bank counts, Prepare bag via DfCraftPrepare)
+        try {
+            Class.forName("DfEnchant").getMethod("register").invoke(null);
+            HostBridge.hostLog("chatcmd: DfEnchant registered (!ench)");
+        } catch (Throwable e) {
+            HostBridge.hostLog("chatcmd: DfEnchant not registered: " + e);
+        }
+        // [city conquest 2026-11-01, Research/Notes/SIEGE_HOUSING_TEST_2026-11-01.md] "!conquest" (DfConquest: status, vault, test time skip)
+        try {
+            Class.forName("DfConquest").getMethod("register").invoke(null);
+            HostBridge.hostLog("chatcmd: DfConquest registered (!conquest)");
+        } catch (Throwable e) {
+            HostBridge.hostLog("chatcmd: DfConquest not registered: " + e);
+        }
     }
 
     private static Class<?> craft;
@@ -97,6 +116,8 @@ public final class ChatCommandRelay {
 
     private static Class<?> auction, bankTabs;
     private static java.lang.reflect.Method auctionTick, bankTick;
+    /** [security 2026-11-01, SEC-04] DfTradeSave.tick: deferred trade / loot / clan-bank saves drained, unanswered saves asked again */
+    private static java.lang.reflect.Method tradeTick;
 
     private static Class<?> pirates;
     private static java.lang.reflect.Method piratesTick;
@@ -176,6 +197,14 @@ public final class ChatCommandRelay {
                 } catch (Throwable e) {
                     bankTick = null;
                     HostBridge.hostLog("chatcmd: DfBank tick failed, stopped: " + e);
+                }
+            }
+            if (tradeTick != null) {
+                try {
+                    tradeTick.invoke(null);   // [security 2026-11-01, SEC-04] deferred trade saves, save replies / retries
+                } catch (Throwable e) {
+                    tradeTick = null;
+                    HostBridge.hostLog("chatcmd: DfTradeSave tick failed, stopped: " + e);
                 }
             }
             if (craftTick != null) {

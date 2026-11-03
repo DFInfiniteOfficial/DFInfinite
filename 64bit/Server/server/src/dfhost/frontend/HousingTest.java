@@ -43,6 +43,7 @@ public final class HousingTest {
             else if (args[i].equals("--equip")) equip = args[++i];
             else if (args[i].equals("--db")) DeathMountTest.dbDir = args[++i];
             else if (args[i].equals("--safe-item")) safeItem = args[++i];
+            else if (args[i].equals("--password-file")) EconomyTest.password = dfhost.webgate.AccountWeb.Options.readSecret(new java.io.File(args[++i]));   // [house taxes 2026-11-01]
         }
         EconomyTest.loadResourceTree();
         ProxyTable table = ProxyTable.loadDefault();
@@ -84,6 +85,7 @@ public final class HousingTest {
                 DeathMountTest.teleport(c, new float[] {PLOT[0], PLOT[1] + 3f, PLOT[2] + Float.parseFloat(q[3])});
             }
             else if (name.equals("safe")) safe(c, arg.length() == 0 ? "check" : arg);
+            else if (name.equals("paytax")) payTax(c);   // [house taxes 2026-11-01] context PAY_HOUSE_TAXES on the house
             else if (name.equals("say")) DeathMountTest.say(c, arg);
             else if (name.equals("relog")) c = DeathMountTest.relog(c, arg.length() == 0 ? 70 : Integer.parseInt(arg), false);
             else if (name.equals("quit")) { out("closing the socket"); c.login.c.close(); c.closed = true; }
@@ -215,6 +217,30 @@ public final class HousingTest {
             out("SAFE CHECK: " + safeItem + (found ? " is in the safe -> PASS" : " NOT in the safe -> FAIL"));
         }
         EconomyTest.printInv(c);
+    }
+
+    /** [house taxes 2026-11-01, Research/Notes/SIEGE_HOUSING_TEST_2026-11-01.md] the house's context command PAY_HOUSE_TAXES
+     *  (4873 hhj{hXS, aau = house}) -> aqr -> 23823 guu to the house -> lqn takes the owed gold from the payer (7981) -> 23824 bbc. */
+    static void payTax(C c) throws Exception {
+        Obj h = null;   // the built house (its name attribute 1328 "Home of ..."), not a neighbouring plot base
+        for (Obj o : c.objs.values()) if (isHouse(o.res) && String.valueOf(o.attrs).contains("Home of")) h = o;
+        if (h == null) h = house(c);
+        if (h == null) { out("PAYTAX: no house in view - FAIL"); return; }
+        Msgs m = DeathMountTest.msgs;
+        int gold0 = EconomyTest.count(c, EconomyTest.res("r_Gold"));
+        Object hhj = m.create(EconomyTest.P_HHJ, Guid.make(c.node, c.characterId, 1000004), EconomyTest.serverGuid(c, c.playerObj));
+        m.set(hhj, "hXS", ctx("PAY_HOUSE_TAXES"));
+        Obj mesh = EconomyTest.meshOf(c, h);
+        m.set(hhj, "bp", mesh != null ? mesh.guid : h.guid);
+        m.set(hhj, "aau", EconomyTest.serverGuid(c, h.guid));
+        m.set(hhj, "ResourceType", h.res);
+        m.set(hhj, "Position", new spenefett.util.SFVector3(c.x, c.y, c.z));
+        m.set(hhj, "bu", ++c.tag);
+        EconomyTest.send(c, hhj);
+        out("PAYTAX: 4873 hhj{PAY_HOUSE_TAXES, aau " + h.label() + "}");
+        hold(c, 6000);
+        int gold1 = EconomyTest.count(c, EconomyTest.res("r_Gold"));
+        out("PAYTAX: backpack gold " + gold0 + " -> " + gold1 + " (paid " + (gold0 - gold1) + ")");
     }
 
     static int ctx(String name) throws Exception {

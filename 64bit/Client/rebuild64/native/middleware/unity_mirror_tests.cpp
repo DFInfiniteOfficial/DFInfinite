@@ -565,6 +565,17 @@ void clientScenes(){
     check(clientScenePage("zz_charcreator.lvl","charcreator")&&clientScenePage("Level\\ZZ_CharCreator.lvl","charcreator"),"creator page (any case / path)");
     check(!clientScenePage("x04.lvl","charcreator")&&!clientScenePage("zz_charcreator.lvl","none")&&!clientScenePage("zz_charcreator.lvl","")&&!clientScenePage("zz_charcreator.lvl","0"),"other pages / disabled");
     check(clientScenePage("arena_ring.lvl","charcreator, ARENA_")&&!clientScenePage("a.lvl",",, ,"),"pattern lists");
+    // 2026-10-31 HDRP creator: patterns a Unity player draws itself leave the default list; the creator header bit
+    check(clientScenesWithout("charcreator,dungeon","charcreator")=="dungeon"&&clientScenesWithout("charcreator, dungeon"," CharCreator ,foo")=="dungeon","player-drawn scenes removed (any case / spaces)");
+    check(clientScenesWithout("charcreator","charcreator")=="none"&&!clientScenePage("zz_charcreator.lvl",clientScenesWithout("charcreator","charcreator")),"nothing left = none");
+    check(clientScenesWithout("charcreator,dungeon","")=="charcreator,dungeon"&&clientScenesWithout("charcreator,dungeon","charcreat")=="charcreator,dungeon","no / partial declaration keeps the list");
+    check(clientScenePage("zz_charcreator.lvl",kCreatorPattern)&&!clientScenePage("n23_dungeon1.lvl",kCreatorPattern)&&header_flags::creatorScene==128,"creator pattern + header bit7");
+    {wchar_t tmp[MAX_PATH]{};GetTempPathW(MAX_PATH,tmp);const std::wstring dir=std::wstring(tmp)+L"df64_scenes_"+std::to_wstring(GetCurrentProcessId());CreateDirectoryW(dir.c_str(),nullptr);
+        const std::wstring exe=dir+L"\\DFMirror.exe",file=dir+L"\\"+kPlayerScenesFile;
+        check(playerScenesFromFile(exe).empty(),"no DFMirrorScenes.txt: nothing declared");
+        {std::ofstream o(file,std::ios::binary);o<<"# DFMirror scenes\r\nCharCreator \r\n\r\n  dungeon\r\nnone\r\na,b\r\n";}
+        check(playerScenesFromFile(exe)=="charcreator,dungeon","DFMirrorScenes.txt read (comments, blanks, CRLF, case)");
+        DeleteFileW(file.c_str());RemoveDirectoryW(dir.c_str());}
 }
 // ---- W3-F (audit 3) mirror writer fixes ----
 std::wstring w3fSelfExe(){wchar_t b[MAX_PATH]{};GetModuleFileNameW(nullptr,b,MAX_PATH);return b;}

@@ -97,6 +97,52 @@ final class ShooterService {
     static final int VEHICLE_BITS = (1 << 8) | (1 << 9) | (1 << 10) | (1 << 15);   // SmallBoat, Tank, LargeBoat, MediumBoat (DiscService.physicsOf)
     long hitsShape, hitsStructure, hitsCylinder, platformShots;
     private final Map<Integer, Float> extents = new java.util.HashMap<Integer, Float>();   // reach of each type's shape from its origin
+    // [ships 2026-11-01, Research/Notes/SHIPS_PASS_2026-11-01.md] hull shapes without the faithful switch: only r_Vehicles objects use them
+    static final boolean HULL_SHAPES = !"false".equalsIgnoreCase(System.getProperty("dfhost.shooter.hullShapes", "true"));
+    static final float HULL_REACH = 40f;   // the largest hull's reach from its origin (warships ~25 m)
+    private DiscService hullDisc;
+    private boolean hullDiscTried;
+    private int vehiclesType = -2;
+    private final Map<Integer, Boolean> hullTypes = new java.util.HashMap<Integer, Boolean>();
+    long hullHits;
+    // [sea fortress 2026-11-02, Research/Notes/SIEGE_HOUSING_TEST_2026-11-01.md "Sea fortress capture"] the sea fortress elements (r_Fortress: base, main, invulnerable
+    // shield, rubble, cannons) are hit on their own AABB-tree shapes too, like the hulls: all of them stand at the fortress origin, so the
+    // 0.75 m cylinder of the base at the waterline hid the main - and the main itself (the dome 67-115 m above the origin) could not be
+    // hit at all. Archery / missile spells target r_Structures (tg_Creatures and Structures), so this is how the main is shot down.
+    static final float FORTRESS_REACH = 130f;   // the main dome reaches ~115 m above the origin, the base ~65 m to the side
+    private int fortressType = -2;
+
+    /** The shape source for ship hulls: the faithful mode's DiscService, else one of our own (created on the first shot). */
+    private DiscService hullShapes() {
+        if (!HULL_SHAPES) return null;
+        DiscService d = s.requests == null ? null : s.requests.disc();
+        if (d != null) return d;
+        if (!hullDiscTried) {
+            hullDiscTried = true;
+            try { hullDisc = new DiscService(s); log("shooter: ship hulls are hit on their own shapes (dfhost.shooter.hullShapes=true)"); }
+            catch (Throwable e) { log("shooter: no hull shapes (" + e + ") - hulls keep the cylinder"); }
+        }
+        return hullDisc;
+    }
+
+    /** r_Vehicles and below (ships, rafts, siege vehicles). */
+    private boolean isHullType(int type) {
+        if (type <= 0) return false;
+        Boolean v = hullTypes.get(type);
+        if (v == null) {
+            if (vehiclesType == -2) { DataFiles.TreeEntry e = s.data.treeEntry("r_Vehicles"); vehiclesType = e == null ? -1 : e.type; }
+            v = vehiclesType > 0 && (type == vehiclesType || SensorService.isDescendant(type, vehiclesType));
+            if (!v) v = isFortressType(type);
+            hullTypes.put(type, v);
+        }
+        return v;
+    }
+
+    /** r_Fortress and below (the sea fortress elements). */
+    private boolean isFortressType(int type) {
+        if (fortressType == -2) { DataFiles.TreeEntry e = s.data.treeEntry("r_Fortress"); fortressType = e == null ? -1 : e.type; }
+        return fortressType > 0 && (type == fortressType || SensorService.isDescendant(type, fortressType));
+    }
 
     static final class Shot {
         SFGUID timer, ada, request;
@@ -120,6 +166,7 @@ final class ShooterService {
         int mask;
         SFGUID[] platforms;          // [archery faithful] the ship / vehicle the shooter stands on (never hit by his own shot)
         boolean platformsChecked;
+        List<Object[]> platformShapes;   // [ships 2026-11-01] {SensorService.Obj, DiscService.Body} of each platform: its parts are not hit either
         public String toString() { return (physics ? "physics" : "straight") + " shot " + timer + " of " + ada; }
     }
 
@@ -337,11 +384,28 @@ final class ShooterService {
         } else if (shot.useCollision && probe > 0f) {
             float mx = shot.lx + dx * probe * 0.5f, my = shot.ly + dy * probe * 0.5f, mz = shot.lz + dz * probe * 0.5f;
             float r = probe * 0.5f + BODY_RADIUS + Math.max(Math.abs(BODY_LOW), Math.abs(BODY_HIGH)) + 0.5f + (SIZES ? 12f : 0f);   // + the largest creature
+            DiscService hd = hullShapes();
+            if (hd != null && !shot.platformsChecked) { shot.platformsChecked = true; shot.platforms = platforms(hd, shot); }
             for (SensorService.Obj ob : s.sensors.objectsWithin(mx, my, mz, r)) {
                 if (ob.remoteReplica) continue;   // another host's object mirrored here (AI-node brains on the GL): the hittable body is this host's own record, and 5635 must reach a GL object
                 if (excluded(shot, ob)) continue;
+                if (hd != null && isHullType(ob.type)) continue;   // [ships 2026-11-01] tested on its own shape below
+                if (hd != null && onPlatform(shot, ob)) continue;   // a part of the shooter's own ship
                 float[] hit = capsule(shot.lx, shot.ly, shot.lz, dx, dy, dz, probe, ob);
                 if (hit != null && hit[0] < bestT) { bestT = hit[0]; best = ob; bestN = new float[] {hit[1], hit[2], hit[3]}; }
+            }
+            // [ships 2026-11-01] ships / vehicles (r_Vehicles) on their own hull shape in their own frame, as the faithful mode does: the
+            // person-sized cylinder at the hull origin (0.75 m wide, at the waterline) let every cannonball through the hull. The shooter's
+            // own ship (the deck under the launch point) is never hit by his shot.
+            if (hd != null) {
+                for (SensorService.Obj ob : s.sensors.objectsWithin(mx, my, mz, probe * 0.5f + FORTRESS_REACH)) {
+                    if (ob.remoteReplica || !isHullType(ob.type) || excluded(shot, ob) || onPlatform(shot, ob)) continue;
+                    if (!isFortressType(ob.type)) { float ox = ob.x - mx, oy = ob.y - my, oz = ob.z - mz, lim = probe * 0.5f + HULL_REACH; if (ox * ox + oy * oy + oz * oz > lim * lim) continue; }
+                    DiscService.Body b = hd.missileBody(ob);
+                    if (b == null || b.box == null) continue;
+                    float[] hit = faithfulHit(hd, shot, ob, shot.lx, shot.ly, shot.lz, dx, dy, dz, probe);
+                    if (hit != null && hit[0] < bestT) { bestT = hit[0]; best = ob; bestN = new float[] {hit[1], hit[2], hit[3]}; bestKind = (int) hit[4]; hullHits++; }
+                }
             }
         }
         // [static occlusion 2 2026-10-22] placed level geometry first: when a level on the segment is still loading the
@@ -562,7 +626,8 @@ final class ShooterService {
             boolean on;
             if (b.tris != null) on = !Float.isNaN(DiscService.meshRay(b, p, DiscService.rotate(-ob.qx, -ob.qy, -ob.qz, ob.qw, 0f, -1f, 0f), PLATFORM_DEPTH));
             else on = p[0] >= b.box[0] && p[0] <= b.box[3] && p[1] >= b.box[1] && p[1] <= b.box[4] + PLATFORM_DEPTH && p[2] >= b.box[2] && p[2] <= b.box[5];
-            if (on) { if (out == null) out = new ArrayList<SFGUID>(); out.add(ob.engine); }
+            if (on) { if (out == null) out = new ArrayList<SFGUID>(); out.add(ob.engine);
+                if (shot.platformShapes == null) shot.platformShapes = new ArrayList<Object[]>(); shot.platformShapes.add(new Object[] {ob, b}); }
         }
         if (out == null) return null;
         platformShots++;
@@ -573,6 +638,13 @@ final class ShooterService {
     private static boolean onPlatform(Shot shot, SensorService.Obj ob) {
         if (shot.platforms == null) return false;
         for (SFGUID g : shot.platforms) if (sameObject(g, ob.engine)) return true;
+        // [ships 2026-11-01] a part of the shooter's own ship (its cannons, helm, net ladder, sails: objects inside the hull's box) - a
+        // broadside hit its own neighbouring cannon 22 m along the deck
+        if (shot.platformShapes != null && !LosService.isBody(ob.type)) for (Object[] ps : shot.platformShapes) {   // bodies (boarders) stay hittable
+            SensorService.Obj h = (SensorService.Obj) ps[0]; DiscService.Body b = (DiscService.Body) ps[1];
+            float[] q = DiscService.rotate(-h.qx, -h.qy, -h.qz, h.qw, ob.x - h.x, ob.y - h.y, ob.z - h.z);
+            if (q[0] >= b.box[0] - 1f && q[0] <= b.box[3] + 1f && q[1] >= b.box[1] - 1f && q[1] <= b.box[4] + 3f && q[2] >= b.box[2] - 1f && q[2] <= b.box[5] + 1f) return true;
+        }
         return false;
     }
 
@@ -807,7 +879,7 @@ final class ShooterService {
 
     synchronized String report() {
         return "shooter: active=" + shots.size() + " launched=" + launched + " (physics=" + launchedPhysics + " straight=" + launchedStraight + ") receipts(6144)=" + receipts
-                + " hits: objects=" + hitsObject + " ground=" + hitsGround + " static=" + hitsStatic + " ocean=" + hitsOcean + " maxDistance=" + expired + " cancelled=" + cancelled + " (unknown/after-result=" + cancelUnknown + ") errors=" + errors
+                + " hits: objects=" + hitsObject + " (hull shapes " + hullHits + ") ground=" + hitsGround + " static=" + hitsStatic + " ocean=" + hitsOcean + " maxDistance=" + expired + " cancelled=" + cancelled + " (unknown/after-result=" + cancelUnknown + ") errors=" + errors
                 + " gravity=" + GRAVITY + " body r=" + BODY_RADIUS + " [" + BODY_LOW + "," + BODY_HIGH + "] terrain=" + TERRAIN
                 + " | held for loading levels: shots=" + heldShots + " ticks=" + holds + " gave up=" + holdGiveUps + " underground=" + underground   // [static occlusion 2 2026-10-22]
                 + (RequestService.MELEE_FAITHFUL ? " | faithful shapes: body=" + hitsShape + " structure=" + hitsStructure + " cylinder=" + hitsCylinder + " ownShipShots=" + platformShots : "");

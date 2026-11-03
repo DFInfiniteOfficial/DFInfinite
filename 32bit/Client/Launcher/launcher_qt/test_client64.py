@@ -46,7 +46,7 @@ import publish_client64 as PUB  # noqa: E402
 core = L.core
 SHOTS = os.environ.get("DFI_TEST_SHOTS") or os.path.join(HERE, "screenshots")
 P_X64, P_OTHER, P_X86, P_UI, GAME = 18701, 18702, 18703, 18704, 18710
-for _p in (P_X64, P_OTHER, P_X86, P_UI, GAME):
+for _p in (P_X64, P_OTHER, P_X86, P_UI, GAME, 18705, 18706, 18707, 18708, 18709):
     assert _p not in (21000, 21080, 21443, 46000, 46080) and not 31000 <= _p < 32000
 SEED = bytes(range(7, 39))                              # TEST key only
 TEST_PUB = ed25519.public_key(SEED).hex()
@@ -221,13 +221,15 @@ class ServerInfoTests(unittest.TestCase):
         self.assertEqual(act, "refuse")
         self.assertIn("different game client", msg)
 
-    def test_launcher_version_1_2_0(self):
-        """[1.2.0] the release that plays 64-bit servers: version, user agent, and the 1.1.x self-update sees it as newer."""
+    def test_launcher_version_1_2_1(self):
+        """[1.2.1] fast up-to-date check (1.2.0: the release that plays 64-bit servers): version, user agent, and the 1.1.x /
+        1.2.0 self-update sees it as newer."""
         import re
         with open(os.path.join(HERE, "launcher_app.py"), "r", encoding="utf-8") as f:
             ver = re.search(r'^APP_VERSION = "([^"]+)"', f.read(), re.M).group(1)
-        self.assertEqual(ver, "1.2.0")
+        self.assertEqual(ver, "1.2.1")
         self.assertEqual(D.USER_AGENT, "DarkfallInfiniteLauncher/" + ver)
+        self.assertGreater(D._vt(ver), D._vt("1.2.0"))
         self.assertGreater(D._vt(ver), D._vt("1.1.11"))
         self.assertGreater(D._vt(ver), D._vt("1.1.9"))
 
@@ -499,6 +501,175 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(X.launch_problems64(r["play"], r["launch"], "modern"), [])
 
 
+# ==================================================================================================== [1.2.1] fast check
+P_FAST = 18705
+
+
+class FastCheckTests(unittest.TestCase):
+    """[1.2.1] the signed version fingerprint + the play folder's stat snapshot (client64.sync_client64)."""
+    n = 0
+
+    def setUp(self):
+        FastCheckTests.n += 1
+        self.port = P_FAST + FastCheckTests.n             # a fresh server, patch root and library per test
+        self.src = make_source("src_fast%d" % self.n)
+        self.pr = os.path.join(TMP, "pr_fast%d" % self.n)
+        publish(self.src, self.pr, version="x64-fast.1")
+        self.srv = serve(self.port, self.pr)
+        self.s = settings(self.port)
+        self.a = addr_of(self.s)
+
+    def gets(self):
+        return [p for m, p in self.srv.state.requests if m == "GET" and p.startswith("/patch/")]
+
+    def sync(self, **kw):
+        del self.srv.state.requests[:]
+        return X.sync_client64(self.s, self.a, "modern", **kw)
+
+    def test_1_publish_writes_signed_fingerprint(self):
+        with open(os.path.join(self.pr, "manifest.json"), "rb") as f:
+            raw = f.read()
+        with open(os.path.join(self.pr, *C.FP_FILE.split("/")), "rb") as f:
+            data = f.read()
+        sig = D.load_json(os.path.join(self.pr, *C.FP_SIG.split("/")))
+        fp = C.check_fingerprint(data, sig)
+        self.assertEqual(fp, {"version": "x64-fast.1", "manifest_sha256": hashlib.sha256(raw).hexdigest()})
+        self.assertLess(len(data), 1024)
+        self.assertEqual(dfi_sign.verify_all(self.pr), 0)                    # manifest + fingerprint + packs all ok
+        # the manifest's signature is never a fingerprint's (and the other way round)
+        with self.assertRaises(DC.Refused):
+            C.check_fingerprint(data, D.load_json(os.path.join(self.pr, "manifest.sig.json")))
+        with self.assertRaises(DC.Refused):
+            DC.verify_signed(raw, sig, C.KIND)
+        # a fingerprint that no longer names manifest.json: verify reports it stale
+        mf = os.path.join(self.pr, "manifest.json")
+        with open(mf, "ab") as f:
+            f.write(b"\n")
+        dfi_sign.sign_file(SEED, mf, C.KIND, "x64-fast.1")
+        self.assertEqual(dfi_sign.verify_fingerprint(self.pr), 1)
+        dfi_sign.main(["fingerprint-client64", "--patchroot", self.pr, "--key", KEYFILE])    # the fingerprint only
+        self.assertEqual(dfi_sign.verify_all(self.pr), 0)
+
+    def test_2_match_is_the_fast_path(self):
+        r = self.sync()
+        self.assertFalse(r["fast"])
+        self.assertTrue(os.path.isfile(os.path.join(r["play"], X.FAST)))
+        r2 = self.sync()
+        self.assertTrue(r2["fast"])
+        self.assertEqual((r2["base_version"], r2["variant"], r2["launch"]), ("x64-fast.1", "modern", r["launch"]))
+        self.assertEqual(sorted(self.gets()), ["/patch/" + C.FP_FILE, "/patch/" + C.FP_SIG])   # nothing else was read
+        self.assertEqual(X.launch_problems64(r2["play"], r2["launch"], "modern"), [])
+        # the status names another manifest than the fingerprint (a stale fingerprint): the full check
+        r3 = self.sync(expect_sha="0" * 64)
+        self.assertFalse(r3["fast"])
+        self.assertIn("/patch/manifest.json", self.gets())
+        # UPDATE / Repair (verify) never takes the fast path
+        r4 = self.sync(verify=True)
+        self.assertFalse(r4["fast"])
+        self.assertNotIn("/patch/" + C.FP_FILE, self.gets())
+
+    def test_3_mismatch_downloads_only_the_difference(self):
+        r = self.sync()
+        play = r["play"]
+        tex = "Client/data/dev/dfdata/texture/rock.dds"
+        write(self.src, tex, os.urandom(200 * 1024))                                         # changed
+        write(self.src, "Client/data/dev/dfdata/texture/new.dds", b"new texture" * 50)        # added
+        os.remove(os.path.join(self.src, "Client", "data_trees_v1", "collision", "partial", "t.bin"))   # obsolete
+        os.makedirs(os.path.join(self.src, "Client", "data_trees_v1", "collision", "keep"), exist_ok=True)
+        write(self.src, "Client/data_trees_v1/collision/keep/k.bin", b"keep")                # (the folder stays listed)
+        publish(self.src, self.pr, version="x64-fast.2")
+        r2 = self.sync()
+        self.assertFalse(r2["fast"])
+        self.assertEqual(r2["base_version"], "x64-fast.2")
+        self.assertIn("/patch/manifest.json", self.gets())
+        self.assertEqual(r2["downloaded"], 3)                    # changed + 2 added; nothing else fetched
+        self.assertEqual(r2["linked"] + r2["copied"], 3)         # nothing else relinked
+        self.assertEqual(r2["removed"], 1)
+        self.assertEqual(r2["rehashed"], 0)
+        self.assertFalse(os.path.exists(os.path.join(play, "Client", "data_trees_v1", "collision", "partial", "t.bin")))
+        with open(os.path.join(play, *tex.split("/")), "rb") as f, open(os.path.join(self.src, *tex.split("/")), "rb") as g:
+            self.assertEqual(f.read(), g.read())
+        self.assertTrue(self.sync()["fast"])                     # the new fingerprint is remembered
+
+    def test_4_tampered_fingerprint_refused(self):
+        self.sync()
+        fpf = os.path.join(self.pr, *C.FP_FILE.split("/"))
+        with open(fpf, "rb") as f:
+            good = f.read()
+        bad = good.replace(b"x64-fast.1", b"x64-fast.9")
+        with open(fpf, "wb") as f:
+            f.write(bad)
+        with self.assertRaises(D.SyncError) as cm:
+            self.sync()
+        self.assertEqual(cm.exception.kind, "refused")
+        self.assertIn("fingerprint", str(cm.exception))
+        # signed, but by another key
+        oseed = bytes(range(80, 112))
+        dfi_sign.write_json(os.path.join(self.pr, *C.FP_SIG.split("/")), DC.make_signature(oseed, bad, C.FP_KIND, "x64-fast.9"))
+        with self.assertRaises(D.SyncError) as cm:
+            self.sync()
+        self.assertEqual(cm.exception.kind, "refused")
+        # the official key's signature of the MANIFEST put next to the fingerprint
+        with open(fpf, "wb") as f:
+            f.write(good)
+        shutil.copyfile(os.path.join(self.pr, "manifest.sig.json"), os.path.join(self.pr, *C.FP_SIG.split("/")))
+        with self.assertRaises(D.SyncError) as cm:
+            self.sync()
+        self.assertEqual(cm.exception.kind, "refused")
+        # the fingerprint without a signature
+        os.remove(os.path.join(self.pr, *C.FP_SIG.split("/")))
+        with self.assertRaises(D.SyncError) as cm:
+            self.sync()
+        self.assertEqual(cm.exception.kind, "refused")
+
+    def test_5_missing_fingerprint_falls_back_to_the_full_check(self):
+        PUB.drop_fingerprint(self.pr)                            # a server published before 1.2.1
+        r = self.sync()
+        self.assertFalse(r["fast"])
+        self.assertTrue(os.path.isfile(os.path.join(r["play"], X.FAST)))
+        r2 = self.sync()
+        self.assertFalse(r2["fast"])                             # every PLAY: manifest + full check, as 1.2.0
+        self.assertIn("/patch/manifest.json", self.gets())
+        self.assertEqual((r2["downloaded"], r2["linked"] + r2["copied"]), (0, 0))
+        # the server starts publishing it: the very next PLAY is the fast path (the state already holds the fingerprint)
+        dfi_sign.main(["fingerprint-client64", "--patchroot", self.pr, "--key", KEYFILE])
+        self.assertTrue(self.sync()["fast"])
+
+    def test_6_stat_change_rehashes_only_that_file(self):
+        r = self.sync()
+        rel = "Client/data/dev/dfdata/texture/rock.dds"
+        p = os.path.join(r["play"], *rel.split("/"))
+        st = os.stat(p)
+        os.utime(p, ns=(st.st_atime_ns, st.st_mtime_ns + 5 * 10 ** 9))      # same bytes, another time
+        hashed = []
+        orig = D._sha_file
+        D._sha_file = lambda q: (hashed.append(os.path.normcase(os.path.abspath(q))), orig(q))[1]
+        try:
+            r2 = self.sync()
+        finally:
+            D._sha_file = orig
+        self.assertFalse(r2["fast"])
+        self.assertEqual(hashed, [os.path.normcase(os.path.abspath(p))])  # that file only
+        self.assertEqual((r2["rehashed"], r2["repaired"], r2["downloaded"], r2["linked"] + r2["copied"]), (1, 0, 0, 0))
+        self.assertNotIn("/patch/manifest.json", self.gets())               # the library's copy (the fingerprint names it)
+        self.assertTrue(self.sync()["fast"])                                # the new time is remembered
+        # same size, other bytes (written through the hard link): hashed, store object dropped, fetched again
+        os.chmod(p, 0o666)
+        with open(p, "r+b") as f:
+            f.write(b"\0" * 64)
+        r3 = self.sync()
+        self.assertEqual((r3["rehashed"], r3["repaired"], r3["downloaded"]), (1, 1, 1))
+        with open(p, "rb") as f:
+            self.assertEqual(hashlib.sha256(f.read()).hexdigest(), hashlib.sha256(FAKE[rel]).hexdigest())
+        # a deleted file: repaired the same way
+        os.chmod(p, 0o666)
+        os.remove(p)
+        r4 = self.sync()
+        self.assertEqual((r4["rehashed"], r4["repaired"]), (1, 1))
+        self.assertTrue(os.path.isfile(p))
+        self.assertTrue(self.sync()["fast"])
+
+
 # ==================================================================================================== the window
 class UiTests(unittest.TestCase):
     @classmethod
@@ -752,7 +923,7 @@ def _mapping_exists(name):
 def load_tests(loader, tests, pattern):
     """E2E runs only when named (python test_client64.py E2E)."""
     suite = unittest.TestSuite()
-    for cls in (ServerInfoTests, PackageTests, SyncTests, UiTests):
+    for cls in (ServerInfoTests, PackageTests, SyncTests, FastCheckTests, UiTests):
         suite.addTests(loader.loadTestsFromTestCase(cls))
     return suite
 

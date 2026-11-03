@@ -279,8 +279,8 @@ Config loadConfig(const std::filesystem::path& file){
         if(auto v=value(r->child("SensorRate"),"SFInteger")){c.sensorHz=integer(*v,0,1000,"SensorRate");c.sensorHzSource="private native configuration";}
         if(auto v=env(L"DF64_SENSOR_HZ")){c.sensorHz=integer(*v,0,1000,"DF64_SENSOR_HZ");c.sensorHzSource="DF64_SENSOR_HZ";}
         if(auto v=env(L"DF64_VSYNC")){const int b=integer(*v,0,1,"DF64_VSYNC");c.waitForVSync=b!=0;c.presentationPreference="DF64_VSYNC";}
-        if(auto v=value(r->child("TextureAnisotropy"),"SFInteger"))c.textureAnisotropy=integer(*v,1,16,"TextureAnisotropy");
-        if(auto v=env(L"DF64_ANISO"))c.textureAnisotropy=integer(*v,1,16,"DF64_ANISO");
+        if(auto v=value(r->child("TextureAnisotropy"),"SFInteger")){c.textureAnisotropy=integer(*v,1,16,"TextureAnisotropy");c.textureAnisotropyExplicit=true;}
+        if(auto v=env(L"DF64_ANISO")){c.textureAnisotropy=integer(*v,1,16,"DF64_ANISO");c.textureAnisotropyExplicit=true;}
         {   // ENHANCED switches (DX11 only). Master first, then per-feature overrides; XML, then env.
             const auto flag=[](const std::string& raw,const char* what){std::string l=raw;std::transform(l.begin(),l.end(),l.begin(),[](unsigned char x){return static_cast<char>(std::tolower(x));});
                 if(l=="1"||l=="true"||l=="on"||l=="enhanced")return true;if(l=="0"||l=="false"||l=="off"||l=="classic")return false;throw std::runtime_error(std::string("invalid ")+what+" '"+raw+"' (0|1|classic|enhanced)");};

@@ -49,6 +49,8 @@ if ($Upload) {
     if (-not (Test-Path -LiteralPath (Join-Path $PatchRoot "files"))) { throw "$PatchRoot has no files\ folder: publish WITHOUT --no-copy for the VPS" }
     $wslSrc = (& wsl.exe wslpath -a ($PatchRoot -replace '\\', '/')).Trim()
     $wslKey = if ($key) { (& wsl.exe wslpath -a ($key -replace '\\', '/')).Trim() } else { "" }
+    # [2026-11-01] no DFI_VPS_SSH_KEY: WSL has no Windows ssh agent / default key; use WSL's ~/.ssh/dfi_vps when it exists
+    if (-not $wslKey) { $wslKey = "$(& wsl.exe bash -c 'test -f ~/.ssh/dfi_vps && echo ~/.ssh/dfi_vps')".Trim() }
     $e = "ssh -o BatchMode=yes" + $(if ($wslKey) { " -i '$wslKey'" } else { "" })
     Remote "sudo install -d -o dfi -g dfi -m 750 $Root $Root/patchroot"
     Write-Host "rsync $PatchRoot -> ${target}:$Root/patchroot (as dfi)"

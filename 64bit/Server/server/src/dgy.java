@@ -377,6 +377,7 @@ extends epa {
             return;
         }
         if (ResourceTree.isDescendant(n2, lft.laz)) {
+            DfPortal.used(this.eqU.SourceObjectGUID, this.eqV, n2);   // [portal log 2026-11-01] the use reached the portal branch
             dpa dpa2 = (dpa)this.MessageDelegator.a(23044, this.GUID, this.eqV.getGUID());
             dpa2.mP(true);
             this.MessageDelegator.w(dpa2);
@@ -613,10 +614,11 @@ extends epa {
     private void a(nt nt2) {
         if (nt2.HL == null) {
             dkh.c(5, "SFUseObjectFO", "handlePortalSpawnPositionResponse() SpawnPosition is null.");
+            DfPortal.note("portal " + (this.eqV == null ? null : this.eqV.getGUID()) + " answered without a destination (no targets) - no teleport");
         } else if (!DfPortal.channel(this.eqU.SourceObjectGUID, this.eqV, nt2.HL)) {   // [dungeon portals] a channel first
             bts bts2 = (bts)this.MessageDelegator.a(11052, this.GUID, this.eqU.SourceObjectGUID);
             bts2.a(SFSessionObjectPlayer$LimboStates.TELEPORTING);
-            bts2.Position = DfPortal.arrival(nt2.HL);   // [dungeon portals] floor-corrected arrival
+            bts2.Position = DfSafeArrival.teleport(DfPortal.arrival(nt2.HL), this.eqU.SourceObjectGUID == null ? 0 : this.eqU.SourceObjectGUID.getObjectSpaceGUID(), "portal (instant)");   // [dungeon portals] floor-corrected arrival; [safe arrival 2026-11-01] a free spot
             this.MessageDelegator.w(bts2);
         }
         this.cN(this.eqU.SourceObjectGUID);
@@ -662,7 +664,7 @@ extends epa {
             if (fbt2.fUx != null) {
                 bts bts2 = (bts)this.MessageDelegator.a(11052, this.GUID, this.eqU.SourceObjectGUID);
                 bts2.a(SFSessionObjectPlayer$LimboStates.TELEPORTING);
-                bts2.Position = fbt2.fUx;
+                bts2.Position = DfSafeArrival.teleport(fbt2.fUx, this.eqU.SourceObjectGUID == null ? 0 : this.eqU.SourceObjectGUID.getObjectSpaceGUID(), "teleporter");   // [safe arrival 2026-11-01] a free spot
                 this.MessageDelegator.w(bts2);
             }
         }

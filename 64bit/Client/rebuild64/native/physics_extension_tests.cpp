@@ -6,6 +6,9 @@
 #include "middleware/ocean_state.hpp"
 #include "swim_physics.hpp"
 #include "attachment_physics.hpp"
+#include "physics_ext.hpp"
+#include "middleware/assembled_collision.hpp"
+#include <map>
 #include <cmath>
 #include <iostream>
 using namespace df64;using namespace df64::mw;
@@ -34,6 +37,15 @@ public:
 int run(){
     int checks=0;auto check=[&](bool value,const char* message){++checks;if(!value)throw std::runtime_error(message);};
     WorldCollisionCatalog catalog(catalogBytes());ActorCollisionShapes shapes(shapeBytes());WorldCollision world(dataRoot(),catalog);Host host;
+    {   // [ships 2026-11-01] the hull definitions arrive as the original resource spelling "xml/prop//all//boats_playercontrolled//..."
+        Bytes b;for(uint32_t x:{0x43574644u,2u,0u,1u})append32(b,x);text(b,"xml/prop/all/boats_playercontrolled/all_boat_playercontrolled_medium_warship_01.xml");
+        append32(b,phys::type_bits::largeBoat);append32(b,102085);for(float f:{45.95f,-45.95f,-61.27f,0.f})appendFloat(b,f);append32(b,0);
+        WorldCollisionCatalog hulls(b);
+        const auto* w=hulls.actor("xml/prop//all//boats_playercontrolled//all_boat_playercontrolled_medium_warship_01.xml");
+        check(w&&w->physicsType==phys::type_bits::largeBoat&&w->water.floating==0.f,"catalog: the doubled-slash warship definition finds its PhysicsInformation record (LargeBoat, Floating 0)");
+        check(hulls.actor("xml\\prop\\all\\boats_playercontrolled\\ALL_BOAT_PLAYERCONTROLLED_MEDIUM_WARSHIP_01.xml")!=nullptr,"catalog: backslash / upper-case spellings fold too");
+        check(hulls.actor("xml/prop/all/boats_playercontrolled/all_boat_playercontrolled_warship_01.xml")==nullptr,"catalog: an unknown hull still has no record");
+    }
     auto mesh=std::make_shared<phys::TriangleMesh>();mesh->vertices={{{-100,0,-100}},{{-100,0,100}},{{100,0,100}},{{100,0,-100}}};mesh->indices={0,1,2,0,2,3};mesh->tree.nodes.push_back({{-100,0,-100,100,0,100},0,2});mesh->tree.items={0,3};
     auto waterShape=std::make_shared<phys::Shape>();waterShape->kind=phys::scheme_kind::aabbOwn;waterShape->mesh=mesh;
     phys::StaticObject water;water.key=1;water.typeId=68969;water.physicsType=phys::type_bits::liquid;water.resourceType=777;water.shape=waterShape;water.box={-100,0,-100,100,0,100};world.scene().add(water);
@@ -247,6 +259,49 @@ int run(){
             check(std::fabs(hullY-(S-1.5f))<0.05f&&maxTilt<1e-4f,"ocean normal: the hull sits level at the flat sea");
             check(sh.waveWrites==0&&sh.waves.empty(),"ocean normal: no wave pose is ever published");
         }
+        {   // [ladder 2026-11-01] a swimmer touching a ship's net ladder (climbing_net_ladder_warship_03.xml: PhysicsObjectType Ladder,
+            // the assembled collision of the net) reports LadderContact (0xd5 brP, 0125e940 facing test), Java then attaches the
+            // SFClimbLadderPhysicsController (0x224 kel, 012de6f0) with MoveUp every frame, and the body climbs the net to the deck.
+            const float netZ=1150.0f,netBottom=S-3.0f,netTop=S+4.0f;
+            auto netMesh=std::make_shared<phys::TriangleMesh>();   // a vertical net facing +z (plane normal +z): x 1146..1154
+            netMesh->vertices={{{1154,netBottom,netZ}},{{1154,netTop,netZ}},{{1146,netTop,netZ}},{{1146,netBottom,netZ}}};netMesh->indices={0,1,2,0,2,3};
+            netMesh->tree.nodes.push_back({{1146,netBottom,netZ,1154,netTop,netZ},0,2});netMesh->tree.items={0,3};
+            auto netShape=std::make_shared<phys::Shape>();netShape->kind=phys::scheme_kind::aabbOwn;netShape->mesh=netMesh;
+            phys::StaticObject net;net.key=4;net.typeId=2;net.physicsType=phys::type_bits::ladder;net.resourceType=102587;net.shape=netShape;net.box={1146,netBottom,netZ,1154,netTop,netZ};world.scene().add(net);
+            auto topMesh=std::make_shared<phys::TriangleMesh>();   // the deck behind the net (z < netZ) at the net's top
+            topMesh->vertices={{{1140,netTop,1125}},{{1140,netTop,netZ}},{{1160,netTop,netZ}},{{1160,netTop,1125}}};topMesh->indices={0,1,2,0,2,3};
+            topMesh->tree.nodes.push_back({{1140,netTop,1125,1160,netTop,netZ},0,2});topMesh->tree.items={0,3};
+            auto topShape=std::make_shared<phys::Shape>();topShape->kind=phys::scheme_kind::aabbOwn;topShape->mesh=topMesh;
+            phys::StaticObject top;top.key=5;top.typeId=1;top.physicsType=phys::type_bits::staticObject;top.resourceType=5;top.shape=topShape;top.box={1140,netTop,1125,1160,netTop,netZ};world.scene().add(top);
+            SeaHost sh;sh.keys[100]="fixture";sh.poses[100]={phys::fixOf({1150,S-1.5f,netZ+1.5f}),{0,0,0,1}};   // facing -z, towards the net
+            auto ph=makeNativePhysics(sh,world,catalog,shapes);
+            px::P514_kf sw;sw.bT=200;sw.ada=400;sw.GUID=300;sw.awP=true;sw.pV=1|4|8|0x4000|0x1000|0x2000;sw.Active=true;sw.pW=true;sw.qk=Vec3{0,0,-1};sw.qg=4;sw.qh=5;
+            check(ph->request(*sw.to())==0,"ladder: swim controller created");ph->takeResponses();attachTo(*ph,100,200);
+            px::P160_diu sen;sen.ada=400;sen.ab=401;sen.dzd=100;sen.ess=1;sen.awP=true;sen.GUID=301;check(ph->request(*sen.to())==0,"ladder: physics-state sensor");ph->takeResponses();
+            double t=0;bool contact=false;
+            for(int i=0;i<150&&!contact;++i){sw.pV=8;sw.awP=false;sw.pW=true;ph->request(*sw.to());t+=0.04;ph->step(t);
+                for(const auto& r:ph->takeResponses())if(r->id==0xd5&&px::P213_hyz::from(*r).brP)contact=true;}
+            const auto atNet=v3(sh.poses[100].first);
+            std::cout<<"ladder: swimmer at "<<atNet[0]<<","<<atNet[1]<<","<<atNet[2]<<" LadderContact "<<contact<<" after "<<t<<" s\n";
+            check(contact,"ladder: a swimmer pushing into the net reports LadderContact (0xd5 brP)");
+            check(atNet[1]<S,"ladder: the contact happens in the water (below the sea surface)");
+            // Java (the swim state read LadderContact): detach the swim controller, attach the ladder controller, MoveUp every frame
+            px::P136_igp det;det.bT=100;det.iQR=0x10;check(ph->request(*det.to())==0,"ladder: swim controller detached");ph->takeResponses();
+            px::P548_kel lad;lad.bT=210;lad.ada=400;lad.GUID=302;lad.awP=true;lad.knm=1|0x200;lad.kny=Vec3{0,0,-1};
+            check(ph->request(*lad.to())==0,"ladder: climb-ladder controller created");ph->takeResponses();attachTo(*ph,100,210);
+            float maxY=atNet[1];
+            for(int i=0;i<200;++i){lad.knm=4|0x10|0x20;lad.awP=false;lad.Active=true;lad.knn=true;lad.kno=false;ph->request(*lad.to());t+=0.04;ph->step(t);ph->takeResponses();
+                maxY=std::max(maxY,v3(sh.poses[100].first)[1]);if(maxY>=netTop-0.6f)break;}
+            const auto climbed=v3(sh.poses[100].first);
+            std::cout<<"ladder: climbed to "<<climbed[0]<<","<<climbed[1]<<","<<climbed[2]<<" (max y "<<maxY<<", deck "<<netTop<<") after "<<t<<" s\n";
+            check(maxY>=netTop-0.6f,"ladder: MoveUp climbs the net from the water to the deck height");
+            check(std::fabs(climbed[2]-netZ)<1.5f&&std::fabs(climbed[0]-1150)<1.0f,"ladder: the climber stays on the net while climbing");
+            world.scene().remove(4);world.scene().remove(5);
+        }
+        {   // [ladder 2026-11-01] the real warship net (r_Ship Fishnet Big, resource spelling "prop//all//ladders//...") loads as a Ladder collision object
+            const auto d=readAssembledCollision(dataRoot(),"xml/prop//all//ladders//climbing_net_ladder_warship_03.xml",world);
+            check(d&&d->physicsType==phys::type_bits::ladder&&d->shape&&d->shape->mesh,"ladder: the warship net definition is an assembled Ladder object with its AABB mesh");
+        }
         {   // (B) modern: a swimmer floats on the WAVE surface (physics_ext.cpp oceanAdjust, unchanged by round 7)
             df64::ocean::setModern(12345,1.5f,utcWave,"test");
             SeaHost sh;sh.keys[100]="fixture";sh.poses[100]={phys::fixOf({1200,S-1.5f,1200}),{0,0,0,1}};
@@ -444,6 +499,86 @@ int run(){
             check(drift<0.05f,"normal carry: the deck passenger is carried by the hull on a normal server (hull-frame drift < 5 cm)");
             check(sh.waves.empty(),"normal carry: no wave pose is drawn on a normal server");
         }
+    }
+    {   // [2026-11-01 C08 / C06] dynamic-vs-dynamic collision (0x8b mask 8 -> detector +4, 013d9160) and collision scheme
+        // swaps (0x578 hal, 01335990 + fit test 01334800), on the extension layer with a floor and a low ceiling.
+        struct NoEngine final:phys::EngineLink{bool pose(uint64_t,phys::Fix3&,phys::Q4&)const override{return false;}void setPosition(uint64_t,const phys::Fix3&)override{}} eng;
+        phys::StaticScene scene;
+        const auto plane=[&](uint64_t key,float x0,float z0,float x1,float z1,float y,bool down){
+            auto m=std::make_shared<phys::TriangleMesh>();m->vertices={{{x0,y,z0}},{{x0,y,z1}},{{x1,y,z1}},{{x1,y,z0}}};
+            m->indices=down?std::vector<uint32_t>{0,2,1,0,3,2}:std::vector<uint32_t>{0,1,2,0,2,3};m->tree.nodes.push_back({{x0,y,z0,x1,y,z1},0,2});m->tree.items={0,3};
+            auto sh=std::make_shared<phys::Shape>();sh->kind=phys::scheme_kind::aabbOwn;sh->mesh=m;
+            phys::StaticObject o;o.key=key;o.physicsType=phys::type_bits::staticObject;o.shape=sh;o.box={x0,y,z0,x1,y,z1};scene.add(o);
+        };
+        plane(1,-200,-200,200,200,0,false);   // floor (normal up)
+        plane(2,5,5,15,15,1.3f,true);         // ceiling 1.3 m above (10, 0, 10), facing down
+        phys::Simulation sim(scene,eng);
+        std::map<uint64_t,uint64_t> parents;std::vector<RecordPtr> posted;
+        physext::Host xh{[](uint64_t h){return h+1000;},{},[&](RecordPtr r){posted.push_back(std::move(r));},[&](uint64_t g){return sim.body(g);},{},
+            [&](uint64_t g)->uint64_t{const auto it=parents.find(g);return it==parents.end()?0:it->second;},[](uint64_t){return false;}};
+        physext::Extensions ext(sim,scene,xh);
+        const auto character=[&](uint64_t g,phys::V3 at,bool walker){
+            phys::Body b;b.guid=g;b.type=phys::type_bits::character;b.cur=b.next=phys::fixOf(at);b.spheres={{{0,.45f,0},.45f},{{0,1.09f,0},.45f}};b.boundCenter={0,.8f,0};b.boundRadius=1.2f;
+            if(walker){b.controller=std::make_shared<phys::WalkController>();b.controller->guid=g+500;b.controller->objectGuid=g;b.controller->attached=b.controller->active=true;}
+            else b.streamControlled=true;   // another player: positioned by its stream, an obstacle only
+            phys::Simulation::wake(sim.addBody(b));
+        };
+        const auto request=[&](const RecordPtr& r){uint64_t created=0;bool own=false;return ext.request(*r,created,own);};
+        const auto dvd=[&](bool on){px::P139_gfn g;g.hiu=8;g.hiw=on;check(request(g.to())==0,"0x8b mask 8 accepted");check(ext.includeDynamics==on,"DoDynamicVsDynamicCollision sets detector +4");};
+        const auto walkInto=[&](double& t,uint64_t g){auto* b=sim.body(g);b->controller->moving=true;b->controller->pushDir={0,0,-1};phys::Simulation::wake(*b);
+            for(int i=0;i<100;++i){t+=0.04;sim.run(t);b->controller->moving=true;}return phys::fvec(b->cur);};
+        double t=0.04;sim.run(t);
+        // (A) flag 0 (the detector default): a character walks through another one
+        character(10,{0,0,0},true);character(11,{0,0,-3},false);
+        auto p=walkInto(t,10);check(p[2]<-5.f,"flag 0: characters pass through each other (013d9160 default)");
+        // (B) flag 1 (what the client sends): body blocking
+        dvd(true);sim.removeBody(10);ext.bodyRemoved(10);character(10,{0,0,0},true);
+        p=walkInto(t,10);std::cout<<"dynamic-vs-dynamic: walker stopped at z "<<p[2]<<" (other player at -3)\n";
+        check(p[2]>-2.2f && p[2]<-1.f,"flag 1: the walker is stopped by the other character (spheres 0.45 + 0.45)");
+        // (C) attached pair (rider on its mount): never blocked by each other
+        parents[11]=10;sim.removeBody(10);ext.bodyRemoved(10);character(10,{0,0,0},true);
+        p=walkInto(t,10);check(p[2]<-5.f,"flag 1: a body attached to the mover (rider / mount) does not block it");
+        parents.clear();
+        // (D) a character dropped on top of a mount (after a dismount) walks off it, never stuck there
+        {phys::Body m;m.guid=20;m.type=phys::type_bits::mount;m.cur=m.next=phys::fixOf({30,0,30});m.spheres={{{0,1.1f,0},1.1f}};m.boundCenter={0,1.1f,0};m.boundRadius=1.1f;m.streamControlled=true;sim.addBody(m);}
+        character(21,{30,2.25f,30},true);
+        {double t0=t;for(int i=0;i<10;++i){t+=0.04;sim.run(t);}(void)t0;}
+        const float onTop=phys::fvec(sim.body(21)->cur)[1];
+        auto* rider=sim.body(21);rider->controller->moving=true;rider->controller->pushDir={0,0,-1};phys::Simulation::wake(*rider);
+        for(int i=0;i<100;++i){t+=0.04;sim.run(t);rider->controller->moving=true;}
+        p=phys::fvec(rider->cur);std::cout<<"dismount on top of a mount: y "<<onTop<<" -> walked to z "<<p[2]<<" y "<<p[1]<<"\n";
+        check(onTop>1.f,"a character above a mount lands on the mount (it blocks with the flag on)");
+        check(p[2]<27.f && p[1]<.2f,"... and walks off it to the ground (not stuck on top)");
+        {   // (D2) released at the seat, INSIDE the mount's sphere (the relation pose): moving away is always allowed
+            phys::Body m;m.guid=22;m.type=phys::type_bits::mount;m.cur=m.next=phys::fixOf({60,0,60});m.spheres={{{0,1.1f,0},1.1f}};m.boundCenter={0,1.1f,0};m.boundRadius=1.1f;m.streamControlled=true;sim.addBody(m);
+            character(23,{60,1.2f,60},true);auto* r2=sim.body(23);r2->controller->moving=true;r2->controller->pushDir={0,0,-1};
+            for(int i=0;i<100;++i){t+=0.04;sim.run(t);r2->controller->moving=true;}
+            const auto q=phys::fvec(r2->cur);std::cout<<"dismount inside the mount sphere: walked to z "<<q[2]<<" y "<<q[1]<<"\n";
+            check(q[2]<57.f,"a character released inside the mount's sphere walks out of it");
+            sim.removeBody(23);ext.bodyRemoved(23);
+        }
+        // (E) scheme swaps on a character under the 1.3 m ceiling
+        character(30,{10,0,10},false);sim.body(30)->streamControlled=false;
+        const std::string crouch="alfar_f_crouch.static.sfspherecollectioncollisionscheme.sfc",stand="alfar_f.static.SFSPHERECOLLECTIONCOLLISIONSCHEME.sfc";
+        const auto swap=[&](uint64_t g,const std::string& name,bool forced,bool& is){
+            px::P1400_hal h;h.bT=g;h.ada=900;h.hQn=name;h.hQo=name;h.hQp=std::string("dummy.sfc");h.hQm=forced;posted.clear();const int32_t r=request(h.to());
+            is=false;for(const auto& rec:posted)if(rec->id==px::P1401_oc::kId){const auto o=px::P1401_oc::from(*rec);is=o.IS;check(o.cW==r,"0x579 carries the result");}
+            return r;
+        };
+        bool is=false;
+        check(swap(30,crouch,false,is)==0 && is && sim.body(30)->spheres.size()==2 && std::fabs(sim.body(30)->spheres[1].c[1]-.7f)<1e-4f,"crouch scheme applied (spheres 0.45 / 0.70)");
+        check(swap(30,stand,false,is)==-1 && !is && std::fabs(sim.body(30)->spheres[1].c[1]-.7f)<1e-4f,"standing up under the ceiling is refused (01334800: something above), crouch kept");
+        check(swap(30,stand,true,is)==0 && is && std::fabs(sim.body(30)->spheres[0].c[1]-1.09f)<1e-4f,"a forced swap ignores the fit test");
+        check(swap(10,crouch,false,is)==0 && is && swap(10,stand,false,is)==0 && is,"crouch and stand up again in the open: both swaps fit (floor and walls never refuse)");
+        check(swap(10,stand,false,is)==0 && is,"a swap to the current scheme is answered IS 1");
+        check(swap(10,"no_such_scheme.static.sfspherecollectioncollisionscheme.sfc",true,is)==-5 && !is,"an unknown scheme file: -5, IS 0 (01296b20 failed)");
+        check(swap(10,"human_fighter_m_dead.static.sfaabbtreecollisionscheme.sfc",true,is)==0 && is && sim.body(10)->spheres.size()==2,"a mesh scheme is acknowledged, spheres kept");
+        check(swap(77,crouch,true,is)==-5 && !is,"an unknown object: -5");
+        bool mountIs=false;check(swap(20,"aaa_mount_collscheme_dead.static.SFSPHERECOLLECTIONCOLLISIONSCHEME.sfc",true,mountIs)==0 && mountIs && sim.body(20)->spheres.size()==3 && sim.body(20)->spheres[0].c[1]<.31f,
+            "dead mount (ber.KP, forced): the low 3-sphere dead scheme replaces the standing sphere");
+        // the dead mount is low now: a walker steps over its old standing shape height
+        sim.removeBody(21);ext.bodyRemoved(21);
+        check(swap(11,"aaa_character_collscheme_dead.static.sfspherecollectioncollisionscheme.sfc",true,is)==0 && is && sim.body(11)->spheres.size()==3,"dead character scheme applied");
     }
     std::cout<<checks<<" native physics extension checks passed\n";return 0;
 }

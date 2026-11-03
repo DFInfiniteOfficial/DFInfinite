@@ -137,7 +137,7 @@ extends kns {
         this.drd = new iwv(this);
         this.giP = hcz2;
         this.Initialized = true;
-        this.giY = new dnw(this, "desktop", false);
+        this.giY = new DfCcDesktop(this, "desktop", false);   // [2026-10-31] the creator's wheel zoom (DfCcDesktop)
         this.iqK.c(this.giY);
         lww2.cN(true);
         lww2.cO(true);
@@ -164,6 +164,7 @@ extends kns {
             case 14337: {
                 this.aQY();
                 this.aQX();
+                this.brand();
                 this.a(new Object[]{((fuh)hdp2).gUn}, 0);
                 this.aQW();
                 break;
@@ -221,6 +222,13 @@ extends kns {
                 this.giP.w();
                 break;
             }
+            case 6: {
+                // [2026-10-31 name step] the inline answer of "Check name" (ewh: dS = SFNameCheckResult ordinal)
+                if (this.giM != null) {
+                    this.giM.status(aif2.wI());
+                }
+                break;
+            }
             case 5: {
                 this.c(new gdn(SFCursor$TYPE.ARROW));
                 if (this.giq != null && this.giq instanceof kqk) {
@@ -240,7 +248,8 @@ extends kns {
     }
 
     private void aQX() {
-        if (hip.iec) {
+        // [2026-10-31] the developer QuickStart button stays off the creator screens of the line-up
+        if (hip.iec && !DfCharCreate.active) {
             SFSize sFSize = this.iqK.getSize();
             ehp ehp2 = new ehp(this, 257);
             SFRectangle sFRectangle = new SFRectangle(100, sFSize.H - 36, this.gij, this.gik);
@@ -291,13 +300,16 @@ extends kns {
         assert (false);
     }
 
-    /** ui_overhaul: the Darkfall Infinite wordmark and tagline, top-left of every lobby screen (the desktop is
-     *  rebuilt per screen, so it is added each time) */
+    /** ui_overhaul: the Darkfall Infinite wordmark, top-left of every lobby screen (the desktop is rebuilt per screen, so it
+     *  is added each time). [2026-10-31 owner] no tagline any more; in the character creator
+     *  (the full 256x64 wordmark, att does not scale: a smaller box clipped it to "DARKFAI"), 20 px from the frame. */
     private void brand() {
+        if (DfCharCreate.active) {
+            this.giY.c(new att((hnf)this, (String)null, new SFPoint(20, 16), new SFSize(256, 64), new lzk(256, 64, DfUiTheme.BRAND_WORDMARK_256)));
+            return;
+        }
         att mark = new att((hnf)this, (String)null, new SFPoint(24, 16), new SFSize(256, 64), new lzk(256, 64, DfUiTheme.BRAND_WORDMARK_256));
         this.giY.c(mark);
-        att line = new att((hnf)this, (String)null, new SFPoint(24, 84), new SFSize(512, 32), new lzk(512, 32, DfUiTheme.BRAND_TAGLINE_512));
-        this.giY.c(line);
     }
 
     private void aQZ() {

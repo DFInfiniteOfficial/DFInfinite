@@ -132,7 +132,11 @@ public final class DfHouses {
         return sb.toString();
     }
 
+    /** [house taxes 2026-11-01] the village map of the last tick (fmx.ghQ), for the !housetax GM tool (DfHouseTax) */
+    static volatile Map villagesRef;
+
     public static void tick(Map villages) {
+        villagesRef = villages;
         if (!ON) return;
         long now = System.currentTimeMillis();
         if (now < next) return;

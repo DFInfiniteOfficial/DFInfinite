@@ -645,14 +645,33 @@ public final class HostBridge {
     public interface MessageTap { boolean offer(Object o); }
     public static volatile MessageTap ackTap;
 
+    /**
+     * [security pass 2 2026-11-01, SEC-02 residual, Research/Notes/SECURITY_FIXES_2026-11-01_part2.md] A 7186 jkm save reply is the
+     * proof of a save for DfAuction / DfBank / DfTradeSave and for the game's logout path. The only legitimate sender is a persistence
+     * manager (jwk, GUID (server node, 8, 20) = bvd.cEh on its node, jwk.java:514-558). Any other sender (a client node, or a server
+     * node but another object) is dropped here, before the save-reply tap and the game see it. Counted and logged (first 20).
+     */
+    static long forgedSaveReplies;
+
+    static boolean forgedSaveReply(Object o) {
+        if (!(o instanceof SFMessageBase) || !"jkm".equals(o.getClass().getName())) return false;
+        spenefett.util.SFGUID from = ((SFMessageBase) o).cC();
+        if (from != null && !ClientTrust.isClientNode(from.getNodeID()) && from.getObjectSpaceGUID() == 8 && from.getObjectGUID() == 20) return false;
+        long n = ++forgedSaveReplies;
+        if (n <= 20 || n % 100 == 0) hostLog("save reply REFUSED: 7186 from " + from + " is not a persistence manager (#" + n + ")");
+        return true;
+    }
+
     /** Called by the router with a message decoded from another node host. */
     public static synchronized void deliverFromRemote(Object o) {
+        if (forgedSaveReply(o)) return;   // [security pass 2 2026-11-01, SEC-02 residual] before any tap / observer / queue
         MessageTap tap = ackTap;   // [auction house 2026-10-30] replies to DfAuction's own saves
         if (tap != null && o instanceof SFMessageBase) { try { if (tap.offer(o)) return; } catch (Throwable ignored) { } }
         Observer ob = observer;
         if (ob != null) { try { ob.onDelivered(o); } catch (Throwable ignored) { } }
         // [ai-node addition] the gld answers our 269 gxb on the same object (ewj.java:1003-1010) to the native-style
         // source (own,1800,1); no Java object lives there, so take it here instead of letting the Java drop it.
+        if (AiCommandGuard.offer(o, runMode)) return;   // [ai-command guard 2026-10-31] client-sent ai_die (13316) on an AI node = dropped
         if (GmSpawnRelay.offer(o, runMode, NODE_ID)) return;   // [gm-spawn addition] remote 11015 cvq on an AI node = GM spawn request (notes/spawning_and_gm_spawn.md)
         if (RecallRelay.offer(o, runMode, NODE_ID)) return;   // [recalls addition] "!recall ..." chat line / recall skill from a client (notes/recalls.md)
         PortalRelay.offer(o, runMode);   // [dungeon portals addition] notes a client skill request (interrupts a portal channel); never consumes it (notes/dungeon_portals.md)

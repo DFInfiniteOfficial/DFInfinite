@@ -33,6 +33,8 @@ if (-not $Classes) {
 $Classes = [IO.Path]::GetFullPath($Classes)
 if (-not (Test-Path -LiteralPath "$Classes\dfhost\Main.class")) { throw "no server classes in $Classes" }
 if (-not (Test-Path -LiteralPath "$Classes\dfhost\webgate\MasterAnnouncer.class")) { throw "no web gate in $Classes" }
+# [2026-11-01] the static-world type table (DfInteractGuard's static / bank / harvest checks allow everything without it)
+if (-not (Test-Path -LiteralPath (Join-Path $DfiServer64 "server\gen\static_world_types.csv"))) { throw "no server\gen\static_world_types.csv: run 64bit\Server\server\tools\build_static_types.ps1" }
 if ((Split-Path -Leaf $Classes) -ne "classes") { throw "-Classes must be a folder named classes (got $Classes)" }
 
 # 2. linux\ rendered with the VPS address (a copy; the tracked files keep the token)
@@ -55,9 +57,9 @@ $rel = { param($p) $p.Substring($DfiRoot.Length + 1).Replace('\', '/') }
 $srv = & $rel (Join-Path $DfiServer64 "server")
 $cli = & $rel $DfiClient64
 $items = @("$cli/Build/All/test1048.jar", "$cli/Build/All/Bin/standalone.xml", (& $rel (Join-Path $DfiServer64 "catalog")),
-           "$srv/webgate_static", "$srv/config")
+           "$srv/webgate_static", "$srv/config", "$srv/gen/static_world_types.csv")
 $map = @("--transform=s,^$cli/Build/,dfi64/Build/,", "--transform=s,^64bit/Server/catalog,dfi64/catalog,",
-         "--transform=s,^$srv/webgate_static,dfi64/webgate_static,", "--transform=s,^$srv/config,dfi64/config,")
+         "--transform=s,^$srv/webgate_static,dfi64/webgate_static,", "--transform=s,^$srv/config,dfi64/config,", "--transform=s,^$srv/gen,dfi64/gen,")
 $ex = @()
 if ($Kind -eq "full") {
     $nav = Join-Path $DfiRebuild64 "out\navmesh_trees_v1\pathgraphs_generated"

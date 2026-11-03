@@ -39,6 +39,8 @@ public final class ClientSession {
     public volatile boolean createAnswered;
     /** [audit3 W0-A 2026-10-27] client records refused by the ingress filter (IngressPolicy) in this session. */
     volatile int ingressRefused;
+    /** [security pass 2026-11-01] position reports refused (never closes the session). */
+    volatile int movementRefused;
     final MovementClock movementClock = new MovementClock();
 
     final CountDownLatch gldAnswer = new CountDownLatch(1);

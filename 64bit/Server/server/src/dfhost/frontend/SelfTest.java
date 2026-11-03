@@ -125,7 +125,7 @@ public final class SelfTest {
         c.send(new Record(TransportPackets.INITIALIZE, new TransportPackets.Initialize(3, 0x25, 0, 1, 1).toPayload()));
         c.expect(TransportPackets.INITIALIZE, 3000, null);
         c.send(new Record(TransportPackets.CONNECTION_SETUP_REQUEST,
-                new TransportPackets.ConnectionSetupRequest(name, lobbyM, "TOKEN-A").toPayload()));
+                new TransportPackets.ConnectionSetupRequest(name, lobbyM, System.getProperty("dfhost.test.token", "TOKEN-A")).toPayload()));   // [security 2026-11-01] -Ddfhost.test.token=df64... on a modern-ocean server
         List<Record> early = new ArrayList<Record>();
         Record ar = c.expect(TransportPackets.AUTHENTICATION_REQUEST, 3000, early);
         if (ar == null) {

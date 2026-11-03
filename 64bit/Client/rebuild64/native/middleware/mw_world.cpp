@@ -146,7 +146,7 @@ struct GameWorld::Impl {
     bool dx11=false;std::optional<double> frozenTotal;
     WorldFrameStats frameDx11(const SceneCamera& camera,double totalTime,double frameTime,double streamTotal,double streamDelta);
     // DF64_UNITY_MIRROR=1 (unity_mirror.hpp): null otherwise, and then nothing below runs.
-    std::unique_ptr<unity_mirror::MirrorWriter> mirror;uint64_t mirrorHwnd=0,mirrorTarget=0;bool mirrorFailed=false,mirrorFirstPersonController=false;
+    std::unique_ptr<unity_mirror::MirrorWriter> mirror;uint64_t mirrorHwnd=0,mirrorTarget=0;bool mirrorFailed=false,mirrorFirstPersonController=false,mirrorCameraUnderwater=false;
     // v1.5: mounted camera controller, last non-mount target (the rider fallback), render-lost frame sent, mapping name,
     // publish cap (DF64_UNITY_MIRROR_MAX_HZ), spawn serials, physics water state, persistent frame / lookup scratch.
     bool mirrorMounted=false,mirrorLostSent=false;uint64_t mirrorLastCharacter=0;std::wstring mirrorName;uint32_t mirrorMaxHz=0;
@@ -175,6 +175,7 @@ struct GameWorld::Impl {
     //    3 times, 3 s after the exit) and the client hands the world back when the new player's window exists.
     // Header flag bit6 (clientScene) marks those frames. Unset patterns / no launched player: unchanged v1.5 behaviour.
     bool mirrorClientScene=false,mirrorChildrenHidden=false,mirrorPlayerUp=false,mirrorPlayerDownLogged=false,mirrorClientDrawing=false;
+    bool mirrorCreatorScene=false;   // 2026-10-31 header bit7: the eye is inside the character creator page (Unity loads its creator scene)
     uint64_t mirrorWatchAt=0;unity_mirror::PlayerWatch mirrorWatch;
     std::unordered_map<uint64_t,uint32_t> mirrorLife;   // round 2: Java life states (DfMirrorLife bridge), copied per publish
     std::unordered_map<std::string,uint32_t> mirrorShaderUse;   // round 2: shader definition name -> shaderUse bits
@@ -596,6 +597,7 @@ GameWorld::GameWorld(HWND window,int width,int height,bool waitForVSync,RenderBa
                 else{m.mirrorWatch.launchResult(false);   // W3-F (L3-06): mirror-only then draws the world on the client; the watchdog retries
                     logWarn("UnityMirror","DF64_UNITY_PLAYER: "+launched);}}
             free(player);
+            logInfo("UnityMirror","client scenes (the client draws these pages itself): "+unity_mirror::clientScenePatternsFromProcess());
             if(unity_mirror::mirrorOnlyFromProcess()){   // v1.2 DF64_UNITY_MIRROR_ONLY=1
                 if(m.dx11){m.mirrorOnly=true;logInfo("UnityMirror","DF64_UNITY_MIRROR_ONLY: world/actor/effect draws skipped, UI shared with Unity");}
                 else logWarn("UnityMirror","DF64_UNITY_MIRROR_ONLY needs DF64_RENDER_BACKEND=dx11; the d3d9 client draws the world as usual");}}
@@ -939,6 +941,7 @@ bool GameWorld::resize(int width,int height){
 }
 void GameWorld::freezeRenderClock(std::optional<double> totalTime){impl_->frozenTotal=totalTime;}
 void GameWorld::captureFrame(const std::string& tag){impl_->frameProbe.arm(tag);}
+bool GameWorld::cameraUnderwater()const{return impl_->mirror&&impl_->mirrorCameraUnderwater;}
 // DX11 world frame (INTEGRATION_SLICE2_3.md). Same CPU work, order and clocks as frame(); draws what the DX11 backend
 // implements: environment (sky objects, planets, clouds) -> terrain -> streamed props (water included) -> static
 // splats -> actors -> general splats -> spherical lights -> tracers -> particles/weather -> first person (depth-only
@@ -998,17 +1001,25 @@ WorldFrameStats GameWorld::Impl::frameDx11(const SceneCamera& camera,double tota
         WorldRenderer::ActorPass actorPass;actorPass.actors=m.actors.get();actorPass.visuals=m.visuals.get();actorPass.time=static_cast<float>(totalTime);actorPass.delta=static_cast<float>(frameTime);actorPass.lighting=&lighting;
         actorPass.view=regionCamera.view;actorPass.placed=&placed;actorPass.viewProj=viewProj;actorPass.projection=regionCamera.projection;
         const auto pages=m.levels->frame();std::vector<RegionPageView> views;for(const auto& page:pages)views.push_back({page.page.get(),page.present,page.name});
-        if(m.mirror&&m.mirrorOnly){   // round 2: a client scene page decides the NEXT frame (one frame late, before any Unity frame of it)
-            bool scene=false;const auto& patterns=unity_mirror::clientScenePatternsFromProcess();
+        if(m.mirror){   // round 2: a client scene page decides the NEXT frame (one frame late, before any Unity frame of it)
+            bool scene=false,creator=false;const auto& patterns=unity_mirror::clientScenePatternsFromProcess();
             // Only while the eye is inside that page's LevelBoundingSphere (at least 100 m): the creator scene sits on real terrain
             // (zz_charcreator.lvl: centre -1872, 284, 1872, radius 729; creator eye about -1848, 220, 1863), so a player passing by in the world must not switch Unity off.
             // W4-A (L5-01): dungeon pages (default pattern "dungeon", e.g. n23_dungeon1: centre -2573, -2005, -6652, r 124-194 m) use their
             // own sphere ~2 km under the surface tile, so walking over a dungeon on the surface never matches.
             const std::string* matched=nullptr;
-            for(const auto& page:pages)if(page.page&&unity_mirror::clientScenePage(page.name,patterns)){
+            // 2026-10-31: the creator page also sets header bit7 (creatorScene) in every mirror mode, whether or not it is a client
+            // scene: an HDRP player with the creator scene (DFMirrorScenes.txt) loads it then and hides the world tiles.
+            for(const auto& page:pages){
+                if(!page.page)continue;
+                const bool asScene=m.mirrorOnly&&!scene&&unity_mirror::clientScenePage(page.name,patterns),asCreator=!creator&&unity_mirror::clientScenePage(page.name,unity_mirror::kCreatorPattern);
+                if(!asScene&&!asCreator)continue;
                 double d2=0;for(size_t k=0;k<3;++k){const double e=double(camera.eye[k])-page.page->center[k];d2+=e*e;}
-                const double r=std::max(100.0,double(page.page->radius));if(d2<=r*r){scene=true;matched=&page.name;break;}}
-            if(scene!=m.mirrorClientScene){m.mirrorClientScene=scene;logInfo("UnityMirror",std::string(scene?"client scene loaded":"client scene unloaded")+(matched?" "+*matched:std::string())+" ("+patterns+")");}}
+                const double r=std::max(100.0,double(page.page->radius));
+                if(d2<=r*r){if(asScene){scene=true;matched=&page.name;}if(asCreator)creator=true;}}
+            if(creator!=m.mirrorCreatorScene){m.mirrorCreatorScene=creator;
+                logInfo("UnityMirror",std::string(creator?"creator scene on (header bit7)":"creator scene off")+(creator?(unity_mirror::clientScenePage("zz_charcreator.lvl",patterns)?"; the client draws it (client scene)":"; Unity draws it"):std::string()));}
+            if(m.mirrorOnly&&scene!=m.mirrorClientScene){m.mirrorClientScene=scene;logInfo("UnityMirror",std::string(scene?"client scene loaded":"client scene unloaded")+(matched?" "+*matched:std::string())+" ("+patterns+")");}}
         if(!uiOnly){
         m.renderer->prepareFrame(WorldRenderer::FramePrepare{&views,viewProj,static_cast<float>(totalTime),static_cast<float>(frameTime),&lighting,&actorPass});
         profile.mark("prepare");{const auto terrainPass=m.renderer->drawTerrain(m.terrain,viewProj,lighting,m.frameIndex);stats.terrainDrawn+=terrainPass.drawn;stats.terrainCulled+=terrainPass.culled;}profile.mark("terrain");
@@ -1085,7 +1096,7 @@ void GameWorld::Impl::mirrorPublish(const SceneCamera& camera,float nearPlane,fl
         mirror->syncChildWindows(mirrorHwnd);   // v1.5: the Unity child window follows the game window's client size
         auto& f=mirrorFrame;f.reset();   // v1.5: one persistent frame (vector capacity reused)
         f.frameIndex=frameIndex;f.gameTimeSeconds=totalTime;f.hostHwnd=mirrorHwnd;f.viewportWidth=width;f.viewportHeight=height;
-        f.flags=um::header_flags::inWorld|(camera.firstPersonRoots.empty()?0u:um::header_flags::firstPerson)|(mirrorClientDrawing?um::header_flags::clientScene:0u);
+        f.flags=um::header_flags::inWorld|(camera.firstPersonRoots.empty()?0u:um::header_flags::firstPerson)|(mirrorClientDrawing?um::header_flags::clientScene:0u)|(mirrorCreatorScene?um::header_flags::creatorScene:0u);
         // Round 2: Java life states (DfMirrorLife bridge, keyed by engine GUID); stale ids are pruned when they pile up.
         um::lifeStates(mirrorLife,4*actorDefinitions.size()+1024,[this](uint64_t id){return actorDefinitions.count(id)!=0;});
         for(size_t i=0;i<3;++i)f.cameraPosition[i]=camera.eye[i];
@@ -1230,6 +1241,7 @@ void GameWorld::Impl::mirrorPublish(const SceneCamera& camera,float nearPlane,fl
             if(found)surface=ocean::surfaceFor(surface,eye[0],eye[2]);   // modern ocean: the wave surface at the eye (normal: unchanged)
             if(found){f.waterSurfaceY=surface;f.waterFlags|=um::water_flags::surfaceFound;if(eye[1]<surface&&!ocean::aboard())f.waterFlags|=um::water_flags::cameraUnderwater;}   // [round 7] aboard a hull the eye is never under water (the deck is drawn on the wave, the physics eye is on the flat frame)
         }catch(const std::exception& e){mirrorNote("water","camera",e.what());}
+        mirrorCameraUnderwater=(f.waterFlags&um::water_flags::cameraUnderwater)!=0;   // [underwater audio] read by the engine's audio tick
         if(character&&mirrorWaterState){const auto w=mirrorWaterState(character);if(w>=2)f.waterFlags|=um::water_flags::localSwimming;if(w>=3)f.waterFlags|=um::water_flags::localSubmerged;}
         if(ocean::helmActive()&&character){   // [round 3d] captain vs hull diagnostic (5 Hz): drawn poses + the attach link
             static double lastHelmDiag=-1;if(lastHelmDiag<0||f.gameTimeSeconds-lastHelmDiag>=0.5){lastHelmDiag=f.gameTimeSeconds;
@@ -1404,6 +1416,10 @@ namespace df64::mw {
 void GameWorld::nodeMetadata(uint64_t guid,uint64_t owner,int32_t resource){impl_->nodeInfo[guid]={owner,resource};}
 void GameWorld::objectClipping(bool enabled,float maxRadius,float function){if(impl_->renderer)impl_->renderer->objectClipping(enabled,maxRadius,function);
     logInfo("GameWorld",std::string("object clipping (0x49): ")+(enabled?"on":"off")+" max radius "+std::to_string(maxRadius)+" function "+std::to_string(function));}
+void GameWorld::videoOptions(const LiveVideoOptions& o){
+    std::string note=impl_->backend?impl_->backend->videoOptions(o):std::string();
+    if(impl_->renderer){const auto w=impl_->renderer->videoOptions(o);if(!w.empty())note+=(note.empty()?"":", ")+w;}
+    logInfo("VideoOptions",std::string("applied (")+(impl_->dx11?"dx11":"d3d9")+"): "+(note.empty()?"no change on this backend":note));}
 int32_t GameWorld::objectType(const Record& r){return objectTypeRequest(r,*impl_->objects,impl_->collision->scene());}
 std::optional<SceneNode> GameWorld::sceneNode(uint64_t guid){
  if(const auto* p=impl_->objects->placement(guid)){const float r=64;const auto& c=p->position;for(const auto& n:sceneNodes({c[0]-r,c[1]-r,c[2]-r,c[0]+r,c[1]+r,c[2]+r}))if(n.guid==guid)return n;}

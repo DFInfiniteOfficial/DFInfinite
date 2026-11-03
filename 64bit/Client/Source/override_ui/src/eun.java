@@ -2,7 +2,8 @@
 // Research/Decompiles/java_merged/eun.java (CFR 0.152) + eex.jT (the inventory window base), copied so the window gets a TAB BAR
 // above the item area and can be resized:
 //   row 1: tab buttons 1..N (the shown one marked; click = show it; drag a bank item onto one = move it there; with a search on,
-//          the number of matches in each tab), "+" (buy the next tab: a confirm row with the price), places used in the shown tab;
+//          the number of matches in each tab), "+" (buy the next tab: a confirm row with the price), places used and the gold of
+//          the shown tab, the bank's total gold (every tab);
 //   row 2: search box (Enter / Find: matches of every tab; the bank shows the matches of the shown tab), Sort (this tab), Sort all.
 // Look: the game's own widgets - buttons in the game's button style (bcs.kDZ), the game's text input (bcs.kEo), the bar on the item
 // area's own background (bcs.bzA), every button sized to its text (the game's font metrics, bcs.b(font, text)).
@@ -149,7 +150,8 @@ extends eex {
             this.rect(this.dfBar, 4, BAR - 3, w - 8, 1, this.dfSk.cardBg);
             boolean searching = DfUiBank.search.length() > 0;
             // row 1: tabs, +, places used
-            String used = DfUiBank.used(DfUiBank.view) + " / " + DfUiBank.perTab + " places" + (DfUiBank.busy ? " ..." : "");
+            String used = DfUiBank.used(DfUiBank.view) + " / " + DfUiBank.perTab + " places   " + DfUiBank.gold(DfUiBank.goldOf(DfUiBank.view)) + " gold here   (bank "
+                    + DfUiBank.gold(DfUiBank.bankGold) + ")" + (DfUiBank.busy ? " ..." : "");   // [rev 3] each tab's own gold + the bank total
             int usedW = this.tw(used) + 8;
             int x = 4, y = 4;
             for (int t = 1; t <= DfUiBank.tabs; t++) {

@@ -2,3 +2,15 @@
 # One line per destination class:  <dest>: <type>, <type>, ...   dest = gl | gld | stats | own | multicast | node<N>
 # A class with a line accepts only the listed types (proxy ids or class names). Fill it from a 48 h dfhost.ingress.mode=log run on
 # main (the "client -> node" counters in frontend_host.log + -Ddfhost.decodeAll on staging). Re-read within 5 s of a change.
+#
+# [security pass 2026-11-01] Filled from every client record type the node hosts saw arrive over the Frontend link ("router: first node1 -> <id>"
+# lines in all local / staging / VPS logs 2026-10-20..11-01, real clients and the headless tests), plus the staff record types (dfhost.ClientTrust:
+# checked against the sender's account level separately). mode=log (default): a type not listed is still forwarded, counted
+# ("ingress allow list miss") and its first occurrence logged in frontend.log; switch to mode=enforce after a watch period without misses.
+# [ships pass 2026-11-01] 584 = cannon fire (client cannon -> server cannon object), never seen in the logs before the ship test.
+mode=log
+gl: 15 38 46 389 414 416 419 471 472 473 474 482 561 577 579 592 654 664 669 703 710 727 742 749 798 799 893 894 902 929 971 1036 1084 1134 1204 1352 1376 1405 1434 1597
+gl: 593 641 659 667 706 774 775 919 989 990 993 994 995 996 997 1097 1099 1186 1216 1298 1304 1311 1312 1353 1354 1486 1489 1572 1574 1576 1708 1717 578 582 584
+gld: 230 640 1366 483
+stats: 410
+node400: 362 363 1120 1284 1285 1286 1287 1329 1330 1350 1351 1465

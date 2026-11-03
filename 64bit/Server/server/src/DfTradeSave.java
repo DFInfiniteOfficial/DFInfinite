@@ -28,6 +28,16 @@
  *  Dropped items: 1.0 has no ground drop - a "drop" (7960 without target) removes the item into the PSO's RemovedItems list (jis.H,
  *  300 s, only for the owner's own corpse), so nobody else can pick it up; nothing to fix.
  *  -Ddfhost.move.saveBoth=false = the original behaviour for these moves (the trade keeps its own switch).
+ *
+ * [security pass 2026-11-01, SEC-04, Research/Notes/SECURITY_FIXES_2026-11-01.md] Deferred saves no longer wait for the next trade:
+ * {@link #tick} (GameLogic game thread, from dfhost.ChatCommandRelay like DfAuction / DfBank) drains them every
+ * -Ddfhost.trade.drainMs (default 500) as soon as the throttle allows. Every character save now carries a request id (1.5e9..) and
+ * is sent with the city manager bvd.cXs as sender, so its 7186 reply comes back through DfAuction's save-reply path (server-node
+ * senders only) to {@link #onAck}: an error reply re-queues the save; no reply within 15 s = asked again (6 tries, then logged as
+ * UNSAVED - the 300 s save-all and the logout save remain the backstop). A character no longer online needs no deferred save: his
+ * logout save (hnd.lq, after the trade) has it. NOT done: one durable transaction over both characters - the game's persistence
+ * manager (jwk -> jsf SAVE_ONE_CHARACTER) writes one character per operation; a crash between the two writes can still restore one
+ * side only (window: the two back-to-back saves, normally milliseconds).
  */
 import java.util.Iterator;
 import java.util.LinkedHashMap;
@@ -55,6 +65,17 @@ public final class DfTradeSave {
     private static long trades = 0L, saves = 0L, deferred = 0L;
     private static boolean announced = false;
 
+    // [security 2026-11-01, SEC-04] periodic drain + save replies (game thread)
+    private static final long DRAIN_MS = Math.max(50L, Long.getLong("dfhost.trade.drainMs", 500L).longValue());
+    private static final int MAX_TRIES = 6;
+    private static exv lastMd;
+    private static SFGUID lastFrom;
+    private static long nextDrain = 0L, acked = 0L, failed = 0L, retried = 0L, unsaved = 0L, dropped = 0L;
+    private static int nextBu = 1500000000;
+    /** bu -> {M, sentAt, tries} of a character save waiting for its 7186 reply */
+    private static final Map<Integer, long[]> inFlight = new LinkedHashMap<Integer, long[]>();
+    private static final Map<Integer, Integer> tries = new java.util.HashMap<Integer, Integer>();
+
     private static boolean isCharacter(int m) {
         return m >= 50000 && m < 0x100000;
     }
@@ -69,6 +90,8 @@ public final class DfTradeSave {
             }
             if (!hip.bqD()) return;   // only where the logout save uses 7185 too (GameLogic modes)
             trades++;
+            lastMd = md;
+            lastFrom = from;
             long now = System.currentTimeMillis();
             flushPending(md, from, now);
             int a = hostInv == null ? -1 : hostInv.getObjectSpaceGUID();
@@ -145,6 +168,8 @@ public final class DfTradeSave {
                 dkh.c(4, "DfTradeSave", "[tradesave] save both owners on corpse loot / clan bank moves: ON");
             }
             moves++;
+            lastMd = md;
+            lastFrom = from;
             flushPending(md, from, now);
             if (special instanceof duc) {
                 Integer v = corpseVictim.get(special);
@@ -181,6 +206,80 @@ public final class DfTradeSave {
         return windowCount < PER_SEC;
     }
 
+    // ------------------------------------------------------------------ [security 2026-11-01, SEC-04] drain, replies, retries
+
+    /** Game thread, every GameLogic tick (ChatCommandRelay): deferred saves out as soon as the throttle allows; unanswered saves again. */
+    public static void tick() {
+        if (lastMd == null) return;
+        long now = System.currentTimeMillis();
+        if (now < nextDrain) return;
+        nextDrain = now + DRAIN_MS;
+        try {
+            if (!inFlight.isEmpty()) {
+                java.util.List<Integer> late = new java.util.ArrayList<Integer>();
+                for (Map.Entry<Integer, long[]> e : inFlight.entrySet()) if (now - e.getValue()[1] > 15000L) late.add(e.getKey());
+                for (Integer bu : late) {
+                    long[] f = inFlight.remove(bu);
+                    int m = (int) f[0];
+                    if (f[2] >= MAX_TRIES) {
+                        unsaved++;
+                        tries.remove(m);
+                        dkh.c(5, "DfTradeSave", "[tradesave] UNSAVED: no reply to " + f[2] + " save requests for M=" + m + " (the logout save / 300 s save-all remain)");
+                        continue;
+                    }
+                    retried++;
+                    tries.put(m, Integer.valueOf((int) f[2]));
+                    if (pending.put(m, Boolean.TRUE) == null) deferred++;
+                    dkh.c(4, "DfTradeSave", "[tradesave] no save reply for M=" + m + " after 15 s - asking again (try " + (f[2] + 1) + ")");
+                }
+            }
+            if (pending.isEmpty() && clanPending.isEmpty()) return;
+            Map<Integer, beo> on = DfAuction.bodies();
+            for (Iterator<Integer> it = pending.keySet().iterator(); it.hasNext();) {
+                Integer m = it.next();
+                if (!on.isEmpty() && !on.containsKey(m)) {   // logged out since: his logout save came after the trade
+                    it.remove();
+                    tries.remove(m);
+                    dropped++;
+                    dkh.c(4, "DfTradeSave", "[tradesave] deferred save of M=" + m + " dropped: the character logged out (logout save)");
+                }
+            }
+            flushPending(lastMd, lastFrom, now);
+        } catch (Throwable t) {
+            dkh.c(5, "DfTradeSave", "[tradesave] tick: " + t);
+        }
+    }
+
+    /** DfAuction.onAck (after DfBank): a 7186 reply to one of our character saves (server-node sender, checked there). True = ours. */
+    public static boolean onAck(int bu, String error) {
+        long[] f = inFlight.remove(Integer.valueOf(bu));
+        if (f == null) return false;
+        int m = (int) f[0];
+        if (error != null) {
+            failed++;
+            tries.put(m, Integer.valueOf((int) f[2]));
+            if (f[2] >= MAX_TRIES) {
+                unsaved++;
+                tries.remove(m);
+                dkh.c(5, "DfTradeSave", "[tradesave] UNSAVED: save of M=" + m + " failed " + f[2] + " times (" + error + ")");
+                return true;
+            }
+            if (pending.put(m, Boolean.TRUE) == null) deferred++;
+            dkh.c(5, "DfTradeSave", "[tradesave] save of M=" + m + " failed: " + error + " - queued again");
+            return true;
+        }
+        acked++;
+        tries.remove(m);
+        dkh.c(4, "DfTradeSave", "[tradesave] save of M=" + m + " confirmed (" + (System.currentTimeMillis() - f[1]) + " ms, try " + f[2] + ")");
+        return true;
+    }
+
+    public static String report() {
+        return "tradesave: trades " + trades + ", moves " + moves + ", saves " + saves + " (confirmed " + acked + ", failed " + failed + ", retried " + retried
+                + ", unsaved " + unsaved + "), deferred " + deferred + ", pending " + pending.size() + ", waiting for a reply " + inFlight.size()
+                + ", dropped at logout " + dropped;
+    }
+
     private static void send(exv md, SFGUID from, int m, long now) {
         windowCount++;
         saves++;
@@ -190,10 +289,21 @@ public final class DfTradeSave {
             Iterator<Integer> it = lastSave.keySet().iterator();
             for (int i = 0; i < 1024 && it.hasNext(); i++) { it.next(); it.remove(); }
         }
-        hib h = (hib) md.a(7185, from, bvd.cEh);
+        // [security 2026-11-01, SEC-04] sender = the city manager bvd.cXs + a request id: the reply reaches onAck (via DfAuction's save-reply
+        // path, which only believes server-node senders); before, it went to the trading storage, which ignored it (no failure handling)
+        SFGUID sender = bvd.cXs != null ? bvd.cXs : from;
+        int bu = 0;
+        if (bvd.cXs != null) {
+            bu = nextBu++;
+            if (nextBu > 2000000000) nextBu = 1500000000;
+            Integer t = tries.get(m);
+            inFlight.put(Integer.valueOf(bu), new long[]{m, now, (t == null ? 0 : t.intValue()) + 1});
+        }
+        hib h = (hib) md.a(7185, sender, bvd.cEh);
         h.M = m;
         h.ibR = true;    // character gf + skill extensions (as the logout save)
         h.ibS = false;
+        if (bu != 0) h.j(bu);
         md.d(h);
     }
 }

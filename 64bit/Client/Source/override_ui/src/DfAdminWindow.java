@@ -897,6 +897,9 @@ public final class DfAdminWindow extends eqn {
         f.note(me == null ? "Your position is not known yet." : "You are at " + pos, sk.bodyDim);
         f.buttons(new String[][]{{"cmd", "gm_godmode true", "God mode on"}, {"cmd", "gm_godmode false", "God mode off"},
             {"cmd", "gm_invisibility true", "Invisible"}, {"cmd", "gm_invisibility false", "Visible"}});
+        f.buttons(new String[][]{{"cmd", ServerCommands.line(ServerCommands.BADGE, "off"), "Hide my badge", "The staff shield badge over your head: hidden from everyone, kept after relog."},
+            {"cmd", ServerCommands.line(ServerCommands.BADGE, "on"), "Show my badge", "Shows your staff badge again."},
+            {"cmd", ServerCommands.line(ServerCommands.BADGE, ""), "Badge state?", "The server answers whether your badge is shown or hidden."}});
         f.buttons(new String[][]{{"cmd", "gm_jump 50", "Jump ahead 50 m", "gm_jump: forward along your view (max 1000 m)."},
             {"cmd", "gm_jump 250", "Jump ahead 250 m", "gm_jump: forward along your view (max 1000 m)."},
             {"cmd", "gm_jump 1000", "Jump ahead 1000 m", "gm_jump: forward along your view (max 1000 m)."},
@@ -1824,6 +1827,7 @@ public final class DfAdminWindow extends eqn {
         } else if (id.equals("vitals")) send("attribute_set_vitalstats_max");     // no argument: the game's cnr.A reads args[1] when given one
         else if (id.equals("god_on") || id.equals("god_off")) send("gm_godmode " + (id.equals("god_on") ? "true" : "false") + (me ? "" : " " + who));
         else if (id.equals("invis_on") || id.equals("invis_off")) send("gm_invisibility " + (id.equals("invis_on") ? "true" : "false"));
+        else if (id.equals("badge_on") || id.equals("badge_off")) send(ServerCommands.line(ServerCommands.BADGE, id.equals("badge_on") ? "on" : "off"));
         else if (id.equals("revive")) send("action_revive true");
         else if (id.equals("revive_target")) send("action_revive false");
         else if (id.equals("kill_target")) send("ai_die");

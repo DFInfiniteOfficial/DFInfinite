@@ -67,8 +67,45 @@ extends eqn {
             if (sellHours <= 0 && DfUiAuction.hours.length > 0) sellHours = DfUiAuction.hours[0];
             if (instance.aGQ()) instance.rebuild();
             else instance.hA(true);
+            shown = instance.aGQ();
+            // [2026-10-31] as the bank: F on the auctioneer (or /ah) happens in game mode (mouse look) - switch the cursor / GUI
+            // mode on (bcs.c, as DfUiModeWindow), and back to mouse look when the window closes (poll -> closed)
+            if (shown && !ud.IY()) {
+                ud.c(true, true);
+                guiByUs = true;
+            }
         } catch (Throwable t) {
             dkh.c(4, "DfAuction", "window: " + t);
+        }
+    }
+
+    static boolean shown, guiByUs, closedByServer;
+
+    /** "[ah] close": the server says the player is not within range of an auctioneer (walked away / refused) */
+    static void closeFromServer() {
+        try {
+            if (isOpen()) {
+                closedByServer = true;
+                instance.hA(false);
+            }
+        } catch (Throwable t) {
+            dkh.c(4, "DfAuction", "close: " + t);
+        }
+    }
+
+    /** every frame: the window went away (Esc, X, the server) - mouse look back if we switched it off, tell the server */
+    private static void closed() {
+        if (!shown || isOpen()) return;
+        shown = false;
+        if (!closedByServer) DfUiAuction.send("!ah bye");
+        closedByServer = false;
+        if (guiByUs) {
+            guiByUs = false;
+            try {
+                if (instance != null && instance.Ud.IY()) instance.Ud.c(false, true);
+            } catch (Throwable t) {
+                dkh.c(4, "DfAuction", "gui mode: " + t);
+            }
         }
     }
 
@@ -82,6 +119,7 @@ extends eqn {
 
     /** every frame (DfUiAuction.frame via DfUiVoiceHud): a new server answer rebuilds the open window */
     static void poll() {
+        closed();
         DfUiAuctionWindow w = instance;
         if (w == null || !w.aGQ()) return;
         if (w.builtVersion != DfUiAuction.version) {

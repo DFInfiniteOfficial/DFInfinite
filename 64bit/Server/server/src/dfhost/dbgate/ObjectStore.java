@@ -620,6 +620,26 @@ public final class ObjectStore {
         journal.write(b);
     }
 
+    /**
+     * [security pass 2 2026-11-01, SEC-07] Drops the open (not yet flushed) batch: the map changes are undone and nothing of it
+     * reaches the journal. Used by DbGateHost for an all-or-nothing request with a failed op.
+     */
+    public synchronized void abort() {
+        int n = undoGuid.size();
+        for (int i = n - 1; i >= 0; i--) {
+            byte[] prev = undoValue.get(i);
+            if (prev == null) {
+                map.remove(undoGuid.get(i));
+            } else {
+                map.put(undoGuid.get(i), prev);
+            }
+        }
+        records -= n;
+        staged.reset();
+        undoGuid.clear();
+        undoValue.clear();
+    }
+
     /** Undo the open batch in memory and cut whatever reached the file; a failed cut latches the store. */
     private void rollback(IOException cause) {
         commitFailures++;

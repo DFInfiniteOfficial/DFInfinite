@@ -93,6 +93,7 @@ implements lct {
     public void doTick(SFGameTime sFGameTime) {
         this.bQb();
         this.dfParryTick();
+        DfWeaponSkill.check(this.jzR == null ? null : this.jzR.dy(), false);   // drawn weapon after a load / teleport: select its skill
         this.dfHoldTick();
         DfUiBarPolls.tick(sFGameTime);          // [audit3 L2-05] weapon chain / cast types / auto tool, every tick (was per hotbar slot)
         this.jzO.af(sFGameTime);
@@ -540,6 +541,9 @@ implements lct {
             }
         } else if (n2 == crm.dWO) {
             DfHoldAttack.button(bl2, this.dfNowMs());   // hold to attack: the player's own press / release
+            if (bl2 && this.jzR != null) {
+                DfWeaponSkill.check(this.jzR.dy(), true);   // the swing needs the drawn weapon's selected skill (DfWeaponSkill)
+            }
             this.B(this.OB, bl2);
         } else if (n2 == crm.dWP) {
             if (bl2 && this.jzR.LI().bYe()) {

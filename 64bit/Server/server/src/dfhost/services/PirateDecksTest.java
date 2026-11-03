@@ -80,6 +80,84 @@ public final class PirateDecksTest {
         NavMesh nm = PirateDecks.mesh("pirate_deck_77");
         check("deck navmesh built", nm != null && nm.triCount > 100);
         check("deck navmesh locates the spot", nm != null && nm.locate(s0[0], s0[1], s0[2], 3) != null);
+        // 7b. [on-ship mobs 2026-11-01] every warship: one navmesh over all decks (paths between levels by the stairs), exact deck
+        //     contact, walls, line of sight through the decks, keep-out boxes of the parts, the helm spot outside the wheel
+        int sid = 90;
+        for (String s : ships) {
+            sid++;
+            PirateDecks.onFrame(PirateDecks.encode(sid, PirateDecks.FIGHT, 0, 12345, 3000f + 300f * sid, 214.84f, 2000f, 0.9f, 0f, 0f, 0f, 0f, 9f, -20f, 0L, 0, new float[0][]));
+            PirateDecks.Deck dk = PirateDecks.deck(sid);
+            dk.resName = s; dk.model = null;
+            PirateDecks.Model m = PirateDecks.model(dk);
+            float px = dk.x, pz = dk.z, yaw = dk.yaw;
+            NavMesh mm = PirateDecks.mesh("pirate_deck_" + sid);
+            check(s + " one-mesh navmesh built", mm != null && mm.triCount > 200);
+            // lowest and highest deck level: a path between a spawn candidate of each
+            float[] lo = null, hi = null;
+            for (float[] cnd : m.cand) { if (cnd[3] == 0 && lo == null) lo = cnd; if (cnd[3] == m.levels.length - 1) hi = cnd; }
+            int reached = 0, tried = 0;
+            java.util.Random rnd = new java.util.Random(5);
+            for (int k = 0; k < 40 && mm != null; k++) {
+                float[] A = m.cand.get(rnd.nextInt(m.cand.size())), B = m.cand.get(rnd.nextInt(m.cand.size()));
+                if (A[3] == B[3]) continue;
+                float[] wa = PirateDecks.toWorld(px, pz, yaw, A[0], A[2]), wb = PirateDecks.toWorld(px, pz, yaw, B[0], B[2]);
+                NavMesh.PathResult pr = mm.path(new float[] {wa[0], 214.84f + A[1], wa[1]}, new float[] {wb[0], 214.84f + B[1], wb[1]}, false, rnd);
+                tried++;
+                if (pr.points() > 0) reached++;
+            }
+            System.out.println(s + ": paths between two different deck levels " + reached + "/" + tried);
+            check(s + " paths between deck levels (stairs) >= 60%", tried > 0 && reached >= tried * 0.6);
+            // exact contact: a walker standing on a candidate gets the triangle height (not a cell centre) within 2 cm of the surface
+            float[] c0 = m.cand.get(m.cand.size() / 2);
+            float g = m.exactGround(c0[0] + 0.13f, c0[2] - 0.11f, c0[1], 0.65f, 0.75f);
+            check(s + " exact ground near the candidate", !Float.isNaN(g) && Math.abs(g - c0[1]) < 0.35f);
+            // line of sight: straight down through the deck between two levels is blocked; along an open deck it is clear
+            int blockedV = 0, testedV = 0, clearH = 0, testedH = 0;
+            for (float[] cnd : m.cand) {
+                if (cnd[3] != m.levels.length - 1) continue;
+                float below = m.exactGround(cnd[0], cnd[2], cnd[1] - 2.5f, 1.0f, 4f);
+                if (Float.isNaN(below) || below > cnd[1] - 1.8f) continue;
+                float[] w = PirateDecks.toWorld(px, pz, yaw, cnd[0], cnd[2]);
+                testedV++;
+                if (!Float.isNaN(PirateDecks.hullHit(w[0], 214.84f + cnd[1] + 1.2f, w[1], w[0] + 0.5f, 214.84f + below + 1.2f, w[1], 0.3f))) blockedV++;
+                if (testedV >= 30) break;
+            }
+            for (int k = 0; k < 400 && testedH < 30; k++) {
+                float[] A = m.cand.get(rnd.nextInt(m.cand.size()));
+                float bx = A[0] + 2f, bz = A[2];
+                float gb = m.exactGround(bx, bz, A[1], 0.05f, 0.05f);
+                if (Float.isNaN(gb) || PirateDecks.wallBetween(m, A[0], A[1], A[2], bx, gb, bz, 0f)) continue;
+                boolean open = true;   // nothing above either end within 3 m (open deck)
+                for (float f = 0f; f <= 1f && open; f += 0.25f) open = Float.isNaN(m.exactGround(A[0] + 2f * f, A[2], A[1] + 2.2f, 1.0f, 0.0f));
+                if (!open) continue;
+                float[] wa = PirateDecks.toWorld(px, pz, yaw, A[0], A[2]), wb = PirateDecks.toWorld(px, pz, yaw, bx, bz);
+                testedH++;
+                if (!PirateDecks.bodiesBlocked(wa[0], 214.84f + A[1], wa[1], wb[0], 214.84f + gb, wb[1])) clearH++;
+            }
+            System.out.println(s + ": line of sight through the deck above blocked " + blockedV + "/" + testedV + ", open deck 2 m apart clear " + clearH + "/" + testedH);
+            check(s + " LOS blocked through the deck", testedV > 0 && blockedV == testedV);
+            check(s + " LOS clear on the open deck", testedH > 0 && clearH >= testedH * 0.9);
+            // walls: from a candidate straight over the side (40 m to port) is refused
+            float[] w0 = PirateDecks.toWorld(px, pz, yaw, c0[0], c0[2]);
+            float[] out = PirateDecks.toWorld(px, pz, yaw, m.x0 - 1f, c0[2]);
+            float[] st0 = PirateDecks.step(999, w0[0], 214.84f + c0[1], w0[1], out[0], out[1]);
+            check(s + " step over the side refused", st0 == PirateDecks.REFUSE);
+            // keep-out: a 1.2 m box 1 m ahead of the candidate: the step into it is refused, a walker inside it may step out
+            float[][] keep = {{c0[0] - 0.6f, c0[0] + 0.6f, c0[2] + 0.4f, c0[2] + 1.6f, c0[1] - 0.2f, c0[1] + 2.5f}};
+            PirateDecks.onFrame(PirateDecks.encode(sid, PirateDecks.FIGHT, 0, 12345, px, 214.84f, pz, yaw, 0f, 0f, 0f, c0[0], c0[1], c0[2] + 1f, 0L, 0, keep));
+            check(s + " keep-out received", dk.keep.length == 1);
+            float[] into = PirateDecks.toWorld(px, pz, yaw, c0[0], c0[2] + 0.3f);
+            float g1 = m.exactGround(c0[0], c0[2] + 0.3f, c0[1], 0.65f, 0.75f);
+            if (!Float.isNaN(g1) && Math.abs(g1 - c0[1]) < 0.3f) check(s + " step into a part refused", PirateDecks.step(999, w0[0], 214.84f + c0[1], w0[1], into[0], into[1]) == PirateDecks.REFUSE);
+            float[] inside = PirateDecks.toWorld(px, pz, yaw, c0[0], c0[2] + 1f), outw = PirateDecks.toWorld(px, pz, yaw, c0[0], c0[2] + 0.8f);
+            float[] stOut = PirateDecks.step(999, inside[0], 214.84f + c0[1], inside[1], outw[0], outw[1]);
+            check(s + " walker inside a part steps out", stOut != null && stOut.length == 3 || stOut == PirateDecks.REFUSE && PirateDecks.refusedWall > 0);
+            PirateDecks.pin(dk, m);
+            check(s + " helm spot moved out of the wheel's box", PirateDecks.keepDepth(dk, dk.pinX, dk.pinY, dk.pinZ, PirateDecks.BODY_R) == 0f);
+            NavMesh mk = PirateDecks.mesh("pirate_deck_" + sid);
+            check(s + " navmesh rebuilt for the keep-out", mk != null && mk != mm);
+            System.out.println(s + ": " + PirateDecks.report());
+        }
         // 8. GONE
         PirateDecks.onFrame(PirateDecks.encode(77, PirateDecks.GONE, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0));
         check("gone", PirateDecks.state(77) == PirateDecks.GONE && PirateDecks.deckAt(s0[0], s0[1], s0[2], null) == null);

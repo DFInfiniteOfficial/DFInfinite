@@ -11,7 +11,8 @@ import dfhost.proxy.ProxyTable;
  *   wait:s         hold, streaming the position
  *   portals        list the portal objects the client was told about (resource under r_Portals) + their meshes
  *   use            the client's F on the nearest portal: 4617 cgs s_Use Object (TargetObjectGUID = portal, IU = its mesh)
- *   usestatic:x,y,z  the same use with TargetObjectGUID RESERVED (what a client sends for a static level object)
+ *   usestatic:x;y;z[;RES]  the same use with TargetObjectGUID RESERVED (what a client sends for a static level object)
+ *   useterrain     F on the ground next to the player (RESERVED target, r_Terrain) - the press before a portal F in the owner's log
  *   expect:in | expect:out | expect:none    PASS when the last use teleported the player below y -1000 (in) / above (out) / not at all
  *   sweep:FILTER   for every portal of zones/dynamic_objects_portals.xml whose display name contains FILTER (all = every
  *                  portal; several filters separated by '/'): GM teleport next to it, find the announced portal object
@@ -24,9 +25,10 @@ import dfhost.proxy.ProxyTable;
  *   step:dx        move this character dx metres east (the position stream only)
  *   expectline:TEXT  PASS when a "[portal] ..." machine line containing TEXT arrived since the previous expectline
  *   count:N        PASS when exactly N teleports arrived since the last use / usefar / tp
+ *   skill:NAME     start a skill by name on the player object (e.g. skill:s_Sheathe Object, what the client's sheathe-and-use sends first)
  *   wield          equip + unsheathe the starting r_Leafblade (RecallTest.wield): the game's use refuses an armed player
  *   pos
- * java -cp ... dfhost.frontend.PortalTest --port 21840 [--account A] [--character M] --steps "..."
+ * java -cp ... dfhost.frontend.PortalTest --port 21840 [--account A] [--character M] [--password-file FILE] --steps "..."
  */
 public final class PortalTest {
     static final int P_CGS = 471;
@@ -53,6 +55,7 @@ public final class PortalTest {
             else if (args[i].equals("--account")) account = args[++i];
             else if (args[i].equals("--character")) character = Integer.parseInt(args[++i]);
             else if (args[i].equals("--steps")) steps = args[++i];
+            else if (args[i].equals("--password-file")) EconomyTest.password = dfhost.webgate.AccountWeb.Options.readSecret(new java.io.File(args[++i]));
         }
         EconomyTest.loadResourceTree();
         EconomyTest.table = ProxyTable.loadDefault();
@@ -66,6 +69,7 @@ public final class PortalTest {
         processedFor = c; processed = c.answers.size();   // the login's own 11035 / 11027 are not teleports
         EconomyTest.LOGGED.add(EconomyTest.P_IBS);
         EconomyTest.LOGGED.add(50);
+        EconomyTest.LOGGED.add(1184);   // 4628 ikw "not started" (a refused use: DfInteractGuard / the use skill's start rules)
         for (String st : EconomyTest.splitSteps(steps)) {
             EconomyTest.out.println();
             log("===== step " + st);
@@ -77,10 +81,12 @@ public final class PortalTest {
             else if (name.equals("use")) use(c);
             else if (name.equals("usefar")) useFar(c);
             else if (name.equals("count")) count(arg);
-            else if (name.equals("usestatic")) useStatic(c, EconomyTest.vec(arg));
+            else if (name.equals("usestatic")) useStatic(c, arg);
+            else if (name.equals("useterrain")) useTerrain(c);
             else if (name.equals("expect")) expect(c, arg);
             else if (name.equals("sweep")) { sweep(c, arg); c = current; }
             else if (name.equals("wield")) { RecallTest.wield(c); hold(c, 1500); }
+            else if (name.equals("skill")) { RecallTest.skill(c, arg); hold(c, 1500); }
             else if (name.equals("attacker")) attacker(c);
             else if (name.equals("hit")) hit(c);
             else if (name.equals("step")) { c.x += Float.parseFloat(arg); hold(c, 1500); }
@@ -141,6 +147,7 @@ public final class PortalTest {
                     continue;
                 }
                 String d = EconomyTest.msgs.describe(a);
+                if (a.getClass().getName().equals("ikw")) { log("NOT STARTED (4628 ikw): " + d); continue; }
                 int pi = d.indexOf("'[portal] ");
                 if (pi >= 0) { String l = d.substring(pi + 10, d.indexOf('\'', pi + 1)); portalLines.add(l); log("PORTAL LINE " + l); continue; }
                 if (d.indexOf("NOTIFICATION") >= 0 || d.indexOf("aKO=[lns@") >= 0) log("CHAT/NOTE " + d.substring(0, Math.min(d.length(), 300)));
@@ -170,10 +177,19 @@ public final class PortalTest {
         hold(c, 3000);   // the portal channel runs on: wait:N, then count / expect
     }
 
-    static void useStatic(EconomyTest.C c, float[] at) throws Exception {
+    /** usestatic:x;y;z[;resource]  (';' or ',' between the numbers; default resource r_Portal Vortex) */
+    static void useStatic(EconomyTest.C c, String arg) throws Exception {
+        String[] p = arg.split("[;,]");
+        float[] at = { Float.parseFloat(p[0]), Float.parseFloat(p[1]), Float.parseFloat(p[2]) };
         lastTeleport = null;
-        EconomyTest.useObject(c, -1L, -1L, EconomyTest.res("r_Portal Vortex"), at);
+        EconomyTest.useObject(c, -1L, -1L, EconomyTest.res(p.length > 3 ? p[3] : "r_Portal Vortex"), at);
         hold(c, 8000);
+    }
+
+    /** F on the ground 2 m east of the player (the x64 crosshair reports r_Terrain with the RESERVED owner): a static use the server refuses */
+    static void useTerrain(EconomyTest.C c) throws Exception {
+        EconomyTest.useObject(c, -1L, -1L, EconomyTest.res("r_Terrain"), new float[] { c.x + 2f, c.y, c.z });
+        hold(c, 2000);
     }
 
     static void expect(EconomyTest.C c, String what) {
@@ -218,6 +234,24 @@ public final class PortalTest {
         return r;
     }
 
+    /**
+     * A fresh session for the next sweep portal: -Dportal.relogin=true (default) logs the SAME account / character in again
+     * (retrying while the old session is still logging out); false = a new account per portal (account_N, needs
+     * auto-created accounts).
+     */
+    static EconomyTest.C relogin(EconomyTest.C old, int n) throws Exception {
+        boolean same = !"false".equals(System.getProperty("portal.relogin", "true"));
+        for (int i = 0; i < 30; i++) {
+            EconomyTest.C fresh = new EconomyTest.C();
+            fresh.account = same ? old.account : old.account.replaceAll("_\\d+$", "") + "_" + n;
+            fresh.lobbyM = same ? old.lobbyM : 0;
+            try { if (HoldingsTest.enter(fresh)) return fresh; } catch (java.io.IOException e) { log("relogin: " + e); }
+            if (!same) return null;
+            Thread.sleep(5000);
+        }
+        return null;
+    }
+
     static float[] meshPos(EconomyTest.Obj mesh) {
         if (mesh == null) return null;
         String d = mesh.attrs.get("gne#2");
@@ -260,9 +294,8 @@ public final class PortalTest {
                 // a fresh character per portal: after a system teleport the simulated client does not finish the
                 // re-entry (no player mesh on the server, later GM teleports do nothing) - a test-client limit
                 if (!c.closed) { c.login.c.close(); c.closed = true; }
-                EconomyTest.C fresh = new EconomyTest.C();
-                fresh.account = c.account.replaceAll("_\\d+$", "") + "_" + n;
-                if (!HoldingsTest.enter(fresh)) { String r = "FAIL login for " + p.name; log(r); summary.add(r); fails++; continue; }
+                EconomyTest.C fresh = relogin(c, n);
+                if (fresh == null) { String r = "FAIL login for " + p.name; log(r); summary.add(r); fails++; continue; }
                 c = fresh;
                 current = c;
                 processedFor = c; processed = c.answers.size();
@@ -287,6 +320,7 @@ public final class PortalTest {
             float[] mp = meshPos(mesh);
             lastTeleport = null;
             EconomyTest.useObject(c, EconomyTest.serverGuid(c, portal.guid), EconomyTest.serverGuid(c, mesh.guid), portal.res, new float[] { mp[0], mp[1] + 2f, mp[2] });
+            if (STOP_MS >= 0) { hold(c, STOP_MS); stopUse(c); }
             long end = System.currentTimeMillis() + WAIT;
             while (lastTeleport == null && System.currentTimeMillis() < end) hold(c, 250);
             if (lastTeleport == null) {
@@ -300,10 +334,35 @@ public final class PortalTest {
             String r = String.format("%s %s %s %s -> %s (%.1f m from the nearest data target)", ok ? "PASS" : "FAIL", kind, p.name, v(at), v(lastTeleport), tb);
             log(r); summary.add(r);
             if (!ok) fails++;
-            hold(c, 1500);
+            hold(c, 5000);
+            // a way back: the portal objects the client was told about at the arrival spot
+            float nb = 1e9f;
+            for (EconomyTest.Obj o : c.objs.values()) {
+                if (o.type != 124 || !isPortalRes(o.res)) continue;
+                float[] bp = meshPos(meshOfPortal(c, o));
+                if (bp != null) nb = Math.min(nb, dist(bp, lastTeleport));
+            }
+            String w = nb < 1e8f ? String.format("WAY BACK %s: nearest portal object %.1f m from the arrival %s", p.name, nb, v(lastTeleport))
+                    : "WAY BACK " + p.name + ": no portal object announced at the arrival " + v(lastTeleport);
+            log(w); summary.add(w);
         }
         log("sweep '" + filter + "': " + n + " portal(s)");
         for (String s : summary) log("  " + s);
+    }
+
+    /**
+     * -Dportal.stopMs=N: N ms after the use, send the 4618 aow skill stop for s_Use Object the way the real client does when
+     * the F key comes up (hiv's use skill ends on the client: the owner's client log has one aow per F press next to the cgs).
+     */
+    static final long STOP_MS = Long.getLong("portal.stopMs", -1L).longValue();
+
+    static void stopUse(EconomyTest.C c) throws Exception {
+        long src = EconomyTest.src(c, EconomyTest.S_USE_OBJECT);
+        Object aow = EconomyTest.msgs.create(472, src, EconomyTest.serverGuid(c, c.playerObj));
+        EconomyTest.msgs.set(aow, "SkillType", EconomyTest.S_USE_OBJECT);
+        EconomyTest.msgs.set(aow, "hQ", c.hq);
+        EconomyTest.send(c, aow);
+        log("STOP: 4618 aow{s_Use Object, hQ " + c.hq + "} (F released)");
     }
 
     static void useFar(EconomyTest.C c) throws Exception {

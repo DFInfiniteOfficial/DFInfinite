@@ -31,6 +31,8 @@ public final class Actions {
         {"god_off", "State", "God mode off", "2", "both", "gm_godmode", ""},
         {"invis_on", "State", "Invisible", "2", "me", "gm_invisibility", "Players cannot see you."},
         {"invis_off", "State", "Visible", "2", "me", "gm_invisibility", ""},
+        {"badge_off", "State", "Hide my badge", "2", "me", "", "Hides the staff shield badge over your head from everyone (kept after relog; /badge off)."},
+        {"badge_on", "State", "Show my badge", "2", "me", "", "Shows your staff badge again (/badge on)."},
         {"revive", "State", "Revive me", "1", "me", "action_revive", "Brings you back to life."},
         {"revive_target", "State", "Revive my target", "1", "me", "action_revive", "The player or creature you have targeted in the world."},
         {"kill_target", "State", "Kill my target", "2", "me", "ai_die", "The monster you have targeted in the world."},

@@ -48,7 +48,9 @@ private:
     void environment(const Record& r);
     void light(const Record& r);
     void level(const Record& r);
-    void videoOptions(const Record& r);   // Options > Video: 0x516 kos -> 0x517 kqs, 0x152 brf -> 0x159 jpi, 0x158 hlz -> 0x15a khu, 0x48 dur (32/64)
+    void videoOptions(const Record& r);   // Options > Video: 0x516 kos -> 0x517 kqs, 0x152 brf -> 0x159 jpi, 0x158 hlz -> 0x15a khu, 0x48 dur (8/16/32/64), 0x22f fbx, 0x341 ghm, 0x22e hvj
+    void renderOptions(const Record& r);  // [2026-11-01] Options > Video fbx / ghm / hvj -> GameWorld::videoOptions
+    void persistedVideoOptions();         // [2026-11-01] startup: the persisted Options > Video settings -> GameWorld::videoOptions
     void publishDisplayMode();            // [2026-10-30] Java System property df64.display_mode = the window's mode (Options > Video dropdown)
     std::string publishedDisplayMode_;
     // [2026-10-30] live render size: the renderer follows the window's client size once it has been stable for 150 ms

@@ -7,8 +7,8 @@
 // (no hint that the command exists). Pure logic (no game classes): the simulator tests it.
 public final class DfUiSlash {
     /** name, lowest account access level that may use it (mirrors the server tier ladder, DfChatCommands.TIER_MIN: Support 1, GM 15, Admin 16; the server re-checks) */
-    static final String[] NAMES = {"attributes", "gmhelp", "gmcitybuild", "give", "unstuck", "citybuild", "partykick", "partyleader", "spawninfo", "arena", "ready", "testertoken"};
-    static final int[] LEVELS = {15, 1, 15, 15, 0, 0, 0, 0, 15, 0, 0, 15};   // [arena 2026-10-23] /arena, /ready: every player, ONLY on an arena server (DfUiArena.seen)   // partykick / partyleader: every player, the server checks "party leader" (party_impl.md 8)
+    static final String[] NAMES = {"attributes", "gmhelp", "gmcitybuild", "give", "unstuck", "citybuild", "partykick", "partyleader", "spawninfo", "arena", "ready", "testertoken", "badge"};
+    static final int[] LEVELS = {15, 1, 15, 15, 0, 0, 0, 0, 15, 0, 0, 15, 1};   // [arena 2026-10-23] /arena, /ready: every player, ONLY on an arena server (DfUiArena.seen)   // partykick / partyleader: every player, the server checks "party leader" (party_impl.md 8)
 
     static final int SUPPORT = 1;
 

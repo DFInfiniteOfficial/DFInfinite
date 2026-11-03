@@ -10,6 +10,7 @@ import dfhost.frontend.EconomyTest.C;
  * </pre>
  * Steps (comma separated; ';' inside an argument stands for ','):
  *   bank:TEXT      say "!bank TEXT" (the bank tools window's request line); bankgm:TEXT = say "!bankgm TEXT"
+ *   bankitem:RES   an own item of RES in the bank as $item (after bankopen)
  *   bankopen       open the personal bank (4873 hhj OPEN_PERSONAL_ACCOUNT at the player's position; stand next to a bank)
  *   bankput:RES    move the largest own backpack item of RES into the bank (the game's own 7960 move) and print the answer
  *   shop:RES       use the vendor (EconomyTest --vendor, default "Eanna the Merchant") and buy one RES
@@ -23,7 +24,34 @@ public final class BankTest {
     static boolean step(C c, String name, String arg) throws Exception {
         if (name.equals("bank")) AuctionTest.say(c, "!bank " + arg);
         else if (name.equals("bankgm")) AuctionTest.say(c, "!bankgm " + arg);
-        else if (name.equals("bankopen")) {
+        else if (name.equals("ahbuy")) {   // buy the cheapest Buy Now listing of another seller (twice: the first may move gold from other tabs)
+            AuctionTest.say(c, "!ah list 0 price 0 1 " + (arg.length() > 0 ? arg : "5000") + " buy");
+            String id = null, price = null;
+            for (String l : TesterTokenTest.lines(c, TesterTokenTest.lineMark)) {
+                int k = l.indexOf("[ah] row ");
+                if (k < 0) continue;
+                String[] f = l.substring(k + 9).split("\\|");
+                if (f.length > 11 && f[6].equals("B") && f[11].equals("0")) {
+                    id = f[0];
+                    price = f[7];
+                    break;
+                }
+            }
+            if (id == null) {
+                AuctionTest.out.println(AuctionTest.ts() + " AHBUY: no Buy Now listing of another seller - FAIL");
+                TesterTokenTest.fails++;
+                return true;
+            }
+            AuctionTest.out.println(AuctionTest.ts() + " AHBUY listing " + id + " for " + price);
+            AuctionTest.say(c, "!ah buy " + id + " " + price);
+            TesterTokenTest.hold(c, 2000);
+            AuctionTest.say(c, "!ah buy " + id + " " + price);
+        } else if (name.equals("bankitem")) {   // an own item IN the bank as $item (after bankopen)
+            int res = EconomyTest.res(arg);
+            for (EconomyTest.Obj o : c.objs.values())
+                if (o.type == 30 && o.res == res && Guid.os(o.guid) == c.characterId && c.bankItems.contains(o.guid)) AuctionTest.item = Guid.os(o.guid) + "." + Guid.obj(o.guid);
+            AuctionTest.out.println(AuctionTest.ts() + " BANKITEM " + arg + " -> $item = " + AuctionTest.item);
+        } else if (name.equals("bankopen")) {
             java.util.Set<Long> before = EconomyTest.ownItems(c);
             AutoAmmoTest.bankOpen(c);
             for (Long g : EconomyTest.ownItems(c)) if (!before.contains(g)) c.bankItems.add(g);   // what the bank sent are bank items

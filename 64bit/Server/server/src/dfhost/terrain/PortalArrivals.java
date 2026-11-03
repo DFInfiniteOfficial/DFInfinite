@@ -23,7 +23,7 @@ import java.util.regex.Pattern;
  *   Applied only to DUNGEON targets (y < -1000) that end up at least 1 m HIGHER and at most 25 m away (otherwise NOTE).
  *   KEEP    the target is in the air (nearest surface below > 3 m) or nothing was found: kept (on the surface this is a
  *           structure our extraction lacks - e.g. a dungeon entrance building - which the client has)
- * java -cp classes;test1048.jar dfhost.terrain.PortalArrivals [out.java]     (cwd: data/dev; prints a report)
+ * java -cp classes;test1048.jar dfhost.terrain.PortalArrivals [out.java [arrival_floors.tsv]]     (cwd: data/dev; prints a report)
  */
 public final class PortalArrivals {
     public static void main(String[] args) throws Exception {
@@ -88,6 +88,30 @@ public final class PortalArrivals {
             }
         }
         System.out.println(String.format("targets: ok %d, raised %d, moved %d, kept %d", ok, raised, moved, kept));
+        // [2026-11-01] arrival_floors.tsv (dfhost.terrain.DungeonArrivalFloors): dungeon spots with no floor at all, moved onto a real one
+        if (args.length > 1) {
+            java.io.BufferedReader br = new java.io.BufferedReader(new java.io.InputStreamReader(new java.io.FileInputStream(args[1]), "UTF-8"));
+            String ln;
+            int extra = 0, replaced = 0;
+            List<String> first = new ArrayList<String>();
+            while ((ln = br.readLine()) != null) {
+                String[] c = ln.split("	");
+                if (c.length < 7) continue;
+                // [2026-11-01 leftovers] a tsv row overrides PortalArrivals' own RAISE / MOVE row for the same data target
+                // (DfPortal takes the first match): drop the own row, put the tsv rows first
+                float kx = Float.parseFloat(c[0]), ky = Float.parseFloat(c[1]), kz = Float.parseFloat(c[2]);
+                for (java.util.Iterator<String> it = rows.iterator(); it.hasNext(); ) {
+                    String[] n = it.next().replace("{", "").replace("f", "").trim().split(",");
+                    if (Math.abs(Float.parseFloat(n[0].trim()) - kx) < 0.05f && Math.abs(Float.parseFloat(n[1].trim()) - ky) < 0.05f && Math.abs(Float.parseFloat(n[2].trim()) - kz) < 0.05f) { it.remove(); replaced++; }
+                }
+                first.add(String.format(Locale.ROOT, "        {%sf, %sf, %sf, %sf, %sf, %sf},   // %s", c[0], c[1], c[2], c[3], c[4], c[5], c[6]));
+                extra++;
+            }
+            rows.addAll(0, first);
+            System.out.println("arrival_floors rows replacing own rows: " + replaced);
+            br.close();
+            System.out.println("arrival_floors rows: " + extra);
+        }
         if (args.length > 0) {
             PrintStream ps = new PrintStream(new java.io.FileOutputStream(args[0]), false, "UTF-8");
             ps.println("/*");

@@ -95,6 +95,8 @@ public final class IngressPolicy {
     private volatile Mode mode;
     private volatile BitSet deny;
     private volatile Map<String, BitSet> allow = new HashMap<String, BitSet>();
+    /** [security 2026-11-01] "mode=log|enforce" line of the allow file; default LOG = misses are counted and logged, not refused. */
+    private volatile Mode allowMode = Mode.LOG;
     private volatile long nextCheck;
     private long denyStamp = Long.MIN_VALUE, allowStamp = Long.MIN_VALUE;
     private final List<String> messages = new ArrayList<String>();
@@ -149,7 +151,9 @@ public final class IngressPolicy {
         return "ingress filter mode " + mode + ", " + deny.cardinality() + " denied record types (" + (denyFile.isFile() ? denyFile.getPath()
                 : "built-in list, " + denyFile.getPath() + " not found") + "), denied nodes " + denyNodes + ", client multicast "
                 + (allowClientMulticast ? "allowed" : "refused") + ", src 0 " + (allowZeroSrc ? "allowed" : "refused") + ", close after "
-                + closeAfter + " refusals" + (allow.isEmpty() ? ", no allow list (stage A)" : ", allow list for " + allow.keySet());
+                + closeAfter + " refusals" + (allow.isEmpty() ? ", no allow list (stage A)" : ", allow list for " + allow.keySet() + " ("
+                + (allowMode == Mode.ENFORCE ? "enforced" : "log only") + ")") + ", staff records checked against the sender's account level"
+                + ", server-only persistence records refused, movement bound to the session character";
     }
 
     // ------------------------------------------------------------------ the rules
@@ -179,26 +183,134 @@ public final class IngressPolicy {
      * (0 = none / not a jep). Null = forward. Mode is not looked at here (check() handles off; log is the caller's business).
      */
     String rule(int ownNode, int type, long src, long dst, long jepTarget) {
+        return rule(ownNode, type, src, dst, jepTarget, false);
+    }
+
+    /** {@code staffVerified}: the record passed the staff gate (an ai_* record may then reach node 400). */
+    String rule(int ownNode, int type, long src, long dst, long jepTarget, boolean staffVerified) {
         if (src == 0) {
             if (!allowZeroSrc) return "src 0";
         } else if (Guid.node(src) != ownNode) {
             return "src " + Guid.str(src) + " is not on client node" + ownNode;
         }
         if (deny.get(type & 0xffff)) return "record type never sent by a client";
+        if (dfhost.ClientTrust.isServerOnly(type)) return "server-only record type (persistence family)";   // [security 2026-11-01] not editable by file
         int dn = Guid.node(dst);
         if (dn == FrontendHost.BROADCAST_NODE) return "65534 broadcast";
         if (dn == MulticastGroups.GROUP_NODE && !allowClientMulticast) return "multicast group";
         if (dn != ownNode && Guid.isClientNode(dn)) return "another client node";
-        if (denyNodes.get(dn)) return "node" + dn + " is closed to clients";
+        if (denyNodes.get(dn) && !(staffVerified && dfhost.ClientTrust.isAiType(type))) {
+            return "node" + dn + " is closed to clients";   // [security 2026-11-01] a staff-checked ai_* record may reach its monster (node 400)
+        }
         if (type == P_JEP && jepTarget != 0 && jepTarget != -1L && Guid.node(jepTarget) != ownNode) {
             return "11023 jep logs out " + Guid.str(jepTarget) + " (not this client)";
         }
+        if (allowMode == Mode.ENFORCE) return allowMiss(ownNode, type, dst);
+        return null;
+    }
+
+    /** [audit3 W0-A stage B] null when the allow list (if it has a line for the destination class) lists the type. */
+    public String allowMiss(int ownNode, int type, long dst) {
         Map<String, BitSet> a = allow;
-        if (!a.isEmpty()) {
-            String cls = destClass(ownNode, dn);
-            BitSet set = a.get(cls);
-            if (set == null && dn >= 300 && dn <= 399) set = a.get("node" + dn);
-            if (set != null && !set.get(type & 0xffff)) return "type not on the " + cls + " allow list";
+        if (a.isEmpty()) return null;
+        int dn = Guid.node(dst);
+        String cls = destClass(ownNode, dn);
+        BitSet set = a.get(cls);
+        if (set == null && dn >= 300 && dn <= 399) set = a.get("node" + dn);
+        if (set != null && !set.get(type & 0xffff)) return "type not on the " + cls + " allow list";
+        return null;
+    }
+
+    /** [security 2026-11-01] true = the allow list only counts / logs misses (the default; "mode=enforce" in the allow file refuses them). */
+    public boolean allowLogOnly() {
+        return allowMode != Mode.ENFORCE && !allow.isEmpty();
+    }
+
+    // ------------------------------------------------------------------ [security pass 2026-11-01] per-session rules
+
+    /**
+     * The full decision for one record of session {@code s} (FrontendHost.onRecord): null = forward. {@code staffOk[0]} is set when the
+     * record is a staff record (dfhost.ClientTrust) the SENDER's account level allows - FrontendHost then forwards it with
+     * ClientTrust.FLAG_STAFF_OK, the only way a node host accepts a client staff record. Mode off: always null (staffOk still set).
+     */
+    public String check(ClientSession s, int type, long src, long dst, byte[] payload, boolean[] staffOk) {
+        reloadIfDue();
+        String staff = null;
+        if (dfhost.ClientTrust.isStaffType(type)) {
+            staff = staff(s.accessLevel, s.characterId, type, dst, payload);
+            staffOk[0] = staff == null;
+        }
+        if (mode == Mode.OFF) return null;
+        long ino = 0;
+        if (type == P_JEP && msgs != null) {
+            try {
+                synchronized (msgs) {
+                    ino = msgs.getGuid(msgs.decode(type, payload, src, dst), "ino");
+                }
+            } catch (Exception e) {
+                return "undecodable 11023 jep: " + e;
+            }
+        }
+        String r = rule(s.nodeId, type, src, dst, ino, staffOk[0]);
+        if (r != null) return r;
+        if (staff != null) return staff;
+        return movement(s.characterId, type, src, dst);
+    }
+
+    /** 20483 exx (proxy 799) = the client's own position stream: from and to the session character's object space only (SEC-03). */
+    static final int P_EXX = 799;
+
+    static String movement(int characterId, int type, long src, long dst) {
+        if (type != P_EXX) return null;
+        // [security pass 2 2026-11-01, SEC-03 residual] a session without a character (character creation) has no body to move: before,
+        // its position reports were not bound at all and the sensor index only compared the client-chosen src and dst spaces
+        if (characterId == 0) return "movement from a session without a character";
+        if (Guid.os(dst) != characterId) return "movement for object space " + Guid.os(dst) + " (session character " + characterId + ")";
+        if (Guid.os(src) != characterId) return "movement from object space " + Guid.os(src) + " (session character " + characterId + ")";
+        return null;
+    }
+
+    /**
+     * Null when the sender (account access level {@code level}, character {@code characterId}) may send this staff record. The need
+     * is the game's own gate for it (ClientTrust), computed for the SENDER; command records must be addressed to the sender's own
+     * player object (object space = the character), so they cannot be aimed at another staff member's body.
+     */
+    String staff(int level, int characterId, int type, long dst, byte[] payload) {
+        int need = dfhost.ClientTrust.rawNeed(type);
+        String what = msgs == null ? "type " + type : msgs.name(type);
+        try {
+            if (need == dfhost.ClientTrust.NEED_GNW || need == dfhost.ClientTrust.NEED_LGN || need == dfhost.ClientTrust.NEED_BC) {
+                if (msgs == null) return "staff record " + what + " cannot be decoded here";
+                synchronized (msgs) {
+                    Object m = msgs.decode(type, payload, 0, dst);
+                    if (need == dfhost.ClientTrust.NEED_GNW) {
+                        int fo = msgs.getInt(m, "FO");
+                        boolean flag = Boolean.TRUE.equals(msgs.get(m, "hwl"));
+                        need = dfhost.ClientTrust.gnwNeed(fo, flag);
+                        what += " FO " + fo + (flag ? "+" : "");
+                    } else if (need == dfhost.ClientTrust.NEED_LGN) {
+                        int code = msgs.getInt(m, "mL");
+                        need = dfhost.ClientTrust.lgnNeed(code);
+                        what += " action " + code;
+                    } else {
+                        Object inner = msgs.get(m, "bJ");
+                        int id = inner instanceof spenefett.gamelogic.message.SFMessageBase ? ((spenefett.gamelogic.message.SFMessageBase) inner).caC() : -1;
+                        need = dfhost.ClientTrust.bcInnerNeed(id);
+                        what += " payload " + (inner == null ? "null" : inner.getClass().getName() + "/" + id);
+                    }
+                }
+            } else if (dfhost.ClientTrust.isAiType(type)) {
+                need = dfhost.ClientTrust.aiNeed(type);
+            }
+        } catch (Exception e) {
+            return "undecodable staff record " + what + ": " + e;
+        }
+        if (level < need) {
+            return "staff record " + what + " needs access level " + (need >= dfhost.ClientTrust.NEVER ? "(never accepted)" : String.valueOf(need))
+                    + ", account has " + level;
+        }
+        if (dfhost.ClientTrust.mustTargetOwnSpace(type) && characterId != 0 && Guid.os(dst) != characterId) {
+            return "staff record " + what + " addressed to object space " + Guid.os(dst) + ", not the sender's character " + characterId;
         }
         return null;
     }
@@ -261,9 +373,15 @@ public final class IngressPolicy {
         if (as != allowStamp) {
             allowStamp = as;
             Map<String, BitSet> m = new HashMap<String, BitSet>();
+            Mode am = Mode.LOG;
             if (as != 0) {
                 try {
                     for (String line : readLines(allowFile)) {
+                        if (line.trim().startsWith("mode=")) {
+                            Mode x = parseMode(line.trim().substring(5), null);
+                            if (x == null) note("ingress: bad line '" + line.trim() + "' in " + allowFile); else am = x;
+                            continue;
+                        }
                         int c = line.indexOf(':');
                         if (c <= 0) { note("ingress: bad allow line '" + line.trim() + "' in " + allowFile); continue; }
                         String cls = line.substring(0, c).trim().toLowerCase(java.util.Locale.ROOT);
@@ -279,9 +397,10 @@ public final class IngressPolicy {
                     note("ingress: " + allowFile + " unreadable (" + e + ") - keeping the previous allow list");
                     return;
                 }
-                note("ingress: allow list " + allowFile + " loaded for " + m.keySet() + (m.isEmpty() ? " (empty = stage A only)" : ""));
+                note("ingress: allow list " + allowFile + " loaded for " + m.keySet() + (m.isEmpty() ? " (empty = stage A only)" : ", mode=" + am));
             }
             allow = m;
+            allowMode = am;
         }
     }
 

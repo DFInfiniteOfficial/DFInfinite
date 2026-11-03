@@ -43,6 +43,17 @@ enum class PresentStatus {Presented,DeviceLost,Failed};
 // effects, lights, first-person, FrameProbe, UI): the device and the effect cache shared by sky and terrain.
 // Defined in world_renderer_d3d9.hpp; null for any other backend.
 struct D3D9Legacy;
+// [2026-11-01] Options > Video settings applied live (Java fbx 0x22f / ghm 0x341 / hvj 0x22e / dur 0x48, mw_engine.cpp
+// videoOptions, and the persisted userdata\gui_manager_persistence.xml at start). Every field < 0 = unchanged.
+// Enum ordinals are the Java ones: shadow quality / smoothing Low 0, Medium 1, High 2, Max 3; filtering Point 0, Linear 1,
+// Anisotropic 2; anisotropy level Low 0 (x2), Medium 1 (x4), High 2 (x8), Maximum 3 (x16).
+struct LiveVideoOptions {
+    int vsync=-1,postProcess=-1;float gamma=-1;
+    int shadows=-1,sceneryShadows=-1,characterShadows=-1,shadowQuality=-1,shadowSmoothing=-1;
+    int filtering=-1,anisotropyLevel=-1;
+    int maxParticles=-1,maxDynamicLights=-1,maxBloodstains=-1;
+    int vegetationArea=-1,vegetationDensity=-1;
+};
 
 // World passes in original frame order (terrain after sky, streamed props after terrain). Each call is one pass.
 class WorldRenderer {
@@ -93,6 +104,9 @@ public:
     // Original object clipping settings (Java VideoOptions -> RenderOptimizeChangeRequest 0x49, handler 012c7ce0 flag 2):
     // enabled, MaxRadiusToClip, ClippingMaxFunctionVal (radius/distance; 1/200 by default). DF64_OBJECT_CLIPPING=0 overrides.
     virtual void objectClipping(bool,float,float){}
+    // [2026-11-01] Options > Video (LiveVideoOptions): world-side settings (shadows, filtering, particle / light caps,
+    // vegetation). Returns a short note of what changed for the log ("" = nothing here). Default (D3D9): nothing.
+    virtual std::string videoOptions(const LiveVideoOptions&){return {};}
     // DF64_TEST_WEATHER (local preview only): cloud cover / thickness the weather module should assume (< 0 = server values).
     virtual void testWeatherSky(float,float){}
     // DF64 admin weather (admin_env.txt) is active: its cloud cover (patched into the atmosphere object) wins over DF64_TEST_WEATHER.
@@ -145,6 +159,9 @@ public:
     virtual bool readBack(uint32_t&,uint32_t&,std::vector<uint8_t>&,bool& targetIsSwapchain){targetIsSwapchain=false;return false;}
     // One-line list of subsystems this backend does not draw yet ("" = none).
     virtual std::string pendingSubsystems()const{return {};}
+    // [2026-11-01] Options > Video (LiveVideoOptions): presentation-side settings (vsync, post process, gamma). Returns a
+    // short note for the log ("" = nothing here). Default (D3D9): nothing (its present interval is fixed at device creation).
+    virtual std::string videoOptions(const LiveVideoOptions&){return {};}
     // ---- Unity mirror-only (DF64_UNITY_MIRROR_ONLY=1, 64bit\UnityClient\MIRROR_PROTOCOL.md v1.2) ----
     // Defaults = unsupported (D3D9): GameWorld then draws the world as usual. Never called when the env var is off.
     struct MirrorUi {uint32_t mode=0,width=0,height=0;std::string name;bool keyedMutex=false;uint32_t textureCount=1;};   // mode: unity_mirror::ui_mode; v1.5 textureCount (texture 1 = name + "_1")

@@ -220,6 +220,14 @@ public final class DfOceanShips {
                 for (int k = 0; k < vals.length; k++) { if (mgr == null && vals[k] instanceof dog) mgr = vals[k]; if (vals[k] instanceof feg) boats.add(vals[k]); }
             }
             if (mgr == null) { log("clearships: no boat manager on this node (jej.gcl.br(bvd.cWt) = " + (jej.gcl == null ? "no space manager" : String.valueOf(jej.gcl.br(bvd.cWt))) + ")"); return 0; }
+            // [ships 2026-11-01] the figurine ships are not objects of a guv world space (the scan found 0 of them, "0 ship(s)"): the boat
+            // manager keeps them in its own map (dog.exz, as DfPirateShips.hulls reads it) - take them from there too
+            try {
+                java.lang.reflect.Field hf = dog.class.getDeclaredField("exz"); hf.setAccessible(true);
+                Object hm = hf.get(mgr);
+                if (hm instanceof Map) for (Object o : ((Map) hm).values().toArray()) if (o instanceof feg && !boats.contains(o)) boats.add(o);
+            } catch (Throwable e) { log("clearships: boat map unreadable: " + e); }
+            log("clearships: " + boats.size() + " ship(s) known to the boat manager, radius " + (int) radius + " m");
             java.lang.reflect.Field queue = dog.class.getDeclaredField("exJ"); queue.setAccessible(true);
             java.lang.reflect.Field due = feg.class.getDeclaredField("fYE"); due.setAccessible(true);
             java.util.LinkedList q = (java.util.LinkedList) queue.get(mgr);
@@ -242,6 +250,40 @@ public final class DfOceanShips {
             log("clearships failed: " + e);
         }
         return n;
+    }
+
+    /** [ships 2026-11-01] GM test: the nearest ship of the boat manager (dog.exz) within radius sinks through the game's own destruction
+     *  (hull Health 352 to -1, as DfPirateShips.scuttle does). Returns the text for the GM. */
+    public static String sinkNearest(jis pso, float radius) { return sinkNearest(pso, radius, -1f); }
+
+    /** [ships 2026-11-01] GM test: the nearest ship's hull Health 352 to health (-1 = sink now; e.g. 120 = a few cannon hits from sinking). */
+    public static String sinkNearest(jis pso, float radius, float health) {
+        try {
+            SFVector3 me = pso.bQR() == null ? null : ((beo) pso.bQR()).bu() == null ? null : ((beo) pso.bQR()).bu().getPosition();
+            if (me == null) return "no player position";
+            Object mgr = jej.gcl.br(bvd.cWt);
+            if (!(mgr instanceof dog)) return "no boat manager on this node";
+            java.lang.reflect.Field hf = dog.class.getDeclaredField("exz"); hf.setAccessible(true);
+            feg best = null; float bd = radius * radius;
+            for (Object o : ((Map) hf.get(mgr)).values().toArray()) {
+                if (!(o instanceof feg) || ((feg) o).bu() == null) continue;
+                SFVector3 p = ((feg) o).bu().getPosition();
+                if (p == null) continue;
+                float d = (p.x - me.x) * (p.x - me.x) + (p.z - me.z) * (p.z - me.z);
+                if (d <= bd) { bd = d; best = (feg) o; }
+            }
+            if (best == null) return "no ship within " + (int) radius + " m";
+            best.aup().jt(352).cL(health);
+            if (health > 0f) {
+                log("hullhp: " + best.getGUID() + " (" + best.getResourceName() + ") hull health set to " + health + " by a GM, " + (int) Math.sqrt(bd) + " m away");
+                return best.getResourceName() + " " + (int) Math.sqrt(bd) + " m away: hull health " + (int) health;
+            }
+            log("sinkship: " + best.getGUID() + " (" + best.getResourceName() + ") sunk by a GM, " + (int) Math.sqrt(bd) + " m away");
+            return best.getResourceName() + " " + (int) Math.sqrt(bd) + " m away is sinking";
+        } catch (Throwable e) {
+            log("sinkship failed: " + e);
+            return "failed: " + e;
+        }
     }
 
     public static String report() {

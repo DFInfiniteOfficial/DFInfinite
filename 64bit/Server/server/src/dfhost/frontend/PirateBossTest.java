@@ -123,6 +123,13 @@ public final class PirateBossTest {
             if (p != null) { c.x = p[0]; c.y = p[1]; c.z = p[2]; me = p; out.println(ts() + " SERVER TP " + v(p)); hold(c, 1000); }   // the client follows the server's teleport
             verdict("!pirates test put me on the deck within " + w[1] + " s", p != null);
         }
+        else if (name.equals("bosstp")) {   // [on-ship mobs 2026-11-01] "!pirates boss tpbelow|tpsame": onto the deck level under / beside the captain
+            say(c, "!pirates boss tp" + arg, 1200);
+            float[] p = null;
+            for (String l : TesterTokenTest.lines(c, TesterTokenTest.lineMark)) { Matcher m = Pattern.compile("teleported to \\[(-?[\\d.]+), (-?[\\d.]+), (-?[\\d.]+)\\]").matcher(l); if (m.find()) p = new float[] {Float.parseFloat(m.group(1)), Float.parseFloat(m.group(2)), Float.parseFloat(m.group(3))}; }
+            if (p == null) { verdict(name + ": no deck spot", false); return; }
+            quickTp(c, p); hold(c, 1000);
+        }
         else if (name.equals("tpsaved")) quickTp(c, saved);
         else if (name.equals("mark")) { hold(c, 300); boss(c); markPb = pbLines.size(); markKzk = kzks.size(); markHp = myhp; markCap = cap; out.println(ts() + " MARK hp " + markHp + " cap " + v(markCap)); }
         else if (name.equals("waitpb")) { String[] w = split2(arg); verdict("[pb] line /" + w[0] + "/ within " + w[1] + " s", waitPb(c, w[0], Float.parseFloat(w[1])) != null); }

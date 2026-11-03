@@ -168,7 +168,17 @@ def main(out=None, report=None):
         except (ValueError, OSError, AttributeError, TypeError, ET.ParseError) as e:
             gaps.append(dict(id=fid, source=rec['source'], error=str(e)))
     actors = []
-    physics_sources = sorted((DATA / 'xml/animations').glob('*.xml')) + sorted((DATA / 'xml/special_effects').glob('*.xml'))
+    # [ships 2026-11-01] the player ship hulls (xml/prop/all/boats_playercontrolled) are dynamic bodies too: their own
+    # PhysicsInformation (LargeBoat / MediumBoat / SmallBoat + WaterTransition) was never compiled, so every hull fell back to
+    # "Character assumed" (no boat water query, no boat turn on a normal server). Only files with a boat PhysicsObjectType
+    # (the hulls; sails, wakes, rudders, chests keep their old path). Keys stay single-slash: the catalog lookup folds the
+    # original "prop//all//..." resource spelling (world_collision.hpp normalizedSource).
+    hull_sources = []
+    for p in sorted((DATA / 'xml/prop/all/boats_playercontrolled').glob('*.xml')):
+        node = parse(p).find('PhysicsInformation/PhysicsObjectType')
+        if node is not None and (node.get('Value') or '').strip().lower() in ('smallboat', 'mediumboat', 'largeboat'):
+            hull_sources.append(p)
+    physics_sources = sorted((DATA / 'xml/animations').glob('*.xml')) + sorted((DATA / 'xml/special_effects').glob('*.xml')) + hull_sources
     for p in physics_sources:
         source = p.relative_to(DATA).as_posix().lower()
         try:

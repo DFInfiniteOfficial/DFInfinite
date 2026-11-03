@@ -867,6 +867,11 @@ public final class DfUiMode {
         } catch (Throwable t) {
             dkh.c(4, "DfUiMode", "frame: " + t);
         }
+        try {
+            DfUiPerfHud.frame(now);                                   // HDRP mirror: the 3D world's FPS readout (top right)
+        } catch (Throwable t) {
+            dkh.c(4, "DfUiMode", "perf readout: " + t);
+        }
     }
 
     /** the player's position for zone rules (amh.aHN = the own character), or null */

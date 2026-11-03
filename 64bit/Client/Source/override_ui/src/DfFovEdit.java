@@ -96,6 +96,7 @@ public final class DfFovEdit implements aiw {
         }
         this.video.wV();
         DfFov.set(this.stored());
+        DfMirrorGraphics.videoApplied(this.videoEdit());   // hdrp graphics (2026-11-01): the gamma also reaches the Unity picture
     }
 
     /** Default */

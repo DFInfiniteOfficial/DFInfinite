@@ -33,8 +33,10 @@ PlatformModule::~PlatformModule(){
 }
 // 013d9160 [D] for every candidate of the sweep (static objects and bodies).
 bool PlatformModule::accept(const Body& mover,const StaticObject& o){
-    (void)mover;   // the mover's controller-subtype part (boat 8 / tank 9) is the boat fragment's sweepSkip
-    if(!detectorAccepts(o.physicsType)){++stats_.filtered;return false;}
+    // The boat part of the mover's controller-subtype filter (subtype 8) is the boat fragment's sweepSkip. Tank part
+    // (subtype 9, 0x270 controller): only the type list (the +0x128 MinObjectCollisionRadius part is the tank's own).
+    if(!detectorAccepts(o.physicsType,ext_.includeDynamics)){++stats_.filtered;return false;}
+    if(const Entry* e=ext_.driving(mover.guid);e && e->kind==kTankKind && !controllerAccepts(9,0.0f,mover.type,o.physicsType,0.0f)){++stats_.filtered;return false;}
     return true;
 }
 // A body as a collision object at its current pose: its StaticScheme spheres (the port has no DynamicScheme, see
@@ -45,7 +47,11 @@ const StaticObject* PlatformModule::object(const Body& b){
     const auto& spheres=local?*local:b.spheres;
     if(spheres.empty())return nullptr;
     auto& o=snapshot_[b.guid];
-    if(!o.shape || o.shape->spheres.size()!=spheres.size()){
+    // Rebuilt when the sphere set changed (a collision scheme swap 0x578 keeps the count: standing -> crouching is 2 -> 2).
+    const auto same=[&](){if(!o.shape || o.shape->spheres.size()!=spheres.size())return false;
+        for(size_t i=0;i<spheres.size();++i)if(o.shape->spheres[i].c!=spheres[i].c || o.shape->spheres[i].r!=spheres[i].r)return false;
+        return o.shape->boundRadius==b.boundRadius && o.shape->boundCenter==b.boundCenter;};
+    if(!same()){
         auto shape=std::make_shared<Shape>();shape->kind=scheme_kind::sphereCollection;shape->spheres=spheres;
         shape->boundCenter=b.boundCenter;shape->boundRadius=b.boundRadius;o.shape=std::move(shape);
         o.key=b.guid;o.engineGuid=b.guid;o.resourceType=-1;
@@ -57,11 +63,13 @@ const StaticObject* PlatformModule::object(const Body& b){
     return &o;
 }
 // 012e5ae0 [G]: the world sphere tree +0x14c holds the dynamic objects too; only the types that pass the detector
-// can block, so the other bodies offered here are the blocking dynamic types (boats, tanks, elevators, spawnables).
+// can block: the blocking dynamic types (boats, tanks, elevators, spawnables), and with DoDynamicVsDynamicCollision
+// (detector +4, 0x8b mask 8) every dynamic type - characters, mounts, wildlife, monsters (PvP body blocking).
 void PlatformModule::candidates(const Body& mover,const std::array<float,6>& box,const std::function<void(const StaticObject&)>& f){
     for(auto& [g,b]:ext_.sim().bodies()){
         if(g==mover.guid || g==excluded_ || !b.collisionEnabled)continue;
-        if((b.type&kDynamicTypes)!=0 && (b.type&kBlockingDynamic)==0)continue;   // never accepted by 013d9160
+        if(!detectorAccepts(b.type,ext_.includeDynamics))continue;   // never accepted by 013d9160
+        if(ext_.related(mover.guid,g))continue;                      // rider / mount, captain / hull
         const auto* o=object(b);if(!o || !overlap(o->box,box))continue;
         ++stats_.dynamicCandidates;f(*o);
     }

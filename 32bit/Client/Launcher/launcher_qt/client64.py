@@ -10,10 +10,14 @@ For a 64-bit server the launcher (always library mode - the 32-bit install folde
   2. syncs the server's 64-bit package from its /patch/ (manifest.json + manifest.sig.json, kind client64-manifest, OFFICIAL key
      only - it is all client code), core files + the chosen variant's files, into the shared content-addressed store
      (delivery.Library) and the server's play folder <library>\servers\<server>\client64\ (hard links), state64.json.
+     [1.2.1] at PLAY only the signed version fingerprint is fetched; when it names the installed manifest, a stat-only check
+     of the play folder (dfi_fast_state.json) is enough - see sync_client64.
   3. signs in through the same account API, then starts the client from the play folder as the package's signed "launch"
      block says (Client64Session: the same 272-byte lobby block as the 32-bit client, token "df64").
 """
 import ctypes
+import hashlib
+import json
 import os
 import threading
 import time
@@ -119,38 +123,153 @@ def display_env(s, modes=None):
 
 
 # =============================================================================================== the package
-def fetch_package(lib, src):
-    """(sha, manifest, files, version, launch) of src's 64-bit package; SyncError when there is none or it is not the
-    owner's signed official build."""
-    sig_raw = src.get("manifest.sig.json", 1 << 20, missing_ok=True)
-    data = src.get("manifest.json", D.MAX_MANIFEST, missing_ok=True)
+def fetch_package(lib, src, known=None):
+    r"""(sha, manifest, files, version, launch) of src's 64-bit package; SyncError when there is none or it is not the
+    owner's signed official build. [1.2.1] known = a verified version fingerprint ({"version", "manifest_sha256"}): when the
+    library already holds exactly those manifest bytes (bases\x64-<sha>.json, SHA-256 checked), they are used without
+    downloading the manifest again - the official signature on the fingerprint vouches for them."""
+    data = None
+    if known:
+        try:
+            with open(os.path.join(lib.root, "bases", "x64-%s.json" % known["manifest_sha256"]), "rb") as f:
+                data = f.read()
+        except OSError:
+            data = None
+        if data is not None and hashlib.sha256(data).hexdigest() != known["manifest_sha256"]:
+            data = None
+    if data is not None:
+        try:
+            m = DC.parse_json_bytes(data, "the 64-bit client list")
+            if str(m.get("version", "")) != known["version"]:
+                raise DC.Refused("the cached manifest's version is not the fingerprint's")
+            files = DC.check_base_manifest(m)
+            launch = C.check_launch(m, files)
+            version = known["version"]
+        except DC.Refused as ex:
+            core.log.info("64-bit: cached manifest not usable (%s) - downloading it", ex)
+            data = None
     if data is None:
-        raise D.SyncError("%s publishes no 64-bit client (no patch root)" % src.name, "offline")
-    if sig_raw is None:
-        raise D.SyncError("REFUSED: the 64-bit client offered by %s is not signed" % src.name, "refused")
-    try:
-        sig = DC.parse_json_bytes(sig_raw, "the official signature")
-        version = DC.verify_signed(data, sig, C.KIND)                 # the OFFICIAL key only, never a server's own key
-        m = DC.parse_json_bytes(data, "the 64-bit client list")
-        files = DC.check_base_manifest(m)
-        launch = C.check_launch(m, files)
-    except DC.Refused as ex:
-        raise D.SyncError("REFUSED: the 64-bit client offered by %s is not the official signed build: %s" % (src.name, ex),
-                          "refused")
-    sha = __import__("hashlib").sha256(data).hexdigest()
+        sig_raw = src.get("manifest.sig.json", 1 << 20, missing_ok=True)
+        data = src.get("manifest.json", D.MAX_MANIFEST, missing_ok=True)
+        if data is None:
+            raise D.SyncError("%s publishes no 64-bit client (no patch root)" % src.name, "offline")
+        if sig_raw is None:
+            raise D.SyncError("REFUSED: the 64-bit client offered by %s is not signed" % src.name, "refused")
+        try:
+            sig = DC.parse_json_bytes(sig_raw, "the official signature")
+            version = DC.verify_signed(data, sig, C.KIND)                 # the OFFICIAL key only, never a server's own key
+            m = DC.parse_json_bytes(data, "the 64-bit client list")
+            files = DC.check_base_manifest(m)
+            launch = C.check_launch(m, files)
+        except DC.Refused as ex:
+            raise D.SyncError("REFUSED: the 64-bit client offered by %s is not the official signed build: %s" % (src.name, ex),
+                              "refused")
+    sha = hashlib.sha256(data).hexdigest()
     lib.base_packs[sha] = m.get("packs")
     cached = os.path.join(lib.root, "bases", "x64-%s.json" % sha)
     if not os.path.isfile(cached):
-        with open(cached, "wb") as f:
+        with open(cached + ".tmp", "wb") as f:
             f.write(data)
+        os.replace(cached + ".tmp", cached)
     return sha, m, files, version, launch
+
+
+# ---------------------------------------------------------------------------------------------- [1.2.1] fast up-to-date check
+FAST = "dfi_fast_state.json"     # in the play folder: the installed fingerprint + (size, mtime) of every package file
+FAST_FORMAT = 1
+
+
+def fetch_fingerprint(src):
+    """{"version", "manifest_sha256"} from src's signed version fingerprint (history/manifest_fingerprint.json, < 1 KB);
+    None when the server publishes none (an older publisher: the full check as before). SyncError "refused" when one is
+    there but is not exactly what the OFFICIAL key signed - never silently ignored."""
+    data = src.get(C.FP_FILE, C.MAX_FP, missing_ok=True)
+    if data is None:
+        return None
+    sig_raw = src.get(C.FP_SIG, 1 << 16, missing_ok=True)
+    try:
+        if sig_raw is None:
+            raise DC.Refused("it is not signed")
+        return C.check_fingerprint(data, DC.parse_json_bytes(sig_raw, "the fingerprint signature"))
+    except DC.Refused as ex:
+        raise D.SyncError("REFUSED: the 64-bit version fingerprint offered by %s is not the official signed one: %s"
+                          % (src.name, ex), "refused")
+
+
+def scan_stats(play):
+    """{rel: (size, mtime_ns)} of every regular file under play. One directory listing per folder and no per-file system
+    call: on Windows the size and time come with the listing (FindFirstFile data). Links / junctions are neither followed
+    nor listed (a package file behind one counts as changed; the sync then refuses to write through it)."""
+    out = {}
+    stack = [(play, "")]
+    while stack:
+        d, pre = stack.pop()
+        try:
+            it = os.scandir(d)
+        except OSError:
+            continue
+        with it:
+            for e in it:
+                try:
+                    if e.is_symlink() or getattr(e, "is_junction", lambda: False)():
+                        continue
+                    if e.is_dir(follow_symlinks=False):
+                        stack.append((e.path, pre + e.name + "/"))
+                    elif e.is_file(follow_symlinks=False):
+                        st = e.stat(follow_symlinks=False)
+                        out[pre + e.name] = (st.st_size, st.st_mtime_ns)
+                except OSError:
+                    continue
+    return out
+
+
+def load_fast(play, variant):
+    """The play folder's fast state when it is usable for this variant, else None."""
+    st = D.load_json(os.path.join(play, FAST))
+    if not isinstance(st, dict) or st.get("format") != FAST_FORMAT or st.get("variant") != variant:
+        return None
+    fp, files, launch = st.get("fingerprint"), st.get("files"), st.get("launch")
+    if not isinstance(fp, dict) or not isinstance(files, dict) or not files or not isinstance(launch, dict) or \
+            variant not in (launch.get("variants") or {}):
+        return None
+    return st
+
+
+def _same(v, got):
+    return got is not None and isinstance(v, list) and len(v) == 2 and got[0] == v[0] and got[1] == v[1]
+
+
+def changed_files(fast, stats):
+    """Package files whose size / time differ from the snapshot (missing ones included)."""
+    return [rel for rel, v in fast["files"].items() if not _same(v, stats.get(rel))]
+
+
+def save_fast(play, version, sha, variant, launch, rels, stats=None):
+    """Atomic write of the fast state after a good install / update / verify (stats = a fresh scan_stats, else scanned)."""
+    stats = scan_stats(play) if stats is None else stats
+    obj = {"format": FAST_FORMAT, "fingerprint": {"version": version, "manifest_sha256": sha}, "variant": variant,
+           "launch": launch, "saved": int(time.time()),
+           "files": dict((rel, list(stats[rel]) if rel in stats else None) for rel in rels)}
+    path = os.path.join(play, FAST)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, separators=(",", ":"))
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+
+def drop_fast(play):
+    try:
+        os.remove(os.path.join(play, FAST))
+    except OSError:
+        pass
 
 
 def play_dir(s, addr):
     r"""(state folder, play folder). The play folder is SHORT (<library>\x64\<10 hex>): the package's deepest files
     (data\dev\dfdata\classes\...$...class, 168 characters) must stay under Windows' 260-character limit, which a folder
     named after the server inside the user profile already breaks (e2e 2026-10-30)."""
-    import hashlib
     key = D.server_id("%s:%d" % (addr.host, addr.game_port))
     sdir = os.path.join(D.library_dir(s), "servers", key)
     return sdir, os.path.join(D.library_dir(s), "x64", hashlib.sha256(key.encode("utf-8")).hexdigest()[:10])
@@ -162,37 +281,101 @@ def too_long(play, files):
     return [rel for rel in files if n + len(rel) > MAX_PATH]
 
 
-def sync_client64(s, addr, variant, progress_cb=None, cancel=None, verify=False, req=None):
-    """Bring this server's 64-bit play folder to the package it publishes (core + variant). Installs it on the first PLAY."""
+def _result(play, variant, launch, version, sha, **kw):
+    r = {"play": play, "client_type": "x64", "variant": variant, "launch": launch, "base_version": version, "base_sha": sha,
+         "content_version": "", "partial": 0, "downloaded": 0, "linked": 0, "copied": 0, "removed": 0, "gc_files": 0,
+         "gc_bytes": 0, "fast": False, "rehashed": 0, "repaired": 0}
+    r.update(kw)
+    return r
+
+
+def sync_client64(s, addr, variant, progress_cb=None, cancel=None, verify=False, req=None, expect_sha=""):
+    """Bring this server's 64-bit play folder to the package it publishes (core + variant). Installs it on the first PLAY.
+    [1.2.1] FAST CHECK (update speed only, not anti-cheat; the signatures stay strict):
+      1. fetch only the signed version fingerprint (fetch_fingerprint); none = the full check exactly as before 1.2.1.
+      2. it names the manifest this play folder was last synced to (dfi_fast_state.json) -> stat-only check of every
+         package file against the saved (size, mtime); all equal = ready, nothing else is read or downloaded.
+      3. some differ -> only those are hashed; wrong / missing ones are repaired (the manifest comes from the library's
+         copy when the fingerprint names it, else from the server).
+      4. another fingerprint -> the full manifest, but files unchanged on disk since the last sync and listed with the
+         same SHA-256 are taken as they are: only changed / added files are fetched, obsolete ones removed as before.
+    verify=True (UPDATE / Settings > Repair / a broken start) = the full hash check of every file, as before.
+    expect_sha = the manifest SHA-256 the server's /api/status names: a fingerprint naming another one is stale (ignored)."""
+    t0 = time.time()
     lib = D.Library(D.library_dir(s))
     prog = D.Progress(progress_cb)
     prog.set("checking %s" % addr.host)
+    sdir, play = play_dir(s, addr)
     src = D.server_source(addr, "patch/")
     try:
-        sha, _m, files, version, launch = fetch_package(lib, src)
+        fp = None if verify else fetch_fingerprint(src)
+        if fp and expect_sha and fp["manifest_sha256"] != expect_sha:
+            core.log.info("64-bit: the fingerprint names manifest %s, the server runs %s - full check", fp["manifest_sha256"][:12],
+                          expect_sha[:12])
+            fp = None
+        fast = load_fast(play, variant) if fp else None
+        stats = scan_stats(play) if fast else None
+        same_fp = bool(fast) and fast["fingerprint"] == fp
+        if same_fp and not changed_files(fast, stats):
+            core.log.info("64-bit: %s is up to date (fingerprint %s, %d files stat-checked in %.2f s)", fp["version"],
+                          fp["manifest_sha256"][:12], len(fast["files"]), time.time() - t0)
+            prog.set("done")
+            return _result(play, variant, fast["launch"], fp["version"], fp["manifest_sha256"], fast=True,
+                           seconds=time.time() - t0)
+        sha, _m, files, version, launch = fetch_package(lib, src, known=fp if same_fp else None)
         if variant not in launch["variants"]:
             raise D.SyncError("%s does not offer the %s client" % (src.name, C.TITLES.get(variant, variant)), "mismatch")
         want = dict((rel, e) for rel, e in C.files_for(files, launch, variant).items() if not PL.is_user_file(rel))
-        long_paths = too_long(play_dir(s, addr)[1], want)          # before any download
+        long_paths = too_long(play, want)          # before any download
         if long_paths:
             raise D.SyncError("The library folder %s is too deep for the 64-bit client: %d game file(s) would get paths "
                               "longer than Windows allows (%d characters), e.g. %s. Choose a shorter library folder in "
                               "Settings." % (D.library_dir(s), len(long_paths), MAX_PATH + 1, long_paths[0][:80]), "refused")
+        old = D.load_json(os.path.join(sdir, STATE)) or {}
+        old_files = old.get("files") or {}
+        # [1.2.1] files unchanged on disk since the last good sync (fast state consistent with state64.json, same SHA-256)
+        trusted, rehash = set(), []
+        if fast and fast["fingerprint"].get("manifest_sha256") == old.get("base_sha") and old.get("variant") == variant:
+            snap = fast["files"]
+            for rel, e in want.items():
+                if old_files.get(rel) != e["sha256"] or rel not in snap:
+                    continue
+                if _same(snap[rel], stats.get(rel)):
+                    trusted.add(rel)
+                else:
+                    rehash.append(rel)
+        bad = set()
+        if rehash:                                  # stat changed: hash only these; a wrong one is repaired
+            prog.set("checking %d changed file(s)" % len(rehash), files_total=len(rehash))
+            for rel in rehash:
+                t = os.path.join(play, *rel.split("/"))
+                try:
+                    good = not D._is_link(t) and os.path.isfile(t) and os.path.getsize(t) == want[rel]["size"] and \
+                        D._sha_file(t) == want[rel]["sha256"]
+                except OSError:
+                    good = False
+                if good:
+                    trusted.add(rel)
+                else:
+                    bad.add(rel)
+                    core.log.warning("64-bit: %s is damaged or missing - repairing it", rel[:160])
+                prog.file_done()
         wanted = {}
         for rel, e in want.items():
-            wanted.setdefault(e["sha256"], (e["size"], rel, [(src, "files/" + rel)], None))
+            if rel not in trusted:
+                wanted.setdefault(e["sha256"], (e["size"], rel, [(src, "files/" + rel)], None))
         if verify:
             D.verify_store(lib, wanted, prog, cancel)
+        elif bad:                                   # a damaged hard-linked file IS its store object: check that too
+            D.verify_store(lib, dict((want[rel]["sha256"], wanted[want[rel]["sha256"]]) for rel in bad), prog, cancel)
         downloaded = D.download_missing(lib, wanted, prog, cancel, packs=(D.pack_index(lib, sha, [src]), [src]))
     finally:
         src.close()
-    sdir, play = play_dir(s, addr)
     os.makedirs(sdir, exist_ok=True)
     os.makedirs(play, exist_ok=True)
     if D._is_link(play) or D._is_link(sdir):
         raise D.SyncError("the play folder must not be a link / junction: %s" % play, "refused")
-    old = D.load_json(os.path.join(sdir, STATE)) or {}
-    old_files = old.get("files") or {}
+    drop_fast(play)                                 # rewritten below once the folder is complete again
     eff = dict((rel, e["sha256"]) for rel, e in want.items())
     prog.set("assembling the game folder", files_total=len(eff))
     checked = set()
@@ -200,9 +383,12 @@ def sync_client64(s, addr, variant, progress_cb=None, cancel=None, verify=False,
     for rel, h in sorted(eff.items()):
         if cancel is not None and cancel.is_set():
             raise D.SyncError("cancelled", "cancelled")
+        if rel in trusted:
+            prog.file_done()
+            continue
         t = D.safe_target(play, rel, checked)
         ok = False
-        if old_files.get(rel) == h:
+        if old_files.get(rel) == h and rel not in bad:
             try:
                 ok = os.lstat(t).st_size == os.stat(lib.obj(h)).st_size
                 if ok and verify:
@@ -227,12 +413,12 @@ def sync_client64(s, addr, variant, progress_cb=None, cancel=None, verify=False,
     D.save_json(os.path.join(sdir, STATE), {"server": "%s:%d" % (addr.host, addr.game_port), "files": eff, "base_sha": sha,
                                             "base_version": version, "variant": variant, "launch": launch,
                                             "synced": int(time.time())})
+    save_fast(play, version, sha, variant, launch, eff)
     prog.set("cleaning up")
     gcn, gcb = lib.gc(lib.referenced())
     prog.set("done")
-    return {"play": play, "client_type": "x64", "variant": variant, "launch": launch, "base_version": version, "base_sha": sha,
-            "content_version": "", "partial": 0, "downloaded": downloaded, "linked": linked, "copied": copied,
-            "removed": removed, "gc_files": gcn, "gc_bytes": gcb}
+    return _result(play, variant, launch, version, sha, downloaded=downloaded, linked=linked, copied=copied, removed=removed,
+                   gc_files=gcn, gc_bytes=gcb, rehashed=len(rehash), repaired=len(bad), seconds=time.time() - t0)
 
 
 # =============================================================================================== launching

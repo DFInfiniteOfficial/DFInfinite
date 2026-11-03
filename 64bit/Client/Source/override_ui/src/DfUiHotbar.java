@@ -13,6 +13,10 @@
 // DfUiBarSettings (bars, shape, size, sets, lock, sound, key labels, cooldown seconds, weapon draw, keys, every slot),
 // which drives this window through the setters below. Bars / size / sound left the strip for that window. New keys:
 // KeyLabels, CdSeconds, WeaponDraw, ParryToggle (DfUiBarPrefs); AbOpen, AbFilter, HelpSeen (the settings window's list and help card).
+// Hotbar Autocollapse (2026-11-01): the Options checkbox "Hotbar Autocollapse" (acs HotbarAutocollapse, bAJ.sO(); the jar's
+// kvy.chc collapsed its grid in game mode) drives this bar again: with it on, game mode (mouse-look, !bcs.IY()) shows bar 1
+// only and UI mode shows every bar. A bar in the lower half of the screen keeps its bottom edge (it grows upwards); the
+// shift is saved as CollapseShift so the saved position is turned back into the full bar's position on the next load.
 import java.util.LinkedList;
 import spenefett.gui.framework.components.SFComponentText$ALIGNMENT_X;
 import spenefett.gui.framework.components.SFComponentText$ALIGNMENT_Y;
@@ -77,6 +81,10 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
     private boolean followPending;
     private final hcz onBind = new hcz() { public void w() { DfUiHotbar.this.toggleBind(); } };
     private final hcz onGear = new hcz() { public void w() { DfUiBarSettings.open(DfUiHotbar.this.cM(), -1); } };
+    private final hcz onCollapse = new hcz() { public void w() { DfUiHotbar.this.applyCollapse(); } };
+    /** [autocollapse] the last layout showed bar 1 only; px the window was moved down for it (bottom-anchored) */
+    private boolean laidCollapsed;
+    private int collapseShift;
 
     public DfUiHotbar(bcs bcs2, String name, SFPoint pos, hcz close) {
         super(bcs2, name, pos, frameSize(bcs2.byC, 1, 10, 32), bcs2.byC, new coz(close), new pi(true), new ahq(true), new kwl(true));
@@ -147,7 +155,9 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
 
     /** place the strip controls, the background and the grid for the current settings */
     private void layout() {
-        SFSize content = contentSize(this.bars, this.wrap, this.slotSize);
+        this.laidCollapsed = this.collapsedNow();
+        int nBars = this.shownBars();
+        SFSize content = contentSize(nBars, this.wrap, this.slotSize);
         this.hc.e(content);
         this.bgL.e(new SFSize(8, content.H));
         this.bgM.e(new SFSize(content.W - 16, content.H));
@@ -166,16 +176,59 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
         if (this.grid != null) {
             this.grid.remove();
         }
-        int[] shown = new int[this.bars];
-        for (int i = 0; i < this.bars; i++) shown[i] = this.cols[i];
-        this.grid = new hlw(this.cM(), null, new SFPoint(DfUiHotbarLayout.gridLeft(this.bars, this.wrap, this.slotSize),
-                DfUiHotbarLayout.gridTop(this.bars, this.wrap, this.slotSize)), shown, this.slotSize, this.wrap, this.locked);
+        int[] shown = new int[nBars];
+        for (int i = 0; i < nBars; i++) shown[i] = this.cols[i];
+        this.grid = new hlw(this.cM(), null, new SFPoint(DfUiHotbarLayout.gridLeft(nBars, this.wrap, this.slotSize),
+                DfUiHotbarLayout.gridTop(nBars, this.wrap, this.slotSize)), shown, this.slotSize, this.wrap, this.locked);
         this.hc.c(this.grid);
         this.grip.x(new SFPoint(content.W - DfUiHotbarLayout.GRIP, content.H - DfUiHotbarLayout.GRIP));
         this.grip.ht(this.locked);
         this.btnLock.a(this.locked ? ICO_LOCK : ICO_UNLOCK);
         this.e(content.h(this.fjj.ggb.iWk.Tl.bIy()));
         this.refreshStrip();
+    }
+
+    // ---- Hotbar Autocollapse ----------------------------------------------------------------------------------------
+
+    /** the Options checkbox is on and the game is in game mode (mouse-look): bar 1 only */
+    private boolean collapsedNow() {
+        try {
+            return this.bars > 1 && !this.cM().IY() && this.cM().bAJ.sO().getValue();
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    private int shownBars() {
+        return this.laidCollapsed ? 1 : this.bars;
+    }
+
+    /** game / UI mode or the checkbox changed: re-lay the bar out if what it shows changes */
+    final void applyCollapse() {
+        if (!this.Initialized || this.collapsedNow() == this.laidCollapsed) return;
+        int oldH = this.getHeight();
+        this.rebuild();
+        this.anchor(oldH);
+    }
+
+    /** after a collapse / expand from height oldH: a bar in the lower half of the screen keeps its bottom edge */
+    private void anchor(int oldH) {
+        int d = oldH - this.getHeight();
+        if (d == 0) {
+            if (!this.laidCollapsed) this.collapseShift = 0;
+            return;
+        }
+        boolean bottom = false;
+        try {
+            bottom = this.aFX().Y + oldH / 2 > this.cM().iqK.getHeight() / 2;
+        } catch (Throwable t) {
+        }
+        if (bottom) {
+            this.x(new SFPoint(this.aFX().X, Math.max(0, this.aFX().Y + d)));
+            this.collapseShift = this.laidCollapsed ? this.collapseShift + d : 0;
+        } else {
+            this.collapseShift = 0;
+        }
     }
 
     private void rebuild() {
@@ -442,6 +495,7 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
         boolean cdSeconds = p.persist("CdSeconds", DfUiBarPrefs.cdSeconds);
         boolean weaponDraw = p.persist("WeaponDraw", DfUiBarPrefs.weaponDraw);
         boolean parryToggle = p.persist("ParryToggle", DfUiBarPrefs.parryToggle);   // 2026-10-23: Parry Hold (false) / Toggle; absent = Hold
+        int shift = p.persist("CollapseShift", this.collapseShift);   // [autocollapse] px the saved position is moved down
         // Action Bar Settings, Spells & skills list (ui_overhaul.md 5i): open groups and the All / Spells / Skills filter
         // ("" = every group closed; guarded so the bar's own keys are never lost over it)
         try {
@@ -468,6 +522,16 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
             this.slotSize = DfUiHotbarLayout.snapSlot(this.slotSize);   // 32..64 in 4 px steps (old files: 32/40/48)
             this.wrap = DfUiHotbarLayout.wrap(this.wrap);
             boolean changed = bars0 != this.bars || size0 != this.slotSize || wrap0 != this.wrap || locked0 != this.locked || c0 != this.cols[0] || c1 != this.cols[1] || c2 != this.cols[2];
+            // [autocollapse] the saved position belongs to a collapsed, bottom-anchored bar: back to the full bar's spot,
+            // then collapse again from there if the game is in game mode now
+            if (shift != 0) {
+                try {
+                    this.x(new SFPoint(this.aFX().X, Math.max(0, this.aFX().Y - shift)));
+                } catch (Throwable t) {
+                }
+            }
+            this.collapseShift = 0;
+            int fullH = contentSize(this.bars, this.wrap, this.slotSize).h(this.fjj.ggb.iWk.Tl.bIy()).H;
             // [fix 2026-10-21 18:40] always re-apply our own size: the frame's saved Size (read before this inner
             // scope) still holds the OLD vertical hotbar's 80x445, which clipped the new bar to one slot.
             if (this.Initialized) {
@@ -475,6 +539,7 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
             } else {
                 this.layout();
             }
+            if (this.laidCollapsed) this.anchor(fullH);
             return changed;
         }
         return false;
@@ -487,8 +552,17 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
         this.Initialized = true;
         active = this;
         this.cN().aHP.lAA.gO().a(true, this.onSetChanged);
+        try {
+            this.cM().IW().a(true, this.onCollapse);              // [autocollapse] game / UI mode switches
+            this.cM().bAJ.sO().gO().a(true, this.onCollapse);     // the Options checkbox
+        } catch (Throwable t) {
+            dkh.c(4, "DfUiHotbar", "autocollapse listeners: " + t);
+        }
         this.cols[0] = this.cN().aHP.lAA.getValue();
+        boolean wasCollapsed = this.laidCollapsed;
+        int oldH = this.getHeight();
         this.rebuild();
+        if (wasCollapsed != this.laidCollapsed) this.anchor(oldH);
     }
 
     @Override
@@ -503,6 +577,11 @@ implements djv, DfUiGripTarget, DfUiBindTarget {
             this.fvt.JP.aun().a(false, this.statusTick);
         }
         this.cN().aHP.lAA.gO().a(false, this.onSetChanged);
+        try {
+            this.cM().IW().a(false, this.onCollapse);
+            this.cM().bAJ.sO().gO().a(false, this.onCollapse);
+        } catch (Throwable t) {
+        }
         if (this.followPending) {
             this.followPending = false;
             this.fvt.JP.aun().a(false, this.followTick);

@@ -44,6 +44,7 @@ extends heo {
         super.G();
         if (this.fgo != null && DfUiQuick.shiftClick(this)) return;   // [bank tabs] shift+click: quick-move to the other open inventory
         if (this.fvt.btn() && this.fgo != null) {
+            if (DfUiEnchant.takeDoubleClick(this)) return;   // [enchanting window] onto the enchanting window's list
             if (DfUiAuction.takeDoubleClick(this)) return;   // [auction house] into the sell box
             if (DfUiQuick.lootDoubleClick(this)) return;     // [bank tabs] double-click in a loot window: into the backpack
             if (this.hWb.kT()) {

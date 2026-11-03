@@ -58,11 +58,11 @@ final class RequestService {
     }
     static final long PROBE_WAIT_MS = Long.getLong("dfhost.staticWorld.probeWaitMs",
             NativeServices.OWN_NODE >= 300 && NativeServices.OWN_NODE < 400 ? 1000L : 0L).longValue();   // blocking only on a GL (rare player teleports)
-    int lineOccluded = 0, probeStatic = 0, losOccluded = 0;
+    int lineOccluded = 0, probeStatic = 0, losOccluded = 0, hullOccluded = 0, hullReach = 0;
     private int typedLogged = 0;
     static final int TYPED_LOG = Integer.getInteger("dfhost.services.typedLog", 60).intValue();   // [area spells 2026-10-22] how many typed answers are logged
     private void typedLog(String what) { if (typedLogged < TYPED_LOG) { typedLogged++; NativeServices.log("services: typed answer " + what); } }
-    String typedReport() { return "typed answers: parking=" + parking + " rayCasts=" + rayCasts + " discQueries=" + discQueries + " (with hits " + discHits + (DISC_VERBOSE ? ", sector " + discSector + ", rayFan " + discRayFan : "") + ") lineQueries=" + lineQueries + " (stopped by static " + lineOccluded + ") groundProbesOnStatic=" + probeStatic + " losBlockedByStatic=" + losOccluded + " receipts=" + receipts + " fireAndForget=" + fireAndForget + (MELEE_FAITHFUL ? " collisionSwaps=" + collisionSwaps : "") + " | " + areaReport() + (los != null ? " | " + los.report() : "") + (disc != null ? " | " + disc.report() : ""); }
+    String typedReport() { return "typed answers: parking=" + parking + " rayCasts=" + rayCasts + " discQueries=" + discQueries + " (with hits " + discHits + (DISC_VERBOSE ? ", sector " + discSector + ", rayFan " + discRayFan : "") + ") lineQueries=" + lineQueries + " (stopped by static " + lineOccluded + ") groundProbesOnStatic=" + probeStatic + " losBlockedByStatic=" + losOccluded + " pirateHull(lines " + hullOccluded + ", reach " + hullReach + ")" + " receipts=" + receipts + " fireAndForget=" + fireAndForget + (MELEE_FAITHFUL ? " collisionSwaps=" + collisionSwaps : "") + " | " + areaReport() + (los != null ? " | " + los.report() : "") + (disc != null ? " | " + disc.report() : ""); }
 
     // [audit3 W2-C 2026-10-27, closes L4-04] melee disc (2821) answer path, chosen per JVM:
     //   -Ddfhost.disc.rayFan=false (default): the 32-bit server's sensor-index sector test, restored verbatim from main's
@@ -179,6 +179,13 @@ final class RequestService {
                 float wallT = len;
                 dfhost.terrain.StaticWorld.Hit wall = Ground.STATIC ? Ground.staticRay(o.x, o.y + LINE_EYE, o.z, d[0], d[1], d[2], len, 0L) : null;
                 if (wall != null) { wallT = wall.t; lineOccluded++; }
+                // [on-ship mobs 2026-11-01] a pirate hull's decks / walls cut the target line like a wall (spells and target harvesters
+                // of players and monsters alike: nobody targets through the hull or the deck between two levels); upward / downward
+                // placement probes are left alone
+                if (d[1] > -0.5f && d[1] < 0.9f) {
+                    float hh = PirateDecks.hullHit(o.x, o.y + LINE_EYE, o.z, o.x + d[0] * len, o.y + LINE_EYE + d[1] * len, o.z + d[2] * len, 0.3f);
+                    if (!Float.isNaN(hh) && hh < wallT) { wallT = hh; lineOccluded++; hullOccluded++; }
+                }
                 // [area spells 2026-10-22] the target harvesters (bpl multi / fhk single, erN = 4) also take the WORLD as a
                 // target: gea.e accepts an entry whose owner is bvd.cVR (= RESERVED_GUID) with a ResourceType > 0, and the
                 // harvester then targets the point (aau = cZl). Ground-target spells (Volcano, Ice Storm, Death Fog, Impale,
@@ -194,10 +201,18 @@ final class RequestService {
                     if (groundT < wallT) wallT = groundT;
                 }
                 java.util.List<Object[]> hits = new java.util.ArrayList<Object[]>();
+                // [deployables 2026-11-01] the second placement probe (gun: 3 m straight up from the chosen spot + 0.25 m) cancels
+                // silently on an EMPTY answer and accepts only r_Fauna entries: natively the deploying character's own body is on
+                // that line. Keep the own object space for short upward lines so the character is returned.
+                // [city conquest 2026-11-01] the siege stone placement (jul.handleLineContainmentResponse: 10 m straight up from the
+                // ground spot + 0.25 m) is the same kind of probe: it accepts only r_Fauna / r_Dynamic Clan Bindstones entries and says
+                // "no suitable placement found" on an empty answer, so it gets the character too (exact length, jul.jRE = 10).
+                boolean upClear = d[1] > 0.9f && (len <= PLACE_MAX_LEN || Math.abs(len - SIEGE_UP_LEN) < 0.01f);
                 for (SensorService.Obj ob : s.sensors.objectsWithin(mx, my, mz, len * 0.5f + 2.0f)) {
-                    if (ada != null && ob.owner != null && ada.getObjectSpaceGUID() == ob.owner.getObjectSpaceGUID() && ada.getNodeID() == ob.owner.getNodeID()) continue;
+                    if (!upClear && ada != null && ob.owner != null && ada.getObjectSpaceGUID() == ob.owner.getObjectSpaceGUID() && ada.getNodeID() == ob.owner.getNodeID()) continue;
                     float vx = ob.x - o.x, vy = ob.y - o.y, vz = ob.z - o.z;
                     float t = vx * d[0] + vy * d[1] + vz * d[2];
+                    if (upClear && t < 0 && t > -2.0f) t = 0;   // [deployables] a ~2 m body standing on the line's start
                     if (t < 0 || t > len || t > wallT) continue;
                     float px = o.x + d[0] * t, py = o.y + d[1] * t, pz = o.z + d[2] * t;
                     float ex = ob.x - px, ey = ob.y - py, ez = ob.z - pz;
@@ -219,6 +234,19 @@ final class RequestService {
                 });
                 boolean world = worldTarget && groundT <= len;
                 if (world) { lineGround++; hits.add(new Object[] {Float.valueOf(groundT), null, new SFVector3(o.x + d[0] * groundT, o.y + d[1] * groundT, o.z + d[2] * groundT)}); }
+                // [deployables 2026-11-01] the placement probe (axc.O: track flags, camp fire, strongboxes - erM 2 / erN 2, start =
+                // feet + 0.5 m, straight down, 0.75 m) picks the nearest r_Terrain entry (lft.laC) as the spot; without a world
+                // entry every placement said "could not find suitable placement". Short downward lines now also get the ground
+                // (navmesh / terrain / static floors, like the teleport probe) when it lies on the line, with PLACE_SLACK under it
+                // for terrain / mesh height differences.
+                if (!world && d[1] < -0.9f && len <= PLACE_MAX_LEN) {
+                    float hy = Ground.heightAt(o.x, o.z, o.y, len + PLACE_SLACK, Ground.STATIC ? o.y : Float.NaN);
+                    if (!Float.isNaN(hy) && hy <= o.y && hy >= o.y - len - PLACE_SLACK) {
+                        float t = Math.min(len, o.y - hy);
+                        lineGround++; placeProbes++;
+                        hits.add(new Object[] {Float.valueOf(t), null, new SFVector3(o.x, hy, o.z)});
+                    }
+                }
                 int k = hits.size();
                 SFGUID[] eng = new SFGUID[k], own = new SFGUID[k];
                 SFVector3[] pos = new SFVector3[k];
@@ -353,6 +381,7 @@ final class RequestService {
                     float hn = (float) Math.sqrt(dx * dx + dz * dz);
                     float hx = hn > 1e-6f ? dx / hn : 0, hz = hn > 1e-6f ? dz / hn : 1;
                     if (n > 1e-3f && (vx * hx + vz * hz) / n < cosArc) continue;
+                    if (PirateDecks.bodiesBlocked(o.x, o.y, o.z, ob.x, ob.y, ob.z)) { hullReach++; continue; }   // [on-ship mobs] melee never through a deck / hull wall
                     eng.add(ob.engine); own.add(ob.owner != null ? ob.owner : ob.engine); pos.add(ob.pos()); types.add(ob.type);
                     if (max > 0 && eng.size() >= max) break;
                 }
@@ -366,7 +395,7 @@ final class RequestService {
             Refl.set(r, "ResourceTypes", rt);
             Refl.set(r, "cKu", hl);
             discQueries++; if (k > 0) discHits++; typedLog("2821 disc query at " + p + " reach " + reach + " -> " + k + " target(s)" + (k > 0 ? " first " + eng.get(0) + " type " + rt[0] : ""));
-            discSector++; discLog("disc[sector] at " + p + " reach " + reach + " -> " + k + " target(s)" + (k > 0 ? " first " + eng.get(0) + " type " + rt[0] : ""));
+            discSector++; discLog("disc[sector] at " + p + " reach " + reach + " -> " + k + " target(s)" + (k > 0 ? " first " + eng.get(0) + " type " + rt[0] : "") + (k > 1 ? " types " + java.util.Arrays.toString(rt) : ""));
             st.answered++;
             s.sendResponse(r);
             return true;
@@ -410,6 +439,7 @@ final class RequestService {
                     long key = ((long) own.getObjectSpaceGUID() << 32) ^ (own.getObjectGUID() & 0xffffffffL);
                     if (owners.contains(key)) continue;
                     if (reach && !reachable(o.x, o.y, o.z, ob)) { blocked++; continue; }
+                    if (PirateDecks.bodiesBlocked(o.x, o.y, o.z, ob.x, ob.y, ob.z)) { blocked++; hullReach++; continue; }   // [on-ship mobs] not through a deck / hull wall
                     owners.add(key);
                     found.add(ob);
                 }
@@ -530,7 +560,11 @@ final class RequestService {
     /** Resource type answered for a terrain / static-geometry hit (r_Terrain in resourcetree.xml). The Java rejects a hit
      *  with ResourceType <= 0 ("notifyTargetObjectsFound() ResourceType 0 is invalid") and filters by target group. */
     static final int GROUND_RESOURCE_TYPE = Integer.getInteger("dfhost.groundResourceType", 103404).intValue();
-    int sphereQueries = 0, sphereHits = 0, sphereBlocked = 0, lineGround = 0;
+    int sphereQueries = 0, sphereHits = 0, sphereBlocked = 0, lineGround = 0, placeProbes = 0;
+    /** [deployables 2026-11-01] downward placement probes: longest line treated as one, and how far below its end the ground may be. */
+    static final float PLACE_MAX_LEN = 5f, PLACE_SLACK = 1.5f;
+    /** [city conquest 2026-11-01] length of the siege stone's upward clearance probe (jul.jRE). */
+    static final float SIEGE_UP_LEN = 10f;
 
     /** [faithful melee] hit location of a 2818 line answer: the entry point on the body (the line's closest point to the body, moved back
      *  along the line by the body radius) seen from the target (0132ddc0 calls 012efac0 with the scheme hit point). */

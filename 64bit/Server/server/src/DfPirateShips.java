@@ -213,6 +213,7 @@ public final class DfPirateShips {
         DfPirateBoss.Boss boss;   // [pirate boss 2026-10-31] the captain's boss behaviour (DfPirateBoss)
         boolean test, testCrew;   // [GM test ship 2026-10-31] !pirates test: stopped without the hull gate; crew only with "crew"
         jis testGm; double testT; // the GM to put on her deck once the captain is aboard (or testT + 20 s)
+        double nextParts; float[][] parts;   // [on-ship mobs 2026-11-01] keep-out boxes of her parts (helm, masts, cannons) for the crew
         Pirate(int id) { this.id = id; }
         float[] box() { return dfhost.services.DeployProbe.hullBox(res); }
     }
@@ -854,8 +855,13 @@ public final class DfPirateShips {
         if (h == null) h = new SFVector3(0f, 6f, ((p.box() == null ? -30f : p.box()[2]) * 0.8f));
         int cap = hsj.bvJ().getType(cfg.captain);
         boolean moving = p.speed > 0.01f;
+        // [on-ship mobs 2026-11-01] the hull pose for the line-of-sight tests on this node (spells, melee reach, the boss's specials) and
+        // the parts' keep-out boxes (every 5 s) for the crew's deck walking on the AI node
+        dfhost.services.PirateDecks.hullPose(p.id, p.res, p.x, SEA, p.z, p.yaw);
+        double tn = now();
+        if (tn >= p.nextParts) { p.nextParts = tn + 5.0; float[][] k = dfhost.services.PirateDecks.partBoxes(p.id, p.res, p.x, SEA, p.z, p.yaw); if (k != null) p.parts = k; }
         send(dfhost.services.PirateDecks.encode(p.id, st, p.resType, cap, p.x, SEA, p.z, p.yaw, moving ? p.lastVx : 0f, moving ? p.lastVz : 0f, moving ? p.lastYawRate : 0f, h.x, h.y, h.z,
-                p.boss == null ? 0L : p.boss.duelGuid, p.boss == null ? 0 : p.boss.phase));
+                p.boss == null ? 0L : p.boss.duelGuid, p.boss == null ? 0 : p.boss.phase, p.parts));
     }
 
     /** a player standing on the deck (any level) */
@@ -867,6 +873,7 @@ public final class DfPirateShips {
     }
 
     static void sendGone(Pirate p) {
+        dfhost.services.PirateDecks.hullGone(p.id);
         send(dfhost.services.PirateDecks.encode(p.id, dfhost.services.PirateDecks.GONE, p.resType, 0, p.x, SEA, p.z, p.yaw, 0, 0, 0, 0, 0, 0));
     }
 
@@ -1167,11 +1174,22 @@ public final class DfPirateShips {
                 if (best == null) continue;
                 float dx = best[0] - mz.x, dz = best[2] - mz.z, d = (float) Math.hypot(dx, dz), dy = best[1] - mz.y;
                 float v = cfg.cannonMuzzleSpeed;
-                float s = (float) Math.min(1.0, 9.81 * d / (v * v));
+                // [ships 2026-11-01] the shot falls g * SFMass * t^2 (ShooterService, the native FUN_012f0620), i.e. twice the textbook
+                // 0.5 g t^2: the range formula needs 2 g (the old 9.81 aimed every ball short into the sea)
+                float s = (float) Math.min(1.0, 2f * 9.81f * d / (v * v));
                 float pitch = 0.5f * (float) Math.asin(s) + (float) Math.atan2(dy, d);
                 float spread = (float) Math.toRadians(cfg.cannonSpreadDeg);
                 float yaw = (float) Math.atan2(dx, dz) + (rnd.nextFloat() - 0.5f) * 2f * spread;
                 pitch += (rnd.nextFloat() - 0.5f) * spread;
+                // [ships 2026-11-01] the hit's damage effect (9227, SFPerformAdvancedEffectFO) needs a CauseObject: the gun passes its user
+                // (iG) or its last user (vr, xp/bm). An unmanned pirate gun had neither, so every hit was dropped ("CauseObject is null")
+                // and pirate cannons never hurt a hull or a player. The cause is the captain while he lives, else the pirate hull.
+                if (g.iG() == null) {
+                    SFGUID cause = null;
+                    try { if (p.captain != null && !p.captainDead) cause = p.captain.getGUID(); } catch (Throwable e) { }
+                    if (cause == null) cause = p.hull.getGUID();
+                    if (cause != null && !cause.equals(g.xp())) g.bm(cause);
+                }
                 jqs j = (jqs) g.getMessageDelegator().a(8452, g.getGUID(), g.getGUID());
                 j.Position = mz.createCopy();
                 j.Rotation = aim(yaw, pitch);

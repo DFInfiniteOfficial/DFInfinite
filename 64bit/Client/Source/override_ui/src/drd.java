@@ -1,6 +1,9 @@
 // override_ui (crosshair, 2026-10-23, Source/notes/crosshair.md): copied from Source/java_1048debug/drd.java (the
 // Options menu: Input / Video / Audio / ... / Close). Edit marked "crosshair": a "Crosshair Options" entry above Close
 // opens the New UI crosshair window (DfUiCrosshairWindow).
+// Edit marked "hdrp graphics" (2026-11-01): with DF64_UNITY_MIRROR=1 a "Graphics (HDRP)" entry under Video Options opens
+// DfUiHdrpGraphicsWindow (the Modern client's graphics settings, sent live to Unity: DfMirrorGraphics), and the constructor
+// hands the saved set to Unity at GUI start.
 /*
  * Decompiled with CFR 0.152.
  */
@@ -36,17 +39,26 @@ extends eqn {
         }
     };
 
+    private final hcz dfHdrp = new hcz() {   // hdrp graphics
+        public void w() {
+            DfUiHdrpGraphicsWindow.toggle(drd.this.Ud);
+        }
+    };
+
     public drd(bcs bcs2) {
         super(bcs2, null, "OPTIONS", 278, fti.gSG);
+        DfMirrorGraphics.start();   // hdrp graphics: the saved Modern client settings reach Unity at once
     }
 
     @Override
     protected egc jT() {
         fkr fkr2 = this.Ud.byE;
+        DfMirrorGraphics.syncGamma(this.Ud);   // hdrp graphics
         ArrayList<fmg> arrayList = new ArrayList<fmg>();
         arrayList.add(new fmg(this.eAO, eab.eSi));
         arrayList.add(new fmg(this.eAP, eab.eSj));
         arrayList.add(new fmg(this.eAQ, eab.eSk));
+        if (DfMirrorGraphics.ON) arrayList.add(new fmg(this.dfHdrp, new fsj("Graphics (HDRP)")));   // hdrp graphics
         arrayList.add(new fmg(this.eAR, eab.eSl));
         arrayList.add(new fmg(this.eAS, eab.eSm));
         arrayList.add(new fmg(this.eAT, eab.eSo));

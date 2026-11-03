@@ -363,15 +363,17 @@ public final class DfRecall {
         }
         bts b = (bts) ch.player.getMessageDelegator().a(11052, ch.player.getGUID(), session.getGUID());
         b.a(SFSessionObjectPlayer$LimboStates.TELEPORTING);
-        b.Position = ch.dest;
-        b.cQt = ch.type == 0;
         int m = m(ch);
+        // [safe arrival 2026-11-01] a bindstone / capital recall lands on a free spot 2..10 m from the stone (as a respawn does), a house
+        // recall on the house's teleport spot unless someone / something occupies it; chosen now, at the teleport
+        b.Position = ch.type == 1 ? DfSafeArrival.teleport(ch.dest, m, "house recall of " + m) : DfSafeArrival.bind(ch.dest, m, TYPES[ch.type] + " recall of " + m);
+        b.cQt = ch.type == 0;
         long[] t = uses(m);
         t[ch.type] = now;
         save();
         done++;
         say(ch.pso, "Recalled to " + ch.where + ".", "done " + TYPES[ch.type] + " " + COOLDOWN[ch.type] / 1000);
-        dkh.c(3, "DfRecall", "recall " + TYPES[ch.type] + " of " + m + " to " + ch.where + " " + ch.dest + " (done=" + done + ")");
+        dkh.c(3, "DfRecall", "recall " + TYPES[ch.type] + " of " + m + " to " + ch.where + " " + b.Position + " (spot " + ch.dest + ", done=" + done + ")");
         ((esw) session).receiveMessage(b);
     }
 

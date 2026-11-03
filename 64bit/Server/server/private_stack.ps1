@@ -153,6 +153,7 @@ $common = @(
     "-Ddfhost.pirates.file=$state\pirate_ships.properties",   # [pirate ships 2026-10-28] DfPirateShips (GameLogic): off unless the file says enabled=true
     "-Ddfhost.ocean=$Ocean", "-Ddfhost.ocean.file=$state\ocean.properties",   # [modern ocean 2026-10-28] normal = flat water (today); modern = real waves, 64-bit clients only
     "-Ddfhost.testerToken.file=$state\tester_token.properties",
+    "-Ddfhost.maxCharactersPerAccount=10",                          # [local test stack 2026-10-31] room for creator testing (default 4)
     "-Ddfhost.testerToken.ledger=$state\tester_token_ledger.txt",
     "-Ddfhost.disc.rayFan=$($DiscRayFan.IsPresent.ToString().ToLowerInvariant())",   # [audit3 W2-C] melee disc path (game nodes)
     "-Ddfhost.disc.log=400",                                        # [W2-D] main default 0; the first 400 disc answers logged here

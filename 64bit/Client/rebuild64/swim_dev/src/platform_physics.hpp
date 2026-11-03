@@ -21,11 +21,13 @@ constexpr uint32_t kDynamicTypes=0x1ebfc0;     // 013d9160 [D]: character, mount
 constexpr uint32_t kBlockingDynamic=0x9e20;    // 013d9160 [D]: ladder, tank, large boat, elevator, spawnable, medium boat
 constexpr uint32_t kDetectorMask=0x10010;      // detector +8 (012e4890 [D]): tombstone, targetable non collider
 constexpr uint32_t kCarryIgnore=0xc00c0;       // 0133e5a0 [D]: 0133d380 ignore mask of the carry sweep
+constexpr uint16_t kTankKind=0x270;            // SFTankPhysicsController request id (controller subtype 9 in 013d9160)
 constexpr float kLadderFacing=0.7853982f;      // SFLocalConstraintManager +0x34 = COOB +0xbc (0125e760 [D]); no writer found [G]
 // 013d9160 [D]: a candidate passes the detector when the include-dynamics flag (+4, 0 except during 013dffc0 spawn
 // placement) is set, or its type is not a dynamic type, or it is one of the blocking dynamic types; and it is not in
-// the detector mask (+8). Consequence: characters, mounts, small boats, wildlife and monsters never block any mover
-// (no player-vs-player, player-vs-mount or monster-vs-player collision); boats, tanks, elevators, spawnables do.
+// the detector mask (+8). With the flag 0, characters, mounts, small boats, wildlife and monsters never block any mover.
+// But the client turns the flag on: 0x8b mask 8 DoDynamicVsDynamicCollision = 1 writes detector +4 (01333520 [D], LIVE
+// 2026-10-31), so in the game every dynamic type blocks (player-vs-player body blocking, mounts, monsters).
 inline bool detectorAccepts(uint32_t otherType,bool includeDynamics=false,uint32_t mask=kDetectorMask){
     if(!includeDynamics && (otherType&kDynamicTypes)!=0 && (otherType&kBlockingDynamic)==0)return false;
     return (otherType&mask)==0;

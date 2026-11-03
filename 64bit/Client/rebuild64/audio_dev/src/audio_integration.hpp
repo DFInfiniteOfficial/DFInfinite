@@ -40,6 +40,13 @@ public:
     void cameraFallback(mw::Vec3 position,mw::Vec3 front,mw::Vec3 up);
     void cameraFallback(const std::array<float,3>& position,const std::array<float,4>& xyzw);
     void useAudioCache(bool enabled);
+    // [2026-11-01 underwater audio] (not original) the camera is under water (the mirror's cameraUnderwater bit): the weather
+    // ambience (rain under audio/weather, wind / gust loops) is ducked to kUnderwaterAmbienceGain, eased over ~0.25 s.
+    void setListenerUnderwater(bool underwater);
+    static constexpr float kUnderwaterAmbienceGain=0.12f;
+    // true for a weather ambience asset (pure; the tests check it): audio/weather/..., or an environmental/ asset whose leaf
+    // has the word "rain" or "wind" (not windmill)
+    static bool weatherAmbience(const std::filesystem::path& file);
     void shutdown();
     // Actual SFGUIDClientServer service in the copied client: allocate copies
     // the supplied seed (RET 8), release is RET 4 (0120d910 / 0125cd30).

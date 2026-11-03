@@ -79,6 +79,18 @@ int run(){
     // 3. Unknown bone name still fails (-1), as before.
     {const uint64_t weapon=0x81003;visuals.track(weapon,weaponKey);ActorPlacement wp;wp.position={1,1,1};wp.rotation={0,0,0,1};places[weapon]=wp;
      check(attach(0x90003,0x80001,weapon,"no such bone",2)==-1,"unknown bone rejected");check(!visuals.attachmentLink(weapon),"no link for unknown bone");}
+    // 4. 2026-10-31: paperdoll texture / shader on an attached item mesh carry the OWNER's subset (Subset Legs = 3); the item
+    //    has one unanimated part, so SubsetID is ignored (original 01320e70: vtbl+0x98 / 0x70) - was "visual subset absent".
+    {const uint64_t greave=0x81004;visuals.track(greave,"xml/waw/alfar_m_greave_l_02.xml");check(visuals.renderable(greave),"greave tracked");
+     px::P164_inq t;t.bT=greave;t.ada=0x90004;t.iXv=2;t.lh=3;t.iXw=0;t.iXx=std::string("dds\\l1_alf_u_armour.dds");
+     check(visuals.dispatch(*t.to(),0),"0xa4 handled");
+     const auto& tex=visuals.object(greave).parts.at(0).textures;const auto found=tex.find(0);
+     check(found!=tex.end()&&found->second.find("l1_alf_u_armour")!=std::string::npos,"greave texture override on subset 3 lands on part 0 material 0");
+     px::P163_iqj s;s.bT=greave;s.ada=0x90005;s.axC=2;s.dh=0;s.lh=3;s.Hj=std::string("shaderprop_alphametal.xml");
+     check(visuals.dispatch(*s.to(),0),"0xa3 handled");
+     check(visuals.object(greave).parts.at(0).materialShaders.at(0)=="shaderprop_alphametal.xml","greave material shader on subset 3 lands on part 0");
+     t.iXw=1;t.iXx=std::string("dds\\m1_alf_u_armour.dds");visuals.dispatch(*t.to(),0);
+     check(visuals.object(greave).parts.at(0).textures.at(0).find("l1_alf_u_armour")!=std::string::npos,"out-of-range material slot still refused");}
     std::cout<<checks<<" visual attach checks passed\n";return 0;
 }
 int main(){try{return run();}catch(const std::exception& e){std::cerr<<"FAIL visual attach: "<<e.what()<<std::endl;return 1;}}

@@ -10,13 +10,14 @@
  *   !craft stop <skill>          the running crafting series stops after the current item (the game's repeat count set to 0;
  *                                nothing is lost: the current item finishes as the game decides);
  *   !craft quote <skill> <res> <qty>              Prepare bag: what it would pack, the shortfall, the prices, the total;
- *   !craft prepare <skill> <res> <qty> <deliver 0|1> <total>   Prepare bag: build it (see the PREPARE BAG section).
+ *   !craft prepare <skill> <res> <qty> <deliver 0|1> <total>   Prepare bag: build it (DfCraftPrepare);
+ *   !craft deliver               the bag prepared last into the backpack (the window's follow-up question).
  * Answers are "[craft] ..." machine lines (NOTIFICATION_GENERIC; the client's em hides them):
  *   [craft] open <city>|<fav,..>|<recent,..>|<prepare 0|1>|<fee>|<delivery fee>
  *   [craft] bank <res>:<qty>,...   (several lines)      [craft] bankend <types>
  *   [craft] lists <fav,..>|<recent,..>                   [craft] notice <text>      [craft] error <text>
  *   [craft] stopped <skill>
- *   [craft] quote ...  /  [craft] done ...  (PREPARE BAG)
+ *   [craft] quote ...  /  [craft] done ...  /  [craft] delivered ...  (DfCraftPrepare)
  * Config: <dir>/craft.properties (re-read every 10 s; template 64bit/Server/server/craft.properties.template).
  */
 import java.io.File;
@@ -67,7 +68,7 @@ public final class DfCraft {
     public static synchronized void register() {
         if (registered) return;
         registered = true;
-        DfChatCommands.register("craft", "[open | fav <res> <0|1> | stop <skill> | quote ... | prepare ...]", "crafting window helper (bank counts, favourites, Prepare bag)",
+        DfChatCommands.register("craft", "[open | fav <res> <0|1> | stop <skill> | quote ... | prepare ... | deliver]", "crafting window helper (bank counts, favourites, Prepare bag)",
                 DETAILS, DfChatCommands.PLAYER, new DfChatCommands.Handler() {
                     public void run(DfChatCommands.Ctx c) throws Exception {
                         command(c);
@@ -251,9 +252,11 @@ public final class DfCraft {
             stop(c.pso, body, ip(c.args[1]));
         } else if (sub.equals("quote") && c.args.length >= 4) {
             quotes++;
-            DfCraftPrepare.quote(c.pso, body, ip(c.args[1]), ip(c.args[2]), ip(c.args[3]));
+            DfCraftPrepare.quote(c.pso, body, DfCraftPrepare.recipeKit(body, ip(c.args[1]), ip(c.args[2]), ip(c.args[3])));
         } else if (sub.equals("prepare") && c.args.length >= 6) {
-            DfCraftPrepare.prepare(c.pso, body, ip(c.args[1]), ip(c.args[2]), ip(c.args[3]), c.args[4].equals("1"), lp(c.args[5]));
+            DfCraftPrepare.prepare(c.pso, body, DfCraftPrepare.recipeKit(body, ip(c.args[1]), ip(c.args[2]), ip(c.args[3])), c.args[4].equals("1"), lp(c.args[5]));
+        } else if (sub.equals("deliver")) {
+            DfCraftPrepare.deliver(c.pso, body, "craft");
         } else {
             c.error("Usage: !craft open | fav <res> <0|1> | stop <skill> | quote <skill> <res> <qty> | prepare <skill> <res> <qty> <deliver 0|1> <total>");
         }
@@ -434,8 +437,13 @@ public final class DfCraft {
     // ------------------------------------------------------------------ lines, log
 
     static void machine(jis pso, String m) {
+        machine(pso, "craft", m);
+    }
+
+    /** a "[prefix] ..." machine line (Prepare bag users other than the crafting window pass their own prefix) */
+    static void machine(jis pso, String prefix, String m) {
         try {
-            pso.g(SFChatConstants$ChatNotificationType.NOTIFICATION_GENERIC, new hbe[]{new lns("[craft] " + m)});
+            pso.g(SFChatConstants$ChatNotificationType.NOTIFICATION_GENERIC, new hbe[]{new lns("[" + prefix + "] " + m)});
         } catch (Throwable e) {
             log("send failed: " + e);
         }

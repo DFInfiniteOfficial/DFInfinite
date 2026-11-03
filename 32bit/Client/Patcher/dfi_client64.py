@@ -17,6 +17,13 @@ The "launch" block says how to start it (all paths relative to the play folder, 
    "writable": [...], "token", "env": {DF64_*: value}, "env_paths": {DF64_*: path},
    "variants": {"modern": {"title", "env", "env_paths", "files": [prefix, ...]}, "classic": {...}}}
 A file under a variant's "files" prefixes belongs to that variant only; every other file is core (installed for any variant).
+[1.2.1] VERSION FINGERPRINT (update speed only, not anti-cheat): beside the manifest the patch root carries
+  history/manifest_fingerprint.json      {"format": "dfi-fingerprint-1", "package", "client_type", "version",
+                                          "manifest_sha256": SHA-256 of the exact manifest.json bytes, "file_count", "total_size"}
+  history/manifest_fingerprint.sig.json  Ed25519, kind "client64-fingerprint", the OFFICIAL key (like the manifest)
+It sits in history/ because every web gate already serves /patch/history/manifest_*.json (ContentWeb.HISTORY): no server
+change. A launcher (1.2.1+) fetches only this (< 1 KB) at PLAY; when it names the manifest it installed, a stat-only check of
+the play folder is enough. Launchers before 1.2.1 never ask for it; a gate without it = the full check as before.
 Standard library only.
 """
 import json
@@ -43,6 +50,39 @@ TOKEN_RE = re.compile(r"^[A-Za-z0-9:._-]{1,40}$")
 
 class Refused(DC.Refused):
     pass
+
+
+# ---------------------------------------------------------------------------------------------- [1.2.1] version fingerprint
+FP_KIND = "client64-fingerprint"    # signature kind: never valid for a manifest (and the other way round)
+FP_FORMAT = "dfi-fingerprint-1"
+FP_FILE = "history/manifest_fingerprint.json"
+FP_SIG = "history/manifest_fingerprint.sig.json"
+MAX_FP = 64 * 1024
+
+
+def make_fingerprint(raw):
+    """The fingerprint file's bytes for the manifest bytes raw (exactly what is published as manifest.json)."""
+    import hashlib
+    m = json.loads(raw.decode("utf-8"))
+    d = {"format": FP_FORMAT, "package": PACKAGE, "client_type": CLIENT_TYPE, "version": str(m["version"]),
+         "manifest_sha256": hashlib.sha256(raw).hexdigest(), "file_count": int(m.get("file_count") or len(m.get("files") or {})),
+         "total_size": int(m.get("total_size") or 0)}
+    return (json.dumps(d, indent=1, sort_keys=True) + "\n").encode("utf-8")
+
+
+def check_fingerprint(data, sig, keys=None):
+    """{"version", "manifest_sha256"} of a signed fingerprint (data = its exact bytes, sig = its parsed .sig.json).
+    Raises Refused unless the OFFICIAL key signed exactly these bytes as a client64-fingerprint for the version they name."""
+    signed = DC.verify_signed(data, sig, FP_KIND, keys)
+    d = DC.parse_json_bytes(data, "the version fingerprint")
+    if not isinstance(d, dict) or d.get("format") != FP_FORMAT or d.get("package") != PACKAGE or d.get("client_type") != CLIENT_TYPE:
+        raise Refused("not a Darkfall Infinite 64-bit version fingerprint")
+    sha = str(d.get("manifest_sha256") or "")
+    if not DC.SHA_RE.match(sha):
+        raise Refused("the version fingerprint names no manifest SHA-256")
+    if str(d.get("version", "")) != signed or not signed:
+        raise Refused("the version fingerprint's version (%s) is not the signed one (%s)" % (str(d.get("version"))[:60], signed[:60]))
+    return {"version": signed, "manifest_sha256": sha}
 
 
 def _rel(v, what):

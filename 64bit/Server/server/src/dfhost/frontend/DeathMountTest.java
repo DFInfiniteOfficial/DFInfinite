@@ -83,6 +83,7 @@ public final class DeathMountTest {
             else if (args[i].equals("--steps")) steps = args[++i];
             else if (args[i].equals("--equip")) equip = args[++i];
             else if (args[i].equals("--db")) dbDir = args[++i];
+            else if (args[i].equals("--password-file")) EconomyTest.password = dfhost.webgate.AccountWeb.Options.readSecret(new java.io.File(args[++i]));   // [drawn weapon 2026-11-01]
         }
         EconomyTest.loadResourceTree();
         table = ProxyTable.loadDefault();
@@ -120,6 +121,7 @@ public final class DeathMountTest {
             else if (name.equals("setbind")) setBind(c, EconomyTest.vec(arg.replace('/', ',')));
             else if (name.equals("recall")) recall(c, arg.length() == 0 ? 60 : Integer.parseInt(arg));
             else if (name.equals("summon")) summon(c);
+            else if (name.equals("use")) useItem(c, arg);   // [deployables 2026-11-01] use:r_Camp Fire Item
             else if (name.equals("mount")) mount(c, true);
             else if (name.equals("dismount")) mount(c, false);
             else if (name.equals("ride")) { String[] p = arg.split("/"); ride(c, Float.parseFloat(p[0]), Float.parseFloat(p[1]), Float.parseFloat(p[2])); }
@@ -140,6 +142,10 @@ public final class DeathMountTest {
             else if (name.equals("revive")) revive(c, arg.length() == 0 ? 40 : Integer.parseInt(arg));
             else if (name.equals("logout")) logout(c, arg.length() == 0 ? 30 : Integer.parseInt(arg));
             else if (name.equals("waitlife")) waitLife(c, arg);
+            // [drawn weapon 2026-11-01] draw the backpack / paperdoll r_Leafblade, swing (s_Swords) and say whether the server took it
+            else if (name.equals("wield")) wield(c);
+            else if (name.equals("draw")) skill(c, "s_Unsheathe Object");
+            else if (name.equals("swing")) swing(c, arg.length() == 0 ? "s_Swords" : arg);
             else out.println("unknown step " + stp);
         }
         out.println();
@@ -147,6 +153,77 @@ public final class DeathMountTest {
         out.println(ts() + " events: ");
         for (S s : state.values()) for (String e : s.events) out.println("   " + e);
         if (!c.closed) c.login.c.close();
+    }
+
+    // ================================================================== [drawn weapon 2026-11-01] wield / draw / swing
+
+    static int swingsAccepted, swingsRefused;
+
+    /** 4617 cgs (ConfigType 0) of a named skill from the client's skill object to the player object, as a key press. */
+    static void skill(C c, String name) throws Exception {
+        Integer id = EconomyTest.skillIds.get(name);
+        if (id == null) { out.println(ts() + " unknown skill " + name); return; }
+        Object cgs = msgs.create(P_CGS, EconomyTest.src(c, id), EconomyTest.serverGuid(c, c.playerObj));
+        msgs.set(cgs, "ConfigType", 0);
+        msgs.set(cgs, "hQ", ++c.hq);
+        msgs.set(cgs, "SkillType", id);
+        EconomyTest.send(c, cgs);
+        event(c, "SKILL " + name + " -> 4617 cgs to the player object");
+        hold(c, 2500);
+    }
+
+    /** The character's r_Leafblade (added by /equip when there is none) into the weapon hand, then s_Unsheathe Object. */
+    static void wield(C c) throws Exception {
+        Obj blade = null;
+        for (Obj o : c.objs.values()) if (Guid.os(o.guid) == c.characterId && o.type == 30 && o.res == EconomyTest.res("r_Leafblade")) blade = o;
+        if (blade == null) { EconomyTest.equip(c, "r_Leafblade:1"); hold(c, 4000); }
+        for (Obj o : c.objs.values()) if (Guid.os(o.guid) == c.characterId && o.type == 30 && o.res == EconomyTest.res("r_Leafblade")) blade = o;
+        if (blade == null) { event(c, "wield: no r_Leafblade"); return; }
+        Obj inv = EconomyTest.first(c, 55, c.characterId);   // RecallTest.wield: the blade's container and the paperdoll from the inventory
+        if (inv == null) { event(c, "wield: no inventory object"); return; }
+        long paperdoll = 0;
+        for (Map.Entry<String, String> e : inv.attrs.entrySet())
+            if (e.getKey().startsWith("cdp#") && e.getValue().contains("dzG=3,")) { List<Long> g = EconomyTest.guidsIn(e.getValue()); paperdoll = Guid.make(c.node, Guid.os(g.get(0)), Guid.obj(g.get(0))); }
+        EconomyTest.moveItem(c, EconomyTest.serverGuid(c, c.playerObj), blade, EconomyTest.rootContainer(c, inv), paperdoll, inv.guid, 0);
+        hold(c, 2500);
+        skill(c, "s_Unsheathe Object");
+    }
+
+    /** A swing as the real client sends it (cgs + es hR=5, TwoPlayerTest.swingAt); REFUSED when the server answers with a 4628
+     *  ikw for that skill (startSkill "... is disabled" on the GameLogic), ACCEPTED otherwise. */
+    static void swing(C c, String name) throws Exception {
+        Integer id = EconomyTest.skillIds.get(name);
+        if (id == null) { out.println(ts() + " unknown skill " + name); return; }
+        EconomyTest.LOGGED.add(P_ES);
+        int a0 = c.answers.size();
+        long src = EconomyTest.src(c, id), dst = EconomyTest.serverGuid(c, c.playerObj);
+        int hq = ++c.hq;
+        Object cgs = msgs.create(P_CGS, src, dst);
+        msgs.set(cgs, "ConfigType", 0); msgs.set(cgs, "hQ", hq); msgs.set(cgs, "SkillType", id);
+        EconomyTest.send(c, cgs);
+        hold(c, 500);
+        Object es = msgs.create(P_ES, src, dst);
+        msgs.set(es, "hQ", hq); msgs.set(es, "hR", 5); msgs.set(es, "SkillType", id); msgs.set(es, "hS", Boolean.TRUE);
+        msgs.set(es, "Position", new spenefett.util.SFVector3(c.x, c.y + 1.0f, c.z));
+        java.lang.reflect.Constructor<?> jc = Class.forName("jei").getDeclaredConstructor(float.class, float.class, float.class, float.class);
+        jc.setAccessible(true);
+        msgs.set(es, "Rotation", jc.newInstance(0f, 0f, 0f, 1f));
+        msgs.set(es, "hT", Double.valueOf(0.5));
+        EconomyTest.send(c, es);
+        hold(c, 2500);
+        int states = 0, refusals = 0;
+        for (int i = a0; i < c.answers.size(); i++) {
+            Object a = c.answers.get(i);
+            int t = msgs.codec().classOf(a).id;
+            String d = msgs.describe(a);
+            if (!d.contains(String.valueOf(id))) continue;
+            if (t == P_ES) states++;
+            if (t == P_IKW) refusals++;
+        }
+        boolean ok = refusals == 0;   // a refused start answers 4628 ikw at once (startSkill "... is disabled"); a taken melee swing need not answer with es
+        if (ok) swingsAccepted++; else swingsRefused++;
+        event(c, "RESULT swing " + name + " hQ " + hq + ": " + states + " es state(s), " + refusals + " ikw -> " + (ok ? "ACCEPTED" : "REFUSED")
+                + " (accepted " + swingsAccepted + ", refused " + swingsRefused + ")");
     }
 
     static boolean enter(C c) throws Exception {
@@ -686,6 +763,35 @@ public final class DeathMountTest {
         int r = EconomyTest.res("r_Bluetail Runner");
         for (Obj o : c.objs.values()) if (o.res == r && o.type != 13 && o.type != 37 && (mountPick == 0 || Guid.obj(o.guid) == mountPick)) best = o;
         return best;
+    }
+
+    /** [deployables 2026-11-01] Use an inventory item by resource name (camp fire / strongbox / flag items), the same 4617 cgs
+     *  s_Use Item as {@link #summon}; PASS when an object of the placed type (the name without " Item") appears. */
+    static void useItem(C c, String item) throws Exception {
+        Obj it = null;
+        for (Obj o : c.objs.values()) if (Guid.os(o.guid) == c.characterId && o.type == 30 && EconomyTest.rn(o.res).toLowerCase().startsWith(item.toLowerCase() + "(")) it = o;
+        if (it == null) { out.println(ts() + " USE: no " + item + " in the inventory - FAIL"); EconomyTest.printInv(c); return; }
+        String placed = item.replaceAll("(?i) item$", "");
+        int pr = EconomyTest.res(placed);
+        int id = EconomyTest.skillIds.get("s_Use Item");
+        Object cgs = msgs.create(P_CGS, EconomyTest.src(c, id), EconomyTest.serverGuid(c, c.playerObj));
+        msgs.set(cgs, "ConfigType", 4 | 0x20);
+        msgs.set(cgs, "hQ", ++c.hq);
+        msgs.set(cgs, "SkillType", id);
+        msgs.set(cgs, "TargetObjectGUID", it.guid);
+        msgs.set(cgs, "TargetResourceType", it.res);
+        msgs.set(cgs, "Position", new spenefett.util.SFVector3(c.x + 2f, c.y, c.z));
+        msgs.set(cgs, "Rotation", EconomyTest.rot(c.yaw));
+        msgs.set(cgs, "hT", Double.valueOf(0.5));
+        EconomyTest.send(c, cgs);
+        out.println(ts() + " USE: 4617 cgs{s_Use Item " + id + ", target " + it.label() + "}, expecting " + placed + " (" + pr + ")");
+        Obj got = null;
+        long until = System.currentTimeMillis() + 20000;
+        while (got == null && System.currentTimeMillis() < until) {
+            hold(c, 500);
+            for (Obj o : c.objs.values()) if (o.res == pr) got = o;
+        }
+        out.println(ts() + " USE: placed " + EconomyTest.lab(got) + " -> " + (got != null ? "PASS" : "FAIL"));
     }
 
     /** Use the figurine: 4617 cgs s_Use Item {ConfigType 4|0x20: TargetObjectGUID = the figurine, Position, Rotation, hT} (cnt.java:247-262, ldl, yr.cH -> SFMountManagerServer). */

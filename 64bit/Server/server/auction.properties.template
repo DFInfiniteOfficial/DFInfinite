@@ -23,13 +23,16 @@ minRequestGapMs=700
 requestBurst=10
 # how close (metres) a player must stand to an auctioneer
 useRangeMeters=12
-# place the auctioneer NPCs (one per racial capital, next to the bank)
-npc=true
-# auctioneer positions (default: 2.5 m from the r_bank nearest each capital's greater bindstone, towards the bindstone).
-# "!ahgm npc <city> here" (GM) writes the position where the GM stands into this file.
-#city.sanguine.x=4491.55
+# place an auctioneer in every racial capital (next to the bank); false = none
+place=true
+# the auctioneer's look: false = the Auction House stand (r_Auction Stand, a trade kiosk; default), true = the old "Auctioneer of <city>" NPC
+npc=false
+# standResource=r_Auction Stand
+# auctioneer positions (default: 7 m from the r_bank nearest each capital's greater bindstone, towards the bindstone, the counter facing away from the bank).
+# "!ahgm stand <city> here [turn degrees]" (GM; "npc" works too) writes the position where the GM stands and his facing (rot, radians) into this file.
+#city.sanguine.x=4495.96
 #city.sanguine.y=245.80
-#city.sanguine.z=-2578.59
-#city.sanguine.rot=0
+#city.sanguine.z=-2579.47
+#city.sanguine.rot=-1.37
 #city.sanguine.npc=r_NPC Human Elder Male
 # other cities: ymirstear, shoal, redmoon, charybdis, flamingskull

@@ -88,11 +88,12 @@ public final class AuctionTest {
     static C step(C c, String name, String arg) throws Exception {
         if (CraftTest.step(c, name, arg)) return c;   // [crafting window 2026-10-31] craft:, wskill:, station, make:, have:, prep:
         if (BankTest.step(c, name, arg)) return c;   // [bank tabs 2026-10-31] bank:, bankgm:, bankopen, bankput:, shop:
+        if (EnchantTest.step(c, name, arg)) return c;   // [enchanting window 2026-11-01] ench:, eskill:, estation, econt, eput:, enchant, ewear:, edraw, eback:, eunwear:, eskillset:
         if (name.equals("ah")) say(c, "!ah " + arg);
         else if (name.equals("gm")) say(c, "!ahgm " + arg);
         else if (name.equals("item")) pick(c, arg);
         else if (name.equals("count")) { String[] w = arg.split(":"); int n = own(c, EconomyTest.res(w[0])); TesterTokenTest.verdict("own " + w[0] + " = " + n + " (want " + w[1] + ")", n == Integer.parseInt(w[1])); }
-        else if (name.equals("usenpc")) usenpc(c);
+        else if (name.equals("usenpc")) usenpc(c, arg);
         else if (name.equals("dbgold")) db(c, -1, Long.parseLong(arg), null);
         else if (name.equals("dbitem")) { String[] w = arg.split(":"); db(c, EconomyTest.res(w[0]), Long.parseLong(w[1]), w[0]); }
         else return TesterTokenTest.step(c, name, arg);
@@ -125,9 +126,12 @@ public final class AuctionTest {
         TesterTokenTest.fails++;
     }
 
-    static void usenpc(C c) throws Exception {
+    static void usenpc(C c, String want) throws Exception {
         Obj vendor = null;
-        for (Obj o : c.objs.values()) if (o.type == 96 && String.valueOf(o.attrs.get("del#1328")).contains("Auctioneer of ")) vendor = o;
+        for (Obj o : c.objs.values()) if (o.type == 96 && String.valueOf(o.attrs.get("del#1328")).contains("Auctioneer of ")) {
+            vendor = o;
+            out.println(ts() + " AUCTIONEER IN VIEW " + Guid.str(o.guid) + " " + o.attrs.get("del#1328"));   // [market stand] a replaced stand must be gone
+        }
         if (vendor == null) {
             StringBuilder b = new StringBuilder();
             for (Obj o : c.objs.values()) if (o.type == 96) b.append(' ').append(o.attrs.get("del#1328"));
@@ -136,7 +140,11 @@ public final class AuctionTest {
             return;
         }
         Obj mesh = EconomyTest.meshOf(c, vendor);
-        out.println(ts() + " USENPC " + vendor.label() + " " + vendor.attrs.get("del#1328"));
+        String body = EconomyTest.rn(vendor.res).replaceAll("\\(\\d+\\)$", "");   // the vendor creature's resource = its body
+        out.println(ts() + " USENPC " + vendor.label() + " " + vendor.attrs.get("del#1328") + " body " + body + " (mesh "
+                + (mesh == null ? "none" : mesh.label()) + ")");
+        // [market stand 2026-10-31] usenpc:RES = the auctioneer's body must be RES (e.g. r_Auction Stand)
+        if (want.length() > 0) TesterTokenTest.verdict("auctioneer body " + body + " (want " + want + ")", body.equalsIgnoreCase(want));
         TesterTokenTest.lineMark = c.answers.size();
         EconomyTest.useObject(c, vendor.guid, mesh == null ? vendor.guid : mesh.guid, mesh == null ? vendor.res : mesh.res, new float[] { c.x, c.y, c.z });
         TesterTokenTest.hold(c, 3000);

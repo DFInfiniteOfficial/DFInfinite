@@ -54,6 +54,9 @@ public:
     virtual std::optional<std::array<int32_t,3>> fixedPosition(uint64_t guid)const=0;
     virtual std::optional<CameraMotion> cameraMotion(uint64_t)const{return std::nullopt;} // read-only camera rendering input
     virtual int32_t waterState(uint64_t)const{return -1;}   // read-only (Unity mirror v1.5): body water state 0..3, -1 = no body
+    // [2026-11-01 camera rebind] the body the most recently attached walk controller still drives (the controlled
+    // character), 0 = none; serial = number of walk-controller attaches so far (rises on every login / teleport body).
+    virtual uint64_t controlledBody(uint64_t& serial)const{serial=0;return 0;}
     // 0x7a mode 8 reset (012b19f0: zero velocities, previous = current position).
     virtual void reset(uint64_t guid,const std::array<int32_t,3>& fixed,const std::array<float,4>& rotation)=0;
     // 0x7e retire (bit 0) / remove (bit 1): the object leaves the simulation, its controller is detached.

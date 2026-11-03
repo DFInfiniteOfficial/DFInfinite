@@ -19,6 +19,8 @@
 #include <filesystem>
 #include <fstream>
 #include <cmath>
+#include <initializer_list>
+#include <map>
 namespace df64::mw {
 // Defined by swim_dev sensor_requests.cpp in THIS namespace. Block-scope externs
 // inside ClientEngineModule::init bind to global symbols on this MSVC toolchain.
@@ -105,6 +107,7 @@ bool ClientEngineModule::init(const XmlNode*){
     if(world_){
         combat_=std::make_unique<CombatRuntime>(*world_,cameras_,[this](const Record& rec){if(app_.java)app_.java->post(rec);},app_.config.width,app_.config.height);
         combat_->sensorRate(app_.config.sensorHz);
+        persistedVideoOptions();
         physicsHost_=std::make_unique<EnginePhysicsHost>(*world_);
         {   // swim_dev sensor module (swim_dev/src/sensor_requests.cpp): sphere / AOI scene, carrier positions, camera eye (0x209)
             physicsSensorNodes=[this](const std::array<float,6>& box){return world_->sceneNodes(box);};
@@ -282,6 +285,10 @@ void ClientEngineModule::tick(const GameClock& clock){
     for(auto& response:physics_->takeResponses())if(app_.java)app_.java->post(*response);
     if(!world_){if(audio_)audio_->tick(clock.totalTime);return;}
     SceneCamera camera;
+    // [2026-11-01 camera rebind] (not original) after a teleport / login / respawn the camera must follow the controlled
+    // character even if the game's controller hand-over failed (CameraManager::safety); idle while an area loads.
+    if(areaLoad_.empty()){uint64_t serial=0;const auto body=physics_->controlledBody(serial);
+        cameras_.safety(body,serial,[this](uint64_t g,std::array<float,3>& p,std::array<float,4>& q){return world_->renderPose(g,p,q);},clock.totalTime);}
     // 012d2c90 reads the target's eng+0x14, the 0133c740 interpolated position: the camera follows the drawn body.
     const bool have=cameras_.evaluate([this](uint64_t g,std::array<float,3>& p,std::array<float,4>& q){return world_->renderPose(g,p,q);},camera,clock.frameTime);
     for(const auto& attached:cameras_.attachmentPoses()){
@@ -297,6 +304,7 @@ void ClientEngineModule::tick(const GameClock& clock){
             nextAacLog_=clock.totalTime+30.0;}
     }
     if(audio_){
+        audio_->setListenerUnderwater(world_->cameraUnderwater());   // [2026-11-01] rain / wind ambience muffled under water
         audio_->tick(clock.totalTime); // evaluates actual camera/object audio relations before minimized/no-camera returns
     }
     if(ui2d_ && app_.window){   // focus hook: hardware cursor re-applied after re-activation
@@ -421,7 +429,8 @@ void ClientEngineModule::dispatch(const RecordPtr& rp){
     case physics_ids::walkController:case physics_ids::swimController:case physics_ids::ladderController:case physics_ids::modifyObject:{
         (void)physics_->request(r);return;}   // receipt 0xce (013326c0) by the physics
     case physics_ids::physicsStateSensor:case physics_ids::movementSensor:(void)physics_->request(r);return;   // receipts 0xd0 by the physics (0130b860)
-    case px::P1302_kos::kId:case px::P338_brf::kId:case px::P344_hlz::kId:case px::P72_dur::kId:videoOptions(r);return;
+    case px::P1302_kos::kId:case px::P338_brf::kId:case px::P344_hlz::kId:case px::P72_dur::kId:
+    case px::P559_fbx::kId:case px::P833_ghm::kId:case px::P558_hvj::kId:videoOptions(r);return;
     case px::P376_kkc::kId:level(r);return;
     case px::P420_pd::kId:areaLoadSensor(r);return;
     case px::P377_ela::kId:objectLoadSensor(r);return;
@@ -444,13 +453,17 @@ void ClientEngineModule::dispatch(const RecordPtr& rp){
 // field (Java kHy stays 0: "WxH@0"; fip compares sizes only). fip applies a choice with dur: mask 32 eHb = fullscreen,
 // mask 64 eGX x eGY = resolution. Other dur masks (1/2/4/8/16) are not native display settings here.
 namespace {
-struct PersistedVideo {bool tripleBuffering=false,vsync=false,antialiasing=false,postProcess=true,shadows=true;int aaQuality=2,filtering=2;float gamma=1.0f;};
+struct PersistedVideo {bool tripleBuffering=false,vsync=false,antialiasing=false,postProcess=true,shadows=true;int aaQuality=2,filtering=2;float gamma=1.0f;
+    std::map<std::string,std::string> members;};   // [2026-11-01] every VideoOptions member's Value (persistedVideoOptions)
 PersistedVideo persistedVideo(const std::filesystem::path& file,bool vsync){
     PersistedVideo v;v.vsync=vsync;
     try{std::error_code ec;if(file.empty()||!std::filesystem::exists(file,ec)||std::filesystem::file_size(file,ec)>2u*1024u*1024u)return v;
         std::ifstream in(file,std::ios::binary);const std::string text((std::istreambuf_iterator<char>(in)),std::istreambuf_iterator<char>());
         const auto doc=parseXml(text);const auto* engine=doc->child("EngineOptions");const auto* video=engine?engine->child("VideoOptions"):nullptr;if(!video)return v;
         const auto value=[&](const char* member)->const std::string*{const auto* m=video->child(member);const auto* x=m?m->child("Value"):nullptr;return x?x->attr("Value"):nullptr;};
+        for(const char* member:{"MEMBER_MAXNUMDYNAMICLIGHTS","MEMBER_MAXNUMBLOODSTAINS","MEMBER_MAXNUMPARTICLES","MEMBER_VEGETATION_AREA_SIZE","MEMBER_VEGETATION_DENSITY",
+            "MEMBER_ENABLE_SHADOWS","MEMBER_ENABLE_SCENERY_SHADOWS","MEMBER_ENABLE_CHARACTER_SHADOWS","MEMBER_SHADOW_QUALITY","MEMBER_SHADOW_SMOOTHING",
+            "MEMBER_TEXTURE_FILTERING","MEMBER_TEXTURE_ANISOTROPY_LEVEL","MEMBER_GAMMA_CORRECTION","MEMBER_ENABLE_POST_PROCESS_EFFECT"})if(const auto* x=value(member))v.members[member]=*x;
         const auto boolean=[&](const char* member,bool& out){if(const auto* s=value(member)){std::string l=*s;for(auto& ch:l)ch=static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));out=l=="true"||l=="1";}};
         boolean("MEMBER_ENABLE_TRIPLE_BUFFERING",v.tripleBuffering);boolean("MEMBER_ENABLE_ANTIALIASING",v.antialiasing);
         boolean("MEMBER_ENABLE_POST_PROCESS_EFFECT",v.postProcess);boolean("MEMBER_ENABLE_SHADOWS",v.shadows);
@@ -495,7 +508,30 @@ void ClientEngineModule::publishDisplayMode(){
     if(v)e->DeleteLocalRef(v);
     e->DeleteLocalRef(sys);
 }
+// [2026-11-01] Options > Video at start. Java's sensors (awz, eem, ksi, kjd, bnx, hxu, ixm) send fbx / ghm / hvj only when the
+// persisted value differs from their built-in default, so a persisted default never reaches native: the persisted
+// userdata\gui_manager_persistence.xml (what Java itself saved) is applied once here, Java defaults for absent members.
+// Vsync is already a start parameter (mw_core.cpp); explicit TextureAnisotropy / DF64_ANISO keeps the filtering.
+void ClientEngineModule::persistedVideoOptions(){
+    if(!world_)return;
+    const auto p=persistedVideo(app_.config.userData/L"gui_manager_persistence.xml",app_.config.waitForVSync);
+    const auto text=[&](const char* m,const char* fallback){const auto f=p.members.find(m);return f==p.members.end()?std::string(fallback):f->second;};
+    const auto number=[&](const char* m,int fallback){const auto f=p.members.find(m);if(f==p.members.end())return fallback;try{return static_cast<int>(std::stod(f->second));}catch(const std::exception&){return fallback;}};
+    const auto boolean=[&](const char* m,bool fallback){const auto f=p.members.find(m);if(f==p.members.end())return fallback;std::string l=f->second;for(auto& ch:l)ch=static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));return l=="true"||l=="1";};
+    const auto ordinal=[&](const char* m,std::initializer_list<const char*> names,int fallback){const auto v=text(m,"");int i=0;for(const char* n:names){if(v==n)return i;++i;}return fallback;};
+    LiveVideoOptions o;
+    o.maxDynamicLights=std::clamp(number("MEMBER_MAXNUMDYNAMICLIGHTS",1000),0,2000);o.maxBloodstains=std::clamp(number("MEMBER_MAXNUMBLOODSTAINS",1000),0,2000);
+    o.maxParticles=std::clamp(number("MEMBER_MAXNUMPARTICLES",1000),150,2000);
+    o.vegetationArea=std::clamp(number("MEMBER_VEGETATION_AREA_SIZE",50),50,200);o.vegetationDensity=std::clamp(number("MEMBER_VEGETATION_DENSITY",30000),10000,100000);
+    o.shadows=boolean("MEMBER_ENABLE_SHADOWS",true);o.sceneryShadows=boolean("MEMBER_ENABLE_SCENERY_SHADOWS",true);o.characterShadows=boolean("MEMBER_ENABLE_CHARACTER_SHADOWS",true);
+    o.shadowQuality=ordinal("MEMBER_SHADOW_QUALITY",{"Low","Medium","High","Max"},2);o.shadowSmoothing=ordinal("MEMBER_SHADOW_SMOOTHING",{"Low","Medium","High","Max"},2);
+    if(!app_.config.textureAnisotropyExplicit){o.filtering=ordinal("MEMBER_TEXTURE_FILTERING",{"Point","Linear","Anisotropic"},2);o.anisotropyLevel=ordinal("MEMBER_TEXTURE_ANISOTROPY_LEVEL",{"Low","Medium","High","Maximum"},2);}
+    o.gamma=p.gamma;o.postProcess=p.postProcess;
+    world_->videoOptions(o);
+}
 void ClientEngineModule::videoOptions(const Record& r){
+    // [2026-11-01] render options (fbx / ghm / hvj, dur 8 / 16) need the world, not the window
+    if(r.id==px::P559_fbx::kId||r.id==px::P833_ghm::kId||r.id==px::P558_hvj::kId){renderOptions(r);return;}
     if(!app_.window||!app_.java){Unimplemented::get().report("video options",r.id,r.name(),"no game window / Java bridge");return;}
     auto& window=*app_.window;
     switch(r.id){
@@ -525,10 +561,52 @@ void ClientEngineModule::videoOptions(const Record& r){
         if(q.eGW&32)window.videoFullscreen(q.eHb);
         if(q.eGW&64)window.videoResolution(q.eGX,q.eGY);
         publishDisplayMode();
-        if(q.eGW&~(32|64))Unimplemented::get().report("video options",r.id,r.name(),"dur mask "+std::to_string(q.eGW&~(32|64))+" (not a native display setting)");
+        // [2026-11-01] bti: mask 16 eHg = MEMBER_WAIT_FOR_VSYNC (live present interval, unless DF64_VSYNC / PresentInterval
+        // pin it for this launch); mask 8 cPR = triple buffering: no-op (the DX11 flip-model swapchain keeps its 2 buffers,
+        // D3D9 fixes its buffers at device creation). Masks 1/2/4 are never sent by the Java client (fip / bti use 8..64).
+        if(q.eGW&16){if(app_.config.presentInterval>=0||app_.config.presentationPreference=="DF64_VSYNC")logInfo("VideoOptions",std::string("vsync ")+(q.eHg?"on":"off")+" not applied: pinned by "+(app_.config.presentInterval>=0?"PresentInterval":"DF64_VSYNC"));
+            else if(world_){LiveVideoOptions o;o.vsync=q.eHg?1:0;world_->videoOptions(o);}}
+        if(q.eGW&8)logInfo("VideoOptions",std::string("triple buffering ")+(q.cPR?"on":"off")+": no-op (DX11 flip-model swapchain / D3D9 device buffers fixed)");
+        if(q.eGW&~(8|16|32|64))Unimplemented::get().report("video options",r.id,r.name(),"dur mask "+std::to_string(q.eGW&~(8|16|32|64))+" (not a native display setting)");
         return;}
     default:return;
     }
+}
+// [2026-11-01] Options > Video render records (Java SFRenderOptionsSensorManager sensors, bhL fbx / bhM ghm / bLj hvj):
+//  fbx fVg mask: 0x20 drop shadows (hxu, fVm), 0x20000 max dynamic lights (awz, fVz 0..2000), 0x40000 max bloodstains
+//  (awz, fVA 0..2000), 0x80000 max particles (eem, 150..2000), 0x100000 post process (bnx, fVy), 0x600000 texture filtering
+//  fVB (Point/Linear/Anisotropic) + anisotropy level fVC (Low/Medium/High/Maximum) (ixm), 0x800000 gamma fVD (kjd, 0.5..2).
+//  ghm hoz mask: 1 shadows fVw, 0x180 scenery hoo + character hop shadows, 0x200 quality hoq, 0x400 smoothing hor (hxu).
+//  hvj iBO mask 3: vegetation area iBP (50..200) + density iBQ (10000..100000) (ksi).
+void ClientEngineModule::renderOptions(const Record& r){
+    if(!world_){Unimplemented::get().report("video options",r.id,r.name(),"world host unavailable");return;}
+    LiveVideoOptions o;
+    switch(r.id){
+    case px::P559_fbx::kId:{const auto q=px::P559_fbx::from(r);const uint32_t m=static_cast<uint32_t>(q.fVg);
+        if(m&0x20)logInfo("VideoOptions",std::string("drop shadows ")+(q.fVm?"on":"off")+": no-op (no drop-shadow pass in the x64 renderers)");
+        if(m&0x20000)o.maxDynamicLights=std::clamp(q.fVz,0,2000);
+        if(m&0x40000)o.maxBloodstains=std::clamp(q.fVA,0,2000);
+        if(m&0x80000)o.maxParticles=std::clamp(q.MaxNumParticles,150,2000);
+        if(m&0x100000)o.postProcess=q.fVy?1:0;
+        if(m&0x600000){if(app_.config.textureAnisotropyExplicit)logInfo("VideoOptions","texture filtering not applied: pinned by TextureAnisotropy / DF64_ANISO");
+            else{o.filtering=std::clamp(q.fVB,0,2);o.anisotropyLevel=std::clamp(q.fVC,0,3);}}
+        if(m&0x800000)o.gamma=std::clamp(q.fVD,.5f,2.f);
+        if(m&~0xfe0020u)Unimplemented::get().report("video options",r.id,r.name(),"fbx mask "+std::to_string(m&~0xfe0020u)+" (not sent by the Options sensors)");
+        break;}
+    case px::P833_ghm::kId:{const auto q=px::P833_ghm::from(r);const uint32_t m=static_cast<uint32_t>(q.hoz);
+        if(m&1)o.shadows=q.fVw?1:0;
+        if(m&0x180){o.sceneryShadows=q.hoo?1:0;o.characterShadows=q.hop?1:0;}
+        if(m&0x200)o.shadowQuality=std::clamp(q.hoq,0,3);
+        if(m&0x400)o.shadowSmoothing=std::clamp(q.hor,0,3);
+        if(m&~0x781u)Unimplemented::get().report("video options",r.id,r.name(),"ghm mask "+std::to_string(m&~0x781u)+" (not sent by the Options sensors)");
+        break;}
+    case px::P558_hvj::kId:{const auto q=px::P558_hvj::from(r);
+        if(q.iBO&1)o.vegetationArea=std::clamp(static_cast<int>(q.iBP),50,200);
+        if(q.iBO&2)o.vegetationDensity=std::clamp(q.iBQ,10000,100000);
+        break;}
+    default:return;
+    }
+    world_->videoOptions(o);
 }
 void ClientEngineModule::assemble(const Record& r){
     if(!world_){Unimplemented::get().report("engine request",r.id,r.name(),"world host unavailable");return;}

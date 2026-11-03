@@ -18,7 +18,7 @@
 #   data/dev/dfdata/             server game data (no audio / textures)
 #   data_trees_v1/               tree collision overlay              navmesh_trees_v1/pathgraphs_generated/   navmesh overlay
 #   catalog/                     proxy tables (proxy_table.csv)      webgate_static/   clan / journal / account pages
-#   config/                      ingress_allow.txt, ingress_deny.txt (LOG mode)
+#   config/                      ingress_allow.txt, ingress_deny.txt (ENFORCE since 2026-11-01; allow list log-only)
 #   patchroot/                   the signed 64-bit client package (publish_client64.py output, copied as is)
 #   state/                       accounts/, dbgate/, listing.properties, news.json, pirate_ships.properties, ... (the server's own)
 #   secrets/                     shared_password.txt, tls_keystore.p12 + password, listing_secret.txt, server_signing_key.json
@@ -80,12 +80,14 @@ COMMON=(-Ddfhost.home="$R/UNSET_DEFAULT"          # every un-overridden legacy d
         -Ddfhost.mapshare.file="$STATE/map_sharing.properties" -Ddfhost.recall.file="$STATE/recall_cooldowns.properties"
         -Ddfhost.cityRights.file="$STATE/clan_build_ranks.properties" -Ddfhost.parryDisabled.file="$STATE/parry_disabled.properties"
         -Ddfhost.ext.file="$STATE/skill_extensions.properties" -Ddfhost.pirates.file="$STATE/pirate_ships.properties"
+        -Ddfhost.auction.dir="$STATE/auction" -Ddfhost.bank.dir="$STATE/bank" -Ddfhost.craft.dir="$STATE/craft"   # [2026-10-31] auction house, bank tabs, crafting window (state = backed up)
         -Ddfhost.ocean="${DFI_OCEAN:-normal}" -Ddfhost.ocean.file="$STATE/ocean.properties"
         -Ddfhost.testerToken.file="$STATE/tester_token.properties" -Ddfhost.testerToken.ledger="$STATE/tester_token_ledger.txt"
         -Ddfhost.disc.rayFan=false
         -Ddfhost.gmSpawnKeyFile="$PW"              # GM-spawn stamp key = this server's own shared secret (the 32-bit default too)
         -Ddfhost.gmMovementBypass=false            # the private stack's GM bypass is never on for a public server
         -Ddfhost.collisionOverlay="$COLL" -Ddfhost.navmeshOverlay="$NAV"
+        -Ddfhost.staticWorld.types="$R/gen/static_world_types.csv"   # [2026-11-01] .lvl type table (DfInteractGuard / Ground)
         -Djava.awt.headless=true -Dfile.encoding=Cp1252)   # = the Windows default charset the 2008 game code expects
 if [ -n "${DFI_MAX_CHARACTERS:-}" ]; then COMMON+=(-Ddfhost.maxCharactersPerAccount=$DFI_MAX_CHARACTERS); fi
 if [ -n "${DFI_JAVA_OPTS:-}" ]; then read -r -a _xo <<< "${DFI_JAVA_OPTS//,/ }"; COMMON+=("${_xo[@]}"); fi

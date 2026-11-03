@@ -95,11 +95,49 @@ public final class IngressPolicyTest {
         System.out.println("== stage B allow list");
         write(allow, "gl: 799, 902\n");
         p.reloadNow();
+        check("allow list without a mode line = log only: 471 forwarded, but a miss", p.allowLogOnly() && p.rule(C, 471, OWN_SRC, GL_PSO, 0) == null
+                && p.allowMiss(C, 471, GL_PSO) != null && p.allowMiss(C, 799, GL_PSO) == null);
+        write(allow, "mode=enforce\ngl: 799, 902\n");
+        p.reloadNow();
         check("allow list for gl: 799 allowed, 471 refused", p.rule(C, 799, OWN_SRC, GL_PSO, 0) == null && p.rule(C, 471, OWN_SRC, GL_PSO, 0) != null);
         check("a class without a line is unaffected (230 to the gld)", p.rule(C, 230, OWN_SRC, CHAT, 0) == null);
         write(allow, "# empty\n");
         p.reloadNow();
         check("empty allow file = stage A (471 to the GL allowed)", p.rule(C, 471, OWN_SRC, GL_PSO, 0) == null);
+
+        System.out.println("== [security 2026-11-01] server-only records, staff records by the SENDER's level, movement binding");
+        check("935 jkm (save reply) refused to the GL", p.rule(C, 935, OWN_SRC, GL_PSO, 0) != null);
+        check("934 hib (save request) refused to the GL", p.rule(C, 934, OWN_SRC, GL_PSO, 0) != null);
+        int M = 50000;
+        long own = Guid.make(300, M, 10023), other = Guid.make(300, 50001, 10023), monster = Guid.make(400, 26, 1000482);
+        check("706 afn skill_add_all straight to an object: player refused", p.staff(0, M, 706, other, new byte[0]) != null);
+        check("706 afn skill_add_all: GM allowed", p.staff(15, M, 706, other, new byte[0]) == null);
+        check("1216 cbr spawn_resource: GM refused (game table: Admin)", p.staff(15, M, 1216, own, new byte[0]) != null);
+        check("1216 cbr spawn_resource: Admin allowed", p.staff(16, M, 1216, own, new byte[0]) == null);
+        check("1354 djm admin command: GM refused", p.staff(15, M, 1354, own, new byte[0]) != null);
+        check("1354 djm admin command: Admin to the own body allowed", p.staff(16, M, 1354, own, new byte[0]) == null);
+        check("1354 djm admin command: Admin aimed at another character's body refused", p.staff(16, M, 1354, other, new byte[0]) != null);
+        check("929 bid equipment: Support refused, GM allowed", p.staff(1, M, 929, own, new byte[0]) != null && p.staff(15, M, 929, own, new byte[0]) == null);
+        check("1285 ilj ai_die: player refused, GM allowed", p.staff(0, M, 1285, monster, new byte[0]) != null && p.staff(15, M, 1285, monster, new byte[0]) == null);
+        check("1285 ilj ai_die to node400: closed unless staff-checked", p.rule(C, 1285, OWN_SRC, monster, 0, false) != null
+                && p.rule(C, 1285, OWN_SRC, monster, 0, true) == null);
+        check("799 exx to node400 stays closed even when 'staff-checked'", p.rule(C, 799, OWN_SRC, monster, 0, true) != null);
+        check("gnw without a codec cannot be decoded = refused", p.staff(16, M, 1352, own, new byte[0]) != null);
+        check("bc payload need: 9235 GM, 9234 Admin, 9245 Support, unknown never", dfhost.ClientTrust.bcInnerNeed(9235) == 15
+                && dfhost.ClientTrust.bcInnerNeed(9234) == 16 && dfhost.ClientTrust.bcInnerNeed(9245) == 1 && dfhost.ClientTrust.bcInnerNeed(20483) >= 99);
+        long mySrc = Guid.make(C, M, 1000004);
+        check("exx from and to the own character allowed", IngressPolicy.movement(M, 799, mySrc, own) == null);
+        check("exx to another character's object space refused", IngressPolicy.movement(M, 799, mySrc, other) != null);
+        check("exx from another object space refused", IngressPolicy.movement(M, 799, Guid.make(C, 50001, 1000004), own) != null);
+        check("exx in creation mode (no character yet) refused", IngressPolicy.movement(0, 799, mySrc, other) != null);
+        check("other records in creation mode not affected by the movement rule", IngressPolicy.movement(0, 389, mySrc, other) == null);
+        ClientSession player = new ClientSession(null, C, null, M, 0), gm = new ClientSession(null, C, null, M, 15);
+        boolean[] ok = new boolean[1];
+        check("session check: player's 706 afn refused, no staff flag", p.check(player, 706, mySrc, own, new byte[0], ok) != null && !ok[0]);
+        ok[0] = false;
+        check("session check: GM's 706 afn forwarded with the staff flag", p.check(gm, 706, mySrc, own, new byte[0], ok) == null && ok[0]);
+        ok[0] = false;
+        check("session check: ordinary 471 forwarded, no staff flag", p.check(player, 471, mySrc, own, new byte[0], ok) == null && !ok[0]);
 
         System.out.println("== login back-off (LoginGuard: 10 failures per IP / 10 min, 30 per name / 15 min), no sockets");
         LoginGuard g = new LoginGuard();

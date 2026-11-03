@@ -6,7 +6,7 @@
 #     admin tools for staff accounts, fixes - one client, one set of Java files since 2026-10-31). Every class is in one
 #     folder only (tests\ClassPathDuplicateTest). -ClassPathOnly prints the classpath and exits (used by the build's
 #     LauncherClassPathTest / ClassPathDuplicateTest; starts nothing).
-#   - natives: rebuild64\out\native_unity29\Release (SFMiddleWare.dll, SFJNIUtils.dll), config standalone.xml/client.xml there;
+#   - natives: rebuild64\out\native_unity37\Release (SFMiddleWare.dll, SFJNIUtils.dll), config standalone.xml/client.xml there;
 #   - data: 64bit\Client\data\dev\dfdata through the natives; outputs: rebuild64\reports, rebuild64\tmp, rebuild64\userdata;
 #   - no path into the 32-bit main build (32bit\). -Mode Standalone: no network endpoint.
 #   - -Mode Client (chunk E, NETWORK_SPEC.md 1.4): this script is the lobby launcher. It creates SFLOBBY_LOGININFO_DATA
@@ -54,7 +54,7 @@ $port=[IO.Path]::GetFullPath($PSScriptRoot+'\..')
 if($port -ne $DfiRebuild64){throw "This launcher is restricted to the isolated workspace ($DfiRebuild64)."}
 $root=Split-Path $port -Parent
 $java=Join-Path $port 'toolchain\jdk8\bin\java.exe'
-$bin=Join-Path $port 'out\native_unity29\Release'
+$bin=Join-Path $port 'out\native_unity37\Release'
 # -NativeDir <name>: natives from out\<name>\Release (default native_display2 = the Classic build with the display options, runtime root and any Frontend; native_display = the build before; "native" = the old out\native build)
 if($NativeDir){if($NativeDir -notmatch '^native[A-Za-z0-9_]*$'){throw 'bad -NativeDir'};$bin=Join-Path $port "out\$NativeDir\Release"}
 foreach($p in @($java,(Join-Path $bin 'SFMiddleWare.dll'),(Join-Path $bin 'SFJNIUtils.dll'),(Join-Path $root 'Build\All\test1048.jar'))){if(-not(Test-Path -LiteralPath $p)){throw "missing $p"}}

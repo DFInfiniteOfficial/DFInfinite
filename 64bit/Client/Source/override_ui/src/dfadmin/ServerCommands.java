@@ -17,6 +17,8 @@ public final class ServerCommands {
     public static String GIVE = "/give";
     /** unstick another player (Support and above): /unstuck <First Last>; without a name it is the player's own */
     public static String UNSTUCK = "/unstuck";
+    /** [staff badge 2026-11-01] your own staff shield badge: /badge [on|off] (GM and Admin characters; no argument = the current state) */
+    public static String BADGE = "/badge";
     /** staff tool: another clan's city building rule: /gmcitybuild rank <rank> clan <Clan Name> (clan players use /citybuild) */
     public static String CITYBUILD_STAFF = "/gmcitybuild";
 

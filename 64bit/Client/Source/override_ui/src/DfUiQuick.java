@@ -170,7 +170,7 @@ public final class DfUiQuick {
         if (stackable(c)) {
             clk onto = stackOf(to, c);
             if (onto != null) {
-                a.a(c, onto);
+                a.b(c, onto);   // the game's merge onto a stack (7969 ivt, what a drop onto a stack sends: fzj), not 7960 "into" the item
                 return true;
             }
         }
