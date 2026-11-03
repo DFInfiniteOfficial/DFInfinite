@@ -81,6 +81,7 @@ public static class MirrorCrestWater
             var f = t.GetField("_Enabled", bf); var set = t.GetMethod("SetEnabled", bf);
             if (f == null || set == null) { Debug.LogWarning("[DFMirror] Crest planar reflections: switch not found"); return; }
             bool prev = (bool)f.GetValue(r); if (prev == on) return;
+            if (on) NonRecursive(r, t, bf);
             f.SetValue(r, on); set.Invoke(r, new object[] { prev, on });
             var m = water.Material;
             if (m && m.HasProperty("_Crest_PlanarReflectionsEnabled"))
@@ -93,6 +94,24 @@ public static class MirrorCrestWater
         catch (System.Exception e) { Debug.LogWarning("[DFMirror] Crest planar reflections: " + e.Message); }
     }
 
+    // 2026-11-01 DLSS fix: by default (Unity 6) Crest renders the reflection camera RECURSIVELY, from beginCameraRendering of
+    // the main camera - which HDRP raises inside its culling of the main camera, after the main camera's dynamic resolution
+    // was set up. That nested HDRP frame breaks the main camera's dynamic-resolution state, so with any render scale below
+    // 100 % (DLSS, FSR 2, TAA upscale at a scale) the screen showed the low-res frame's corner blown up to full size: the world
+    // ~1.5x too big and pushed right / down (offline repro, Editor/DFMirrorUpscaleTest.RunWorld: marker 250 px at the centre
+    // natively, 375 px off-centre with DLSS / FSR 2 / TAAU 67 % on ultra; correct with -dfCrestNoPlanar). Crest's own
+    // "Disable Recursive Rendering" debug switch renders the reflection in LateUpdate instead (its own frame, before the main
+    // camera; Crest: "one-frame delay" at most). -dfCrestRecursive keeps Crest's default.
+    static void NonRecursive(object r, System.Type t, System.Reflection.BindingFlags bf)
+    {
+        if (MirrorArgs.Has("-dfCrestRecursive")) return;
+        var dbg = t.GetField("_Debug", bf)?.GetValue(r);
+        var nr = dbg?.GetType().GetField("_DisableRecursiveRendering", bf);
+        if (nr == null) { Debug.LogWarning("[DFMirror] Crest planar reflections: recursive-rendering switch not found (DLSS / FSR 2 / render scale < 100 % will zoom the world)"); return; }
+        nr.SetValue(dbg, true);
+        Debug.Log("[DFMirror] Crest planar reflections: rendered in LateUpdate (not recursively inside the main camera: keeps DLSS / FSR 2 / TAAU at the right size)");
+    }
+
     /// <returns>true when a Crest water drives the scene (MirrorUnderwater must stay off)</returns>
     public static bool Apply(in MirrorHeader h, Transform follow, float cloud, float rain, float storm)
     {
@@ -103,7 +122,8 @@ public static class MirrorCrestWater
         if (dfUnder && dfUnder.enabled) dfUnder.enabled = false;
 
         PlanarReflections(MirrorQuality.Current == "ultra" && !MirrorArgs.Has("-dfCrestNoPlanar"));
-        bool under = h.CameraUnderwater;
+        // modern ocean: MirrorOcean decides from the formula surface at the (pushed) eye; otherwise the client's own flag
+        bool under = MirrorOcean.Active ? MirrorOcean.UnderwaterWanted : h.CameraUnderwater;
         if (under != Underwater || water.Underwater.Enabled != under) { Underwater = under; water.Underwater.Enabled = under; }
 
         if (weather)

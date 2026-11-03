@@ -4,6 +4,9 @@
 // off (the client looks as it did before the pass: classic MirrorSky, Gaia rain / snow, linear game fog).
 // Format: key = value, '#' comments; booleans 1/0/true/false/on/off; unknown keys are ignored; a missing key = the default
 // below. The file is read once at start; Reload() re-reads it (tests).
+// 2026-11-01 Options > Graphics (HDRP): the Java client's in-game graphics settings arrive LIVE through
+// MirrorGraphicsChannel (MIRROR_PROTOCOL.md "Graphics settings channel") and are layered OVER this file with SetOverrides();
+// Reload() keeps them. Readers that query On / Float / Str every frame follow them at once.
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -104,6 +107,18 @@ public static class MirrorVisualSettings
         ("night_brightness_ev", "0", "HDRP client: shift of the night exposure in EV (+1 = twice as bright nights, -1 = half)."),
         ("night_exposure_latitude", "1.3", "HDRP client: unused since pass 6 (the night exposure is one fixed EV from the lighting controller; night_brightness_ev shifts it)."),
         ("region_grade_night", "0.35", "HDRP client: share of the region's warm / cool colour cast kept at night (0 = neutral moonlight everywhere, 1 = full day cast; Flaming Skull's warm grade read as sepia at midnight)."),
+        // ---- lamps pass (2026-11-01): underground (caves, Shoal's halls, dungeons) the lamps are the light
+        ("underground_lamp_intensity", "0.7", "HDRP client: brightness of torches, lanterns, braziers and candles underground (0..8; 1 = a torch lights the floor to ~+1.5 EV at its foot; 0.7 since the owner's Shoal look 2026-11-01: too intense)."),
+        ("underground_lamp_range", "2.2", "HDRP client: scale on the reach of underground lamps (0.25..3; 1 = lantern 3-6 m, torch 6-10 m, brazier 8-14 m by size; 2.2 since 2026-11-01: the light spreads over the halls instead of a small hot pool)."),
+        ("underground_lamp_count", "48", "HDRP client: lamps lit at once underground - the nearest / biggest within 110 m, faded in and out (4..64)."),
+        ("underground_ambient", "0.04", "HDRP client: the faint fill left underground between the lamps, as a share of a mid-grey - a wide shadowless fill over the camera (0 = pitch black, 0.04 = shapes just readable; the same at every hour)."),
+        ("underground_daylight", "0.15", "HDRP client: daylight that reaches a sea-roofed cavern's floor (Shoal), relative to the cave eye (0.15 = ~17 lux at noon; was 0.5)."),
+        ("underground_haze", "0.3", "HDRP client: share of the Alfar acid vapour / valley mist kept underground (it washed over the lamp pools)."),
+        ("underground_sun_shaft", "0.06", "HDRP client: share of the sun's volumetric in-scatter kept under rock (a shaft through a roof opening was a blown-out white column)."),
+        ("underground_dungeons", "1", "HDRP client: dungeons use the underground lighting too (cave eye, lamp candela, underground_ambient fill); 0 = the old dungeon look."),
+        ("cave_torch_strength", "1.0", "HDRP client: scale on spell / spherical lights in caves (0.25..4)."),
+        ("cave_torch_shadows", "2", "HDRP client: how many of the nearest underground lamps cast soft shadows (0..4; high / ultra only)."),
+        ("cave_brightness_ev", "0", "HDRP client: shift of the underground eye in EV (+1 = twice as bright caves, -1 = half)."),
         // ---- pirate captain boss effects (KriptoFX pack, Assets/DFMirror/BossFx, 2026-10-31)
         ("boss_fx", "1", "HDRP client: the pirate captain's spell effects (chains rift, reaper, drowned summon, fire bomb), played from the server's boss events. Costs only while one plays (the Reaper's slash bursts ~10k particles for ~2 s; the others < 100 particles, 1-2 lights without shadows); nothing otherwise."),
         ("boss_fx_reaper_colour", "original", "Colour of the Reaper's Toll effect: original (red / violet) or abyssal (teal / sea-green)."),
@@ -125,9 +140,41 @@ public static class MirrorVisualSettings
         ("water_river_flow", "1", "HDRP client: rivers and streams flow (Crest flow from the original river scroll, direction and speed per river). Visual only: water heights unchanged."),
         ("water_river_flow_strength", "1.0", "HDRP client: scale on the river flow speed (0..3)."),
         ("water_river_foam", "1", "HDRP client: foam on the steeper reaches of rivers and streams (rapids)."),
+        // ---- lava (Hdrp/MirrorHdLava.cs, 2026-11-02)
+        ("hdrp_lava", "1", "HDRP client: lava lakes, rivers and pools move and glow (drifting crust, glowing cracks, the original lava texture). Off = the old flat brown material."),
+        ("lava_glow", "1.0", "HDRP client: lava glow strength (0.25..3)."),
+        ("lava_lights", "1", "HDRP client: lava lights its surroundings (point lights on the nearest lava, no shadows)."),
+        ("lava_light_count", "8", "HDRP client: lava point lights at once (nearest, within 160 m; 2..32)."),
+        ("lava_light_intensity", "1.0", "HDRP client: lava light strength (0..4)."),
+        ("lava_fx", "1", "HDRP client: embers and heat shimmer over the nearest lava (8 bodies within 260 m)."),
+        ("lava_smoke", "0", "HDRP client: a low smoke layer over the nearest lava too (the original volcano smoke plumes stay either way)."),
     };
 
     static Dictionary<string, string> values;
+    static readonly Dictionary<string, string> overrides = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+    /// <summary>+1 per SetOverrides call that changed something (readers that cache a value compare it).</summary>
+    public static int OverrideVersion { get; private set; }
+
+    /// <summary>The in-game settings (Java Options > Graphics (HDRP)) on top of the ini; null / empty = none.</summary>
+    public static void SetOverrides(IDictionary<string, string> kv)
+    {
+        Ensure();
+        bool changed = false;
+        foreach (var k in new List<string>(overrides.Keys))
+            if (kv == null || !kv.ContainsKey(k)) { overrides.Remove(k); changed = true; }
+        if (kv != null)
+            foreach (var p in kv)
+            {
+                if (overrides.TryGetValue(p.Key, out var old) && old == p.Value) continue;
+                overrides[p.Key] = p.Value; changed = true;
+            }
+        if (!changed) return;
+        Reload();   // the ini again (a removed override falls back to it), then the overrides on top
+        OverrideVersion++;
+    }
+
+    /// <summary>True when the in-game settings set this key.</summary>
+    public static bool Overridden(string key) => overrides.ContainsKey(key);
     public static string LoadedFrom { get; private set; }
     static bool allOff;
     public static bool AllOff { get { Ensure(); return allOff; } }
@@ -167,6 +214,7 @@ public static class MirrorVisualSettings
             }
         }
         catch (Exception e) { Debug.LogWarning("[DFMirror] visuals: cannot read " + path + ": " + e.Message); }
+        foreach (var p in overrides) values[p.Key] = p.Value;
         Debug.Log("[DFMirror] visuals settings from " + LoadedFrom);
     }
 

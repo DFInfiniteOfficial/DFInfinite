@@ -44,6 +44,18 @@ public static class MirrorHd
     /// <summary>HDRP pass 7: 0..1 (eased) the camera is in a rock / sea-roofed cave (Covered, not a dungeon): the cave's own eye
     /// (exposure range independent of the clock), torch-scale point lights, a faint fill instead of the sky.</summary>
     public static float CaveT { get; private set; }
+    /// <summary>Lamps pass (2026-11-01): 0..1 the camera is underground - a rock / sea-roofed cave (CaveT) OR a dungeon page
+    /// (DFMirrorVisuals.ini underground_dungeons, default 1). Underground the lamps are the light: torch candela, the cave eye,
+    /// no daylight dimming of the flames, the faint underground_ambient fill instead of the sky.</summary>
+    public static float UndergroundT { get; private set; }
+    /// <summary>Lamps pass: factor on the sky's brightness while the camera is in a cave (1 = outdoors).</summary>
+    public static float SkyCaveDim { get; private set; } = 1f;
+    /// <summary>Lamps pass: factor on the sun's volumetric in-scatter (MirrorHdWeather applies it). Under rock the sun through a
+    /// roof opening drew a blown-out white column under the cave eye; DFMirrorVisuals.ini underground_sun_shaft = the share kept.</summary>
+    public static float SunShaftK => Mathf.Lerp(1f, Mathf.Clamp(MirrorVisualSettings.Float("underground_sun_shaft", 0.06f), 0f, 1f), UndergroundT);
+    /// <summary>DFMirrorVisuals.ini underground_ambient: the fill left underground, as a share of the cave eye's mid-grey
+    /// (0.04 = ~-4.5 EV near the player: unlit rock stays dark, shapes just readable; the same at every hour).</summary>
+    public static float UndergroundAmbient => Mathf.Clamp(MirrorVisualSettings.Float("underground_ambient", 0.04f), 0f, 1f);
     /// <summary>The cave eye (EV100): auto exposure between these, whatever the hour (DFMirrorVisuals.ini cave_brightness_ev shifts both).</summary>
     public const float CaveEVMin = 2.0f, CaveEVMax = 7.5f, CaveEVCentre = 3.5f;
     /// <summary>Torch / flame candela per URP unit in a cave (outdoors: the time-of-day scale capped at 1200). A fire of range 10 m
@@ -65,7 +77,7 @@ public static class MirrorHd
     public static void ApplySun(Light sun, bool sunLamp, float day)
     {
         if (!sun) return;
-        Daylight = day * (1 - CaveT);
+        Daylight = day * (1 - UndergroundT);   // lamps pass: dungeons too (a torch underground is never dimmed by the clock)
 #if DF_HDRP
         lastSun = sun;
 #endif
@@ -79,7 +91,9 @@ public static class MirrorHd
         // polish: under a sea-roofed cavern (no rock above to shadow it) only a little sun / moon light reaches the floor
         // HDRP pass 7: "a little" in the cave eye's units (x0.1 of the day sun = 10,000 lux blew out under the cave exposure):
         // x(0.5 x 2^(cave EV - sky EV)) = ~56 lux of the noon sun, x0.1 as before at night (the moon is far below it anyway)
-        float cavernK = Mathf.Min(0.1f, CaveSunFill * Mathf.Pow(2f, CaveEVCentre - SkyEV));
+        // lamps pass: DFMirrorVisuals.ini underground_daylight (default 0.15 = ~17 lux at noon, was 0.5 = 56 lux: Shoal's halls read
+        // flat-lit at noon and pitch black at night; the lamps are the light underground)
+        float cavernK = Mathf.Min(0.1f, Mathf.Clamp(MirrorVisualSettings.Float("underground_daylight", 0.15f), 0f, 1f) * Mathf.Pow(2f, CaveEVCentre - SkyEV));
         sun.intensity *= Mathf.Lerp(1f, cavernK, CavernCover);
         var hd = sun.GetComponent<HDAdditionalLightData>();
         if (hd)
@@ -88,6 +102,7 @@ public static class MirrorHd
             // contact shadows (grounding of roots / rocks / grass) on medium+; the volume decides length and distance
             bool cs = MirrorQuality.Active.name != "low" && MirrorVisualSettings.On("hdrp_contact_shadows");
             if (!hd.useContactShadow.useOverride || hd.useContactShadow.@override != cs) { hd.useContactShadow.useOverride = true; hd.useContactShadow.@override = cs; }
+            MirrorGraphics.ApplySun(hd);   // Options > Graphics (HDRP) shadow quality
         }
         CloudShadows(sun, hd);
         Wind();
@@ -170,7 +185,7 @@ public static class MirrorHd
             // HDRP pass 7: in a cave the flames burn at torch candela whatever the hour (the outdoor scale is 0.8 cd per unit at
             // night, 1200 by day - in a cave under its own eye that was either a glimmer or, by day, a few metres of light)
             float outdoor = Mathf.Min(LightScale, PointCandelaPerUrpMax);
-            float scale = CaveT > 0.001f ? Mathf.Exp(Mathf.Lerp(Mathf.Log(outdoor), Mathf.Log(CaveCandelaPerUrp * CaveTorchK), CaveT)) : outdoor;
+            float scale = UndergroundT > 0.001f ? Mathf.Exp(Mathf.Lerp(Mathf.Log(outdoor), Mathf.Log(CaveCandelaPerUrp * CaveTorchK), UndergroundT)) : outdoor;
             l.lightUnit = LightUnit.Candela; l.useColorTemperature = false; l.intensity = urpIntensity * scale;
             // flames light the fog only a little: many torches scattering at full strength in dense night fog washed the screen out
             var hd = l.GetComponent<HDAdditionalLightData>(); if (hd && hd.volumetricDimmer > PointVolumetric) hd.volumetricDimmer = PointVolumetric;
@@ -179,21 +194,57 @@ public static class MirrorHd
 #endif
         l.intensity = urpIntensity;
     }
+    /// <summary>Lamps pass: a lamp light that has its own physical intensity underground - <paramref name="urpIntensity"/> is
+    /// the outdoor value (URP units, as PointLight), <paramref name="undergroundCd"/> the candela underground; the two blend in
+    /// the log domain with UndergroundT (cave mouth / dungeon fade).</summary>
+    public static void PointLightCandela(Light l, float urpIntensity, float undergroundCd)
+    {
+#if DF_HDRP
+        if (On)
+        {
+            float outdoor = urpIntensity * Mathf.Min(LightScale, PointCandelaPerUrpMax);
+            float u = UndergroundT;
+            float cd = u <= 0.001f ? outdoor : u >= 0.999f ? undergroundCd
+                     : Mathf.Exp(Mathf.Lerp(Mathf.Log(Mathf.Max(outdoor, 1e-4f)), Mathf.Log(Mathf.Max(undergroundCd, 1e-4f)), u));
+            l.lightUnit = LightUnit.Candela; l.useColorTemperature = false; l.intensity = cd;
+            var hd = l.GetComponent<HDAdditionalLightData>(); if (hd && hd.volumetricDimmer > PointVolumetric) hd.volumetricDimmer = PointVolumetric;
+            return;
+        }
+#endif
+        l.intensity = urpIntensity;
+    }
+    /// <summary>Lamps pass: a fill light - no fog in-scatter, no specular highlight (the underground fill over the camera).</summary>
+    public static void FillOnly(Light l)
+    {
+#if DF_HDRP
+        if (!On) return;
+        var hd = l.GetComponent<HDAdditionalLightData>(); if (!hd) hd = l.gameObject.AddComponent<HDAdditionalLightData>();
+        if (hd.affectsVolumetric) hd.affectsVolumetric = false;
+        if (hd.affectSpecular) hd.affectSpecular = false;
+#endif
+    }
     /// <summary>DFMirrorVisuals.ini cave_torch_strength (0.25..4, default 1).</summary>
     static float CaveTorchK => Mathf.Clamp(MirrorVisualSettings.Float("cave_torch_strength", 1f), 0.25f, 4f);
 
     /// <summary>HDRP pass 7: soft shadows on a flame point light (the nearest flames in a cave). The near plane skips the torch's
-    /// own bowl / bracket (a brazier would otherwise shadow the whole floor around it).</summary>
-    public static void PointShadows(Light l, bool on)
+    /// own bowl / bracket (a brazier would otherwise shadow the whole floor around it).
+    /// Lamps pass: <paramref name="nearPlane"/> - a lantern's glass housing needs ~0.6 m (it shadowed its own light).</summary>
+    public static void PointShadows(Light l, bool on, float nearPlane = 0.35f)
     {
         var want = on ? LightShadows.Soft : LightShadows.None;
+#if DF_HDRP
+        if (On && on)
+        {
+            var hd = l.GetComponent<HDAdditionalLightData>(); if (!hd) hd = l.gameObject.AddComponent<HDAdditionalLightData>();
+            if (hd.shadowNearPlane != nearPlane) hd.shadowNearPlane = nearPlane;
+        }
+#endif
         if (l.shadows == want) return;
         l.shadows = want;
 #if DF_HDRP
         if (!On || !on) return;
-        var hd = l.GetComponent<HDAdditionalLightData>() ?? l.gameObject.AddComponent<HDAdditionalLightData>();
-        hd.shadowNearPlane = 0.35f;
-        hd.SetShadowResolutionOverride(true); hd.SetShadowResolution(MirrorQuality.Active.name == "ultra" ? 1024 : 512);
+        var hd2 = l.GetComponent<HDAdditionalLightData>();
+        hd2.SetShadowResolutionOverride(true); hd2.SetShadowResolution(MirrorQuality.Active.name == "ultra" ? 1024 : 512);
 #endif
     }
 
@@ -209,6 +260,7 @@ public static class MirrorHd
     static HDShadowSettings shadows; static Tonemapping tm; static float lastSkyBump = -10;
     static ColorAdjustments ca; static WhiteBalance wb; static ColorCurves curves; static Bloom bloom;
     static VolumetricClouds vc;
+    static LiftGammaGain lgg; static MotionBlur mblur;   // 2026-11-01 Options > Graphics (HDRP): the game's gamma, motion blur (MirrorGraphics)
     static ScreenSpaceAmbientOcclusion ao; static ContactShadows contact; static ScreenSpaceReflection ssr; static GlobalIllumination ssgi;
     static string appliedPreset; static float presetShadowDistance = 1000f; static Light lastSun;
     static readonly int WorldShiftId = Shader.PropertyToID("_DFWorldShift");
@@ -231,6 +283,7 @@ public static class MirrorHd
         ssgi.enable.Override(ultra && !MirrorArgs.Has("-dfMirrorNoSSGI")); ssgi.active = ultra;
         presetShadowDistance = low ? 150f : med ? 400f : ultra ? 1500f : 1000f;
         shadows.cascadeShadowSplitCount.Override(low ? 2 : med ? 3 : 4);
+        MirrorGraphics.ApplyVolume(ao, ssr, contact, fog, vc, shadows, lgg, ref presetShadowDistance);   // in-game settings on top of the preset
         Debug.Log($"[DFMirror] HDRP polish preset '{q}': AO {ao.active}, contact shadows {contact.active}, SSR {ssr.active}, volumetric fog {fog.enableVolumetricFog.value}, shadows {shadows.cascadeShadowSplitCount.value} cascades to {presetShadowDistance} m, ACES, bloom {bloom.active}, cloud shadows {!low}, wind on");
     }
     static void EnsureVolume()
@@ -287,6 +340,10 @@ public static class MirrorHd
         vc.microErosion.Override(true); vc.microErosionFactor.Override(0.6f); vc.microErosionScale.Override(150f);
         vc.powderEffectIntensity.Override(0.35f); vc.multiScattering.Override(0.55f); vc.erosionScale.Override(110f);
         vc.fadeInMode.Override(VolumetricClouds.CloudFadeInMode.Automatic);
+        // Options > Graphics (HDRP): gamma (inactive at 1) and a mild camera motion blur (drawn only when the camera's
+        // MotionBlur frame setting is on: MirrorGraphics, motion_blur = 1)
+        lgg = prof.Add<LiftGammaGain>(true); lgg.active = false;
+        mblur = prof.Add<MotionBlur>(true); mblur.intensity.Override(0.35f); mblur.maximumVelocity.Override(160f); mblur.cameraMotionBlur.Override(true);
         ApplyQuality();
         Debug.Log($"[DFMirror] HDRP environment volume: DFMirror sky (id {DFMirrorHdSky.UniqueId}), exposure curve (MirrorLighting): auto EV {DayEVMin}..{DayEVMax} by day / fixed {NightEV} at night, sun {SunLux} lux, full moon {MoonLuxFull} lux");
     }
@@ -308,13 +365,20 @@ public static class MirrorHd
         // the sky is authored for URP's display range: nits per unit follow the exposure the scene is expected to settle at
         float evT = Mathf.Lerp(NightSkyEV, DayEVCentre, dayC);   // polish: the night sky keeps its 1434 nits; only the exposure opens (NightEV)
         SkyEV = evT;
-        sky.multiplier.Override(1.2f * Mathf.Pow(2f, evT));
+        // lamps pass: the sky seen from a cave (a sea-roofed cavern's gaps, a cave mouth) at most ~+3 EV over the cave eye's
+        // mid-grey - at the day sky's 13 EV it was a blown-out white sheet / shaft under the cave eye (EV 2..7.5)
+        float caveBias0 = Mathf.Clamp(MirrorVisualSettings.Float("cave_brightness_ev", 0f), -3f, 3f);
+        SkyCaveDim = Mathf.Lerp(1f, Mathf.Min(1f, Mathf.Pow(2f, CaveEVCentre + 3f - caveBias0 - evT)), CaveT);
+        sky.multiplier.Override(1.2f * Mathf.Pow(2f, evT) * SkyCaveDim);
         CavernCover = Mathf.MoveTowards(CavernCover, Covered > 0.01f ? lastCoverCavern : 0, Time.unscaledDeltaTime / 0.8f);
         if (!Application.isPlaying) CavernCover = Covered > 0.01f ? lastCoverCavern : 0;
         if (DebugCover >= 0) { Covered = DebugCover; CavernCover = DebugCavern ? DebugCover : 0; }   // proofs: a cave without the cave
         // HDRP pass 7: caves (rock overhangs and sea-roofed caverns; not the client's underground dungeons) have their own eye
         float cov = Covered * (1 - underground);
         CaveT = Mathf.SmoothStep(0, 1, cov);
+        float ugDungeon = Mathf.Clamp01(underground) * Mathf.Clamp01(MirrorVisualSettings.Float("underground_dungeons", 1f));
+        UndergroundT = Mathf.Max(CaveT, Mathf.SmoothStep(0, 1, ugDungeon));
+        float ugCov = Mathf.Max(cov, ugDungeon);   // the sky's share removed underground (caves and, by default, dungeons)
         var L = MirrorLighting.Current;
         // HDRP pass 7: a lighting jump (admin time change, dusk / dawn hand-over, cave in / out, teleport) refreshes the sky's
         // ambient probe and reflection at once and re-renders the camera reflection probe (it kept the day cubemap up to 45 s)
@@ -334,17 +398,22 @@ public static class MirrorHd
         float outMin = L.evMin - underground * 4.5f - WeatherExposure * (1 - CaveT);   // blizzard / storm: the eye may open further
         float outMax = Mathf.Max(L.evMax, outMin);
         float caveBias = Mathf.Clamp(MirrorVisualSettings.Float("cave_brightness_ev", 0f), -3f, 3f);
-        float lmin = Mathf.Lerp(outMin, CaveEVMin - caveBias, CaveT);
+        // lamps pass: dungeons get the cave eye too (they had the clock's range - 4.5 EV: -6.9..-2.4 at night, 4..14.5 by day)
+        float lmin = Mathf.Lerp(outMin, CaveEVMin - caveBias, UndergroundT);
         ex.limitMin.Override(lmin);
-        ex.limitMax.Override(Mathf.Max(Mathf.Lerp(outMax, CaveEVMax - caveBias, CaveT), lmin));
+        ex.limitMax.Override(Mathf.Max(Mathf.Lerp(outMax, CaveEVMax - caveBias, UndergroundT), lmin));
         // caves: no sky ambient / reflections / fog in-scatter under the rock (underground dungeons keep URP's lift).
         // HDRP pass 7: what is left of the sky is a faint fill in the CAVE eye's units (x0.03 of a 13 EV day sky was a lit grey
         // cave under a 3 EV eye): CaveSkyFill x 2^(cave EV - sky EV), at most the old x0.03 (night: x0.03 as before)
         float skyToCave = Mathf.Pow(2f, CaveEVCentre - caveBias - evT);
-        float caveInd = Mathf.Min(0.03f, CaveSkyFill * skyToCave), caveFog = Mathf.Min(0.02f, CaveSkyFill * skyToCave);
-        ilc.indirectDiffuseLightingMultiplier.Override(Mathf.Lerp(1f, caveInd, cov));
-        ilc.reflectionLightingMultiplier.Override(Mathf.Lerp(1f, caveInd, cov));
-        fog.globalLightProbeDimmer.Override(Mathf.Lerp(1f, caveFog, cov));
+        // lamps pass (2026-11-01): the sky probe is a poor fill - black at night (the night sky's ambient is < 1e-4 of the
+        // day's under the same eye: Shoal at night was pitch black between the lamps) - so the fill underground is
+        // MirrorFlameLights' hour-independent underground_ambient light; the sky keeps a quarter of that by day (bounce
+        // through openings), compensated for the cave's sky dimming, at most the old x0.03
+        float caveInd = Mathf.Min(0.03f, 0.25f * UndergroundAmbient * skyToCave / Mathf.Max(1e-4f, SkyCaveDim)), caveFog = Mathf.Min(0.02f, 0.5f * caveInd);
+        ilc.indirectDiffuseLightingMultiplier.Override(Mathf.Lerp(1f, caveInd, ugCov));
+        ilc.reflectionLightingMultiplier.Override(Mathf.Lerp(1f, caveInd, ugCov));
+        fog.globalLightProbeDimmer.Override(Mathf.Lerp(1f, caveFog, ugCov));
         // the fog colour is the SKY's (sky-colour mode): under rock / in a dungeon there is no sky to scatter, so the haze goes dark
         float noSky = Mathf.Max(cov, underground);
         fog.tint.Override(Color.Lerp(Color.white, new Color(2.45f, 2.35f, 2.15f), WeatherBlizzard) * RegionFogTint * Mathf.Lerp(1f, 0.04f, noSky));   // blizzard: snow-lit white air
@@ -372,8 +441,9 @@ public static class MirrorHd
         if (cam) shadows.maxShadowDistance.Override(Mathf.Min(presetShadowDistance, Mathf.Max(100f, cam.farClipPlane)));
         if (DebugNoFog) fog.enabled.Override(false);
         if (DebugIndirect >= 0) { ilc.indirectDiffuseLightingMultiplier.Override(DebugIndirect); ilc.reflectionLightingMultiplier.Override(DebugIndirect); }
+        if (!float.IsNaN(DebugFixedEV)) { ex.limitMin.Override(DebugFixedEV); ex.limitMax.Override(DebugFixedEV); }
         LastExposureLimits = new Vector2(ex.limitMin.value, ex.limitMax.value);
-        LightState = $"cave {CaveT:F2} (cover {Covered:F2} cavern {CavernCover:F2}) indirect x{ilc.indirectDiffuseLightingMultiplier.value:G3} torch {Mathf.Exp(Mathf.Lerp(Mathf.Log(Mathf.Min(LightScale, PointCandelaPerUrpMax)), Mathf.Log(CaveCandelaPerUrp * CaveTorchK), CaveT)):F1} cd/unit flame-day {Daylight:F2} probe renders {ProbeRenders} ({ProbeLastReason}) jumps {LightingJumps} ({LastJump})";
+        LightState = $"cave {CaveT:F2} underground {UndergroundT:F2} (cover {Covered:F2} cavern {CavernCover:F2}) indirect x{ilc.indirectDiffuseLightingMultiplier.value:G3} torch {Mathf.Exp(Mathf.Lerp(Mathf.Log(Mathf.Min(LightScale, PointCandelaPerUrpMax)), Mathf.Log(CaveCandelaPerUrp * CaveTorchK), UndergroundT)):F1} cd/unit flame-day {Daylight:F2} probe renders {ProbeRenders} ({ProbeLastReason}) jumps {LightingJumps} ({LastJump})";
 #endif
     }
 #if DF_HDRP
@@ -571,6 +641,7 @@ public static class MirrorHd
         foreach (var pr in pf.GetComponentsInChildren<ParticleSystemRenderer>(true))
             foreach (var m in pr.sharedMaterials) if (!m || !m.shader || !m.shader.isSupported || !m.shader.name.StartsWith("DFWorld/HDRP")) { Debug.LogWarning($"[DFMirror] ambient fx {name}: material {(m ? m.name : "null")} not an HDRP particle shader - skipped"); return null; }
         var go = UnityEngine.Object.Instantiate(pf, fxRoot.transform); go.name = name;
+        MirrorAirGate.RegisterTree(go);   // 2026-11-01: leaves / insects / water mist fade out under water
         var ps = go.GetComponentInChildren<ParticleSystem>(); if (ps) { var e = ps.emission; e.enabled = false; }
         return ps;
     }
@@ -601,7 +672,7 @@ public static class MirrorHd
             if (r && r.HasFrame && (r.Current.waterFlags & DFMirror.MirrorProtocol.WaterSurfaceFound) != 0) fxWaterY = r.Current.waterSurfaceY;
             else if (Mathf.Abs(p.y - DFWaterWeather.SeaLevel) < 30f && GroundBelow(p) < DFWaterWeather.SeaLevel + 0.5f) fxWaterY = DFWaterWeather.SeaLevel;
         }
-        bool open = Covered < 0.5f && underground < 0.5f;
+        bool open = Covered < 0.5f && underground < 0.5f && MirrorAirGate.Visible > 0.5f;   // 2026-11-01: none under water (renderers fade with the gate)
         bool water = !float.IsNaN(fxWaterY) && Mathf.Abs(p.y - fxWaterY) < 25f && open;
         FxEmit(fxLeaves, fxForest && open && day > 0.15f, p + Vector3.up * 9f);
         FxEmit(fxInsects, water && day > 0.3f, new Vector3(p.x, (water ? fxWaterY : p.y) + 1.4f, p.z));
@@ -682,6 +753,8 @@ public static class MirrorHd
     public static bool DebugNoFog; public static float DebugIndirect = -1; public static Vector2 LastExposureLimits;
     /// <summary>Proofs (HDRP pass 7): force the cave share (-1 = off) and whether it is a sea-roofed cavern.</summary>
     public static float DebugCover = -1; public static bool DebugCavern;
+    /// <summary>Tests (lamps pass): pin the exposure to one EV100 (NaN = off) so luminance readings compare across hours.</summary>
+    public static float DebugFixedEV = float.NaN;
 
     /// <summary>Tests / shots: exposure adapts at once (fixed adaptation) instead of over a few seconds.</summary>
     public static void InstantExposure(bool on)
@@ -708,6 +781,15 @@ public static class MirrorHd
             hc.renderingPathCustomFrameSettingsOverrideMask.mask[(uint)f] = true;
             hc.renderingPathCustomFrameSettings.SetEnabled(f, f != FrameSettingsField.DecalLayers && !(f == FrameSettingsField.Decals && MirrorArgs.Has("-dfMirrorNoDecals")));
         }
+        MirrorGraphics.ApplyCamera(cam, hc);   // Options > Graphics (HDRP): AA, frame settings, render scale (no-op without settings)
+#endif
+    }
+
+    /// <summary>Options > Graphics (HDRP) changed: re-run the preset's volume settings (and the in-game ones on top) next frame.</summary>
+    public static void RefreshQuality()
+    {
+#if DF_HDRP
+        appliedPreset = null;
 #endif
     }
 

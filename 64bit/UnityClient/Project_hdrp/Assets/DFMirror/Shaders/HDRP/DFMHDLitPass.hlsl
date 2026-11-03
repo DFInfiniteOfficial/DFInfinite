@@ -43,6 +43,17 @@ CBUFFER_START(UnityPerMaterial)
 CBUFFER_END
 #endif
 
+#ifdef DFM_LAVA
+// lava pass 2 (2026-11-02): ambientCG CC0 Lava001 (crust) / Lava004 (molten) sets, see DFMLava.hlsl
+TEXTURE2D(_CrustAlb); SAMPLER(sampler_CrustAlb);
+TEXTURE2D(_CrustEmi); TEXTURE2D(_CrustNrm); TEXTURE2D(_CrustHgt);
+TEXTURE2D(_MoltenAlb); TEXTURE2D(_MoltenEmi); TEXTURE2D(_MoltenNrm);
+CBUFFER_START(UnityPerMaterial)
+    float4 _Flow;            // xy: mean flow (m/s, world xz), z: churn (0 river .. 1 lake), w: time offset (s, per body)
+    float _Glow, _Tile, _CrustAmount, _Dome, _Boil;
+CBUFFER_END
+#endif
+
 #include "Packages/com.unity.render-pipelines.high-definition/Runtime/Material/Material.hlsl"
 #if SHADERPASS == SHADERPASS_FORWARD
     #define HAS_LIGHTLOOP
@@ -61,6 +72,10 @@ CBUFFER_END
 #define VARYINGS_NEED_TANGENT_TO_WORLD
 #define VARYINGS_NEED_TEXCOORD0
 #define VARYINGS_NEED_CULLFACE
+#ifdef DFM_LAVA
+    #define ATTRIBUTES_NEED_COLOR
+    #define VARYINGS_NEED_COLOR
+#endif
 #ifdef DFM_ACTORFX
     #define ATTRIBUTES_NEED_TEXCOORD1
     #define VARYINGS_NEED_TEXCOORD1
@@ -173,6 +188,10 @@ void GetSurfaceAndBuiltinData(FragInputs input, float3 V, inout PositionInputs p
 #endif
     DFMFill(input, V, posInput, albedo, a, n, n, smooth, metal, e, surfaceData, builtinData);
 }
+#endif
+
+#ifdef DFM_LAVA
+#include "Assets/DFMirror/Shaders/HDRP/DFMLava.hlsl"
 #endif
 
 #if SHADERPASS == SHADERPASS_GBUFFER

@@ -47,6 +47,7 @@ public class MirrorGodRays : MonoBehaviour
         var h = r.Current;
         float dt = Mathf.Min(0.25f, Time.unscaledDeltaTime);
         bool covered = env.Underground > 0.5f || h.CameraUnderwater;
+        float air = MirrorAirGate.Visible;   // 2026-11-01: the eased underwater gate - shafts / heat haze fade at the surface, not over ~1 s
         var at = MirrorAtmosphere.Instance;
         var reg = at ? at.Region : default;
 
@@ -77,12 +78,13 @@ public class MirrorGodRays : MonoBehaviour
             want = Mathf.Clamp(MirrorVisualSettings.Float("light_shafts_strength", 1f), 0, 3) * tod * clearW * vis * region * screen;
         }
         smooth += (want - smooth) * (1 - Mathf.Exp(-dt / 0.4f));
-        Strength = smooth;
-        if (smooth > 0.01f)
+        if (covered) smooth = Mathf.Min(smooth, air);   // under water: no shafts left to ease out
+        Strength = smooth * air;
+        if (smooth * air > 0.01f)
         {
             Color sc = env.sun ? env.sun.color : Color.white;
             sc = Color.Lerp(sc, Color.white, 0.4f);
-            float k = 1.1f * smooth;
+            float k = 1.1f * smooth * air;
             Shader.SetGlobalVector(SunId, new Vector4(vp.x, vp.y, cam.aspect, 1));
             Shader.SetGlobalVector(ParamsId, new Vector4(MirrorVisualSettings.Float("light_shafts_threshold", 0.35f), 1.2f, 0.8f, 0));
             Shader.SetGlobalVector(ColorId, new Vector4(sc.r * k, sc.g * k, sc.b * k, 0));
@@ -99,10 +101,11 @@ public class MirrorGodRays : MonoBehaviour
             heatWant = Mathf.Clamp(MirrorVisualSettings.Float("heat_haze_strength", 1f), 0, 3) * volc * Mathf.Clamp01(1 - env.RainI - env.StormI);
         }
         heatSmooth += (heatWant - heatSmooth) * (1 - Mathf.Exp(-dt / 1.5f));
-        Heat = heatSmooth;
-        if (heatSmooth > 0.02f)
+        if (covered) heatSmooth = Mathf.Min(heatSmooth, air);
+        Heat = heatSmooth * air;
+        if (heatSmooth * air > 0.02f)
         {
-            Shader.SetGlobalVector(HeatId, new Vector4(heatSmooth, Time.unscaledTime, 1, 0));
+            Shader.SetGlobalVector(HeatId, new Vector4(heatSmooth * air, Time.unscaledTime, 1, 0));
             MirrorGodRaysFeature.HeatOn = true;
         }
         State = $"shafts {smooth:F2} sun ({vp.x:F2},{vp.y:F2},{vp.z:F0}) heat {heatSmooth:F2}";

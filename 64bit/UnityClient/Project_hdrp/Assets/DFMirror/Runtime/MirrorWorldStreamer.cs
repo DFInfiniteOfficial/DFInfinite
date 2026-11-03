@@ -73,7 +73,7 @@ public class MirrorWorldStreamer : MonoBehaviour
     bool havePos; double camX, camY, camZ;
 
     // ---- W4-A dungeons --------------------------------------------------------------------------------------------
-    public struct Dungeon { public string scene; public double cx, cy, cz; public float radius; }
+    public struct Dungeon { public string scene; public double cx, cy, cz; public float radius; public bool creator; }
     readonly List<Dungeon> dungeons = new List<Dungeon>();
     [Tooltip("Load a dungeon scene when the camera is this close to its bounding sphere (m, 3D).")] public float dungeonLoadMargin = 150;
     [Tooltip("Unload a dungeon scene beyond this distance from its sphere (m, 3D).")] public float dungeonUnloadMargin = 400;
@@ -81,6 +81,17 @@ public class MirrorWorldStreamer : MonoBehaviour
     public IReadOnlyList<Dungeon> Dungeons => dungeons;
     /// <summary>Scene name of the dungeon whose sphere holds the camera (null = none).</summary>
     public string InDungeon { get; private set; }
+    // ---- 2026-10-31 HDRP character creator ----------------------------------------------------------------------------
+    // The creator page (zz_charcreator.lvl) is its own scene (Assets/DFMirror/Creator, DFMirrorDungeons.BuildCreator; registry
+    // Resources/DFMirrorCreator.txt, same format). It sits INSIDE the world (-1872 284 1872, r 729) on its own terrain below the
+    // world tile's ground (O15 is flat at ~226 m there, the creator stage at ~219 m), so it never loads by distance: only while
+    // the client's header bit7 (creatorScene) says the eye is in the creator page. Meanwhile no world tile is loaded or required.
+    // The client only stops drawing the creator itself (bit6) when this build declares it (DFMirrorScenes.txt next to the exe).
+    /// <summary>Header bit7 and this build has the creator scene: world tiles are off, the creator scene is the ground.</summary>
+    public bool CreatorMode { get; private set; }
+    /// <summary>Scene name of the creator scene while the eye is inside its sphere in creator mode (null = none).</summary>
+    public string InCreator { get; private set; }
+    public bool HasCreatorScene { get; private set; }
     public bool IsLoaded(string scene) => loaded.ContainsKey(scene);
     public double CamY => camY;
     /// <summary>bit6 client scene seen in the last Update (streaming paused).</summary>
@@ -88,9 +99,15 @@ public class MirrorWorldStreamer : MonoBehaviour
 
     void LoadDungeonRegistry()
     {
-        dungeons.Clear();
+        dungeons.Clear(); HasCreatorScene = false;
+        if (!MirrorArgs.Has("-dfMirrorNoCreator")) LoadRegistry("DFMirrorCreator", true);
         if (MirrorArgs.Has("-dfMirrorNoDungeons")) return;
-        var ta = Resources.Load<TextAsset>("DFMirrorDungeons");
+        LoadRegistry("DFMirrorDungeons", false);
+    }
+
+    void LoadRegistry(string resource, bool creator)
+    {
+        var ta = Resources.Load<TextAsset>(resource);
         if (!ta) return;
         var inv = System.Globalization.CultureInfo.InvariantCulture;
         int missing = 0;
@@ -101,14 +118,17 @@ public class MirrorWorldStreamer : MonoBehaviour
             var f = line.Split(' ');
             if (f.Length < 5) continue;
             if (!Application.CanStreamedLevelBeLoaded(f[0])) { missing++; continue; }   // scene not in this build
-            dungeons.Add(new Dungeon { scene = f[0], cx = double.Parse(f[1], inv), cy = double.Parse(f[2], inv), cz = double.Parse(f[3], inv), radius = float.Parse(f[4], inv) });
+            dungeons.Add(new Dungeon { scene = f[0], cx = double.Parse(f[1], inv), cy = double.Parse(f[2], inv), cz = double.Parse(f[3], inv), radius = float.Parse(f[4], inv), creator = creator });
+            if (creator) HasCreatorScene = true;
         }
         Resources.UnloadAsset(ta);
-        Debug.Log($"[DFMirror] world: {dungeons.Count} dungeon scenes in this build{(missing > 0 ? $" ({missing} registered but not built)" : "")}");
+        int n = 0; foreach (var d in dungeons) if (d.creator == creator) n++;
+        Debug.Log($"[DFMirror] world: {n} {(creator ? "creator" : "dungeon")} scenes in this build{(missing > 0 ? $" ({missing} registered but not built)" : "")}");
     }
 
     float DungeonDistance(in Dungeon d)
     {
+        if (d.creator && !CreatorMode) return float.MaxValue;   // the creator scene only exists while the client is in the creator
         double dx = camX - d.cx, dy = camY - d.cy, dz = camZ - d.cz;
         return Mathf.Max(0, (float)System.Math.Sqrt(dx * dx + dy * dy + dz * dz) - d.radius);
     }
@@ -173,6 +193,15 @@ public class MirrorWorldStreamer : MonoBehaviour
             camX = r.Current.camX; camY = r.Current.camY; camZ = r.Current.camZ; havePos = true;
         }
         if (!havePos) { UpdateCover(); return; }
+        bool creatorMode = HasCreatorScene && r && r.HasFrame && r.Current.CreatorScene;
+        if (creatorMode != CreatorMode)
+        {
+            CreatorMode = creatorMode;
+            // a switch is always a jump (login / character list -> creator, creator -> starting town): cover with the last frame and
+            // take the old ground down at once (DismantleStep is not time-sliced while not Ready)
+            if (Ready) { Ready = false; notReadySince = Time.unscaledTime; HoldPreviousFrame(); Application.backgroundLoadingPriority = ThreadPriority.High; }
+            Debug.Log($"[DFMirror] world: creator mode {(creatorMode ? "on - world tiles off, creator scene on" : "off - world tiles back")} at ({camX:F0}, {camY:F0}, {camZ:F0})");
+        }
         if (autoRadius) FollowFarPlane();
         // the character / parts libraries reference every imported prefab, mesh and texture and load synchronously on first use
         // (a long stall mid-play on the first actor): load them now, while the cover still hides the world (WAVE-B 2026-10-26)
@@ -189,22 +218,23 @@ public class MirrorWorldStreamer : MonoBehaviour
         int req = 0, reqOk = 0; bool underMissing = false;
         foreach (var t in world.tiles)
         {
-            float d = Distance(camX, camZ, t);
+            float d = CreatorMode ? float.MaxValue : Distance(camX, camZ, t);
             if (d > readyRadius) continue;
             req++;
             if (loadedFrame.TryGetValue(t.scene, out int f) && Time.frameCount - f >= 2) reqOk++;
             else if (d <= 0) underMissing = true;
         }
-        string inDungeon = null;
+        string inDungeon = null, inCreator = null;
         foreach (var dg in dungeons)
         {
             float d = DungeonDistance(dg);
             if (d > dungeonReadyMargin) continue;
-            if (d <= 0) inDungeon = dg.scene;
+            if (d <= 0) { if (dg.creator) inCreator = dg.scene; else inDungeon = dg.scene; }
             req++;
             if (loadedFrame.TryGetValue(dg.scene, out int f) && Time.frameCount - f >= 2) reqOk++;
             else underMissing = true;   // the dungeon around the eye is missing: cover, like missing ground
         }
+        if (inCreator != InCreator) { InCreator = inCreator; Debug.Log($"[DFMirror] world: camera {(inCreator != null ? "entered creator scene " + inCreator : "left the creator scene")} at ({camX:F0}, {camY:F0}, {camZ:F0})"); }
         if (inDungeon != InDungeon) { InDungeon = inDungeon; Debug.Log($"[DFMirror] world: camera {(inDungeon != null ? "entered dungeon " + inDungeon : "left the dungeon")} at ({camX:F0}, {camY:F0}, {camZ:F0})"); }
         RequiredCount = req; RequiredLoaded = reqOk;
         bool ok = reqOk == req;
@@ -228,7 +258,7 @@ public class MirrorWorldStreamer : MonoBehaviour
         candidates.Clear();
         foreach (var t in world.tiles)
         {
-            float d = Distance(camX, camZ, t);
+            float d = CreatorMode ? float.MaxValue : Distance(camX, camZ, t);
             if (d < loadRadius) { if (!loaded.ContainsKey(t.scene) && !pending.Contains(t.scene)) candidates.Add((d, t.scene)); }
             else if (d > unloadRadius && loaded.TryGetValue(t.scene, out var sc))
             {

@@ -70,7 +70,7 @@ public class MirrorRainSplash : MonoBehaviour
         if (terrainsDirty || !Application.isPlaying) { terrains = Terrain.activeTerrains; terrainsDirty = false; terrainFrame = Time.frameCount; }
         bool water = (h.waterFlags & MirrorProtocol.WaterSurfaceFound) != 0;
         float wy = water ? MirrorOrigin.ToUnity(0, h.waterSurfaceY, 0).y : float.NegativeInfinity;
-        if (h.CameraUnderwater) return;
+        if (MirrorOcean.Active ? MirrorOcean.CameraBelowSurface : h.CameraUnderwater) return;   // modern ocean: the visible surface
         // brightness follows the light (white-grey by day, faint blue-grey at night)
         var c = Color.Lerp(new Color(0.22f, 0.25f, 0.3f, 1), new Color(0.85f, 0.88f, 0.92f, 1), daylight);
         mat.SetColor("_Color", new Color(c.r, c.g, c.b, Mathf.Lerp(0.5f, 0.95f, rain)));
@@ -84,7 +84,7 @@ public class MirrorRainSplash : MonoBehaviour
             float a = (float)rng.NextDouble() * Mathf.PI * 2, rr = Mathf.Lerp(minRadius, radius, Mathf.Pow((float)rng.NextDouble(), 0.75f));
             float x = p0.x + Mathf.Cos(a) * rr, z = p0.z + Mathf.Sin(a) * rr;
             if (!Ground(x, z, out float y)) continue;
-            if (y < wy) y = wy;
+            if (y < wy) { if (MirrorOcean.Active) continue; y = wy; }   // modern ocean: no rings on the flat plane under / over the waves
             if (y > p0.y + 3) continue;                  // above the camera: a cliff top / roof line, skip
             ep.position = new Vector3(x, y + lift, z);  // a little above the ground so short grass does not hide every splash
             ep.startSize = size * (0.7f + 0.6f * (float)rng.NextDouble());

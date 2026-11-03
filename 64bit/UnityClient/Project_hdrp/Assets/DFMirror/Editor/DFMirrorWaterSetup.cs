@@ -7,7 +7,9 @@
 //       shaders compile; the table; on real tiles (Bel Melek's acid falls L23 / N23, F19, I12, T12, H18) every waterfall slot
 //       gets the waterfall shader with its own texture, the scroll direction measured on the mesh agrees with the data, spray /
 //       mist / pool foam at the falls' feet; every scrolling river gets a Crest flow input, speed in m/s, downhill; and an HDRP
-//       render of a waterfall: brighter than DF_GaiaWater, translucent, moving between two frames.
+//       render of a waterfall: brighter than DF_GaiaWater, translucent, moving between two frames. 2026-11-01: also a dungeon
+//       page with sewer falls (H18_DUNGEON1), one with a fountain stream (F16_DUNGEON1) and the character creator (waterfall +
+//       river): the table also carries DFMirrorDungeons' own meshes (Tools\out\dungeons), rivers there scroll (no Crest).
 #if DF_HDRP
 using System;
 using System.Collections.Generic;
@@ -15,6 +17,7 @@ using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Text;
+using System.Text.RegularExpressions;
 using UnityEditor;
 using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
@@ -30,6 +33,7 @@ public class DFMirrorWaterSetup : IPreprocessBuildWithReport
     const string MatDir = "Assets/DFMirror/Materials/Visuals";
     const string TexDir = "Assets/DFWorld/DF/Textures";
     const string CrestWaterMat = "Assets/DFWorld/Shared/DF_CrestWater.mat";
+    const string DungeonTexDir = "Assets/DFMirror/Dungeons/Shared/Textures";
 
     public int callbackOrder => -20;
     public void OnPreprocessBuild(BuildReport report)
@@ -44,14 +48,29 @@ public class DFMirrorWaterSetup : IPreprocessBuildWithReport
         var a = AssetDatabase.LoadAssetAtPath<MirrorWaterAssets>(AssetPath);
         if (!a) { a = ScriptableObject.CreateInstance<MirrorWaterAssets>(); AssetDatabase.CreateAsset(a, AssetPath); }
         var rows = ReadTable();
-        if (rows.Count > 0) a.table = string.Join("\n", rows.Select(r => r.Key + " " + r.Value.tex + " " + r.Value.shader));
+        int worldRows = rows.Count;
+        if (rows.Count > 0)
+        {
+            // dungeon pages + the character creator (DFMirrorDungeons): meshes of their own that the world's materials.csv lacks
+            if (AddDungeonRows(rows, out int dungeonRows)) Debug.Log($"[DFMirrorWater] table: {worldRows} world rows + {dungeonRows} dungeon / creator rows");
+            else
+            {
+                int kept = 0;   // no dungeon export on this machine: keep the previous table's rows the world does not have
+                foreach (var f in (a.table ?? "").Split('\n').Select(l => l.Trim().Split(' ')).Where(f => f.Length >= 3))
+                    if (!rows.ContainsKey(f[0])) { rows[f[0]] = new MirrorHdWater.Row { tex = f[1], shader = f[2] }; kept++; }
+                Debug.LogWarning($"[DFMirrorWater] no dungeon export - kept {kept} dungeon / creator rows of the existing table");
+            }
+            a.table = string.Join("\n", rows.Select(r => r.Key + " " + r.Value.tex + " " + r.Value.shader));
+        }
         else Debug.LogWarning("[DFMirrorWater] World/Export has no materials.csv - keeping the existing table (" + (a.table ?? "").Split('\n').Length + " rows)");
         var texNames = (a.table ?? "").Split('\n').Select(l => l.Trim().Split(' ')).Where(f => f.Length >= 3).Select(f => f[1]).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
         var texs = new List<Texture2D>();
         foreach (var t in texNames)
         {
+            // the world's texture first, else the dungeon / creator copy (DFMirrorDungeons' Shared/Textures)
             var tx = AssetDatabase.LoadAssetAtPath<Texture2D>($"{TexDir}/{t}");
-            if (tx) texs.Add(tx); else Debug.LogWarning("[DFMirrorWater] texture missing: " + TexDir + "/" + t);
+            if (!tx) tx = AssetDatabase.LoadAssetAtPath<Texture2D>($"{DungeonTexDir}/{t}");
+            if (tx) texs.Add(tx); else Debug.LogWarning("[DFMirrorWater] texture missing: " + TexDir + "/" + t + " (nor in " + DungeonTexDir + ")");
         }
         a.textures = texs.ToArray();
         a.waterfall = Mat($"{MatDir}/DFMirrorWaterfallHD.mat", "DFMirror/HDRP/Waterfall");
@@ -75,10 +94,111 @@ public class DFMirrorWaterSetup : IPreprocessBuildWithReport
             a.crestFlowVariant = v;
         }
         else Debug.LogWarning("[DFMirrorWater] " + CrestWaterMat + " missing: no Crest flow variant kept");
+        LavaMaterials(a);
         EditorUtility.SetDirty(a);
         AssetDatabase.SaveAssets();
         MirrorWaterAssets.Forget(); MirrorHdWater.ResetAll();
         Debug.Log($"[DFMirrorWater] setup: {rows.Count} water slots in the table, {texs.Count} textures, waterfall {(a.waterfall ? a.waterfall.shader.name : "MISSING")}, flow {(a.riverFlow ? "ok" : "MISSING")}, foam {(a.foam ? "ok" : "MISSING")}, flow variant {(a.crestFlowVariant ? "ok" : "MISSING")}");
+    }
+
+    /// <summary>Lava (2026-11-02, MirrorHdLava): the materials that keep DFMirror/HDRP/Lava and LavaHeat in the player.
+    /// -executeMethod DFMirrorWaterSetup.SetupLava sets only these two fields (no table rebuild).</summary>
+    public static void SetupLava()
+    {
+        Directory.CreateDirectory(MatDir);
+        var a = AssetDatabase.LoadAssetAtPath<MirrorWaterAssets>(AssetPath);
+        if (!a) { Setup(); return; }
+        LavaMaterials(a);
+        EditorUtility.SetDirty(a); AssetDatabase.SaveAssets();
+        MirrorWaterAssets.Forget(); MirrorHdLava.ResetAll();
+        Debug.Log($"[DFMirrorWater] lava: {(a.lava ? a.lava.shader.name : "MISSING")}, heat {(a.lavaHeat ? a.lavaHeat.shader.name : "MISSING")}");
+    }
+    // ambientCG CC0 lava sets (Lava001 crust, Lava004 molten), 2K JPG, in Assets/DFMirror/Materials/Lava (not in git: restore from
+    // ambientcg.com, see THIRD_PARTY_ASSETS.md)
+    const string LavaTexDir = "Assets/DFMirror/Materials/Lava";
+    static Texture2D LavaTex(string asset, string map, bool normal, bool linear)
+    {
+        var path = $"{LavaTexDir}/{asset}_2K-JPG_{map}.jpg";
+        var imp = AssetImporter.GetAtPath(path) as TextureImporter;
+        if (!imp) { Debug.LogWarning("[DFMirrorWater] lava texture missing: " + path); return null; }
+        bool dirty = false;
+        var want = normal ? TextureImporterType.NormalMap : TextureImporterType.Default;
+        if (imp.textureType != want) { imp.textureType = want; dirty = true; }
+        if (!normal && imp.sRGBTexture == linear) { imp.sRGBTexture = !linear; dirty = true; }
+        if (imp.maxTextureSize != 2048) { imp.maxTextureSize = 2048; dirty = true; }
+        if (imp.anisoLevel < 4) { imp.anisoLevel = 4; dirty = true; }
+        if (imp.wrapMode != TextureWrapMode.Repeat) { imp.wrapMode = TextureWrapMode.Repeat; dirty = true; }
+        if (dirty) imp.SaveAndReimport();
+        return AssetDatabase.LoadAssetAtPath<Texture2D>(path);
+    }
+    // Meshy volcanic rocks (64bit/Art/volcanic_rocks/meshy/<name>.fbx + _tex0_*.png, copied to Assets/DFMirror/Materials/Lava/Rocks):
+    // one prefab each, normalised to 1 m across (xz) with the bottom at y 0, HDRP Lit, no colliders (visual only)
+    static readonly string[] RockNames = { "01_crust_boulder", "02_jagged_basalt", "03_bank_slab", "04_rubble_pile" };
+    static GameObject[] LavaRocks()
+    {
+        const string dir = LavaTexDir + "/Rocks";
+        var outp = new List<GameObject>();
+        foreach (var n in RockNames)
+        {
+            var fbx = $"{dir}/{n}.fbx";
+            var model = AssetDatabase.LoadAssetAtPath<GameObject>(fbx);
+            if (!model) { Debug.LogWarning("[DFMirrorWater] lava rock missing: " + fbx); continue; }
+            var mi = AssetImporter.GetAtPath(fbx) as ModelImporter;
+            if (mi && (mi.addCollider || mi.importAnimation || mi.materialImportMode != ModelImporterMaterialImportMode.None))
+            { mi.addCollider = false; mi.importAnimation = false; mi.materialImportMode = ModelImporterMaterialImportMode.None; mi.SaveAndReimport(); model = AssetDatabase.LoadAssetAtPath<GameObject>(fbx); }
+            var matPath = $"{dir}/{n}.mat";
+            var mat = AssetDatabase.LoadAssetAtPath<Material>(matPath);
+            if (!mat) { mat = new Material(Shader.Find("HDRP/Lit")); AssetDatabase.CreateAsset(mat, matPath); }
+            mat.shader = Shader.Find("HDRP/Lit");
+            var bc = RockTex($"{dir}/{n}_tex0_base_color.png", false); var nm = RockTex($"{dir}/{n}_tex0_normal.png", true);
+            if (bc) mat.SetTexture("_BaseColorMap", bc);
+            if (nm) { mat.SetTexture("_NormalMap", nm); mat.SetFloat("_NormalScale", 1.2f); mat.EnableKeyword("_NORMALMAP"); mat.EnableKeyword("_NORMALMAP_TANGENT_SPACE"); }
+            mat.SetColor("_BaseColor", new Color(0.8f, 0.78f, 0.76f)); mat.SetFloat("_Metallic", 0); mat.SetFloat("_Smoothness", 0.22f);
+            UnityEngine.Rendering.HighDefinition.HDMaterial.ValidateMaterial(mat);
+            EditorUtility.SetDirty(mat);
+
+            var root = new GameObject(n);
+            var inst = (GameObject)UnityEngine.Object.Instantiate(model); inst.transform.SetParent(root.transform, false);
+            foreach (var r in inst.GetComponentsInChildren<Renderer>()) r.sharedMaterial = mat;
+            foreach (var c in inst.GetComponentsInChildren<Collider>()) UnityEngine.Object.DestroyImmediate(c);
+            var rs = inst.GetComponentsInChildren<Renderer>();
+            if (rs.Length == 0) { UnityEngine.Object.DestroyImmediate(root); continue; }
+            var b = rs[0].bounds; foreach (var r in rs) b.Encapsulate(r.bounds);
+            float k = 1f / Mathf.Max(0.01f, Mathf.Max(b.size.x, b.size.z));
+            inst.transform.localScale *= k;
+            inst.transform.localPosition = new Vector3(-b.center.x * k, -b.min.y * k, -b.center.z * k);
+            var pf = PrefabUtility.SaveAsPrefabAsset(root, $"{dir}/{n}.prefab");
+            UnityEngine.Object.DestroyImmediate(root);
+            if (pf) outp.Add(pf);
+            Debug.Log($"[DFMirrorWater] lava rock {n}: size {b.size} -> unit, {rs.Length} renderers");
+        }
+        return outp.ToArray();
+    }
+    static Texture2D RockTex(string path, bool normal)
+    {
+        var imp = AssetImporter.GetAtPath(path) as TextureImporter; if (!imp) return null;
+        var want = normal ? TextureImporterType.NormalMap : TextureImporterType.Default;
+        if (imp.textureType != want || imp.maxTextureSize != 2048) { imp.textureType = want; imp.maxTextureSize = 2048; imp.SaveAndReimport(); }
+        return AssetDatabase.LoadAssetAtPath<Texture2D>(path);
+    }
+
+    static void LavaMaterials(MirrorWaterAssets a)
+    {
+        a.lava = Mat($"{MatDir}/DFMirrorLavaHD.mat", "DFMirror/HDRP/Lava");
+        if (a.lava)
+        {
+            a.lava.SetTexture("_CrustAlb", LavaTex("Lava001", "Color", false, false));
+            a.lava.SetTexture("_CrustEmi", LavaTex("Lava001", "Emission", false, false));
+            a.lava.SetTexture("_CrustNrm", LavaTex("Lava001", "NormalGL", true, true));
+            a.lava.SetTexture("_CrustHgt", LavaTex("Lava001", "Displacement", false, true));
+            a.lava.SetTexture("_MoltenAlb", LavaTex("Lava004", "Color", false, false));
+            a.lava.SetTexture("_MoltenEmi", LavaTex("Lava004", "Emission", false, false));
+            a.lava.SetTexture("_MoltenNrm", LavaTex("Lava004", "NormalGL", true, true));
+            EditorUtility.SetDirty(a.lava);
+        }
+        a.lavaRocks = LavaRocks();
+        a.lavaHeat = Mat($"{MatDir}/DFMirrorLavaHeat.mat", "DFMirror/HDRP/LavaHeat");
+        if (a.lavaHeat) { a.lavaHeat.renderQueue = (int)RenderQueue.Transparent; EditorUtility.SetDirty(a.lavaHeat); }
     }
 
     static Material Mat(string path, string shader)
@@ -104,6 +224,46 @@ public class DFMirrorWaterSetup : IPreprocessBuildWithReport
                 rows[f[0]] = new MirrorHdWater.Row { tex = f[1], shader = sh };
             }
         return rows;
+    }
+
+    /// <summary>Water slots of the meshes DFMirrorDungeons owns (dungeon pages + the creator page): Tools\out\dungeons\_shared\meshes
+    /// &lt;mesh&gt;.mat.json, sub-mesh i = the i-th usemtl of &lt;mesh&gt;.obj (DFMirrorDungeons.MakeMesh). Same filter as the world
+    /// table; a world row of the same key always wins, so the world keeps exactly its old rows. False when there is no export.</summary>
+    static bool AddDungeonRows(SortedDictionary<string, MirrorHdWater.Row> rows, out int added)
+    {
+        added = 0;
+        if (!DFPaths.Found) return false;
+        string dir = Path.Combine(DFMirrorDungeons.ExportRoot, "_shared", "meshes");
+        if (!Directory.Exists(dir)) return false;
+        var entry = new Regex("\"([^\"]+)\":\\s*\\{([^}]*)\\}");
+        var texRx = new Regex("\"texture\":\\s*\"([^\"]*)\""); var shRx = new Regex("\"shader\":\\s*\"([^\"]*)\""); var waterRx = new Regex("\"water\":\\s*true");
+        foreach (var mj in Directory.GetFiles(dir, "*.mat.json"))
+        {
+            string json = File.ReadAllText(mj);
+            if (!waterRx.IsMatch(json)) continue;
+            string mesh = Path.GetFileName(mj); mesh = mesh.Substring(0, mesh.Length - ".mat.json".Length);
+            if (mesh.Contains(" ")) continue;
+            var info = new Dictionary<string, MirrorHdWater.Row>(StringComparer.OrdinalIgnoreCase);
+            foreach (Match m in entry.Matches(json))
+            {
+                string body = m.Groups[2].Value;
+                if (!waterRx.IsMatch(body)) continue;
+                var tx = texRx.Match(body); var sh = shRx.Match(body);
+                if (!tx.Success || !sh.Success) continue;
+                info[m.Groups[1].Value] = new MirrorHdWater.Row { tex = tx.Groups[1].Value, shader = sh.Groups[1].Value.Trim().ToLowerInvariant() };
+            }
+            var obj = Path.Combine(dir, mesh + ".obj");
+            var order = File.Exists(obj) ? File.ReadLines(obj).Where(l => l.StartsWith("usemtl ")).Select(l => l.Substring(7).Trim()).ToList() : new List<string>();
+            for (int i = 0; i < order.Count; i++)
+            {
+                if (!info.TryGetValue(order[i], out var row) || row.tex.Length == 0 || row.tex.Contains(" ")) continue;
+                if (!row.shader.StartsWith("shaderwaterfall") && !row.shader.StartsWith("shaderwaterriver")) continue;
+                string key = mesh + "_m" + i;
+                if (rows.ContainsKey(key)) continue;
+                rows[key] = row; added++;
+            }
+        }
+        return true;
     }
 
     // ================================================================ batch test
@@ -160,6 +320,7 @@ public class DFMirrorWaterSetup : IPreprocessBuildWithReport
             L($"tile {t}: DF_GaiaWater on visible slots {gaia} -> {left}; waterfall slots fixed {MirrorHdWater.WaterfallSlots} (expected {gaiaFallSlots}), fx {MirrorHdWater.WaterfallsWithFx}, river flow inputs {MirrorHdWater.FlowRivers} (flipped by slope {MirrorHdWater.FlowFlipped}), foam inputs {MirrorHdWater.FoamInputs}, other water slots left as they were {MirrorHdWater.UnknownWaterSlots}");
             foreach (var r in MirrorHdWater.Report) L("    " + r);
             Check(MirrorHdWater.WaterfallSlots == gaiaFallSlots && leftFallSlots == 0, $"tile {t}: every waterfall slot fixed");
+            Check(MirrorHdWater.StillRiverSlots == 0, $"tile {t}: world rivers left to Crest (no scrolling-river material: {MirrorHdWater.StillRiverSlots})");
             totalSlots += MirrorHdWater.WaterfallSlots; totalFx += MirrorHdWater.WaterfallsWithFx; totalFlow += MirrorHdWater.FlowRivers; totalFlip += MirrorHdWater.FlowFlipped;
             agree += MirrorHdWater.SignAgreesWithData; disagree += MirrorHdWater.SignDisagrees;
             if (t == "L23") RenderCheck(sc);
@@ -167,12 +328,36 @@ public class DFMirrorWaterSetup : IPreprocessBuildWithReport
         L($"all tiles: waterfall slots {totalSlots}, falls with spray/mist {totalFx}, river flow inputs {totalFlow} (flipped {totalFlip}); scroll sign from the mesh: {agree} agree with the data's convention, {disagree} mapped the other way");
         Check(totalSlots > 0, "waterfalls found on the test tiles");
         Check(totalFlow > 0, "river flow inputs on the test tiles");
+
+        // ---- dungeon pages (sewer falls, a fountain stream) and the character creator (waterfall + river): no Crest there
+        var others = new[] { ($"{DFMirrorDungeons.SceneDir}/H18_DUNGEON1.unity", false), ($"{DFMirrorDungeons.SceneDir}/F16_DUNGEON1.unity", false),
+                             ($"{DFMirrorDungeons.CreatorSceneDir}/{DFMirrorDungeons.CreatorPage}.unity", true) };
+        foreach (var (scenePath, creator) in others)
+        {
+            string nm = Path.GetFileNameWithoutExtension(scenePath);
+            if (!File.Exists(scenePath)) { fails++; L($"FAIL {nm}: scene missing"); continue; }
+            var sc = EditorSceneManager.OpenScene(scenePath, OpenSceneMode.Single);
+            Check(sc.GetRootGameObjects().Any(MirrorHdWater.IsDungeonOrCreatorRoot), $"{nm}: recognised as a dungeon / creator scene");
+            MirrorHdWater.ResetAll();
+            int gaia = CountGaia(sc, out int fallSlots, out int riverSlots);
+            MirrorHdWater.ScanScene(sc);
+            int left = CountGaia(sc, out int leftFalls, out int leftRivers);
+            L($"{nm}: DF_GaiaWater on visible slots {gaia} -> {left}; waterfall slots fixed {MirrorHdWater.WaterfallSlots} (expected {fallSlots}), fx {MirrorHdWater.WaterfallsWithFx}, scrolling rivers {MirrorHdWater.StillRiverSlots} (expected {riverSlots}), other water slots left {MirrorHdWater.UnknownWaterSlots}");
+            foreach (var r in MirrorHdWater.Report) L("    " + r);
+            Check(fallSlots > 0 && MirrorHdWater.WaterfallSlots == fallSlots && leftFalls == 0, $"{nm}: every waterfall slot fixed ({MirrorHdWater.WaterfallSlots})");
+            Check(MirrorHdWater.StillRiverSlots == riverSlots && leftRivers == 0, $"{nm}: every river slot scrolls ({MirrorHdWater.StillRiverSlots})");
+            if (creator) Check(riverSlots > 0, $"{nm}: the creator's river found");
+            var fallR = sc.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<MeshRenderer>(true)).FirstOrDefault(r => r.sharedMaterials.Any(m => m && m.shader && m.shader.name == "DFMirror/HDRP/Waterfall"));
+            var mat = fallR ? fallR.sharedMaterials.First(m => m && m.shader && m.shader.name == "DFMirror/HDRP/Waterfall") : null;
+            Check(mat && mat.GetTexture("_MainTex"), $"{nm}: waterfall material has its original texture ({(mat && mat.GetTexture("_MainTex") ? mat.GetTexture("_MainTex").name : "none")})");
+        }
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
     }
 
-    static int CountGaia(Scene sc, out int fallSlots)
+    static int CountGaia(Scene sc, out int fallSlots) => CountGaia(sc, out fallSlots, out _);
+    static int CountGaia(Scene sc, out int fallSlots, out int riverSlots)
     {
-        int n = 0; fallSlots = 0;
+        int n = 0; fallSlots = 0; riverSlots = 0;
         foreach (var root in sc.GetRootGameObjects())
             foreach (var r in root.GetComponentsInChildren<MeshRenderer>(true))
             {
@@ -184,6 +369,7 @@ public class DFMirrorWaterSetup : IPreprocessBuildWithReport
                     n++;
                     string nm = mf && mf.sharedMesh ? mf.sharedMesh.name : r.name;
                     if (MirrorHdWater.TryRow(nm + "_m" + i, out var row) && MirrorHdWater.IsWaterfallShader(row.shader)) fallSlots++;
+                    else if (MirrorHdWater.TryRow(nm + "_m" + i, out row) && MirrorHdWater.IsRiverShader(row.shader)) riverSlots++;
                 }
             }
         return n;

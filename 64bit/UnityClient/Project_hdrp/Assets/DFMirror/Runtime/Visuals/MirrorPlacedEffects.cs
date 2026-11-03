@@ -499,7 +499,12 @@ public class MirrorPlacedEffects : MonoBehaviour
             float fl = 1 + (torch ? 0.18f : 0.24f) * ((Mathf.PerlinNoise(time * 6.3f + phase, phase) - 0.5f) * 1.4f + (Mathf.PerlinNoise(time * 17f, phase + 3.1f) - 0.5f) * 0.6f);
             MirrorFlameLights.Params(MirrorFlameLights.Kind.Fire, torch ? 0.6f : 1.4f, out var color, out float range, out float intensity, out float lift);
             l.transform.position = MirrorOrigin.ToUnity(s.x, s.y, s.z) + new Vector3(0, lift + (torch ? 0.3f : 0.4f), 0);
-            l.color = color; l.range = range; MirrorHd.PointLight(l, intensity * k * fl); l.enabled = k > 0.001f; if (l.enabled) on++;
+            // lamps pass: underground (caves, dungeons) the same physical torch / fire as MirrorFlameLights' lamps
+            MirrorFlameLights.UndergroundParams(MirrorFlameLights.Kind.Fire, torch ? 0.6f : 1.4f, out float ugRange, out float ugCd);
+            float ug = MirrorHd.On ? MirrorHd.UndergroundT : 0f;
+            l.color = color; l.range = Mathf.Lerp(range, ugRange * Mathf.Clamp(MirrorVisualSettings.Float("underground_lamp_range", 2.2f), 0.25f, 3f), ug);
+            MirrorHd.PointLightCandela(l, intensity * k * fl, ugCd * MirrorFlameLights.UndergroundCalib * Mathf.Clamp(MirrorVisualSettings.Float("underground_lamp_intensity", 0.7f), 0f, 8f) * fl);
+            l.enabled = k > 0.001f; if (l.enabled) on++;
         }
         ActiveLights = on;
     }

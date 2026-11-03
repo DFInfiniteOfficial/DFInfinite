@@ -31,6 +31,8 @@ public static class MirrorBootstrap
         // (tile colliders are stripped on load), so the physics step is switched off.
         MirrorQuality.Apply(MirrorArgs.Get("-dfMirrorQuality") ?? "high");
         MirrorPerf.Install(rig);
+        MirrorGraphicsChannel.Install(rig);   // Options > Graphics (HDRP): the Java client's live graphics settings (Hdrp/MirrorGraphics.cs)
+        MirrorStats.Install(rig);   // the 3D world's FPS / CPU / GPU ms / render size / upscaler for the Java HUD (Hdrp/MirrorStats.cs)
         Physics.simulationMode = SimulationMode.Script;
         if (MirrorArgs.Has("-dfMirrorStayOpen")) rig.GetComponent<MirrorReader>().quitWithClient = false;
         if (MirrorArgs.Has("-dfMirrorFake") && !rig.GetComponent<MirrorFakeWriterBehaviour>()) rig.AddComponent<MirrorFakeWriterBehaviour>();

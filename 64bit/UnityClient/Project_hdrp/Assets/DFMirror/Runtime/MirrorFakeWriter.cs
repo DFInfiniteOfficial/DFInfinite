@@ -55,6 +55,8 @@ namespace DFMirror
         public float cameraLayerNear;
         /// <summary>v1.5 water fields (written when minorVersion >= 5; slotCount stays 0 = single block).</summary>
         public float waterSurfaceY; public uint waterFlags;
+        /// <summary>v1.6 modern ocean fields (written when minorVersion >= 6).</summary>
+        public uint oceanMode, oceanSeed, oceanFlags; public float oceanScale; public double oceanWaveTime;
         public uint viewFlags;
         public readonly System.Collections.Generic.List<FakeCharacter> characters = new System.Collections.Generic.List<FakeCharacter>();
         /// <summary>Height above centerY the orbit camera looks at (default 5 m).</summary>
@@ -347,6 +349,7 @@ namespace DFMirror
                 F32(MirrorProtocol.O_CameraLayerNear, cameraLayerNear); U32(MirrorProtocol.O_CameraLayerActors, layerActors); U32(MirrorProtocol.O_ViewFlags, viewFlags);
             }
             if (minorVersion >= 5) { F32(MirrorProtocol.O_WaterSurfaceY, waterSurfaceY); U32(MirrorProtocol.O_WaterFlags, waterFlags); }
+            if (minorVersion >= 6) { U32(MirrorProtocol.O_OceanMode, oceanMode); U32(MirrorProtocol.O_OceanSeed, oceanSeed); F32(MirrorProtocol.O_OceanScale, oceanScale); U32(MirrorProtocol.O_OceanFlags, oceanFlags); F64(MirrorProtocol.O_OceanWaveTime, oceanWaveTime); }
             shm.Publish(header, actors, n * MirrorProtocol.ActorBytes, MirrorProtocol.DefaultActorTableOffset, bones, boneBytes, MirrorProtocol.DefaultBoneDataOffset,
                 parts, partCount * MirrorProtocol.PartBytes, MirrorProtocol.DefaultPartTableOffset, planetBytes, planetCount * MirrorProtocol.PlanetEntryBytes, 3072);
         }

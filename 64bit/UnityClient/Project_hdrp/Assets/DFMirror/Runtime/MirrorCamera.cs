@@ -100,7 +100,7 @@ public class MirrorCamera : MonoBehaviour
         if (applyClipPlanes && h.near > 0 && h.far > h.near)
         {
             cam.nearClipPlane = h.near;
-            cam.farClipPlane = Mathf.Max(h.far, minFarPlane);
+            cam.farClipPlane = Mathf.Max(h.far * MirrorGraphics.ViewDistanceScale, minFarPlane);   // Options > Graphics (HDRP) view distance (1 = the client's)
         }
         ApplyLayerCamera(h);
     }

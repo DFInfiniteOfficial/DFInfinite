@@ -33,3 +33,10 @@ Notes:
 - `Project_hdrp` also has `Assets/HDRPDefaultResources` (created by the HDRP wizard) and the HDRP package in its manifest; open it once and let the HDRP wizard recreate the defaults.
 - Other Unity-registry packages (URP 17.0.3, HDRP 17.0.3, Shader Graph, VFX Graph, AI Navigation, Newtonsoft JSON, ...) are listed in each `Packages/manifest.json` and download automatically.
 - When a new Asset Store package is added, add a row here; `.gitignore` already keeps every `Assets/` folder other than DFMirror / DFWorld / Settings out of git.
+
+## Free / CC0 assets (may be redistributed with the game)
+
+| Asset | Source | Licence | Path in the project | Restore |
+|---|---|---|---|---|
+| Lava001, Lava004 (2K JPG: Color, Emission, NormalGL, Displacement) | ambientCG (ambientcg.com/view?id=Lava001, Lava004) | CC0 1.0 Universal (public domain, no attribution required, commercial use and redistribution allowed) | `Project_hdrp/Assets/DFMirror/Materials/Lava/` | download `Lava001_2K-JPG.zip` / `Lava004_2K-JPG.zip` from ambientcg.com, copy the four maps each; batch `-executeMethod DFMirrorWaterSetup.SetupLava` |
+| Volcanic dressing rocks (01_crust_boulder, 02_jagged_basalt, 03_bank_slab, 04_rubble_pile) | own: OpenAI image concepts + Meshy image-to-3D (project's Meshy account, 2026-11-02) | project-owned generated assets | `Project_hdrp/Assets/DFMirror/Materials/Lava/Rocks/` (fbx + base colour + normal) | copy from `64bit/Art/volcanic_rocks/meshy/`; `SetupLava` builds the prefabs |

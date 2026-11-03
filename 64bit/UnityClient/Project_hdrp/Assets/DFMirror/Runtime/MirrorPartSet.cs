@@ -482,7 +482,9 @@ public class MirrorPartSet : MonoBehaviour, IMirrorActorVisual
                 string tl = tn.ToLowerInvariant();
                 // material 0 / same shader as material 0: the texture-style rule as before; a material with its own shader: its family
                 bool own = slot > 0 && !string.Equals(subShader[i], shaderName, System.StringComparison.OrdinalIgnoreCase);
-                m = MirrorPartLibrary.MaterialFor(tn, cut || tl.Contains("hair") || tl.Contains("beard"), own ? subShader[i] : null);
+                // hair: always the effective shader, so a colour-key hair shader's own clip (25/255) is used (2026-10-31)
+                bool hairShader = subShader[i].ToLowerInvariant().Contains("hair");
+                m = MirrorPartLibrary.MaterialFor(tn, cut || tl.Contains("hair") || tl.Contains("beard"), own || hairShader ? subShader[i] : null);
             }
             if (!m && p.sourceObjectId == 0) m = BaseMaterial(stem, i);
             mats[i] = MirrorPartLibrary.Usable(m ? m : def);

@@ -33,6 +33,8 @@ public static class DFMirrorWorld
         var only = Arg("-dfMirrorWorldTiles");
         var set = only == null ? null : new System.Collections.Generic.HashSet<string>(only.Split(',').Select(x => x.Trim()), StringComparer.OrdinalIgnoreCase);
         var tiles = s.tiles.Where(t => set == null || set.Contains(t.scene)).Select(t => $"Assets/DFWorld/Scenes/{t.scene}.unity").Where(File.Exists);
+        // 2026-10-31 HDRP creator: the creator scene (DFMirrorDungeons.BuildCreator) goes into every build that has it
+        if (!Environment.GetCommandLineArgs().Contains("-dfMirrorNoCreator")) tiles = tiles.Concat(DFMirrorDungeons.CreatorScenePaths());
         if (Environment.GetCommandLineArgs().Contains("-dfMirrorNoDungeons")) return tiles.ToArray();
         var dungeons = DFMirrorDungeons.ScenePaths().Where(p => set == null || set.Contains(Path.GetFileNameWithoutExtension(p).Split('_')[0]));
         return tiles.Concat(dungeons).ToArray();
@@ -94,5 +96,21 @@ public static class DFMirrorWorld
         try { report = DFMirrorTools.BuildScenes(scenes, exe, BuildOptions.CompressWithLz4); }
         finally { if (strict) PlayerSettings.strictShaderVariantMatching = wasStrict; }
         Debug.Log($"[DFMirror] WORLD BUILD {report.summary.result} in {(DateTime.Now - t0).TotalMinutes:F1} min, {report.summary.totalSize / (1024 * 1024)} MB reported");
+        WriteSceneDeclaration(exe, scenes);
+    }
+
+    /// <summary>2026-10-31 HDRP creator: DFMirrorScenes.txt next to the exe names the client pages this player draws itself
+    /// (native_unity30+: they leave the client's default client-scene list, so the client stops drawing them and shows Unity).
+    /// Written only when the build really holds the scene; no file = the client keeps drawing the creator (fallback).</summary>
+    public const string SceneDeclarationFile = "DFMirrorScenes.txt";
+    static void WriteSceneDeclaration(string exe, string[] scenes)
+    {
+        var dir = Path.GetDirectoryName(exe);
+        if (string.IsNullOrEmpty(dir) || !File.Exists(exe)) return;
+        var path = Path.Combine(dir, SceneDeclarationFile);
+        bool creator = scenes.Any(p => string.Equals(Path.GetFileNameWithoutExtension(p), DFMirrorDungeons.CreatorPage, StringComparison.OrdinalIgnoreCase));
+        if (!creator) { if (File.Exists(path)) File.Delete(path); Debug.Log("[DFMirror] no creator scene in this build: no " + SceneDeclarationFile + " (the client draws the creator)"); return; }
+        File.WriteAllText(path, "# Client level pages this DFMirror player draws itself (DFMirrorWorld.Build " + DateTime.Now.ToString("yyyy-MM-dd HH:mm") + ")\r\n# one page-name pattern per line; the client (native_unity30+) leaves them out of its default client scenes\r\ncharcreator\r\n");
+        Debug.Log("[DFMirror] " + SceneDeclarationFile + ": charcreator (the creator scene " + DFMirrorDungeons.CreatorPage + " is in the build)");
     }
 }

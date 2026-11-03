@@ -235,6 +235,7 @@ public class MirrorEnvironment : MonoBehaviour
             fx.systems.Add(ps); fx.baseRates.Add(rate); // constant mode: multiplier == the rate
         }
         fx.go.SetActive(false);
+        MirrorAirGate.RegisterTree(fx.go);   // 2026-11-01: rain / snow fade out under water
         return fx;
     }
 
@@ -275,6 +276,9 @@ public class MirrorEnvironment : MonoBehaviour
     public void Apply(in MirrorHeader h, Transform follow)
     {
         if (!sun) Init();
+        // 2026-11-01: under water only the underwater look - every air / weather effect fades with this gate (0.25 s)
+        MirrorAirGate.Step(h.CameraUnderwater, Time.unscaledDeltaTime, !Application.isPlaying);
+        float air = MirrorAirGate.Visible;
         float rawCloud = h.cloud < 0 ? 0 : Mathf.Max(0, h.cloud - 0.62f) / 0.38f;
         if (!weatherInit || !Application.isPlaying) { sRain = h.rain; sSnow = h.snow; sStorm = h.storm; sCloud = rawCloud; weatherInit = true; }
         else
@@ -379,6 +383,7 @@ public class MirrorEnvironment : MonoBehaviour
             MirrorHd.ApplySun(sun, L.sunLamp, day);   // HDRP: lux unit, cavern dimming, contact / cloud shadows (intensity is already lux)
             var wantShadows = sun.shadowStrength < 0.02f ? LightShadows.None : overcast > 0.05f ? LightShadows.Soft : sceneShadows;
             if (sun.shadows != wantShadows) sun.shadows = wantShadows;
+            MirrorCreatorStage.ApplySun(sun);   // 2026-10-31: in the HDRP character creator the one lamp is the stage key
         }
 
         if (skyInstance && skyInstance.HasProperty("_Exposure"))
@@ -448,9 +453,9 @@ public class MirrorEnvironment : MonoBehaviour
         // HDRP pass 3 (owner: it RAINED on Niflheim): the regional storm floor (blizzard) drove the rain emitter through stormI;
         // in a cold region the storm share is snow, so only the warm share of the storm counts as rain
         float warmStorm = stormI * (1 - Mathf.Clamp01(ColdRegion));
-        SetFx(rain, ExternalPrecip ? 0 : Mathf.Max(rainI, warmStorm) * rainRateScale, follow);
-        SetFx(snow, ExternalPrecip ? 0 : snowI * snowRateScale, follow);
-        if (splash) splash.Apply(h, follow, Mathf.Max(rainI, warmStorm) * (1 - snowI), day * dim, Application.isPlaying ? Time.deltaTime : 0.3f);
+        SetFx(rain, ExternalPrecip ? 0 : Mathf.Max(rainI, warmStorm) * rainRateScale * air, follow);
+        SetFx(snow, ExternalPrecip ? 0 : snowI * snowRateScale * air, follow);
+        if (splash) splash.Apply(h, follow, Mathf.Max(rainI, warmStorm) * (1 - snowI) * air, day * dim, Application.isPlaying ? Time.deltaTime : 0.3f);
 
         if (h.timeOfDay >= 0 && Mathf.Abs(Mathf.DeltaAngle(h.timeOfDay * 15, lastProbeHours * 15)) / 15 > probeRefreshHours)
         {

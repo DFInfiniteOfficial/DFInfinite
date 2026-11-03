@@ -77,6 +77,10 @@ namespace DFMirror
             O_WriterProcessId = 456, O_DroppedActors = 460, O_DroppedParts = 464;
         public const int CP_UiFrameLive = 1024, CP_SlotSeq0 = 1088, CP_SlotSeqStride = 64, MaxSlots = 2;
         public const int ActorExtraBytes = 64, PartExtraBytes = 512, PartExtraMaterials = 8, PartExtraMaterialBytes = 40, PX_Materials = 48;
+        // v1.6 modern ocean (MIRROR_PROTOCOL.md "## v1.6 modern ocean"): header 480 u32 mode (0 normal / 1 modern), 484 u32 wave seed,
+        // 488 f32 amplitude scale, 492 u32 flags (bit0 = wave set valid, bit1 = local character aboard), 496 f64 wave time (s of the server's UTC day).
+        // HDRP 2026-11-01: read again (Project_hdrp never had it: Crest drew its own sea while the physics floated swimmers on the formula).
+        public const int O_OceanMode = 480, O_OceanSeed = 484, O_OceanScale = 488, O_OceanFlags = 492, O_OceanWaveTime = 496;
         public const uint WaterSurfaceFound = 1, WaterCameraUnder = 2, WaterLocalSwimming = 4, WaterLocalSubmerged = 8;
         public const uint ActorExtraShadow = 1, ActorExtraInWater = 2, ActorExtraSwimming = 4, ActorExtraSubmerged = 8, ActorExtraDead = 16;
         public const uint PartExtraShadow = 1, PartExtraMaterialState = 2, PartExtraGlobalShader = 4;
@@ -84,6 +88,9 @@ namespace DFMirror
         /// <summary>Header flags bit6: the client draws this frame itself (character creator page / Unity player down) and hides
         /// the Unity window; Unity just keeps running.</summary>
         public const uint FlagClientScene = 64;
+        /// <summary>Header flags bit7 (2026-10-31): the client's eye is inside the character creator page (zz_charcreator.lvl);
+        /// MirrorWorldStreamer loads the creator scene and drops the world tiles meanwhile.</summary>
+        public const uint FlagCreatorScene = 128;
         public const uint ActorExtraDowned = 32;
         public const int AX_LifeState = 20;
         public const uint LifeUnknown = 0, LifeAlive = 1, LifeDowned = 2, LifeDead = 3, LifeDead2 = 4;
@@ -160,9 +167,13 @@ namespace DFMirror
         public float waterSurfaceY; public uint waterFlags, windowWidth, windowHeight, uiGeneration, uiTextureCount, publishHz, writerProcessId, droppedActors, droppedParts;
         public bool RenderLost => (flags & MirrorProtocol.FlagRenderLost) != 0;
         public bool CameraUnderwater => (waterFlags & MirrorProtocol.WaterCameraUnder) != 0;
+        public uint oceanMode, oceanSeed, oceanFlags; public float oceanScale; public double oceanWaveTime;   // v1.6 modern ocean (zero from older writers)
+        public bool OceanModern => minorVersion >= 6 && oceanMode == 1 && (oceanFlags & 1) != 0;
         public bool LocalSwimming => (waterFlags & MirrorProtocol.WaterLocalSwimming) != 0;
         /// <summary>Round 2 bit6: the client draws this frame (Unity's window is hidden meanwhile).</summary>
         public bool ClientScene => (flags & MirrorProtocol.FlagClientScene) != 0;
+        /// <summary>2026-10-31 bit7: the eye is in the character creator page.</summary>
+        public bool CreatorScene => (flags & MirrorProtocol.FlagCreatorScene) != 0;
 
         public bool InWorld => (flags & MirrorProtocol.FlagInWorld) != 0;
         public bool FirstPerson => (flags & MirrorProtocol.FlagFirstPerson) != 0;
@@ -204,6 +215,7 @@ namespace DFMirror
                 h.uiTextureCount = U(b, MirrorProtocol.O_UiTextureCount); h.publishHz = U(b, MirrorProtocol.O_PublishHz); h.writerProcessId = U(b, MirrorProtocol.O_WriterProcessId);
                 h.droppedActors = U(b, MirrorProtocol.O_DroppedActors); h.droppedParts = U(b, MirrorProtocol.O_DroppedParts);
             }
+            if (h.minorVersion >= 6) { h.oceanMode = U(b, MirrorProtocol.O_OceanMode); h.oceanSeed = U(b, MirrorProtocol.O_OceanSeed); h.oceanScale = F(b, MirrorProtocol.O_OceanScale); h.oceanFlags = U(b, MirrorProtocol.O_OceanFlags); h.oceanWaveTime = BitConverter.ToDouble(b, MirrorProtocol.O_OceanWaveTime); }
             if (h.minorVersion >= 4) { h.cameraLayerNear = F(b, MirrorProtocol.O_CameraLayerNear); h.cameraLayerActors = BitConverter.ToUInt32(b, MirrorProtocol.O_CameraLayerActors); h.viewFlags = BitConverter.ToUInt32(b, MirrorProtocol.O_ViewFlags); }
             return h;
         }

@@ -13,6 +13,9 @@ public class MirrorWaterAssets : ScriptableObject
     [Tooltip("Crest/Inputs/Flow/DFMirror River Mesh (river flow from the mesh).")] public Material riverFlow;
     [Tooltip("Crest/Inputs/Foam/Add From Vertex Colors (rapids, waterfall pools).")] public Material foam;
     [Tooltip("A copy of the world's Crest water material with _CREST_FLOW_LOD on: only keeps that shader variant in the player.")] public Material crestFlowVariant;
+    [Tooltip("DFMirror/HDRP/Lava template (MirrorHdLava: moving, glowing lava).")] public Material lava;
+    [Tooltip("DFMirror/HDRP/LavaHeat (heat shimmer particles over lava, distortion only).")] public Material lavaHeat;
+    [Tooltip("Volcanic dressing around lava (Meshy rocks, 64bit/Art/volcanic_rocks; DFMirrorWaterSetup.SetupLava): unit-size prefabs, bottom at 0.")] public GameObject[] lavaRocks = new GameObject[0];
 
     static MirrorWaterAssets cached; static bool tried;
     public static MirrorWaterAssets Get()

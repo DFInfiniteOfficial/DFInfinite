@@ -83,8 +83,40 @@ public static class DFMirrorHdrp
         VegFix();
         DFMirrorWorld.Build();
         File.WriteAllText(Path.Combine(Path.GetDirectoryName(exe), MirrorVisualSettings.FileName), MirrorVisualSettings.DefaultFileText());
-        Debug.Log("[DFMirrorHDRP] HDRP client player + " + MirrorVisualSettings.FileName + " -> " + Path.GetDirectoryName(exe));
+        File.WriteAllText(Path.Combine(Path.GetDirectoryName(exe), "THIRD_PARTY_NOTICES.txt"), UpscalerNotices);
+        // DLSS / FSR 2 (com.unity.modules.nvidia / .amd): Unity copies their native plugins next to the exe
+        foreach (var dll in new[] { "nvngx_dlss.dll", "NVUnityPlugin.dll", "AMDUnityPlugin.dll" })
+        {
+            if (File.Exists(Path.Combine(Path.GetDirectoryName(exe), dll))) Debug.Log("[DFMirrorHDRP] upscaler plugin in the build: " + dll);
+            else Debug.LogError("[DFMirrorHDRP] upscaler plugin MISSING from the build: " + dll + " (Packages/manifest.json com.unity.modules.nvidia / com.unity.modules.amd)");
+        }
+        Debug.Log("[DFMirrorHDRP] HDRP client player + " + MirrorVisualSettings.FileName + " + THIRD_PARTY_NOTICES.txt -> " + Path.GetDirectoryName(exe));
     }
+
+    /// <summary>The upscalers' attribution (NVIDIA RTX SDKs licence: attribute DLSS in the credits / about; AMD FSR 2: MIT
+    /// notice), written next to every player build. The same credit lines: Java Options > Graphics (HDRP), launcher Settings.</summary>
+    public const string UpscalerNotices =
+        "Darkfall Infinite - Modern (HDRP) client: third-party notices\r\n" +
+        "==============================================================\r\n\r\n" +
+        "NVIDIA DLSS\r\n" +
+        "This software uses NVIDIA DLSS (Deep Learning Super Sampling), shipped through the Unity NVIDIA module\r\n" +
+        "(nvngx_dlss.dll, NVUnityPlugin.dll) under the NVIDIA RTX SDKs License.\r\n" +
+        "NVIDIA, the NVIDIA logo and NVIDIA DLSS are trademarks and/or registered trademarks of NVIDIA Corporation\r\n" +
+        "in the U.S. and other countries. Copyright (c) NVIDIA Corporation. All rights reserved.\r\n\r\n" +
+        "AMD FidelityFX Super Resolution 2 (FSR 2)\r\n" +
+        "This software uses AMD FidelityFX Super Resolution 2, shipped through the Unity AMD module (AMDUnityPlugin.dll).\r\n" +
+        "Copyright (c) 2022-2023 Advanced Micro Devices, Inc. All rights reserved.\r\n\r\n" +
+        "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated\r\n" +
+        "documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation\r\n" +
+        "the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and\r\n" +
+        "to permit persons to whom the Software is furnished to do so, subject to the following conditions:\r\n\r\n" +
+        "The above copyright notice and this permission notice shall be included in all copies or substantial portions\r\n" +
+        "of the Software.\r\n\r\n" +
+        "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO\r\n" +
+        "THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\n" +
+        "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF\r\n" +
+        "CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS\r\n" +
+        "IN THE SOFTWARE.\r\n";
 
     public static void Setup()
     {

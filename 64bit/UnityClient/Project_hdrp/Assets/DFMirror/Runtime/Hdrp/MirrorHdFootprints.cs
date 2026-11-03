@@ -47,7 +47,7 @@ public static class MirrorHdFootprints
     static Transform root;
     static Material[] mats;
     static bool matTried, matOk;
-    static float clock, nextLog;
+    static float clock, nextLog, lastAir = 1f;
     static double lastOx = double.NaN, lastOy, lastOz;
     static int fadeCursor;
 
@@ -425,7 +425,7 @@ public static class MirrorHdFootprints
         int i = head; head = (head + 1) % prints.Length;
         if (!prints[i].live) liveCount++;
         var gp = new Vector3(pos.x, gy, pos.z);
-        prints[i] = new Print { x = gp.x + ox, y = gp.y + oy, z = gp.z + oz, g = g, shape = shape, strength = strength, life = 0, lifeScale = LifeScale(g), lastUpdate = clock, lastFade = strength, cell = cell, live = true };
+        prints[i] = new Print { x = gp.x + ox, y = gp.y + oy, z = gp.z + oz, g = g, shape = shape, strength = strength, life = 0, lifeScale = LifeScale(g), lastUpdate = clock, lastFade = strength * MirrorAirGate.Visible, cell = cell, live = true };
         var fwd = Vector3.ProjectOnPlane(dir, n); if (fwd.sqrMagnitude < 1e-6f) fwd = Vector3.ProjectOnPlane(Vector3.forward, n);
         var rot = Quaternion.LookRotation(-n, fwd.normalized);   // projects down the terrain normal, texture v along the foot
         var pr = projs[i];
@@ -433,17 +433,20 @@ public static class MirrorHdFootprints
         {
             if (!root) root = new GameObject("Mirror footprints").transform;
             var go = new GameObject("footprint");
+            go.SetActive(false);   // material first: an enabled DecalProjector without one logs "null Material" (Player.log spam)
             go.transform.SetParent(root, false);
             pr = go.AddComponent<DecalProjector>();
             pr.pivot = Vector3.zero; pr.drawDistance = 70f; pr.fadeScale = 0.85f; pr.startAngleFade = 50f; pr.endAngleFade = 75f;
             projs[i] = pr;
         }
-        if (!pr.gameObject.activeSelf) pr.gameObject.SetActive(true);
         pr.transform.SetPositionAndRotation(gp, rot);
-        pr.size = new Vector3(0.5f * length, length, 0.12f + 0.25f * length);
+        // box depth: the rendered terrain is a LOD mesh (pixel error 3..8) that can sit 10+ cm off SampleHeight a few tens of
+        // metres away; the old 0.12 + 0.25 L (+-9 cm) missed it there. Characters / props do not receive decals (_DISABLE_DECALS).
+        pr.size = new Vector3(0.5f * length, length, 0.5f + 0.25f * length);
         pr.uvScale = new Vector2(1f / Cells, 1f); pr.uvBias = new Vector2((int)shape / (float)Cells, 0f);
         pr.material = mats[(int)g];
-        pr.fadeFactor = strength;
+        pr.fadeFactor = strength * MirrorAirGate.Visible;
+        if (!pr.gameObject.activeSelf) pr.gameObject.SetActive(true);
         PrintsMade++; MadeByGround[(int)g]++;
         TestLog?.Add(new PrintRecord { id = id, pos = gp, dir = fwd.normalized, up = pr.transform.up, normal = -pr.transform.forward, shape = shape, g = g, strength = strength, length = length, stride = stride });
     }
@@ -484,6 +487,10 @@ public static class MirrorHdFootprints
     {
         int n = prints.Length; if (n == 0 || liveCount == 0) return;
         int per = Mathf.Max(8, (n + 9) / 10);   // every print every ~10 frames
+        // 2026-11-01: under water no footprints (MirrorAirGate): while the gate moves every print is refreshed each frame
+        float air = MirrorAirGate.Visible;
+        if (MirrorAirGate.Changing || air != lastAir) per = n;
+        lastAir = air;
         var w = MirrorHdWeather.Instance;
         float life = Lifetime;
         for (int k = 0; k < per; k++)
@@ -497,8 +504,8 @@ public static class MirrorHdFootprints
             p.life += el * rate / (life * p.lifeScale);
             var pr = projs[i];
             if (p.life >= 1f) { p.live = false; liveCount--; if (pr) pr.gameObject.SetActive(false); continue; }
-            float f = Fade(p.strength, p.life);
-            if (pr && Mathf.Abs(f - p.lastFade) > 0.01f) { pr.fadeFactor = f; p.lastFade = f; }
+            float f = Fade(p.strength, p.life) * air;
+            if (pr && (Mathf.Abs(f - p.lastFade) > 0.01f || (f == 0 && p.lastFade != 0))) { pr.fadeFactor = f; p.lastFade = f; }
         }
     }
 
@@ -510,10 +517,12 @@ public static class MirrorHdFootprints
     {
         switch (g)
         {
-            case Ground.Snow: return new Look { color = new Color(0.66f, 0.72f, 0.84f, 0.50f), normalScale = 1.0f, smoothness = 0.38f, crisp = true };
-            case Ground.Mud: return new Look { color = new Color(0.17f, 0.13f, 0.10f, 0.72f), normalScale = 0.9f, smoothness = 0.85f, crisp = true };
-            case Ground.Sand: return new Look { color = new Color(0.58f, 0.50f, 0.39f, 0.22f), normalScale = 0.55f, smoothness = 0.10f, crisp = false };
-            default: return new Look { color = new Color(0.12f, 0.10f, 0.08f, 0.45f), normalScale = 0.6f, smoothness = 0.78f, crisp = false };
+            // 2026-11-01: much stronger than pass 8 (snow was 0.66/0.72/0.84 at 0.50: at most ~4 % darker than the snow, invisible
+            // in game - DFMirrorFootprintsRenderTest). The DBuffer has no AO channel here (3 RT), so the dent's shadow is albedo.
+            case Ground.Snow: return new Look { color = new Color(0.40f, 0.47f, 0.60f, 0.85f), normalScale = 1.0f, smoothness = 0.30f, crisp = true };
+            case Ground.Mud: return new Look { color = new Color(0.09f, 0.07f, 0.05f, 0.85f), normalScale = 1.0f, smoothness = 0.85f, crisp = true };
+            case Ground.Sand: return new Look { color = new Color(0.40f, 0.33f, 0.24f, 0.55f), normalScale = 0.8f, smoothness = 0.10f, crisp = false };
+            default: return new Look { color = new Color(0.07f, 0.06f, 0.05f, 0.65f), normalScale = 0.8f, smoothness = 0.78f, crisp = false };
         }
     }
 
@@ -641,7 +650,7 @@ public static class MirrorHdFootprints
                 float depth = Mathf.Clamp01(-h / pf.D);
                 float coverage = Mathf.Clamp01(depth * 1.6f + Mathf.Max(0, h) / Mathf.Max(pf.R, 1e-4f) * 0.5f);
                 if (depth > 0.5f) cov[c] += 1f / (CellW * H);
-                alb[i] = new Color32(255, 255, 255, (byte)Mathf.RoundToInt(Mathf.Pow(depth, 0.8f) * 255));
+                alb[i] = new Color32(255, 255, 255, (byte)Mathf.RoundToInt(Mathf.Pow(depth, 0.55f) * 255));
                 nrm[i] = new Color32((byte)Mathf.RoundToInt((n.x * 0.5f + 0.5f) * 255), (byte)Mathf.RoundToInt((n.y * 0.5f + 0.5f) * 255), 255, 255);
                 msk[i] = new Color32(0, 255, (byte)Mathf.RoundToInt(coverage * 255), 255);
             }

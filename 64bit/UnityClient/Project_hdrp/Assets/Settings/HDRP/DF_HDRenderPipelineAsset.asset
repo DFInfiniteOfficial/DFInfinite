@@ -163,9 +163,9 @@ MonoBehaviour:
       lutFormat: 48
       bufferFormat: 74
     dynamicResolutionSettings:
-      enabled: 0
-      useMipBias: 0
-      advancedUpscalersByPriority: 02
+      enabled: 1
+      useMipBias: 1
+      advancedUpscalersByPriority: 0001
       DLSSPerfQualitySetting: 0
       DLSSInjectionPoint: 0
       TAAUInjectionPoint: 0
@@ -175,14 +175,14 @@ MonoBehaviour:
       DLSSSharpness: 0.5
       FSR2EnableSharpness: 0
       FSR2Sharpness: 0
-      FSR2UseOptimalSettings: 0
+      FSR2UseOptimalSettings: 1
       FSR2QualitySetting: 0
       FSR2InjectionPoint: 0
       fsrOverrideSharpness: 0
       fsrSharpness: 0.92
       maxPercentage: 100
-      minPercentage: 100
-      dynResType: 1
+      minPercentage: 33
+      dynResType: 0
       upsampleFilter: 1
       forceResolution: 0
       forcedPercentage: 100
@@ -190,7 +190,7 @@ MonoBehaviour:
       rayTracingHalfResThreshold: 50
       lowResSSGIMinimumThreshold: 0
       lowResVolumetricCloudsMinimumThreshold: 50
-      enableDLSS: 0
+      enableDLSS: 1
     lowresTransparentSettings:
       enabled: 1
       checkerboardDepthBuffer: 1

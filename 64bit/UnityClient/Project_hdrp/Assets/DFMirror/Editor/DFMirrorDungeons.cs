@@ -12,6 +12,11 @@
 //   Meshes the world already has (Assets/DFWorld/DF/Prefabs/<mesh>.prefab) are REFERENCED (mesh + materials read from the prefab).
 //   Skipped: mist_* planes (Darkfall draws them with an animated water-wave sfx shader; as Unity water they were solid sheets).
 // DFMirrorWorld.Setup / Build add every scene of the registry to the build list.
+// 2026-10-31 HDRP character creator: the creator page zz_charcreator.lvl goes the same way (Tools\dungeons\export_creator.py =
+// export_dungeons.py zz_charcreator + the page's own terrain), built by -executeMethod DFMirrorDungeons.BuildCreator into
+// Assets/DFMirror/Creator/ZZ_CHARCREATOR.unity (props + a Unity Terrain from the page's TIN with the world's TL_DF_* ground layers
+// + MirrorCreatorStage, the studio light / fog rig) and Resources/DFMirrorCreator.txt. It is never a dungeon (Build skips it):
+// MirrorWorldStreamer loads it only while the client's header bit7 says the eye is in the creator page.
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -45,10 +50,18 @@ public static class DFMirrorDungeons
     static float F(string s) => float.Parse(s, CultureInfo.InvariantCulture);
 
     /// <summary>Scene asset paths of every dungeon in the registry that exists (for the build list).</summary>
-    public static string[] ScenePaths()
+    public static string[] ScenePaths() => RegistryScenes(RegistryPath, SceneDir);
+
+    public const string CreatorPage = "ZZ_CHARCREATOR";
+    public const string CreatorSceneDir = "Assets/DFMirror/Creator";
+    public const string CreatorRegistryPath = "Assets/DFMirror/Resources/DFMirrorCreator.txt";
+    /// <summary>The creator scene (0 or 1 path) for the build list.</summary>
+    public static string[] CreatorScenePaths() => RegistryScenes(CreatorRegistryPath, CreatorSceneDir);
+
+    static string[] RegistryScenes(string registry, string dir)
     {
-        if (!File.Exists(RegistryPath)) return new string[0];
-        return File.ReadAllLines(RegistryPath).Where(l => l.Length > 0 && l[0] != '#').Select(l => $"{SceneDir}/{l.Split(' ')[0]}.unity").Where(File.Exists).ToArray();
+        if (!File.Exists(registry)) return new string[0];
+        return File.ReadAllLines(registry).Where(l => l.Length > 0 && l[0] != '#').Select(l => $"{dir}/{l.Split(' ')[0]}.unity").Where(File.Exists).ToArray();
     }
 
     [Serializable] class Meta { public string page, scene; public float[] center; public float radius; public int objects; }
@@ -76,12 +89,26 @@ public static class DFMirrorDungeons
     [MenuItem("Darkfall/Mirror/Dungeons: build scenes")]
     public static void Build()
     {
-        var t0 = DateTime.Now;
-        if (!Directory.Exists(ExportRoot)) throw new Exception("no dungeon export - run Tools\\dungeons\\export_dungeons.py");
         var only = Arg("-dfDungeons");
         var set = only == null ? null : new HashSet<string>(only.Split(',').Select(x => x.Trim().ToUpperInvariant()));
-        foreach (var d in new[] { Root, Shared, Shared + "/Textures", Shared + "/Materials", Shared + "/Meshes", SceneDir }) Directory.CreateDirectory(d);
+        if (set != null) set.Remove(CreatorPage);
+        BuildPages(set, SceneDir, RegistryPath, false);
+    }
+
+    [MenuItem("Darkfall/Mirror/Creator: build scene")]
+    public static void BuildCreator()
+    {
+        if (!File.Exists(Path.Combine(ExportRoot, CreatorPage, "meta.json"))) throw new Exception("no creator export - run Tools\\dungeons\\export_creator.py");
+        BuildPages(new HashSet<string> { CreatorPage }, CreatorSceneDir, CreatorRegistryPath, true);
+    }
+
+    static void BuildPages(HashSet<string> set, string sceneDir, string registryPath, bool creator)
+    {
+        var t0 = DateTime.Now;
+        if (!Directory.Exists(ExportRoot)) throw new Exception("no dungeon export - run Tools\\dungeons\\export_dungeons.py");
+        foreach (var d in new[] { Root, Shared, Shared + "/Textures", Shared + "/Materials", Shared + "/Meshes", sceneDir }) Directory.CreateDirectory(d);
         var pages = Directory.GetDirectories(ExportRoot).Select(Path.GetFileName).Where(n => !n.StartsWith("_") && File.Exists(Path.Combine(ExportRoot, n, "meta.json")))
+            .Where(n => creator || n.ToUpperInvariant() != CreatorPage)   // the creator page is never a dungeon
             .Where(n => set == null || set.Contains(n.ToUpperInvariant())).OrderBy(n => n).ToList();
         // 1. textures of the meshes this tool owns
         var placements = pages.ToDictionary(p => p, p => ReadPlacements(Path.Combine(ExportRoot, p, "placements.csv")));
@@ -107,21 +134,22 @@ public static class DFMirrorDungeons
         foreach (var m in mine) { var r = MakeMesh(m, mats); if (r.mesh) meshes[m] = r; }
         AssetDatabase.SaveAssets();
         // 3. one scene per page
-        var registry = new List<string> { "# scene centreX centreY centreZ radius objects  (DFMirrorDungeons.Build " + DateTime.Now.ToString("yyyy-MM-dd HH:mm") + ")" };
-        if (set != null && File.Exists(RegistryPath))   // partial rebuild keeps the other entries
-            registry.AddRange(File.ReadAllLines(RegistryPath).Where(l => l.Length > 0 && l[0] != '#' && !set.Contains(l.Split(' ')[0])));
+        var registry = new List<string> { "# scene centreX centreY centreZ radius objects  (DFMirrorDungeons." + (creator ? "BuildCreator " : "Build ") + DateTime.Now.ToString("yyyy-MM-dd HH:mm") + ")" };
+        if (set != null && File.Exists(registryPath))   // partial rebuild keeps the other entries
+            registry.AddRange(File.ReadAllLines(registryPath).Where(l => l.Length > 0 && l[0] != '#' && !set.Contains(l.Split(' ')[0])));
         var worldCache = new Dictionary<string, (Mesh, Material[])>();
         int totalObjs = 0, totalSkipped = 0;
         foreach (var page in pages)
         {
             var meta = JsonUtility.FromJson<Meta>(File.ReadAllText(Path.Combine(ExportRoot, page, "meta.json")));
             var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
-            var root = new GameObject("DFMirror dungeon " + page);
+            var root = new GameObject((creator ? "DFMirror creator " : "DFMirror dungeon ") + page);
             int n = 0, skipped = 0;
             var parents = new Dictionary<string, Transform>();
             foreach (var p in placements[page])
             {
                 if (Skip(p.mesh)) { skipped++; continue; }
+                if (creator && DFMirrorCreatorSet.Clears(p.pos, p.mesh)) { skipped++; continue; }   // pass 2: the set replaces them
                 (Mesh mesh, Material[] mm) src;
                 if (p.source == "world")
                 {
@@ -150,16 +178,23 @@ public static class DFMirrorDungeons
             }
             var info = root.AddComponent<MirrorTileInfo>();
             info.terrains = new Terrain[0]; info.strippedColliders = 0; info.strippedObjects = 0;
-            var path = $"{SceneDir}/{page.ToUpperInvariant()}.unity";
+            if (creator)
+            {
+                var terrain = DFMirrorCreatorBuild.Terrain(Path.Combine(ExportRoot, page, "terrain"), sceneDir, page.ToUpperInvariant(), root.transform);
+                if (terrain) info.terrains = new[] { terrain };
+                DFMirrorCreatorSet.Build(root.transform, sceneDir);
+                root.AddComponent<MirrorCreatorStage>();
+            }
+            var path = $"{sceneDir}/{page.ToUpperInvariant()}.unity";
             EditorSceneManager.SaveScene(scene, path);
             registry.Add(string.Format(CultureInfo.InvariantCulture, "{0} {1:F2} {2:F2} {3:F2} {4:F2} {5}", page.ToUpperInvariant(), meta.center[0], meta.center[1], meta.center[2], meta.radius, n));
             totalObjs += n; totalSkipped += skipped;
             Debug.Log($"[DFMirror] dungeon {page}: {n} objects, {skipped} skipped, centre ({meta.center[0]:F0},{meta.center[1]:F0},{meta.center[2]:F0}) r {meta.radius:F0} -> {path}");
         }
-        File.WriteAllText(RegistryPath, string.Join("\n", registry) + "\n");
-        AssetDatabase.ImportAsset(RegistryPath);
+        File.WriteAllText(registryPath, string.Join("\n", registry) + "\n");
+        AssetDatabase.ImportAsset(registryPath);
         AssetDatabase.SaveAssets();
-        Debug.Log($"[DFMirror] DUNGEONS built: {pages.Count} scenes, {totalObjs} objects ({totalSkipped} skipped), {meshes.Count} meshes / {mats.Count} materials owned by DFMirror, {(DateTime.Now - t0).TotalMinutes:F1} min");
+        Debug.Log($"[DFMirror] {(creator ? "CREATOR" : "DUNGEONS")} built: {pages.Count} scenes, {totalObjs} objects ({totalSkipped} skipped), {meshes.Count} meshes / {mats.Count} materials owned by DFMirror, {(DateTime.Now - t0).TotalMinutes:F1} min");
     }
 
     static bool Skip(string mesh) => mesh.StartsWith("mist_", StringComparison.OrdinalIgnoreCase);

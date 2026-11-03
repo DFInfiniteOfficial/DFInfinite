@@ -143,7 +143,7 @@ public sealed class MirrorRegionHaze
     /// <summary>Twice a second. k = global strength (weather / caves), day 0..1, me = morning / evening weight.</summary>
     public void Update(in FxCtx c, float k, float day, float me, float night)
     {
-        if (Time.unscaledTime < nextScan && Application.isPlaying) return;
+        if (Time.unscaledTime < nextScan && Application.isPlaying && !MirrorAirGate.Changing) return;   // 2026-11-01: the surface crossing rescans every frame
         nextScan = Time.unscaledTime + 0.5f;
         float strength = Mathf.Clamp(MirrorVisualSettings.Float("region_haze_strength", 1f), 0f, 3f);
         foreach (var kd in kinds)

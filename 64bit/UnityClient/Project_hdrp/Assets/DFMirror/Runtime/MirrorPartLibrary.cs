@@ -289,7 +289,11 @@ public class MirrorPartLibrary : ScriptableObject
     public static float CutoffFor(string textureStem, string shaderName)
     {
         var info = ShaderOf(shaderName);
-        if (info.family == "hair") return 0.5f; // hair stays at the established 0.5 clip (its originals blend)
+        // hair: the blended originals (shaderhair*, shaderhair_volume*) keep the established 0.5 clip; the alpha-TESTED colour-key
+        // hair (shaderhairckey / shaderhair_volumeckey: ALPHAREF 25, GREATER, no blend) clips at its own 25/255 (2026-10-31:
+        // the *_1bit / PC_hairdo_alt01 hair sheets keep almost all their alpha below 128 - alfar_hair_03_1bit peaks at 71 - so
+        // a 0.5 clip cut those styles away: human m 16/18-21, ork 13/18-21, ... looked bald or broken in the creator).
+        if (info.family == "hair") return info.known && info.alphaTest && info.alphaRef > 0 ? info.alphaRef : 0.5f;
         return info.known && info.alphaTest && info.alphaRef > 0 ? info.alphaRef : CutoffOfTexture(textureStem);
     }
 

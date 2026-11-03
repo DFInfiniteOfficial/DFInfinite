@@ -252,6 +252,7 @@ public class MirrorAtmosphere : MonoBehaviour
         if (stretch > 0) { r.renderMode = ParticleSystemRenderMode.Stretch; r.velocityScale = 0; r.lengthScale = stretch; }
         else r.renderMode = ParticleSystemRenderMode.Billboard;
         r.maxParticleSize = size.b < 0.2f ? 0.012f : 3f;   // small flakes / motes never grow into blobs right at the lens
+        MirrorAirGate.Register(r);   // 2026-11-01: fades out under water
         var f = new Fx { key = key, ps = ps, baseRate = rate, main = main, em = em };
         go.SetActive(false); f.on = false;
         fx.Add(f);
@@ -413,7 +414,9 @@ public class MirrorAtmosphere : MonoBehaviour
         if (!moodInit) { mood = target; moodInit = true; }
         else mood = RegionMood.Lerp(mood, target, 1 - Mathf.Exp(-Time.unscaledDeltaTime / 2f));
 
-        float day = env.DayI, rain = env.RainI, snow = env.SnowI, storm = env.StormI, under = env.Underground;
+        // 2026-11-01: under water counts as "under" too (MirrorAirGate, eased 0.25 s): no mist, motes, ash, embers, vapour,
+        // aurora, wisps, haze or region air while the camera is submerged - only the underwater look
+        float day = env.DayI, rain = env.RainI, snow = env.SnowI, storm = env.StormI, under = Mathf.Max(env.Underground, 1f - MirrorAirGate.Visible);
         float blizzard = 0, wind = Mathf.Clamp01(0.15f + 0.6f * storm + 0.3f * rain + 0.25f * snow);
         Vector3 windDir = new Vector3(0.92f, 0, 0.39f); bool covered = under > 0.5f;
 #if ENVIRO_3
@@ -491,7 +494,7 @@ public class MirrorAtmosphere : MonoBehaviour
                 for (int i = 0; i < embers.Count; i++)
                 {
                     bool has = i < fires.Count;
-                    Drive(embers[i], has ? ek * regionK : 0, has ? fires[i] : cp, new Color(1f, 0.6f, 0.25f, 1f), wv * wind * 1.5f, 0.6f);
+                    Drive(embers[i], has ? ek * regionK * notUnder : 0, has ? fires[i] : cp, new Color(1f, 0.6f, 0.25f, 1f), wv * wind * 1.5f, 0.6f);
                 }
             }
         }
@@ -549,6 +552,13 @@ public class MirrorAtmosphere : MonoBehaviour
     MirrorFxField Add(MirrorFxField f) { worldFx.Add(f); return f; }
 
     /// <summary>Batch test hooks (DFMirrorWorldFxTest): build / drive the world fields without a server frame.</summary>
+    /// <summary>Options > Graphics (HDRP) changed (MirrorGraphics): the regional / Alfar strengths again, times the effects intensity.</summary>
+    public void RefreshStrengths()
+    {
+        regionK = MirrorHd.On ? Mathf.Clamp(MirrorVisualSettings.Float("regional_effects_strength", 1.7f), 0f, 4f) * MirrorGraphics.EffectsScale : 1f;
+        alfarK = MirrorHd.On ? Mathf.Clamp(MirrorVisualSettings.Float("alfar_effects_strength", 2.5f), 0f, 5f) * MirrorGraphics.EffectsScale : 1f;
+    }
+
     public void TestBuild() { regionK = Mathf.Clamp(MirrorVisualSettings.Float("regional_effects_strength", 1.7f), 0f, 4f); alfarK = Mathf.Clamp(MirrorVisualSettings.Float("alfar_effects_strength", 2.5f), 0f, 5f); if (worldFx.Count == 0) MakeWorldFields(); nextHazeScan = 0; }
     public void TestDrive(Camera cam, float day, float rain, float snow, float storm, float blizzard, float wind, Vector3 wv) { DriveWorldFields(cam, day, rain, snow, storm, blizzard, wind, wv, 1f, false); AlfarHazeCells(cam, 1f, day); }
 
@@ -806,6 +816,7 @@ public class MirrorAtmosphere : MonoBehaviour
         r.shadowCastingMode = ShadowCastingMode.Off; r.receiveShadows = false; r.maxParticleSize = 0.012f;
         r.lightProbeUsage = LightProbeUsage.Off; r.reflectionProbeUsage = ReflectionProbeUsage.Off;
         go.SetActive(false);
+        MirrorAirGate.Register(r);   // 2026-11-01: fades out under water
     }
 
     float nextFireScanW; float emberAcc; Vector3 emberShift; bool emberShiftInit;
@@ -876,22 +887,25 @@ public class MirrorAtmosphere : MonoBehaviour
         Run(wLeaves, regionK * notUnder * Mathf.Lerp(1f, 2f, wind), new Color(0.62f, 0.25f, 0.10f, 1), wv * Mathf.Lerp(0.4f, 4f, wind), -0.9f);
         // Alfar lands: sickly green-yellow acid vapour low over the ground, pale spores in the air
         float acidA = Mathf.Lerp(0.07f, 0.13f, Mathf.Clamp01((alfarK - 1) / 2f));
-        Run(wAcid, alfarK * notUnder * (1 - blizzard) * (1 - wind * 0.6f), new Color(0.60f, 0.76f, 0.40f, acidA), wv * (0.2f + wind), 0.0f);
+        // lamps pass (2026-11-01): underground (Shoal's halls) the vapour and its green glow washed over the lamp pools - thin
+        // it there (DFMirrorVisuals.ini underground_haze = the share kept, default 0.3)
+        float ugHaze = Mathf.Lerp(1f, Mathf.Clamp01(MirrorVisualSettings.Float("underground_haze", 0.3f)), MirrorHd.UndergroundT);
+        Run(wAcid, alfarK * ugHaze * notUnder * (1 - blizzard) * (1 - wind * 0.6f), new Color(0.60f, 0.76f, 0.40f, acidA), wv * (0.2f + wind), 0.0f);
         // HDRP pass 7: at night the scene-lit vapour all but vanished; a faint sickly green self-glow shimmers in it (owner's
         // choice), x the controller's night share - the day look is unchanged. acid_vapour_night_glow scales it (0 = off).
         var Lc = MirrorLighting.Current;
         float night = Lc.clock != null ? Lc.night : 1 - day;
-        AcidGlow = new Color(0.16f, 0.46f, 0.12f) * (Mathf.Clamp(MirrorVisualSettings.Float("acid_vapour_night_glow", 1f), 0f, 3f) * night * notUnder * (1 - blizzard) * (covered ? 0.5f : 1));
+        AcidGlow = new Color(0.16f, 0.46f, 0.12f) * (Mathf.Clamp(MirrorVisualSettings.Float("acid_vapour_night_glow", 1f), 0f, 3f) * night * notUnder * (1 - blizzard) * (covered ? 0.5f : 1) * ugHaze);
         if (acidMat && acidMat.HasProperty("_GlowColor")) acidMat.SetColor("_GlowColor", AcidGlow);
         Run(wSpores, alfarK * 0.6f * notUnder * (1 - blizzard), new Color(0.80f, 0.92f, 0.62f, 0.55f), wv * (0.15f + wind * 0.8f), 0.05f);
         // valley mist: thicker at dawn / dusk / night, thinned by wind
         float twilight = 1 - Mathf.Abs(day * 2 - 1);
-        Run(wMist, Mathf.Lerp(0.35f, 1f, Mathf.Max(twilight, 1 - day)) * (1 - wind * 0.6f) * notUnder * (1 - blizzard), new Color(0.86f, 0.89f, 0.93f, 0.13f), wv * (0.3f + wind));
+        Run(wMist, Mathf.Lerp(0.35f, 1f, Mathf.Max(twilight, 1 - day)) * (1 - wind * 0.6f) * ugHaze * notUnder * (1 - blizzard), new Color(0.86f, 0.89f, 0.93f, 0.13f), wv * (0.3f + wind));
         // sea spray along the shores (ground at / below the sea), more in storms; never over a frozen sea / in a blizzard
         Run(wSpray, (0.25f + 1.5f * storm + 0.5f * wind) * Mathf.Clamp01(1 - 2f * Mathf.Max(snow, blizzard)) * notUnder, new Color(0.92f, 0.95f, 1f, 0.22f), wv * Mathf.Lerp(1f, 9f, wind), 0.3f);
         // fireflies at night in calm, dry air
         Run(wFireflies, (1 - day) * (1 - precip) * (1 - wind * 0.7f) * notUnder * (snow > 0.2f ? 0 : 1), mood.temperature < -2 && mood.tint > 2 ? new Color(0.45f, 0.95f, 1f, 0.9f) : new Color(0.85f, 1f, 0.35f, 0.9f), wv * 0.2f);
-        if (MirrorVisualSettings.On("embers")) DriveFireEmbers(cp, Mathf.Max(0.6f, mood.embers) * Mathf.Lerp(1f, 0.5f, rain) * regionK, wv * wind * 1.5f, c);
+        if (MirrorVisualSettings.On("embers")) DriveFireEmbers(cp, Mathf.Max(0.6f, mood.embers) * Mathf.Lerp(1f, 0.5f, rain) * regionK * notUnder, wv * wind * 1.5f, c);
 
         // ---- HDRP pass 7: race lands
         float me = MirrorRegionAir.MorningEvening(Lc.clock != null ? Lc.hour : Mathf.Lerp(22f, 12f, day));
@@ -939,7 +953,7 @@ public class MirrorAtmosphere : MonoBehaviour
         float camK = on ? Mathf.Clamp01(Mathf.Max(Region.alfar * 1.5f, (Region.race != null && Region.race.Length > 2 ? Region.race[2] : 0) * 0.8f)) * kGlobal : 0;
         MirrorHd.RegionFogTint = Color.Lerp(Color.white, new Color(0.80f, 0.70f, 1.0f), Mathf.Clamp01(camK * Mathf.Min(alfarK, 2f) * 0.6f));
         if (alfarFog && alfarFog.gameObject.activeSelf) alfarFog.gameObject.SetActive(false);   // the old camera-following box
-        if (Time.unscaledTime < nextHazeScan) return;
+        if (Time.unscaledTime < nextHazeScan && !MirrorAirGate.Changing) return;   // the surface crossing rescans every frame (fade, no 0.5 s lag)
         nextHazeScan = Time.unscaledTime + 0.5f;
         var c = MirrorFx.Context(cam, Vector3.zero);
         float range = Mathf.Min(1400f, c.viewDistance);

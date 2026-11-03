@@ -92,11 +92,15 @@ public class MirrorHdWeather : MonoBehaviour
         if (wStorm > 0.01f) mfp = Mathf.Min(mfp, Mathf.Lerp(3000f, 320f, wStorm));
         if (rain > 0.01f) mfp = Mathf.Min(mfp, Mathf.Lerp(4000f, 900f, rain));
         if (snow > 0.01f) mfp = Mathf.Min(mfp, Mathf.Lerp(4000f, 600f, snow));
-        if (h.CameraUnderwater || env.Underground > 0.5f) mfp = float.MaxValue;
+        // 2026-11-01: under water the weather fog fades out with the air gate (0.25 s) instead of snapping (Crest's underwater
+        // look owns the view there)
+        float air = MirrorAirGate.Visible;
+        if (env.Underground > 0.5f || air <= 0.001f) mfp = float.MaxValue;
+        else if (air < 1f && mfp < 1e6f) mfp = Mathf.Min(1e7f, mfp / air);
         MirrorHd.WeatherFogMfp = mfp;
-        MirrorHd.WeatherFogHeight = Mathf.Max(bl, 0.35f * wStorm);
-        MirrorHd.WeatherBlizzard = bl;
-        MirrorEnvironment.FogDistanceMul = Mathf.Lerp(1f, 0.3f, bl);   // transparents' Unity fog follows
+        MirrorHd.WeatherFogHeight = Mathf.Max(bl, 0.35f * wStorm) * air;
+        MirrorHd.WeatherBlizzard = bl * air;
+        MirrorEnvironment.FogDistanceMul = Mathf.Lerp(1f, 0.3f, bl * air);   // transparents' Unity fog follows
 
         // precipitation (HDRP pass 6): world-anchored fields; Gaia's camera-following emitters stay off
         bool world = MirrorFx.OnOr("world_precip", true);
@@ -107,7 +111,7 @@ public class MirrorHdWeather : MonoBehaviour
         ShaftFog(cam, Mathf.Clamp01(rain + snow + wStorm));
         RawWeather(h, dt);
         DriveWorld(cam, h.CameraUnderwater, gustB, mfp);
-        MirrorHd.WeatherExposure = 0.9f * bl + 0.45f * wStorm;   // HDRP pass 3: +2 EV blew a full-cloud blizzard (server rain stage on Niflheim) out to pure white
+        MirrorHd.WeatherExposure = (0.9f * bl + 0.45f * wStorm) * air;   // HDRP pass 3: +2 EV blew a full-cloud blizzard (server rain stage on Niflheim) out to pure white
         State = $"world precip: rain {Cnt(rainNear)}+{Cnt(rainVeil)} veils, snow {Cnt(snowNear)}+{Cnt(snowVeil)} veils, drift {Cnt(drift)}, snow mist {Cnt(snowMist)}, rain mist {Cnt(rainMist)}, spray {Cnt(spray)}; {(groundFx != null ? groundFx.State : "-")}; blizzard {Blizzard:F2} storm {wStorm:F2} rain {rain:F2} snow {snow:F2} wind {Wind:F2} covered {Covered} fog mfp {(mfp > 1e6f ? -1 : mfp):F0}; clouds {MirrorHd.CloudState}";
     }
 
@@ -132,11 +136,12 @@ public class MirrorHdWeather : MonoBehaviour
             float dry = Mathf.Clamp01(1 - precip * 2f) * Mathf.Clamp01(1 - env.LastOvercast * 1.3f) * (1 - Blizzard);
             k = Mathf.Clamp(MirrorVisualSettings.Float("light_shafts_strength", 1f), 0, 3) * dry * (0.5f + 0.5f * low) * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(0.3f, 0.75f, forest));   // forests only
             if (Covered || env.Underground > 0.5f) k = 0;
+            k *= MirrorAirGate.Visible;   // 2026-11-01: no forest light-shaft haze under water
         }
         ShaftK = k;
         // the one sun scatters more in the volumetric fog while shafts are wanted (light through the canopy reads as rays)
         var sunHd = env.sun ? env.sun.GetComponent<UnityEngine.Rendering.HighDefinition.HDAdditionalLightData>() : null;
-        if (sunHd) sunHd.volumetricDimmer = Mathf.Lerp(1f, 3.5f, Mathf.Clamp01(k));
+        if (sunHd) sunHd.volumetricDimmer = Mathf.Lerp(1f, 3.5f, Mathf.Clamp01(k)) * MirrorHd.SunShaftK;   // lamps pass: little sun in-scatter underground
         if (k < 0.02f) { if (shaftFog && shaftFog.gameObject.activeSelf) shaftFog.gameObject.SetActive(false); return; }
         if (!shaftFog)
         {
@@ -319,6 +324,7 @@ public class MirrorHdWeather : MonoBehaviour
         bool world = MirrorFx.OnOr("world_precip", true);
         regionSnowK = MirrorFx.OnOr("dwarf_snowfall", true) ? Mathf.Clamp01(MirrorVisualSettings.Float("dwarf_snowfall_strength", 0.5f)) : 0;
         float off = world && !underwater && (!env || env.Underground < 0.5f) ? 1f : 0f;
+        float offGround = off * MirrorAirGate.Visible;   // the fields fade through MirrorFxField.Tick; the ground layer here
         float t = Time.time;
         // the view distance, but no particles where the weather fog hides them anyway (~4 mean free paths = 98 % extinction)
         var ctx = MirrorFx.Context(cam, Vector3.zero);
@@ -356,8 +362,8 @@ public class MirrorHdWeather : MonoBehaviour
         spray?.Tick(c, off, new Color(0.78f, 0.80f, 0.84f, 0.14f), 0.1f);
 
         // the ground itself: blowing snow over every snow slope (per tile: Niflheim, storms over cold land, strong wind over snow), wet ground
-        float windDrift = (Mathf.SmoothStep(0, 1, Mathf.InverseLerp(0.35f, 0.8f, Wind)) * 0.55f + gSnow * Wind * 0.35f) * off;
-        groundFx.Draw(cam, windDrift, off, gStorm * off, MirrorVisualSettings.On("wet_surfaces") ? gWet * off * Mathf.Clamp(MirrorVisualSettings.Float("wet_strength", 1f), 0, 1.5f) : 0,
+        float windDrift = (Mathf.SmoothStep(0, 1, Mathf.InverseLerp(0.35f, 0.8f, Wind)) * 0.55f + gSnow * Wind * 0.35f) * offGround;
+        groundFx.Draw(cam, windDrift, offGround, gStorm * offGround, MirrorVisualSettings.On("wet_surfaces") ? gWet * offGround * Mathf.Clamp(MirrorVisualSettings.Float("wet_strength", 1f), 0, 1.5f) : 0,
             Wind, WindDir, gust, Time.deltaTime, Covered);
     }
 
@@ -397,6 +403,7 @@ public class MirrorHdWeather : MonoBehaviour
         else r.renderMode = ParticleSystemRenderMode.Billboard;
         r.maxParticleSize = stretch ? 0.6f : 0.9f;
         go.SetActive(false);
+        MirrorAirGate.Register(r);   // 2026-11-01: air particles fade out under water
         return ps;
     }
     public static float Ground(Vector3 p)

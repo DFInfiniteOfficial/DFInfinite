@@ -203,6 +203,7 @@ public sealed class MirrorFxField
         pr.maxParticleSize = 0.5f;
         pr.allowRoll = false;
         go.SetActive(false);
+        MirrorAirGate.Register(pr);   // 2026-11-01: every world-anchored air field fades out under water
         return this;
     }
 
@@ -236,6 +237,7 @@ public sealed class MirrorFxField
     public void Tick(in FxCtx c, float k, Color col, float riseCommon = 0)
     {
         if (!ps) return;
+        k *= MirrorAirGate.Visible;   // 2026-11-01: no air effects under water (the renderer's alpha fades with the gate too)
         LastK = k; LastWind = c.wind;
         bool want = k > 0.002f && weight != null;
         bool alive = ps.particleCount > 0;
@@ -558,7 +560,9 @@ public static class MirrorFx
     {
         get
         {
-            switch (MirrorQuality.Active.name) { case "low": return 0.4f; case "medium": return 0.7f; case "ultra": return 1.25f; default: return 1f; }
+            float k;   // Options > Graphics (HDRP) effects intensity on top (MirrorGraphics.EffectsScale, 1 = unchanged)
+            switch (MirrorQuality.Active.name) { case "low": k = 0.4f; break; case "medium": k = 0.7f; break; case "ultra": k = 1.25f; break; default: k = 1f; break; }
+            return k * MirrorGraphics.EffectsScale;
         }
     }
 

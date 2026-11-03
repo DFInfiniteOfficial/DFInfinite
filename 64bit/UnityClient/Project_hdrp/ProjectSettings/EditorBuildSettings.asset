@@ -7,7 +7,7 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 1
     path: Assets/DFMirror/Scenes/DFMirror_World.unity
-    guid: fa0a15dc6c52c8c489eddfe1701527ad
+    guid: 6d72dcb306015cd42af0ae0be6016352
   - enabled: 1
     path: Assets/DFWorld/Scenes/A01.unity
     guid: e51178041c625454586b956d6149a866
@@ -3080,6 +3080,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/DFWorld/Scenes/Z32.unity
     guid: 61d9c6b47713995499d89057ef1e7cdf
+  - enabled: 1
+    path: Assets/DFMirror/Creator/ZZ_CHARCREATOR.unity
+    guid: 73d014c8a84144948a354877b758afea
   - enabled: 1
     path: Assets/DFMirror/Dungeons/Scenes/A07_DUNGEON1.unity
     guid: cd40e121afc20664bb6ea09a5c89ae3e

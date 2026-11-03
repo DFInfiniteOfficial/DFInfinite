@@ -39,6 +39,7 @@ public static class MirrorVisuals
         if (!rig.GetComponent<MirrorAtmosphere>()) rig.AddComponent<MirrorAtmosphere>();
         if (MirrorHd.On) { if (!rig.GetComponent<MirrorHdWeather>()) rig.AddComponent<MirrorHdWeather>(); }   // HDRP: volumetric light / clouds / fog instead of the URP-only passes
         if (MirrorHd.On && !rig.GetComponent<MirrorHdWater>()) rig.AddComponent<MirrorHdWater>();   // HDRP: waterfalls (original texture, scroll, spray / mist), river flow + foam in Crest
+        if (MirrorHd.On && !rig.GetComponent<MirrorHdLava>()) rig.AddComponent<MirrorHdLava>();     // HDRP: lava moves and glows (crust, cracks, original texture), lights, embers / smoke / heat shimmer
         else if ((MirrorVisualSettings.On("light_shafts") || MirrorVisualSettings.On("heat_haze")) && !rig.GetComponent<MirrorGodRays>()) rig.AddComponent<MirrorGodRays>();
         if (MirrorVisualSettings.On("placed_effects") && !rig.GetComponent<MirrorPlacedEffects>()) rig.AddComponent<MirrorPlacedEffects>();
     }

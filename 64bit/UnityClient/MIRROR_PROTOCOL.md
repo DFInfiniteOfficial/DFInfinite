@@ -1019,3 +1019,120 @@ client pid from `-parentHWND` (the owner of the game window), else the per-PID m
 KriptoFX effects at the actors (by actorId, else the nearest NPC / player to the line's positions). `-dfNoBossFx` or
 `boss_fx = 0` in DFMirrorVisuals.ini turns it off.
 
+
+## HDRP character creator (2026-10-31; header bit7 + player scene declaration, no offset moved, no version bump)
+Writer `native_unity30`. Old readers ignore bit7; old players have no declaration file, so nothing changes for them.
+- Header flags (56) bit7 `creatorScene` (128): the eye is inside a streamed page matching `charcreator` (`zz_charcreator.lvl`,
+  centre -1872 284 1872, radius 729; the same >= 100 m sphere test as the client scenes). Set in every mirror mode, also when
+  the client still draws the creator itself (bit6). Client log: `creator scene on (header bit7); Unity draws it` / `...; the
+  client draws it (client scene)`.
+- Player scene declaration: `DFMirrorScenes.txt` next to the Unity player's exe (`DF64_UNITY_PLAYER`), one page-name pattern per
+  line, `#` comments. Its patterns leave the DEFAULT client-scene list (`charcreator,dungeon` -> `dungeon`), so the client stops
+  drawing those pages and shows Unity. An explicit `DF64_UNITY_MIRROR_CLIENT_SCENES` is used verbatim (operator override).
+  The client logs the effective list once: `client scenes (the client draws these pages itself): dungeon`.
+  `DFMirrorWorld.Build` writes the file only when the build holds the creator scene (`charcreator`); no file = fallback, the
+  client draws the creator as before.
+- READER (Project_hdrp): the creator page is its own scene `Assets/DFMirror/Creator/ZZ_CHARCREATOR.unity` (registry
+  `Resources/DFMirrorCreator.txt`, the dungeon registry's format; `Tools\dungeons\export_creator.py` + `DFMirrorDungeons.BuildCreator`:
+  the page's ~340 props + a Unity Terrain from the page's own terrain `terrain_a01.ter` with the world's TL_DF ground layers).
+  `MirrorWorldStreamer` loads it ONLY while bit7 is set (it lies inside the world, under tile O15's ground at ~226 m) and then
+  loads / requires no world tile (`CreatorMode`; a switch covers with the last frame like a jump). `MirrorCreatorStage` (on the
+  scene root) lights it as a studio while the eye is inside: the one lamp becomes the key (9000 lux, 35 deg left of the camera,
+  38 deg up), a rim spot behind the character nearest the view centre (= the selected race / the close-up), a weak on-camera fill,
+  fixed exposure, dim low fog. The creator actors are the normal actor table (client-only creator meshes included, hair / parts /
+  texture overrides / dye colours as for any character); the camera is the normal header camera (creator flights included).
+  `-dfMirrorNoCreator` = no creator scene (then the declaration should not be shipped), `-dfMirrorNoCreatorStage` = scene without
+  the studio rig, `-dfMirrorCreatorKeyLux <lux>`, `-dfMirrorCreatorMood <ev>`.
+- Pass 2 (2026-10-31, still no protocol change): `DFMirrorCreatorSet` builds a purpose-built set into the creator scene around the
+  creator flow's line-up (`DfCharCreate` / `cc_lineup.properties` default frame -1872 / 1872, floor 219.40). It has a stone dais, the six race
+  banners, the Chaldean arch with the Eanna statue, colonnades and braziers, and the page props inside it are left out. `MirrorCreatorStage`
+  now uses the dusk sun behind the arch as the one main light (rim light, volumetric god rays) plus a camera-relative key, a focus rim, a fill, flickering
+  fire lights with embers, ground mist, dust motes, wind on the banners, depth of field from the focus distance, a subtle camera drift, and a lower
+  indirect light for contrast. Switches: `-dfMirrorCreatorNoDof`, `-dfMirrorCreatorNoSway`. Set coordinates for the flow:
+  `Research/Notes/CHARACTER_CREATION_DESIGN.md` "Stage".
+
+
+## Graphics settings channel (2026-11-01; Java -> Unity file, no shared-memory change, no version bump)
+Options > Graphics (HDRP) (override_ui `DfUiHdrpGraphicsWindow`, model `DfMirrorGraphics`; the Options menu entry exists only with
+`DF64_UNITY_MIRROR=1`) sends the Modern client's graphics settings to the Unity player LIVE, the same way as the boss effects:
+- File: `%TEMP%\DF64MirrorGraphics_<client pid>.ini`, UTF-8 `key = value` lines, `#` comments (first line
+  `# DF64 mirror graphics settings v1 ... rev N`). The Java client writes the WHOLE set to `<file>.tmp` and renames it over the file
+  (never a partial file) at GUI start (drd) and after every change (preset, toggle, choice, every slider step, Options > Video
+  Apply for the gamma). Files of old runs (> 1 day) are deleted.
+- Persisted by Java in the play folder: `dfmirror_graphics.properties` (only the keys the player set; DfPrefsIO.writeFile, `.bak`).
+- Reader (Project_hdrp `Assets/DFMirror/Runtime/Hdrp/MirrorGraphics.cs`, `MirrorGraphicsChannel` installed by MirrorBootstrap):
+  client pid as BossFxChannel (`-parentHWND` owner, `-dfMirrorName` suffix, parent process); `-dfMirrorGraphicsFile <path>`
+  overrides, `-dfNoMirrorGraphics` ignores the channel. Polls the file's write time / size every 0.5 s, re-applies on change.
+  Keys that are `DFMirrorVisuals.ini` keys (`volumetric_clouds`, `lod_bias`, `footprints`, ...) are layered over the ini
+  (`MirrorVisualSettings.SetOverrides`; `contact_shadows` -> `hdrp_contact_shadows`, `god_rays` -> `light_shafts`); the rest is
+  applied by MirrorGraphics. No file = the ini / command line as before.
+
+| key | values (default) | Unity effect |
+|---|---|---|
+| hdrp_preset | low / medium / high / ultra (high) | `MirrorQuality.Apply` + `MirrorHd.ApplyQuality`; the keys below then apply on top. Java's preset buttons also set every key below |
+| render_scale | 50..100 % (100) | HDRP software dynamic resolution (enabled in DF_HDRenderPipelineAsset, 33..100 %); camera `allowDynamicResolution` only below 100. Ignored with DLSS / FSR 2 (their mode sets the scale) |
+| upscaler | taau / dlss / fsr2 / fsr1 / bicubic (taau) | taau / fsr1 / bicubic: `DynamicResolutionHandler.SetUpscaleFilter` (TAAU, EdgeAdaptiveScalingUpres = FSR 1, CatmullRom). dlss / fsr2 (2026-11-01): NVIDIA DLSS / AMD FSR 2 through HDRP's advanced upscalers (modules `com.unity.modules.nvidia` / `.amd`, asset list [DLSS, FSR2], DLSS on, mip bias on, DX11): camera `allowDynamicResolution` on, `allowDeepLearningSuperSampling` / `allowFidelityFX2SuperResolution` for the chosen one only, custom quality + custom attributes + optimal settings (FSR 2: BOTH UseCustomQualitySettings and UseCustomAttributes, the HDRP 17.0.3 quirk). Fallback when the GPU cannot run it (`HDDynamicResolutionPlatformCapabilities.DLSSDetected` / `FSR2Detected`): dlss -> fsr2 -> taau at the mode's scale. Leaving DLSS / FSR 2 puts our User scaler slot back. HDRP turns the camera's AA off under them. Log: `[DFMirror] upscaler: requested X, using Y (...; dlss=0/1, fsr2=0/1)`. STP is not selectable (software DRS) |
+| upscaler_quality | quality / balanced / performance / ultra_performance (quality) | DLSS: MaximumQuality / Balanced / MaximumPerformance / UltraPerformance; FSR 2: Quality / Balanced / Performance / UltraPerformance (~67 / 58 / 50 / 33 %); the TAAU fallback renders at the same share |
+| upscaler_sharpness | 0..100 % (50) | `deepLearningSuperSamplingSharpening` / `fidelityFX2SuperResolutionSharpening` (FSR 2 sharpening on above 0) |
+| aa | smaa / taa / fxaa / off (smaa) | `HDAdditionalCameraData.antialiasing` |
+| shadow_quality | low / medium / high / ultra (high) | sun / moon shadow resolution tier (`SetShadowResolutionLevel`) + 2 / 3 / 4 / 4 cascades |
+| shadow_distance | 100..1500 m (1000) | `HDShadowSettings.maxShadowDistance` (still capped at the far plane) |
+| volumetric_fog, volumetric_quality | 0/1 (1), low / medium / high (medium) | Fog `enableVolumetricFog` + `quality`, camera Volumetrics frame setting |
+| volumetric_clouds, cloud_quality | 0/1 (1), quality / performance (quality) | ini key (Clouds() per frame), VolumetricClouds frame setting, `cloudSimpleMode` |
+| ssr, ssao, contact_shadows | 0/1 (1, 1, 0) | volume components active + the camera's SSR / SSAO / ContactShadows frame settings (contact also on the sun) |
+| view_distance | 50..200 % (100) | camera far plane = header farPlane x scale (MirrorCamera) |
+| detail_distance, vegetation_density | 25..250 % (100), 0..100 % (100) | `Terrain.detailObjectDistance` (x the tile's own) / `detailObjectDensity`, live and per loaded tile |
+| lod_bias | 1.0..6.0 (3.0) | ini key `lod_bias` (MirrorHd.VegetationLod per frame; preset floors as before) |
+| effects_intensity | 0..200 % (100) | x `MirrorFx.QualityScale` (new world-effect fields) and the regional / Alfar strengths (MirrorAtmosphere.RefreshStrengths) |
+| ground_weather_layer, footprints, god_rays | 0/1 (1) | ini keys (per-frame readers: MirrorHdGroundFx, MirrorHdFootprints, MirrorHdWeather light shafts) |
+| motion_blur, depth_of_field | 0/1 (0, 1) | camera MotionBlur / DepthOfField frame settings (a mild runtime MotionBlur volume) |
+| vsync, fps_cap | 0/1 (0), 0 = auto (monitor refresh / -dfMirrorFps), 30..240, 1000 = unlimited | `QualitySettings.vSyncCount`, `MirrorPerf.SetUser` (pacing to the client stays) |
+| gamma | 0.5..2 (1.0) | the game's Options > Video gamma: LiftGammaGain gamma offset (w = (g - 1) x 0.6) on the runtime volume |
+| perf_hud | off / simple / detailed (simple) | the top-right performance readout (Java only); `off` = Unity stops writing the stats file below |
+
+Log line per applied set: `[DFMirror] graphics settings rev N: ...` in Player.log.
+
+**Capabilities file (Unity -> Java, 2026-11-01).** `MirrorGraphicsChannel.WriteCaps` writes
+`%TEMP%\DF64MirrorGraphicsCaps_<client pid>.json` (same client pid as the settings file; with `-dfMirrorGraphicsFile <f>`:
+`<f>.caps.json`) once HDRP is up (frame 3+) and again only if a value changes, temp file + rename:
+`{"version": 1, "dlss": true|false, "fsr2": true|false, "gpu": "<SystemInfo.graphicsDeviceName>", "vendor": "...", "api": "Direct3D11", "unity_pid": n}`.
+Java (`DfMirrorGraphics.readCaps`) reads it when the window is built: an upscaler reported unsupported is skipped by the
+Upscaler button (a saved one shows "- n/a"; Unity falls back anyway), the GPU / support line is shown under the presets.
+Missing file = everything offered. Old caps files (> 1 day) are deleted with the old settings files. With DLSS / FSR 2 the
+window greys the render scale and AA rows; without them the mode / sharpness rows.
+
+**First-person layer under DLSS / FSR 2 / TAA (2026-11-01).** `MirrorHdFpLayer` (BeforePostProcess custom pass) clears depth only
+(not stencil), draws layer 26 with the layer camera's near-0.01 projection shifted by the main camera's jitter of the frame
+(`HDCamera.taaJitter`), marking the hand pixels with stencil UserBit0; `Resources/DFMirrorFpLayerMerge.shader` then restores
+the world depth elsewhere (from the depth pyramid), sets the hand pixels to the near plane and writes motion vector 0 there.
+The layer camera has AA none and DRS / DLSS / FSR 2 off.
+
+**Credits.** NVIDIA DLSS attribution (NVIDIA RTX SDKs licence) and the AMD FSR 2 MIT notice: `THIRD_PARTY_NOTICES.txt` next to
+`DFMirror.exe` (written by `DFMirrorHdrp.BuildPlayer`, which also logs whether `nvngx_dlss.dll`, `NVUnityPlugin.dll` and
+`AMDUnityPlugin.dll` are in the build), a credit line at the bottom of Options > Graphics (HDRP), and Credits in the launcher's
+Settings drawer. There is no Unity splash (the player is embedded in the client); NVIDIA logos would need NVIDIA's approval.
+
+## Performance stats channel (2026-11-01; Unity -> Java file, no shared-memory change, no version bump)
+In the HDRP mirror client the Unity player draws the 3D world and the native renderer only the UI, so the game's own FPS
+(`hip.axc`, the chat title's "FPS") and any overlay hooked into the native present measure only the UI. The Unity player reports
+the world's real numbers:
+- Writer: Project_hdrp `Assets/DFMirror/Runtime/Hdrp/MirrorStats.cs` (`MirrorStats`, installed by MirrorBootstrap; `-dfNoMirrorStats` = off).
+- File: `%TEMP%\DF64MirrorStats_<client pid>.json` (client pid as the graphics channel; with `-dfMirrorGraphicsFile <f>`:
+  `<f>.stats.json`), rewritten every 0.5 s (temp file + rename), deleted when the player quits. Not written while the graphics
+  channel's `perf_hud = off`, or without a client pid.
+- Content: `{"version": 1, "seq": n, "fps": 112.4, "frame_ms": 8.90, "cpu_ms": 7.12, "gpu_ms": 6.03, "out_w": 2560, "out_h": 1440,
+  "render_w": 1707, "render_h": 960, "scale": 0.667, "upscaler": "dlss", "mode": "quality", "aa": "dlss", "client_scene": false, "unity_pid": n}`
+  - `fps`, `frame_ms`: frames / average unscaled frame time over the last 0.5 s.
+  - `cpu_ms`, `gpu_ms`: `FrameTimingManager` averages over the same window (main-thread CPU time, else total CPU frame time; GPU
+    frame time). `-1` = not measured (driver / GPU without timing queries, or a player built without Player Settings
+    "Frame Timing Stats" - `DFMirrorTools` build settings and ProjectSettings switch it on).
+  - `out_w/h`: the player's window; `render_w/h` = window x `scale` (`DynamicResolutionHandler.GetCurrentScale()` while dynamic
+    resolution runs, also for DLSS / FSR 2, else 1).
+  - `upscaler`: `MirrorGraphics.UpscalerUsed` after the fallback (dlss / fsr2 / taau / fsr1 / bicubic / cas) or `native` at 100 %
+    without DLSS / FSR 2; `mode`: the DLSS / FSR 2 mode (`upscaler_quality`), else empty; `aa`: the AA setting (or the upscaler).
+  - `client_scene`: header bit6 seen (Unity idles at 5 fps while the client draws its own scene).
+- Reader: override_ui `DfUiPerfHud` (only with `DF64_UNITY_MIRROR=1`; driven from `DfUiMode.frame`), polls every 0.5 s; a small
+  card in the top-right corner (under the minimap when the minimap covers that corner, rechecked every second) on the HUD layer
+  `bcs.bAH`. Simple: `112 FPS   8.9 ms`. Detailed adds `GPU 6.0 ms   CPU 7.1 ms`, `DLSS Quality   1707 x 960 (67 %)` and
+  `Ping 42 ms` (`hip.ids`). Unmeasured fields are left out; stats older than 3 s hide the card; with `client_scene` it shows the
+  client's own frame rate. Options > Graphics (HDRP) "Performance readout" (`perf_hud`). The plain DX11 client is unchanged.

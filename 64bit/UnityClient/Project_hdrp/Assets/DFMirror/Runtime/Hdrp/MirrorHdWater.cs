@@ -20,6 +20,10 @@
 // gameplay are untouched. Crest's flow simulation is switched on for the world water (zero flow everywhere else, so the sea
 // renders the same).
 //
+// DUNGEONS / CHARACTER CREATOR (2026-11-01): the DFMirrorDungeons scenes (dungeon pages, ZZ_CHARCREATOR) give their water
+// slots DF_GaiaWater too; the table also carries their own meshes (DFMirrorWaterSetup reads Tools\out\dungeons), so their
+// waterfalls get the same treatment. They have no Crest, so their rivers get the waterfall shader at the original river speeds.
+//
 // DFMirrorVisuals.ini: hdrp_waterfalls, hdrp_waterfall_mist, hdrp_waterfall_foam, water_river_flow, water_river_flow_strength,
 // water_river_foam (all default on / 1). HDRP only (MirrorVisuals.Install adds it when MirrorHd.On).
 using System.Collections.Generic;
@@ -51,7 +55,7 @@ public class MirrorHdWater : MonoBehaviour
     static Material sprayMat, mistMat;
 
     // ---- stats (logs, batch tests)
-    public static int WaterfallSlots, WaterfallsWithFx, FlowRivers, FlowFlipped, FoamInputs, SignAgreesWithData, SignDisagrees, UnknownWaterSlots;
+    public static int WaterfallSlots, WaterfallsWithFx, FlowRivers, FlowFlipped, FoamInputs, SignAgreesWithData, SignDisagrees, UnknownWaterSlots, StillRiverSlots;
     public static float LastRiverSpeed;
     public static readonly List<string> Report = new List<string>();
 
@@ -64,7 +68,7 @@ public class MirrorHdWater : MonoBehaviour
     public static void ResetAll()
     {
         table = null; fallMats.Clear(); scanned.Clear(); falls.Clear(); Report.Clear();
-        WaterfallSlots = WaterfallsWithFx = FlowRivers = FlowFlipped = FoamInputs = SignAgreesWithData = SignDisagrees = UnknownWaterSlots = 0;
+        WaterfallSlots = WaterfallsWithFx = FlowRivers = FlowFlipped = FoamInputs = SignAgreesWithData = SignDisagrees = UnknownWaterSlots = StillRiverSlots = 0;
         flowReady = false; MirrorWaterAssets.Forget();
     }
 
@@ -141,6 +145,7 @@ public class MirrorHdWater : MonoBehaviour
     }
 
     public static bool IsWaterfallShader(string s) => !string.IsNullOrEmpty(s) && s.StartsWith("shaderwaterfall");
+    public static bool IsRiverShader(string s) => !string.IsNullOrEmpty(s) && s.StartsWith("shaderwaterriver");
     public static float ScrollOf(string shader) => IsWaterfallShader(shader) ? 1.2f : shader != null && shader.StartsWith("shaderwaterriver") ? 0.16f : 0f;   // mean of the two layers (uv/s)
 
     // ------------------------------------------------------------------ scan
@@ -153,10 +158,13 @@ public class MirrorHdWater : MonoBehaviour
         foreach (var go in rootScratch)
         {
             if (!go) continue;
+            // dungeon pages / the character creator (DFMirrorDungeons): no Crest there, so their river meshes still draw with
+            // DF_GaiaWater; they get the scrolling water shader at the original river speed instead of a Crest flow input
+            bool noCrest = IsDungeonOrCreatorRoot(go);
             if (WaterfallsOn)
             {
                 go.GetComponentsInChildren(true, rendScratch);
-                foreach (var r in rendScratch) FixRenderer(r);
+                foreach (var r in rendScratch) FixRenderer(r, noCrest && FlowOn);
             }
             if (FlowOn || RiverFoamOn)
                 foreach (var wb in go.GetComponentsInChildren<DFWaterBody>(true))
@@ -164,7 +172,11 @@ public class MirrorHdWater : MonoBehaviour
         }
     }
 
-    static void FixRenderer(MeshRenderer r)
+    /// <summary>Root of a DFMirrorDungeons scene (a dungeon page or ZZ_CHARCREATOR).</summary>
+    public static bool IsDungeonOrCreatorRoot(GameObject go) =>
+        go && (go.name.StartsWith("DFMirror dungeon ", System.StringComparison.Ordinal) || go.name.StartsWith("DFMirror creator ", System.StringComparison.Ordinal));
+
+    static void FixRenderer(MeshRenderer r, bool stillRivers)
     {
         if (!r || !r.enabled) return;   // Crest-drawn bodies have their renderer off
         r.GetSharedMaterials(matScratch);
@@ -174,8 +186,17 @@ public class MirrorHdWater : MonoBehaviour
         {
             var m = matScratch[i];
             if (!m || m.name != StillWaterMaterial) continue;
-            if (!RowFor(r, mesh, i, out var row) || !IsWaterfallShader(row.shader)) { UnknownWaterSlots++; continue; }
+            if (!RowFor(r, mesh, i, out var row)) { UnknownWaterSlots++; continue; }
             int sub = r.isPartOfStaticBatch ? r.subMeshStartIndex + i : i;
+            if (stillRivers && IsRiverShader(row.shader))
+            {
+                var rm = RiverMaterial(row.tex, FlowSign(r, mesh, sub, out _));
+                if (!rm) continue;
+                matScratch[i] = rm; any = true; StillRiverSlots++;
+                if (Report.Count < 400) Report.Add($"river (no Crest) {r.name} slot {i} tex {row.tex}");
+                continue;
+            }
+            if (!IsWaterfallShader(row.shader)) { UnknownWaterSlots++; continue; }
             float sign = FlowSign(r, mesh, sub, out bool known);
             if (known) { if (sign > 0) SignAgreesWithData++; else SignDisagrees++; }
             var fm = FallMaterial(row.tex, sign);
@@ -228,6 +249,21 @@ public class MirrorHdWater : MonoBehaviour
         else if (t.Contains("acid")) { m.SetFloat("_Foam", 0.2f); }
         else if (t.Contains("fountain")) { m.SetFloat("_SoftFade", 0.15f); }
         m.renderQueue = (int)RenderQueue.Transparent;
+        fallMats[key] = m;
+        return m;
+    }
+
+    /// <summary>A river / stream with no Crest under it (dungeons, the creator): the waterfall shader at the original
+    /// shaderwaterriver speeds (two layers 0.07 / 0.25 uv/s along v), less white water, a little more sheen, opaque-ish.</summary>
+    static Material RiverMaterial(string texFile, float sign)
+    {
+        string key = "river " + texFile + (sign > 0 ? "+" : "-");
+        if (fallMats.TryGetValue(key, out var m)) return m;
+        var fm = FallMaterial(texFile, sign);
+        if (!fm) { fallMats[key] = null; return null; }
+        m = new Material(fm) { name = "dfm river " + texFile + (sign > 0 ? "+" : "-") };
+        m.SetVector("_Speed", new Vector4(0.07f, 0.25f, 0.3f, 0));
+        m.SetFloat("_Foam", 0.08f); m.SetFloat("_Opacity", 0.95f); m.SetFloat("_Reflect", 0.3f); m.SetFloat("_SoftFade", 0.4f);
         fallMats[key] = m;
         return m;
     }

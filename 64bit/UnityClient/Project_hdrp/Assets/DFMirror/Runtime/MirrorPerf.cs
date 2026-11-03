@@ -127,6 +127,7 @@ public static class MirrorQuality
         if (p.treeBillboardDistance > 0) t.treeBillboardDistance = Mathf.Min(t.treeBillboardDistance, p.treeBillboardDistance);
         if (p.detailDistance > 0) t.detailObjectDistance = Mathf.Min(t.detailObjectDistance, p.detailDistance);
         MirrorHd.ApplyTerrainLod(t);   // HDRP pass 3: trees stay meshes farther out (no-op in URP)
+        MirrorGraphics.ApplyTerrain(t);   // Options > Graphics (HDRP): grass detail distance / density
     }
 
     static FieldInfo Field(object o, string n) => o.GetType().GetField(n, BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public);
@@ -168,6 +169,7 @@ public class MirrorPerf : MonoBehaviour
         try { refresh = (int)Math.Round(Screen.currentResolution.refreshRateRatio.value); } catch (Exception) { }
         float arg = MirrorArgs.GetFloat("-dfMirrorFps", -1);
         Cap = arg > 0 ? (int)arg : arg == 0 ? 1000 : Mathf.Clamp(refresh > 0 ? refresh : 144, 30, 240);
+        DefaultCap = Cap;
         QualitySettings.vSyncCount = 0;
         SetTarget(PacingEnabled ? Mathf.Min(60, Cap) : Cap);
         statStart = Time.realtimeSinceStartup; gc0 = GC.CollectionCount(0);
@@ -180,6 +182,17 @@ public class MirrorPerf : MonoBehaviour
         if (Instance == this) Instance = null;
         if (fpsText) Destroy(fpsText.canvas.gameObject);
         if (Application.isEditor) MirrorQuality.RestoreForEditor();   // never leave the runtime copy in the editor's quality settings
+    }
+
+    static int DefaultCap = 144;
+    /// <summary>Options > Graphics (HDRP) (MirrorGraphics): vsync (null = keep) and an FPS cap (-1 = keep, 0 = the default:
+    /// -dfMirrorFps or the monitor refresh). With vsync on Unity presents on the vblank (targetFrameRate is then ignored).</summary>
+    public static void SetUser(bool? vsync, int cap)
+    {
+        if (vsync.HasValue) QualitySettings.vSyncCount = vsync.Value ? 1 : 0;
+        if (cap >= 0) Cap = cap == 0 ? DefaultCap : Mathf.Clamp(cap, 20, 1000);
+        Target = 0;   // re-target on the next LateUpdate
+        SetTarget(PacingEnabled ? Mathf.Min(60, Cap) : Cap);
     }
 
     static void SetTarget(int fps)

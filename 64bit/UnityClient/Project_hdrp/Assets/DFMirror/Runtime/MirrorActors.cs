@@ -24,6 +24,10 @@ public interface IMirrorActorVisual
 public class MirrorActors : MonoBehaviour
 {
     public static Func<string, ActorKind, GameObject> ModelResolver;
+    /// <summary>MirrorOcean (modern ocean): raised after an actor's raw mirrored pose is written to its root (ships: hull clip /
+    /// wake foam on the formula waves; tests: the drawn actor of an id).</summary>
+    public delegate void PlacedHandler(GameObject go, in MirrorActorState a);
+    public static event PlacedHandler ActorPlaced;
     [Tooltip("Use the imported character prefabs (Resources/DFMirrorCharacters) when ModelResolver is not set.")] public bool useCharacterLibrary = true;
 
     public Material placeholderMaterial;
@@ -164,6 +168,7 @@ public class MirrorActors : MonoBehaviour
                 slot.parts.ApplyParts(partsTable ? actorParts : null);
                 if (a.hasExtras) slot.parts.SetBaseShadows(a.CastsShadow);   // v1.5 object shadow flag (0xa5) for the body
             }
+            ActorPlaced?.Invoke(slot.go, a);
         }
         // ids missing this frame are hidden at once and released after the grace period (an id that comes back keeps its
         // model); everything is released at once on a load screen

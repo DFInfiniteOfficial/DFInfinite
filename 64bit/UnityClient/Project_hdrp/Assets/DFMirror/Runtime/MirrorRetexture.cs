@@ -24,9 +24,11 @@ public static class MirrorRetexture
         {
             if (enabled == null)
             {
-                enabled = true;
+                // 2026-10-31 owner: original race skins by default; -dfMirrorRetexSkins turns the retextures back on
+                enabled = false;
                 foreach (var a in System.Environment.GetCommandLineArgs())
                 {
+                    if (a == "-dfMirrorRetexSkins") enabled = true;
                     if (a == "-dfMirrorClassicSkins") enabled = false;
                     if (a == "-dfMirrorClassicAlfar") { classicModels.Add("alfar_m"); classicModels.Add("alfar_f"); }
                 }

@@ -22,8 +22,10 @@ public class MirrorFur : MonoBehaviour
         {
             if (enabled == null)
             {
-                enabled = true;
-                foreach (var a in System.Environment.GetCommandLineArgs()) if (a == "-dfMirrorNoFur") enabled = false;
+                // 2026-10-31 owner: Mahirim fur REMOVED - the Mahirim are drawn like every other race (their body mesh and texture
+                // only), in the creator and the world. Off by default; -dfMirrorFur turns the old shells back on (tests only).
+                enabled = false;
+                foreach (var a in System.Environment.GetCommandLineArgs()) if (a == "-dfMirrorFur") enabled = true;
             }
             return enabled.Value;
         }

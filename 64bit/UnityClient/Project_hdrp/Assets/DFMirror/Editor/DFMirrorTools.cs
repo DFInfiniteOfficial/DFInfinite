@@ -198,6 +198,7 @@ public static class DFMirrorTools
         PlayerSettings.resizableWindow = true;
         PlayerSettings.forceSingleInstance = false;
         PlayerSettings.usePlayerLog = true;
+        PlayerSettings.enableFrameTimingStats = true;   // MirrorStats: CPU / GPU frame times for the performance readout
         // v1.2 UI overlay: the shared UI texture is opened on Unity's D3D11 device (DFMirrorUI plugin), so the player runs D3D11.
         PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.StandaloneWindows64, false);
         PlayerSettings.SetGraphicsAPIs(BuildTarget.StandaloneWindows64, new[] { UnityEngine.Rendering.GraphicsDeviceType.Direct3D11 });

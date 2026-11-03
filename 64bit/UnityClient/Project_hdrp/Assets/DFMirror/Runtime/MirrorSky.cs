@@ -287,6 +287,7 @@ public class MirrorSky : MonoBehaviour
             f += Pulse(a, pulse2, 0.07f, 0.75f);
             if (pulse3 > 0) f += Pulse(a, pulse3, 0.06f, 0.5f);
         }
+        f *= MirrorAirGate.Visible;   // 2026-11-01: no lightning flash / bolt under water (fades with the surface crossing)
         Flash = f;
         if (bolt)
         {
