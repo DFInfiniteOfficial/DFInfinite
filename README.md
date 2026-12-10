@@ -102,9 +102,3 @@ pwsh -File 64bit\Client\rebuild64\tools\launch_client64.ps1 # the 64-bit client 
 
 `python dfi_check.py --install-hook` once per clone; every commit then runs `dfi_check.py --staged` (personal identifiers
 from the private `scrub_terms.txt`, e-mail addresses, IPs, secrets, machine paths). Files over 50 MB never belong here.
-
-## Legal
-
-The repository contains reverse-engineered material from the original 2015 Darkfall client (modified decompiled game
-classes in `override_ui/src`, the proxy catalog, protocol notes). It must stay **private**; do not make it public or add
-outside collaborators without deciding that first.
