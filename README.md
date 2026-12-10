@@ -35,8 +35,3 @@ Requires JDK 8 (`DFI_JDK8` in `dfi.local.env` if not detected), Python 3.12+, an
 ## Checks
 
 `python dfi_check.py --install-hook` once per clone. Secrets and machine settings stay in `..\DFInfinite_Private`.
-
-## Legal
-
-Contains modified decompiled classes of the original 2015 Darkfall client / server and reverse-engineered protocol
-tables. Keep the repository private.
